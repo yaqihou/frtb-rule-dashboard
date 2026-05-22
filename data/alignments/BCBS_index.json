@@ -1,0 +1,19 @@
+{
+  "anchor_doc_id": "BCBS",
+  "generated_at": "2026-05-22T14:24:35.699185+00:00",
+  "stage_version": "align.lexical.v1",
+  "targets": {
+    "EU": {
+      "anchors_with_matches": 457,
+      "records": 2285
+    },
+    "US_NPR_2023": {
+      "anchors_with_matches": 457,
+      "records": 2285
+    },
+    "US_NPR_2026": {
+      "anchors_with_matches": 457,
+      "records": 2285
+    }
+  }
+}

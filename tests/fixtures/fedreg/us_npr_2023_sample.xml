@@ -1,0 +1,35 @@
+<PRORULE>
+  <PREAMB>
+    <SUBJECT>Regulatory Capital Rule: Large Banking Organizations and Banking Organizations With Significant Trading Activity</SUBJECT>
+  </PREAMB>
+  <SUPLINF>
+    <HD SOURCE="HED">SUPPLEMENTARY INFORMATION:</HD>
+    <HD SOURCE="HD1">I. Introduction</HD>
+    <P>The proposal discusses market risk requirements in § __.211 and model use.</P>
+    <HD SOURCE="HED">Text of Common Rule</HD>
+    <SUBPART>
+      <HD SOURCE="HED">Subpart F—Risk-Weighted Assets—Market Risk and Credit Valuation Adjustment (CVA)</HD>
+      <SECTION>
+        <SECTNO>§ __.211</SECTNO>
+        <SUBJECT>Residual risk add-on.</SUBJECT>
+        <AMDPAR>Revise § __.211 to read as follows:</AMDPAR>
+        <P>(a) A [BANKING ORGANIZATION] must calculate the residual risk add-on.</P>
+        <EXTRACT>
+          <P>(b) The residual risk add-on equals the sum of gross effective notional amounts.</P>
+        </EXTRACT>
+        <GPH><GID>EP18SE23.142</GID></GPH>
+      </SECTION>
+      <SECTION>
+        <SECTNO>§ __.222</SECTNO>
+        <SUBJECT>Basic CVA approach.</SUBJECT>
+        <P>CVA risk text.</P>
+      </SECTION>
+    </SUBPART>
+    <SECTION>
+      <SECTNO>§ 3.1</SECTNO>
+      <SUBJECT>Purpose.</SUBJECT>
+      <P>Other rule text.</P>
+    </SECTION>
+  </SUPLINF>
+  <FRDOC>[FR Doc. 2023-19200 Filed 9-1-23; 8:45 am]</FRDOC>
+</PRORULE>

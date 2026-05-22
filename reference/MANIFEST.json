@@ -1,0 +1,3047 @@
+{
+  "files": [
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk.html",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:172e3763b5e9e2dea08dc9fc6c525e534baa8c6f24c55dcb86be261f3fe0ea36",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_1.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:d6aafa8e6ba622e0cfb107312f843a5881a1234ce26184bba19a37235f29a1d6",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_10.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:d597c47aacd341adffbf5746eac7215aac654f5f4ab3677396c3403418959c78",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_100.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:8c8646bc1361ee32938bcad3fc059f97002b2536636eed5e286e018d2c788d28",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_101.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:1d7c6a55f5ae1697bfc8248d904c769ee3fb22d61fbc572bc792baf3f2bbff16",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_102.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:6e169351100fa6537b2263a2a8292ea39b240f3617d1b9d6cd2ac14095b11b15",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_103.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:97330d30851681a31a22b39bf56aed45ecb14e8790414d928b6d8be18aa01220",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_107.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:a75e734048b4c6ccfc5514293bd8b81d820fa4c41ab4054dc9ed61ff75d516b3",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_108.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:705f7d1f6171b8ac226403c26a4dc7b63841ac1814d39a179cc3f7f2a383b011",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_109.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:ba9d3c0935212e0911443243c61ddebc2048847f823141b9ef9127571f5e0d42",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_11.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:35402584a5a76a14f6f138a468e494b031ab25b496b59afb789629d70b753f4c",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_110.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:8c8646bc1361ee32938bcad3fc059f97002b2536636eed5e286e018d2c788d28",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_111.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:1d7c6a55f5ae1697bfc8248d904c769ee3fb22d61fbc572bc792baf3f2bbff16",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_112.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:6e169351100fa6537b2263a2a8292ea39b240f3617d1b9d6cd2ac14095b11b15",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_113.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:97330d30851681a31a22b39bf56aed45ecb14e8790414d928b6d8be18aa01220",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_114.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:88e137a838b35c352c3d9ec1ff3f84100c1dfcf378b1b101660f79077dacdea1",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_115.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:3e5e49d3f158a5148a968fe9a1873382893bb2a4fc7940c514b2d420a7f72479",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_116.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:75ed1ef3d0537d91fda58ca6fd9da14c6f1ae97b9caa4823f310176efada55c9",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_117.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:59f43377c5ac9daaf657b07bc7dcbca4b3f434ec6a7ef04af8afa8e028e28857",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_118.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:59f43377c5ac9daaf657b07bc7dcbca4b3f434ec6a7ef04af8afa8e028e28857",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_119.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:d635c408c45f668cd400777c24bf7d7186ce5cbd3d12a737c13d370c74d56df5",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_12.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:2e9ee97e1df4b9ba071d13c201c0b47d49456dd442dcc9f4f3cc2d900654dd8d",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_120.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:f1ea5a21338ffac178806ce2135e78008568cbc622b6d73bc05097df40d80718",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_121.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:d635c408c45f668cd400777c24bf7d7186ce5cbd3d12a737c13d370c74d56df5",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_122.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:a75e734048b4c6ccfc5514293bd8b81d820fa4c41ab4054dc9ed61ff75d516b3",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_123.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:6e169351100fa6537b2263a2a8292ea39b240f3617d1b9d6cd2ac14095b11b15",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_124.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:6e169351100fa6537b2263a2a8292ea39b240f3617d1b9d6cd2ac14095b11b15",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_125.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:8c8646bc1361ee32938bcad3fc059f97002b2536636eed5e286e018d2c788d28",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_126.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:1d7c6a55f5ae1697bfc8248d904c769ee3fb22d61fbc572bc792baf3f2bbff16",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_127.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:75ed1ef3d0537d91fda58ca6fd9da14c6f1ae97b9caa4823f310176efada55c9",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_128.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:6720a5963bc06fc91d6f9ce8b9a519c5af9103d085a3974acc06bad83b8cb240",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_129.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:4312154592b0e443154fa1278daf180c882590a4e824042f733300f1f62c00e7",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_13.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:120700312a71917bf544e87ed34de1bde46cd8678d279cf4d05902501a41d0df",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_130.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:a75e734048b4c6ccfc5514293bd8b81d820fa4c41ab4054dc9ed61ff75d516b3",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_131.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:705f7d1f6171b8ac226403c26a4dc7b63841ac1814d39a179cc3f7f2a383b011",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_132.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:ba9d3c0935212e0911443243c61ddebc2048847f823141b9ef9127571f5e0d42",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_133.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:1bd821f9ec3055c6549c9811ca61e3528b4dda41dbeef32f99683ce6e245aada",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_134.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:1d7c6a55f5ae1697bfc8248d904c769ee3fb22d61fbc572bc792baf3f2bbff16",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_135.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:6e169351100fa6537b2263a2a8292ea39b240f3617d1b9d6cd2ac14095b11b15",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_136.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:3ecb16c698bab48c6794ba8b3069a0215ab775fc110379f5b8ce89ccb366a5a6",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_138.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:88e137a838b35c352c3d9ec1ff3f84100c1dfcf378b1b101660f79077dacdea1",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_139.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:3e5e49d3f158a5148a968fe9a1873382893bb2a4fc7940c514b2d420a7f72479",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_14.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:22dcdeba6bf6c3c47c57be755631e7638b65b1bfa98b5cf286834f6a66fd4c4a",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_140.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:75ed1ef3d0537d91fda58ca6fd9da14c6f1ae97b9caa4823f310176efada55c9",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_142.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:a75e734048b4c6ccfc5514293bd8b81d820fa4c41ab4054dc9ed61ff75d516b3",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_143.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:705f7d1f6171b8ac226403c26a4dc7b63841ac1814d39a179cc3f7f2a383b011",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_144.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:ba9d3c0935212e0911443243c61ddebc2048847f823141b9ef9127571f5e0d42",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_145.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:a75e734048b4c6ccfc5514293bd8b81d820fa4c41ab4054dc9ed61ff75d516b3",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_146.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:a75e734048b4c6ccfc5514293bd8b81d820fa4c41ab4054dc9ed61ff75d516b3",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_147.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:a75e734048b4c6ccfc5514293bd8b81d820fa4c41ab4054dc9ed61ff75d516b3",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_148.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:a75e734048b4c6ccfc5514293bd8b81d820fa4c41ab4054dc9ed61ff75d516b3",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_149.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:88e137a838b35c352c3d9ec1ff3f84100c1dfcf378b1b101660f79077dacdea1",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_15.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:d231bf7bfc7dd3cc648bba1ebf28a22e24232ca1ff3d4b4198ebf93353690001",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_150.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:3e5e49d3f158a5148a968fe9a1873382893bb2a4fc7940c514b2d420a7f72479",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_151.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:75ed1ef3d0537d91fda58ca6fd9da14c6f1ae97b9caa4823f310176efada55c9",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_152.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:a75e734048b4c6ccfc5514293bd8b81d820fa4c41ab4054dc9ed61ff75d516b3",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_153.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:705f7d1f6171b8ac226403c26a4dc7b63841ac1814d39a179cc3f7f2a383b011",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_154.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:ba9d3c0935212e0911443243c61ddebc2048847f823141b9ef9127571f5e0d42",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_155.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:a06066727c4cef3bd7a9b5ce75467d8f74e9b8e7232aa41de58872f1e4988c66",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_156.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:1d7c6a55f5ae1697bfc8248d904c769ee3fb22d61fbc572bc792baf3f2bbff16",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_157.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:6e169351100fa6537b2263a2a8292ea39b240f3617d1b9d6cd2ac14095b11b15",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_158.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:f5b3214f2170ecf5fe7b7f67d984946d8d43f0a24bff01e3932c78c69b71a926",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_159.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:a06066727c4cef3bd7a9b5ce75467d8f74e9b8e7232aa41de58872f1e4988c66",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_16.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:dc51972fe6f846fda55469e153e1a83a4a08708f86293daa0b72fa773e7f35c0",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_160.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:a06066727c4cef3bd7a9b5ce75467d8f74e9b8e7232aa41de58872f1e4988c66",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_162.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:842eb5b89ba86a934bc30ff9d050aaf1086fcb5b59dc2b7fbcde58515305ab4d",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_163.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:75ed1ef3d0537d91fda58ca6fd9da14c6f1ae97b9caa4823f310176efada55c9",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_164.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:31132664819c3204bff7854687958a8d0ad12df34bd6c3e79159d4e022528305",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_165.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:31132664819c3204bff7854687958a8d0ad12df34bd6c3e79159d4e022528305",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_169.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:a75e734048b4c6ccfc5514293bd8b81d820fa4c41ab4054dc9ed61ff75d516b3",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_17.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:dcef48fcb23cfea6a1ba34099fe125474ff0cde46950acb7298e08c476beadd7",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_170.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:5352bed63d6c0554904399be36c4255012012ab9551f23011804bb202df0b251",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_171.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:41c89b9be1bd83417209caa5d2653268eb5d9755860a6ba1775917f62af30520",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_172.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:2b492d5517476b21711a9db936e770d3128f0ab596d416d3bca0d87b792eb6fe",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_173.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:1db3d96a55970f420b7336964c7408bf532cefeb43c4bfa1955283d6ec3f104e",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_174.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:6f94187036f2545c8db4403d3202d79551f1c93bb30ec43b453e917a5871c953",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_175.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:83a58dfaafb841043ec7e95df25704017337a484468cd7fe1043e3a221d2be8e",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_176.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:77dda60563fb47603728e205ecf8893629c609aacd5038006d4e507ea4689aa4",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_177.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:cc4635674b05921b902b2bd1e052a490f97c9d842610b8f99c957f4dca476d52",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_178.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:bdc0779e05ebb79bbce60f1e1ce238b72c78ec08e62f386d004f1765e4937e46",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_179.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:2b492d5517476b21711a9db936e770d3128f0ab596d416d3bca0d87b792eb6fe",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_18.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:bfbf91909bd09959ac767b2b5ec705b08126880698c85aac0792514798f703a3",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_180.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:ddad548559e37782c6ba490977da05a5bf5ae71aafdf885baa725700e26892c9",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_181.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:45a6f9d893f87f47d0e0db6a18e8890fb276675b9da0f5309f66fa09e3904d21",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_182.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:83a58dfaafb841043ec7e95df25704017337a484468cd7fe1043e3a221d2be8e",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_183.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:77dda60563fb47603728e205ecf8893629c609aacd5038006d4e507ea4689aa4",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_184.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:11a84e5c184f1145e99e152e7b3840524392e8af708be7014e35a8482dcdec4b",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_185.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:a75e734048b4c6ccfc5514293bd8b81d820fa4c41ab4054dc9ed61ff75d516b3",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_186.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:28849f7519838a463b34435f4bdd8875adf257483f3052c573676c015442bc79",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_187.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:28849f7519838a463b34435f4bdd8875adf257483f3052c573676c015442bc79",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_188.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:5352bed63d6c0554904399be36c4255012012ab9551f23011804bb202df0b251",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_189.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:acc7e67dd8bc9a68c0c3da0076d3a4e29b9d8f977fc0311499b10d0e9517a271",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_19.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:d231bf7bfc7dd3cc648bba1ebf28a22e24232ca1ff3d4b4198ebf93353690001",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_190.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:75ed1ef3d0537d91fda58ca6fd9da14c6f1ae97b9caa4823f310176efada55c9",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_191.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:75ed1ef3d0537d91fda58ca6fd9da14c6f1ae97b9caa4823f310176efada55c9",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_192.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:681c9988d9e458a3ca35fbd0b6c47ee45043af4e5e2c90f3e1b9bcdd07c5ab3b",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_193.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:120700312a71917bf544e87ed34de1bde46cd8678d279cf4d05902501a41d0df",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_194.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:22dcdeba6bf6c3c47c57be755631e7638b65b1bfa98b5cf286834f6a66fd4c4a",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_195.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:681c9988d9e458a3ca35fbd0b6c47ee45043af4e5e2c90f3e1b9bcdd07c5ab3b",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_196.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:a75e734048b4c6ccfc5514293bd8b81d820fa4c41ab4054dc9ed61ff75d516b3",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_197.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:a75e734048b4c6ccfc5514293bd8b81d820fa4c41ab4054dc9ed61ff75d516b3",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_199.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:a75e734048b4c6ccfc5514293bd8b81d820fa4c41ab4054dc9ed61ff75d516b3",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_2.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:a75e734048b4c6ccfc5514293bd8b81d820fa4c41ab4054dc9ed61ff75d516b3",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_20.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:c89800a8464f095f0d3aa75a94019024811d8f0e1568852c6937a697bcc4fa9c",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_200.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:6e169351100fa6537b2263a2a8292ea39b240f3617d1b9d6cd2ac14095b11b15",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_201.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:1d7c6a55f5ae1697bfc8248d904c769ee3fb22d61fbc572bc792baf3f2bbff16",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_202.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:8c8646bc1361ee32938bcad3fc059f97002b2536636eed5e286e018d2c788d28",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_207.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:75ed1ef3d0537d91fda58ca6fd9da14c6f1ae97b9caa4823f310176efada55c9",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_208.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:75ed1ef3d0537d91fda58ca6fd9da14c6f1ae97b9caa4823f310176efada55c9",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_209.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:9a11d9c6acd71c86caa576fa70969a7d6cd77fb67599ebc4d92db569ee2ce853",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_21.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:128c3dfbc74b90558c316cbf93341a44c9197e46efef5d2afe0deae26a94641c",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_210.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:67172efad043d1a2c396a9447333b1ede3f52a46c8d303d8675af69d1b15675e",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_211.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:3f32ce497ecc6facfe0129600ed05134e241478e4f9dba46d4315a9cad456829",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_212.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:75ed1ef3d0537d91fda58ca6fd9da14c6f1ae97b9caa4823f310176efada55c9",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_22.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:128c3dfbc74b90558c316cbf93341a44c9197e46efef5d2afe0deae26a94641c",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_23.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:128c3dfbc74b90558c316cbf93341a44c9197e46efef5d2afe0deae26a94641c",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_24.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:faae834011eea34b43f9a1b531263a1eebbe5f330ee5bfd28868612d2dfd739a",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_25.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:c07933b5b2ce9b6422809f84ce514b6de4fae1dfb144b9ee8a44378b74a1b1ba",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_26.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:a75e734048b4c6ccfc5514293bd8b81d820fa4c41ab4054dc9ed61ff75d516b3",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_27.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:f91c2411ad534cb87a62ac659f195c40775b801ad99e5a84f42abc110c7413c4",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_28.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:977e56d91ca856fee134375404adc133c5bd047c494a1648af6e0c9775f37649",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_29.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:ed0d541cd73765157f297995621b56a0feaf604fb5ad0fa827f0c877b9ef10b9",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_3.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:af2d35c331107cafa909ce1568aa970891641fee20512c5bebba97eea471f5f7",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_30.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:2d9a48d4403cb75f97b43729d64e01c7a7b3c163b1d793c37d10a0e12d74056f",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_31.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:098b71bba7b46ed7582f0cba81112c15daed26a8fd6d238f6b2bc70a466ced15",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_32.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:5c58476300919b240bc171a38f606b1600896bb5136c7e20418b4aa04ebbc156",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_33.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:c7cde1fb128ecd05976beb229ed891616cccab12ac0bef19cce523daea4e3cfe",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_34.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:96b914c442fcaaf84ae5455b7742f7a41877a69fc4ad00919054340023cf490c",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_35.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:681c9988d9e458a3ca35fbd0b6c47ee45043af4e5e2c90f3e1b9bcdd07c5ab3b",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_36.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:45fe76c9cf061681a482abf48c4b6c11d942d5496b9b31a605116906f50eb67f",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_37.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:82d9dc82bd214909f76abf0632ae7e1478513a6b8b05fdcdcf91f798941f1c50",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_38.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:02f8b4c0d265cb76c47bf614c5bbd20b02983113b6c6e12a1121f667d6b7ca06",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_39.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:75ed1ef3d0537d91fda58ca6fd9da14c6f1ae97b9caa4823f310176efada55c9",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_4.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:75ed1ef3d0537d91fda58ca6fd9da14c6f1ae97b9caa4823f310176efada55c9",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_40.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:58d21a59e6ad1cb092dc1712bee1470a7fe2446c5bcbd9b564940f2ce561eff0",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_41.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:49ea04c6505514bbe9b7278af48591da7fb73bda4c6b224365e11beca8c00824",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_42.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:029f2b64f37b04a1af4b4b56ae747d8d97c1c8a64048dd872ea5be6e89a3fef2",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_43.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:5b93feebf2537641d035bf2bf79c03d11ceeec0bc853b072bb0e2eb25c8b5fd8",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_44.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:78b26cf4a6ef4d417fdae9932a3d60e07780347c81806752b73dc0673c68c833",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_45.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:f22b1d3f67bdd4f08b889f8403a0d269a9b02a5c725d7406db7214a970adaf23",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_46.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:a75e734048b4c6ccfc5514293bd8b81d820fa4c41ab4054dc9ed61ff75d516b3",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_47.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:75ed1ef3d0537d91fda58ca6fd9da14c6f1ae97b9caa4823f310176efada55c9",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_48.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:a75e734048b4c6ccfc5514293bd8b81d820fa4c41ab4054dc9ed61ff75d516b3",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_49.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:75ed1ef3d0537d91fda58ca6fd9da14c6f1ae97b9caa4823f310176efada55c9",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_5.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:30fc3b7e700b8012eb7a0db2a663fc9074078fdbd5e36e7e13f5743152cf2da8",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_50.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:a75e734048b4c6ccfc5514293bd8b81d820fa4c41ab4054dc9ed61ff75d516b3",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_51.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:75ed1ef3d0537d91fda58ca6fd9da14c6f1ae97b9caa4823f310176efada55c9",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_52.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:a75e734048b4c6ccfc5514293bd8b81d820fa4c41ab4054dc9ed61ff75d516b3",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_53.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:75ed1ef3d0537d91fda58ca6fd9da14c6f1ae97b9caa4823f310176efada55c9",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_54.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:a75e734048b4c6ccfc5514293bd8b81d820fa4c41ab4054dc9ed61ff75d516b3",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_55.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:75ed1ef3d0537d91fda58ca6fd9da14c6f1ae97b9caa4823f310176efada55c9",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_56.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:1071d73624f43acaa1582aa9387260935476b32ec52c647fa972802881aba687",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_57.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:c619ad9efa0dde2dcc2efb1ea05eccc88eb297e8e21d5c554f66fb216ae64049",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_6.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:eb5d5b97caecf2c3ac4a4423750ca8e7092d39c0ba636f24223485638dc379ac",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_60.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:f4d421ffefb3e63e4a039c13ef20d85993d384f2481d940206c69d63eb212787",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_61.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:1b9933c98674cca1ebc17e48057ca8caba7a2236468396d0392458dd53a761b2",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_62.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:b90f426a5dab961526082ed8b129277b56b980c1f685dbf2408f0f4557a32151",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_63.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:d8a58752d15c5b7e7d6f381bb1f87afa78d2cdafc2785c247fede36039584020",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_64.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:50bb02133b570e41867b1b4b05be87aa6121b0aa98e585410feeaf3623ecbf3a",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_65.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:9dcde65d54e8fa5bbb2dcebb583f73538d2f33378f1148e38120e872c84dcdb3",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_66.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:d89e320a153321f6e7340ddd120ebe3024315784c333256fd4ddae0e15d22155",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_67.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:097df020a396e0f9824c04970dde4c04125a458d95ddb0565b22cbb03dce1a64",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_68.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:97ab18957cc0ef8a8b507bd23ff946b2f52ba4ddada5e01cc461c0d07f943b30",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_69.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:28eab0858b624513ca11ec0687418e3d2a73a0a61214a58ac5949f6bd29ade56",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_7.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:c9e5654cd95143eede58d9912f47e6eb9429328d36dab8adaeaf7970a09826e1",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_70.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:fdf5b4b798b831ee4700a0c1b4d019b8fd6ad1bfb07a0803e98a67379a37abb6",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_73.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:a75e734048b4c6ccfc5514293bd8b81d820fa4c41ab4054dc9ed61ff75d516b3",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_74.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:705f7d1f6171b8ac226403c26a4dc7b63841ac1814d39a179cc3f7f2a383b011",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_75.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:ba9d3c0935212e0911443243c61ddebc2048847f823141b9ef9127571f5e0d42",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_76.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:a75e734048b4c6ccfc5514293bd8b81d820fa4c41ab4054dc9ed61ff75d516b3",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_77.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:705f7d1f6171b8ac226403c26a4dc7b63841ac1814d39a179cc3f7f2a383b011",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_78.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:ba9d3c0935212e0911443243c61ddebc2048847f823141b9ef9127571f5e0d42",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_79.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:a75e734048b4c6ccfc5514293bd8b81d820fa4c41ab4054dc9ed61ff75d516b3",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_8.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:5dea842361fb7a0f2da771403dc315c98b5a36e627e29a284f027213e967758e",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_86.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:705f7d1f6171b8ac226403c26a4dc7b63841ac1814d39a179cc3f7f2a383b011",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_87.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:ba9d3c0935212e0911443243c61ddebc2048847f823141b9ef9127571f5e0d42",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_88.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:a75e734048b4c6ccfc5514293bd8b81d820fa4c41ab4054dc9ed61ff75d516b3",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_9.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:751977bcac2a5e366b011d50b055ff001888adca8aee44b9423a162529011e86",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_90.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:a75e734048b4c6ccfc5514293bd8b81d820fa4c41ab4054dc9ed61ff75d516b3",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_91.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:705f7d1f6171b8ac226403c26a4dc7b63841ac1814d39a179cc3f7f2a383b011",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_92.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:ba9d3c0935212e0911443243c61ddebc2048847f823141b9ef9127571f5e0d42",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_93.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:a75e734048b4c6ccfc5514293bd8b81d820fa4c41ab4054dc9ed61ff75d516b3",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_94.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:705f7d1f6171b8ac226403c26a4dc7b63841ac1814d39a179cc3f7f2a383b011",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_95.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:ba9d3c0935212e0911443243c61ddebc2048847f823141b9ef9127571f5e0d42",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_96.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:75ed1ef3d0537d91fda58ca6fd9da14c6f1ae97b9caa4823f310176efada55c9",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_97.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:a75e734048b4c6ccfc5514293bd8b81d820fa4c41ab4054dc9ed61ff75d516b3",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_98.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:705f7d1f6171b8ac226403c26a4dc7b63841ac1814d39a179cc3f7f2a383b011",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR21_20220101_99.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:ba9d3c0935212e0911443243c61ddebc2048847f823141b9ef9127571f5e0d42",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR22_20220101_1.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:0b4d7790e0a420a64f790614194d39b7091d7c2cd08d21833ae00cde73ec0e2f",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR22_20220101_2.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:6cff3698b9a8bd1e4e303e42a7ba21698a8ec7bc8c417fb3eba4b5f82449a681",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR22_20220101_3.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:bba0fc61d0d588a7acccf6c3b94a21c4126105b7c612b28dc0da788b85914441",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR22_20220101_4.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:74b829c780623457e1f2f0f946dd52a563bad982d2d1c0e9a6d15147cd1127da",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR22_20220101_5.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:50a065543a24f57d7209e3043a3e4295f53278ee3b87d7cbfc9bf6e3d2ca9ed4",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR22_20220101_6.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:094e6d7b20658f865ee5a179a2cf526b9450cef3184ce83db0d9e8344bc4817a",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR22_20220101_7.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:a769ff70de84f9d4d25fee0e4076445431a73aa9fcf462e08e798fd4d8d7adc1",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR22_20220101_8.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:f781bbbba7c709c02f7ac8ef83eb47bce5e6e0ecf198433852477115485bb93b",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR32_20220101_1.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:cf301ad3ddd42ff99df459ce9ace5620ae471f906be4bfae3baec1137fd187e2",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR32_20220101_2.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:b462c3ead40f320bcee336f4ea2f259bfa3b148710992de8cdb9b3ddbbfc4c77",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR32_20220101_3.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:8d3d21fb53e321cc22ff0929c10dbc9b7dc5bcc3f6b8e0d85e46245ea4147125",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR32_20220101_4.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:8ed66f50931bee85bdcd14a262aeccbf150582c68e798d051ba045a839585b77",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR32_20220101_5.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:8e855aae2d0dfb750d19e4bf5396eb35d541712120a75750dca07e36ada0ea14",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR32_20220101_6.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:8d3d21fb53e321cc22ff0929c10dbc9b7dc5bcc3f6b8e0d85e46245ea4147125",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR32_20220101_7.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:07feb4206edada93eb777da37278e3b2f9e1cc1b842d2d73928e8bea8674f739",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR33_20220101_1.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:7650f8c3705661c4b29692922d3dafad3877ce4a4f77320d4e6fe0880bc0ce86",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR33_20220101_12.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:d6dab9362615ed32df1113f4b54dc462abd1413dc915a99477207b819bd3e845",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR33_20220101_13.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:655f3b941af61484e29a88be30f25ad799e2fb94a754c2884b58af852674c4b0",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR33_20220101_2.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:a4389aca0ec99204f88b64b5baedfb1e077c3f0df38f7107f1f4404d4145cd2b",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR33_20220101_29.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:28e69a3814f4677d75436761a1d46cc4bc6a267b13c58d862896504ea8de0867",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR33_20220101_3.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:1f637642052622631a0fa53209b28c6da27bf61c5394f4e98392975fb25b2b9d",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR33_20220101_30.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:b406b61cc3083b8e14514c9dd1be1e568d44f6e474fd42f830e213a45176b939",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR33_20220101_31.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:28df70b6442722da58a0b12e6ea5a4c79f3bc3c34c8b258ac9b16b814a305507",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR33_20220101_32.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:54c4ce60c90ac835b55b37d174f0622e5b72fb23af3412953570b638c37b138e",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR33_20220101_33.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:4fecb3f80f4b5dabc87c1d061b165eaebca22d793ac28f1d99f588369aaa9a41",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR33_20220101_34.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:fe4e6a0800527001015a71ab59d62fc51fd2d171e8740e86c94785cb146a5ac4",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR33_20220101_35.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:4cf4899fb8abd09df7f279d64a70890f019ddd23f16a6116cc5a0cd8aa1a4678",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR33_20220101_36.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:aff77af81a44cc31070aa0d0ced8fd1c6925d322a3a8fde2d7be395f7f20c990",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR40_20220101_1.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:d5a1476ca6cc33d0fe661a3d6bbd3dfe205bbffdd509e63f76351a5fddd352a3",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR40_20220101_10.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:ce10fd62d028f9351918d923b7bd5ceaf02571807b433dc4fd049a8de859a400",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR40_20220101_2.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:13784cab95625e312e8d055ce0f8392e1181a0703779b487e574095027b272fe",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR40_20220101_3.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:01fa17c223c54a14d190b66e04123a889942fc6929e32aaa6348dab98654a4a4",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR40_20220101_4.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:7e754ba6ce53bcdfdd0f72ac41219d9dca25fa9eb9a9e8c1ecd9ca61755a1653",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR40_20220101_5.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:232138038277584c9b1998673ae522aeec98fcc31f55ddead43b097d6673cece",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR40_20220101_6.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:19ad3b8b90c9ba485684a952aed00eb4b36f80432839f3a62f8c7223ab82ef21",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR40_20220101_7.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:e0e37b3a72cd83222e4099c8fc8fe5bf1bf05ba435767d8e21c614a947bd8d6d",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR40_20220101_8.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:fdb8dfc45d4c359c0853fcbeb8f4fd8cec3c7560eda497d8e0e43f2455d59274",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR40_20220101_9.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:2806631801de02c738ccbd68c566878013e191eba251a95b9f3009eea67f2a92",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR50_20220101_1.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:2ef9852a4f7e7d508469105be7ec5311b7f7d5b5cc5d1a8f6477d369fc653351",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR50_20220101_10.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:6b652f149c5aec3e7e633198ead4352db5b5844488d1fc338ddc82454b1fb38a",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR50_20220101_11.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:1a27be14ccfd98ec977c1ece379135d8b5710c862b74a3a7984b010a8978cd2e",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR50_20220101_12.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:5e6a3ec67223fbbc36fd889f73c5f97e0ff43d7f7b3f1a4f1d0a13019491c157",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR50_20220101_13.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:0d2f82285419ab0441cfaa15590f41376f29ef6ed572c27eee56d88e4f0ea964",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR50_20220101_14.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:b00708c4bfb39e8c12c6b2db929e09923c8436352a62cf17dee357504928ad93",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR50_20220101_15.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:5cc9a76f486c46839863af556521f13b54976d6d7ff29784e0a33ce197c33b5e",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR50_20220101_16.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:c35e195e4f414e70ef2aff4874ec9c407961ca88c09a4e311ad58ae63e8632a4",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR50_20220101_17.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:ae742d4cd6c052684f282e9fd524dc6b2054b0b0c559412e2b381deea4fcc2f2",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR50_20220101_18.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:6993c1295c5f8abad43c229a78e1e7017d17fa1aa3123467f070918922dbb8aa",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR50_20220101_19.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:a8c88ce896bb4194ca652ecdd4515dc42ceb7004fa9d4282844a71d3540d0c6e",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR50_20220101_2.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:569578566a6ae24b8dec6fce0ba1686c6d02a8b502cc77a073129573bdae90ea",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR50_20220101_20.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:4b6da0cf92627ec935d5eb93908264d8c046a0ffefae862446bfbeec9c3dc641",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR50_20220101_21.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:f237f5bc0e3cea0d7d898d0267d93964a97010c09bc0ddb72e88cf8e4e62ddd7",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR50_20220101_22.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:459bd7159a4fbef10dd01d4d70736befcb36537df00fd4fb9d00181db563433a",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR50_20220101_3.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:b907f357850ec9c5c854c1da2465ec0e72e041f162d0cf59ddd2cb67e96b9b48",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR50_20220101_4.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:fc8d0229782a46d5e530769bcf0924fceed2da4d34b6990c1d18fa5adb215a46",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR50_20220101_5.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:e82ada3620da1a916b9120bbc55a39122192ef5484dda0194d4d5d1caca15762",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR50_20220101_6.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:953e634265a62aaa41ebca8a7b833f280b0843cac8ddfc3b1e206135b5df02e6",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR50_20220101_7.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:fe011090f9cc8b562c6013ae1e6a434ffc7ba36e64e296c302049033578a00f1",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR50_20220101_8.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:b37ae24c57b4a2a8ac4d6efc2bd5e93c9cdb7295c031df4d89abb98a5d0ab77e",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR50_20220101_9.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:b7403346f1606ae3f65fed5d20104155ef9c9bc32fffeaad566611150ba5e4e3",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR50_20230101_21.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:9447da7394aff623d2fefe3309c4ebbe7315084c72e98c534ad8b085dba18ae2",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR50_20230101_22.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:a32363fb09307e9c69c3b128ba030a03a1adad8b97e141f1840ac7c66fc0d860",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR50_20230101_25.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:a32363fb09307e9c69c3b128ba030a03a1adad8b97e141f1840ac7c66fc0d860",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR50_20230101_26.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:9447da7394aff623d2fefe3309c4ebbe7315084c72e98c534ad8b085dba18ae2",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR50_20230101_27.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:2f1cd44b27153045ec904087d65d3fc636eb354fadf994b5c068470352082825",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR50_20230101_28.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:1ebc6ea9158dc4e3f7d6085d593d3197caed9323300d8a298526cf10e93b9d7a",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR50_20230101_29.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:c48d605ffb464ed25634fc0cdb0de98f0965e730ae1b1853a78bd9e706788d3a",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR50_20230101_30.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:7189cbb89a4d87d50105331c4f1ea6b4d008f3f0fc5e1a0e927c866ded444e2d",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR50_20230101_31.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:6a14372510725708e0d6921816874de9181349b9f7926942b847e87da847e670",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR50_20230101_32.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:daf14acd90072d6a0893c7fad2b3a6ed95cb8e6ef750ee5302f5846a23a1029d",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR50_20230101_33.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:77699b7e33ab1fd04d2f7f047d2980363a5b9bc899c4076ef1c57165f387c6ae",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR50_20230101_34.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:61a705d75861c1da3f05088ba08c6cef1204ba5d320423bc64a027f9550bf75a",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR50_20230101_35.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:9f9d02e06e2fa788fce123548f9029d6cd556d01a2aaa5ae810c166f26302e91",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR50_20230101_36.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:f714ba690306d217176285725709f9b20198c15b37156852f83393f51771e88d",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/MAR50_20230101_37.svg",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:f714ba690306d217176285725709f9b20198c15b37156852f83393f51771e88d",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/application-7aad27a6997b61c1490ab5b33b9a9a23d7ae915d79bd20c9b87fb5f87797e242.css",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:7aad27a6997b61c1490ab5b33b9a9a23d7ae915d79bd20c9b87fb5f87797e242",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/application-c64c47ced99e069e6a585aba40bd1b96a5b219eb84c2154d66dfec4092423576.js",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:c64c47ced99e069e6a585aba40bd1b96a5b219eb84c2154d66dfec4092423576",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/application_bcbs-61e9405322cedc18e36627a76518829f19f72b147f9c16236c22585c0995f220.js",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:61e9405322cedc18e36627a76518829f19f72b147f9c16236c22585c0995f220",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/basel_framework-822f2a02e392213b60812092da2152dd6014630ad62c760f8676c1cc818edde0.css",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:822f2a02e392213b60812092da2152dd6014630ad62c760f8676c1cc818edde0",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/bis-262d81e317cbfa091209278241285c98d68fd0108063707e26ed5056b5a8a9c7.css",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:262d81e317cbfa091209278241285c98d68fd0108063707e26ed5056b5a8a9c7",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/bis-logo-short.gif",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:bc2044e405e548808659975308f56c4139ed0175d1609d6bf07bfaaee8e7c485",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/closeX.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:ff58aecfba30592f8906fed2a3c85ad79c7e6603e01bbe68c90a32c342f5808a",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/configs.php",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:f52f96c6f611bc50523e6c6319397f52a106efcfaed3f0bb32f68ab5fb23f0a6",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/datepicker-2b8b830d9c7f6d44e13429eb6f9765b328252be7861d72d47fff747eed394520.css",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:2b8b830d9c7f6d44e13429eb6f9765b328252be7861d72d47fff747eed394520",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/datepicker-c01d824c88465acafe8a04012fd9f1c1bcc581fc136d014319285d67e13d7c5d.js",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:c01d824c88465acafe8a04012fd9f1c1bcc581fc136d014319285d67e13d7c5d",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/jquery3.js",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:f7f6a5894f1d19ddad6fa392b2ece2c5e578cbf7da4ea805b6885eb6985b6e3d",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/libraries_pdf_generation-9d622f66d9b5fb339348e88a1a4d0713d2c52b58e238870267f6dd39acb647bf.js",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:9d622f66d9b5fb339348e88a1a4d0713d2c52b58e238870267f6dd39acb647bf",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/matomo.js",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:12184c668f946f276989d0587daf918be58c866f5235080376a07c775e4012b9",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/modernizr.custom.js",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:4c4195aa0fcb1562c4a2ae6daac34bfd44203415c9b8b962d91f3f926f9c8e92",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/print-5dd6ea242dd39ae99601c816cf6ba8e800e519f71ffa3f5a06a8ef0ddf95f597.css",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:5dd6ea242dd39ae99601c816cf6ba8e800e519f71ffa3f5a06a8ef0ddf95f597",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/progressWindow.html",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:9f4ce5ffc9d4a4c4df0c10f2955d6b84f0de5d4c2625ab94ebd5aa013fe3ba9f",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/select2-9f92f610bb1b5969b636a4d9c11476007c07643dfa60decc107ec99c81529f51.css",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:9f92f610bb1b5969b636a4d9c11476007c07643dfa60decc107ec99c81529f51",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/select2.full.min-9d701e57250a4622493c5f7b5cafd8510e758e3aeb16349653faaebd27ed102f.js",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:9d701e57250a4622493c5f7b5cafd8510e758e3aeb16349653faaebd27ed102f",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/standard-pretty-4cdc8e5d8567b62371db0d5853b6fd2d2363f1126e880919f0d2fa3ff8b0acdb.js",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:4cdc8e5d8567b62371db0d5853b6fd2d2363f1126e880919f0d2fa3ff8b0acdb",
+      "source_url": null
+    },
+    {
+      "path": "reference/BCBS/MAR - Calculation of RWA for market risk_files/theme-ce4ec318f7525d9ba5715bc1ca544e14d91d655ff6a9d9d082b5d569159c1536.css",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:ce4ec318f7525d9ba5715bc1ca544e14d91d655ff6a9d9d082b5d569159c1536",
+      "source_url": null
+    },
+    {
+      "path": "reference/EU-Rule-575-2013.html",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:a1186045a087e215aa2268b9f0d32d17e534545d1ebd2d5462e30b7df8cc7bc6",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2023-19200.xml",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:8e79fad5eb1db9859ea398dd9a96e7f0d283e9d5d9ffc76a6026332f88187c93",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026-05959.xml",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:5928ebee36e3429ade534922dd6f3e665e6209b21dbd277880c9b2320b22d103",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026.html",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:386ee5e5c554eaa8d0adc0141c752281c600a8e14f35e354a79047ffdb643788",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.060_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:6bfdfab8a9361403e7efd6d7bb313322b707f787b1eb7ba3ce34d40eaa54d470",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.061_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:726300f538e0ed541905df0b3bfee5bafd3b4c499fec60afa8b992e7da5db7cc",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.062_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:97f7597df0cdd70e080d3133b1db6ca9dd408c0e920a0a522e3dc5ea6946c835",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.063_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:957af4e752af03862c86a4cec68521897858952a3e277a835eb03a66c432804f",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.064_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:3b39180d39124296c3b137122b4654768788e4e7b7dc92e6a19b9163c21c564e",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.065_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:3e24c6bf1c37db6ff2b282bc7367a45d49a8ad52b1a8a756e6c2fd0e093b395a",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.066_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:4a7603bad1e419ab11009ba91f2aab31317d5a068b2aa11833e64d87d6edc18d",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.067_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:191533662d9fbaf22ca2a6ca5d7196d5c4f40a11ac624b7b52ff10524c9a27aa",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.068_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:200d649a96b3a736d33c461fe6cde4c0fd93cd68733d2b9dc3d222e2dc572e4a",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.069_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:64f3a070c62429710db99f31c94a214b91d4d21714f372407e2ce3f588222000",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.070_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:89d3ffd89037276eb7c12cee81441a70a6f8d85e2b3304e68be52afade410171",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.071_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:8ec3b80b5814732285f404097cb8f4d54002c421ad9483e83e6946c4e6e919a2",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.072_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:b020380211cf87a8511e42790da51225175ee5c861bc1685479d1d0a33a0c537",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.073_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:edf33db4822970961de9457088d7e4fc4e67e42ec3d233eb1a99f15840035f32",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.074_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:a426217983708396052cc59a20a3faca60e6a36d193852cf52cb47f2ed231afd",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.075_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:b1592ff242671c86abd47e8a7be9f3fe4deefe5acd7487b4ae2a4eee10ed630b",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.076_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:1dbf6dbc7f11270959ccfe5dd6edbebb46d8d51d99e1b69c1a6d5966691167ba",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.077_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:e626e7162536797ba85f4e52fa7f16f8d5ea2576c9eccef7b8a6246e5d595531",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.078_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:12f5768e28247c4e87b8b526448cfd3bfe30d40c71c80be55bd10e6bdb9b1cc9",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.079_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:e0050eb4ae95ac4f3bdbc3e0486bd1242bcef9163d394a5d2ed34a0545b2837f",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.080_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:609b9b7920c92877883016880704bfe2fe4dcc783aaf15fe05624b6e67fdcb65",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.081_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:76528b2677801b2c31e74b7b462bc85f8f4a42b85bbe63dc9d56953fc743b671",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.082_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:002f635e93225937b3d3a767b3c5dea9a8b1ebbed7ad9a117944393f637a0465",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.083_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:3ac5092223a6cf9bf2de2a78162408b51dece6b75af7b9fb4c9b57e523ec985a",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.084_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:473c20ed9d91dc58d51a737cfcd3d5c5c947c5a0c46eb3b6f5b8753f72f1135d",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.085_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:851c9c852e1c6f6329144bc67c3385593d2db29d2c8be8b0d9fbbd1eb1673402",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.086_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:de18cf79fcb42b415794cb4669709ca9687c5b7c546ad4ea6dba889b63d70d34",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.087_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:5273862cbdfcb9afe2a3f222d037d694a8b21550718ea4aed4add260255612ec",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.088_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:2f06ff88623255753f526aa4e3987a0d2359f2144f98adc609532135f58502b3",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.089_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:7a83891124d640fb57095e19b2f5af5dda887acdc5674c6e38600d42b0d77794",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.090_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:3fdbaf51686e1ae39a943f47f56e306706f31aa99732d2bd932f5f33bb11ef18",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.091_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:da19347ded540be21d602968af0592344e3a4c6fe2bb5412c7ce8e41a51e3412",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.092_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:db869332c1f4f9fc1570a9320f88fc721ac7efab54a4ac62258858b51f834b18",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.093_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:32618b3e9ae0b4b751e3764524478974f81b1be75cfb87bf01f9a1c97ed8b09e",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.094_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:17c7abc84811bb017d3dfa4dc607277cd3036c450cd946daba639ccb1acd10a4",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.095_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:2fc4fd7bfc35ccc65f1d7b9013a1f137810ef08772a3cbb689314fed1dd0c60c",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.096_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:c728d88946941b5fce2eef9294bc05688d5e891e45cbd2a4a80a983afb75a151",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.097_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:922c74c9437f9494173e8012cb580ea04d979d0e234e271723a49cf56fc1ecee",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.098_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:c6842d95ac41c2745bdaee066c8a2cfd9370c11d25f3247b83c0d7faef0d58d3",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.099_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:b93c00b759133b6a9b0f5b8a4c434d029db353f864b127d3453eca19dde622ad",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.100_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:0419f01c3b4908f009b1d2c52a2a38e0135a91923bc173accefe6dd93a9f2a0f",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.101_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:bd46adaf82dbcf263f7e05a88b1abefabd3060e6dd8681737406f79935c7eb2a",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.102_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:87e4ce565d466da4131d52f92ee7bc3582f8030a3632025a60dbd32cbb7d5c16",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.103_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:c29514ee841135a83a79347ae0d40c20b00bc39ab01c93c79b531540c0b4f432",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.104_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:6272c3ad04e92c1b6bcf5e436f9fc2da20817243788eea4935d2c274d90b9ffe",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.105_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:ede23e3a97a07f3e8cf691337b8ead44ea61667edda91fc5a5808730912852c6",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.106_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:91b96f181d757e9ed6808af35de7587f155758aff308106f3096fdc727bd2612",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.107_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:288dfcdea8eb62658cae0ccb52260bcde4271066147ca3357f31d608316447ae",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.108_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:8fca27562b200e7010af83928cd0cf609d60233587a33a08889dfdd0dd9ea93c",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.109_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:a66259ad8184f7180a8a332584ae151ad6f7d748571c15080a6df07e6bb70f71",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.110_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:fe030d550688e1dc646c2de1b04d52470ee929f3bfc24a3bfdd0040e3112bd19",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.111_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:5d7043ec9b484d414ad4f06c59e03ca759d8af7452ead1bffc88746b17d76b8d",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.112_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:b2870b37c117f79c9c3b78626ce951ce5e107c8cd1c3815e1be3c070e5db29ca",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.114_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:ba23823592ed8c93ab0cdb7a300517d79b6e15075fe74df2909274d1e8d2969c",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.115_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:d14c5ad7830e53ccebbae2e1b23707171394f71fd160b64148487442aac1c413",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.116_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:c647e4729c86cb1430b98f11ffddc680d35e4f82efaaeca1ed99d287a8405b9c",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.117_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:14d66139e44316fe5013b2d344d3e1e528abfd4709ab21864c8dfd6217fafa58",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.118_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:63e4107620bd7cf659bdfafdef81c15ccf5cca528c3d9c35d5816149b7d05c6f",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.119_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:f20ecf63c92529ef0d6f0f944fcbd97d3aa71a27c0bad769e8ce0210d6d2e19e",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.120_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:d59b7095a56ebf1d0ec1ff92e7df52cc049757f3dd209de83dbd70ad58cc42d5",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.121_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:c2579e252ca8dc806a17bf0ce1499c833c79bff649acc9642ea2b3c492628c9a",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.122_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:a7138411da03ede9edcc1e583bf5858aaa7fb01195abcefa93111063c3e1b36f",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.123_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:40aa6ab3511c1994e12a65f365661eee922eedfc670912a04e17eb573fa536f4",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.124_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:b04c214b5a617f204c83300c9484f3bc7685ac6b74461c73ca41c1ddf34bc242",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.125_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:f210d5deac9f7e2e49d0f15296652f87df53964d762745395e7d3b1ba54316d7",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.126_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:c539a3747c09fc31ae34e38d0602ebf4232a7c5e37967248ea92e3185dc3e2af",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.127_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:abd2c901fbfb2f73d8e74c03b7824354caa849b5d2000c71eb0cc47ac13f4271",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.128_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:27618e69d9dd48d1cca5acff46bb7ad7fa5a719b3cdc89e0fa639033b9d609d1",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.129_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:83c641f1533926aca1d3881104def5ccac01041b5e57f3854d8c64bddd095fc8",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.130_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:6f2178008ba524512cf6042497332f5de082b8de47fe5a438f41b672baae5fb6",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.131_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:b0f9b6ca3bd52c771d855003e2ae62f7a47d802f3156394f53dc74e3c28d56d4",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.132_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:4a035a1199d5ec727179cbf42eda7fff145e45fac62e67a21bef96c29b2beb60",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.133_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:1f531de11e7a25e63efecb3e9ca24d33a2b2b1c0af65142bb6d9ec1ad76dac7d",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.134_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:514ced8a312ba3d98cdc721c19f6e4e8398917bb89c8321b05c1b1425abfcfba",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.135_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:8630c044966bc19b6c3e42c20eaa82c0570aa6a9614a99e591f8d4a9baa3d3c5",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.136_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:9f8187f3f7cea11fc9126d284d9f4e095846077339193bfaaf16acda11d45026",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.137_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:cbcc2a87eb0bb3ada1d3c7cc50d4beda504ccfdfab97d4c1dda2cf9007b51f1a",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.138_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:0cae72fd1952f5e9cbab10ab53842c0157b35923c280433fed8d293332f009aa",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.139_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:44bc17292b427bc0c2da503b9ee969d7fae1144161365892b018cc0ae825f4b4",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.140_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:4f7689def5414afd9c773241aef548e06d75723a6244559513e892f5b5460ebb",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.141_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:3684eaea580b405824405ccc3d76c4dbe92e692fe596dec5c354a048b35cac86",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.142_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:b12a05519f626eeb26e475a7b1aca70d58c02368371cf7210fac0793614469fb",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.143_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:620d9851d32171bf2fc8a1bc11232181790cf1b3e730930f40329a87ed4bc179",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.144_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:b6d74dc7b029d12477363e82818a44335b8e2ef6e19f2834206b111815fc5063",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.145_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:2e1e08bd0b9434bbd095aedce2c205c9c9168dc288a1d2758944949f9f85976c",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.146_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:e3d2b7443f792a9c5e2a1f29e31a0637f8a23b97494b2f611d4a2e32f81590c3",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.147_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:7c37887e38765bb4bfc5f9200215717526a964cfbccef54c463e72917a33949b",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.148_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:b7eca0e4c41a366085a720cbdccd59b98813a1ae7ffd072f614be74e702cb88e",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.149_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:972c3c071816f3ee259cf0ba59b551bdea2e8e138c9301a2d7c5caae2fdeb623",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.150_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:283989c5c819a970219e10b6d9e69f4fd3957f2ad3b9a108f29ace1ad06752d9",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.151_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:f5c5c6cd27e8842e65acb78c2db343e5604483f6625eacec16cb3a6c6c8d11f2",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.152_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:fb53862e10f9380756cc8ae3323663519126aeea8c5869bebceb34ff04e6dac6",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.153_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:4742ebbc124652c96c4df6c5680225a810697dbf7b117bc1cbeaa72f84a768bd",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.154_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:7f522b59889b26a701a78e1822477a3e8fc63cf72a99dccf4ad033ebafdcbca7",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.155_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:dd15c86c803cd84a74f88a4ab0dbc838d1faac18a1557145af8c39c8ea377fd8",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.156_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:6300a7b5d5526f0058f356817e793f469cf0be3363fbdf6205aaa7cb8ba98bd5",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.157_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:571ee038ae98a9d77a4b3e6e4816c735c8354de4ef47cadd8b56e2f9d931049e",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.158_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:bf8fd3e2aa8da82b3934f3f9cf34830e2bf1fc9028b5b78d22bc6dbea9fa3384",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.159_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:eb9e0a8ac745a76ebdcf23e55b30db40c4d4eeba493206184adf0c401359eceb",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.160_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:750cbef47eff0983fe7ad4c6a26a1f481fb5c101de145f341fd4b1fddb823d13",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.161_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:cb740513ef2f36d5043a7a21369aaa9c3c879f2a4676b2c15617c71f7d0f85f5",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.162_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:b6f148fc0d24adcf61316f91de32db701df7c7b444aeaaa10845b040deaee1d7",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.163_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:52e2021adf6ecda830f26295eaad09a551e3e20f81e26fedca32a4a675f1ae23",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.164_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:cc92df800206e18cc8804d31f1975f03257a4b9ef635714ae0e5f0b1b543d35d",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.165_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:2d9a44f1abbbb2f464542cb7de5228a893ca989048b0f90d271f663bb5edc67b",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.166_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:db6942a91daf0bdfbb0177248f9026aaf299c3a0749072b618fded377faf9cf8",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.167_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:ffe3b31a5dca6d299e32f936e4dde1f5b73faab33ec1b3ea3257fca2bbd39101",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.168_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:db6942a91daf0bdfbb0177248f9026aaf299c3a0749072b618fded377faf9cf8",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.169_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:84384a9aa6c903391298a99a0a8a273fec6308e12460c4dc4ef41f16fb51b1d3",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.170_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:70f5a122a40ee90aea1c0839ab70496d08205f7e7f16b595a2c4c9add2ad3d6c",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.171_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:cefa49d8cf64ff0d3d2153ef00a09ed334ce8efe35e20e17ae1fd5aefe08513f",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.172_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:d31e4f80cf3df0bb4463aae9f0a5de32fc87666c4c5f886fd3ba4302dd486695",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.174_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:b3b1d78a2a3714d71cad22d3865951620898cd6d422683e45acf27bfc8e39852",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.175_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:7ce24cd56715091c965beb3e41b9c1ef8dfb60ec1909f9a601a2a3c4ad2a2723",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.176_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:46a2e9184ae84be4f35d8e0aaa3f9cc2c6e816651439beb98629b6d388a75edd",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.177_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:5dabbe49b2a0bc3724b2f44c9edeee3062086cad87416cf96c8702fb87e7e0f0",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.178_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:a079142cb8a5f3d5949963fd7e34fc55b19bbaefaaea77b8770852b803a2a422",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.179_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:4e51d39998c0259eeec17433565076b7dbd65ae7869dc512e289d01210fe3748",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.180_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:aec84fd12dccd1e33defb27b10a0b8489b121d4ccf8ddbcbb34a600ed96b961c",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.181_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:22966653437433c1ee3c226f34dc8890335caa243770c2e28b2403c6cc18bb1e",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.182_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:a85bf2907a164b6e41c6a4ef483878b1ff505a3b7e81c770919878749803c474",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.183_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:798b6c3511c57fbc97add4ec8734fa3f9793300e7ce297bf6748c6f822ecefdd",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.184_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:3158cd5a211a92b89c216e718e539e0123579dd18b28fa8d05946d6779364f7b",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.185_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:1bdba6769c143954a9d8af7126c3efb4d281a07f93347a22856bed38b2bebb69",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.186_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:675b7bcb8770fe91368172c35200d5ce53376957c89bbf3b00f17f79df20b521",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.187_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:dd2a781d7703837af135637d524655eadd374cc9dcc1b0b9f4b816f7f54b8a54",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.188_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:b0f96feff14b049b078d689abf12fecfa66a4d2732e5281157ed182a0b27502e",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.189_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:5eba47a1ff0af217b0226bbb168c0bfd727faf9cdf1655ccb14a99ed34136afa",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.190_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:a0d72b7519b55fb92aa55325dee3a0f547830c1bd796b14ab50cdc704feb458f",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.191_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:868b605b2286b060a1f9953081b5a8b34dd8bb0c67cbefc2fead41021fda0c7e",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.192_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:d98ad4f105f87ae831d1b64be8bf5677180f1fe546275280637b764b295d4203",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.193_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:1bdba6769c143954a9d8af7126c3efb4d281a07f93347a22856bed38b2bebb69",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.194_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:ef72116b7c4d97e671680ebd798f0d58f654fc9d81390a71ac7ffe7d6f0536d9",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.195_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:f1c50cf9b2e80e8a442f5da5e01041688126fbc6b0f2a0c0e6743cec8e8104ee",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.196_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:0a53059a37252de57553c20d2342b2af232a044143728ffece3ff951bcd2465e",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.197_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:f13b47a7c5b992c9368a580cf43702fe743f673a263b5e21bb32868a93587ac0",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.198_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:e62665bb76dd27f2f818197b0dc95d3fe1c15d80c9a231bc681de9fb50b1f62a",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.199_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:063807a44b593b0d55ae78b88bec7e3c9a23a713e32c0516e4a022e9571ba76f",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.200_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:6ab4584a86b1f6fc4ab1e0c118fafffd9be5a539784c76628c9e63d60018ef17",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.201_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:cc61a42f72962bf567a7accb41fa70742bc4732407bf932c2a32d2e2b9d90b85",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.202_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:675b7bcb8770fe91368172c35200d5ce53376957c89bbf3b00f17f79df20b521",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.203_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:216e87a8f59f85d78b9297fda8a0f3aeccf3068138a68b5b89805c512baf69c1",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.204_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:675b7bcb8770fe91368172c35200d5ce53376957c89bbf3b00f17f79df20b521",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.205_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:05e190fc3a7ff818a952f60428e87a1f616888ce515c8d927540b2b4079592c6",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.206_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:33f7ef15262082b75f741c97ec46c67dc3ab5476575d2aedaf26d898c6178965",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.207_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:08e7ce5c84bd56c7b66916d6488bf2f7e01e8b9533aec268c823917964d832d5",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.208_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:e5cb5ffee11de0b8ef70cdbcbf7c0fe837d9783588edca96b148e8f1c4c23f68",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.209_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:adde20c9757f0f0e0110e4be900f3655c9dce2f71aec4f788811bc0d9f5846f0",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.210_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:e8c7d72b638e19b4a1ee09756df3f1575c96ccd79df645d59960fe843458f689",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.211_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:5e1f0b512e21ee4f17991eedca63bd7bea9e789553d2f7b7623048fd26d997dd",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.212_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:7d9d826c7c2480a48a618a3154109ee73d3175861953c145a1fd23c3ffe3d8d3",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.213_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:d809c755abce1bab94e6ebdde47448df3c21a834c6021b219b3cba93d943c2b5",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.214_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:002166efc87f06d3df8bd1e0016717e1fae8958ed9a46a6d196492de7b40edbf",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.215_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:02aa10c8592b5c9cf8723330d6e236565552e0d542494ba958986d83f89b6a5f",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.216_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:4b22a204a707ecad1933ab585e5196975978c1f82769e56e1bd5a1c8739e5335",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.217_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:0a67ec965a60c0745ff0f5db69e1ac9cfeaa06ad01e2992d932d6e278f6d00bc",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.218_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:7642120dad1d8f5a2fe93857fafced5a78b92bb09a1dd257a057ee5fee5c1a7f",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.219_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:1ff0b439067e5fce106d97f9efeaee9929e46a6076979d0c2ae8f9a801fadf14",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.220_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:acd5ad3a0a68e53fc6701016c169f91a9f635816582a668a047c6863638f8f83",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.221_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:98cf73c1ab72738bc4763bcdc964f80679b28243a74a3cccfbd3cf7dc4716f2f",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.222_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:a5b527d74825f1349ca3f045f40f2dfa6d1389cdb1bfe0f3cc03891a5a14f6cc",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.223_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:e24b540db82c4ffb5ca063a7988ed15f960463acf80f1f548f71b10bb316c434",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.224_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:20c3e7606e12aec705305ab52487e603507a1b1bc2123ac173f1a0a6e26c5b82",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.225_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:99701d92bc163c2f12891f92fecd5b68dfaeff05b5940afad2404fd6dd48b3e2",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.226_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:55ed5cbec2a3d69311fafc6c3942c86a1fce46900cce5cecb1b51e3759ae99e3",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.227_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:25cd1bc990d09f9d39e79bdb082cdec751307ac1a1c06d4b9082cec74e731a9a",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.228_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:edf8fb16ef725556104471dfcbfff12d5e86b15df8ba9c478ddb6364150e51ad",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.229_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:20554aec6f66ad1e1789cb02310116f2bd73f0890e0ffeaf71696747946fe53a",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.230_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:92793c517a354a6129f850b7be51cdd2489488a02378bdf0c9fb7ece4ee4d38b",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.231_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:c0e6316fcce5d7b7ae699665523377777037a0bd5b4a86bec7906e64c55c5e74",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.232_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:962031c150d65ffdbb7f0bbda77c1bbb5ca2766712271cea05261463e6858135",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.233_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:c3fe834b3a49d8915f502ff9be1eef584ee534bbb2c5751de423ff58cf859e41",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.234_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:68e709debebe5836422d3d00bc6799ad7733c13502b273373893a56566c656e5",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.324_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:a3333ff8bd50158e2e7caf774f1b03c724c3b369545e8491252cfbe958042cb8",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.325_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:3a91e4d66d8809baff110cc9fa0a6a1faf1c1d4f0ace09d1d6665039e3f6da68",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.327_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:f578f59bed3e88b44df152850b29894dee4c3dd41558ab823e32fbaebc87774b",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.328_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:3f5dd2f0b4c07afc4a7b6caf62b481a8bcbca7f5221ee1df029e1c6e94c2f908",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.329_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:be8c86968e7e048bd07ada19fc3603c5070302d428f2092de30849864c588654",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.330_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:0ef657e7388790e71c87efe7be6b17a8987ac392e40478d914ae1aeb72ee65fb",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.331_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:87e7cdd0e7824d042dd7d2743f3c85767afb453c3415f1de7405821ff2e9246e",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.332_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:6a6e88611122d15936064305b06603a2db5c74b72207db7bf637bfd38bdbcb36",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.333_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:22e0f8cd55dd822deb85938241711fdc58db23c03637343c5ceaf67d35af2b31",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.334_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:1b8d7554c3b3feab6ae4eada5cb47a5fb0246c0375b6fc304e109c89fe2f17b5",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.335_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:49ea07dbdefa4244e58686c02d122e3e055858b4a395793108fa57e25823960c",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.336_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:db5c7d57b0722ae122b884cbd2f9b1b4a7d0b0d7de260026e5b36e22b06e8bd4",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.337_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:7afdffb1fc7a84edc36177c17f66c8f56dd1f95496f4034324674086bb35463a",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.338_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:bfa13d7832c7e415caf2424b39a0abfcdc4a059fc10d50dee38d2ebffcfb8a16",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.339_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:aff010ce0c80b93264c41de091512a2a66c16b19b2147becf1a45d42a09ae9ee",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.340_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:39e1bf13dc9fa63973e0f27e270f05e40a9e6f4e38ffb34599c08b4fe04863e4",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.341_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:2deabf0acd404e78ce4091ae7dad9f8ba39d0af922d3799fd5c3548841038f02",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.342_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:a7df6fd0a84d23857249546f18e9ea8af13075018a677fd3cbe97d804d6e7c12",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.343_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:6b0e6412cc1b47d595afe66cef1c34efe2e9a88628666d49e47bc17a626cc39c",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.344_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:01c09457d975c2f6222f8a00032051bf85628307aa3ac009639c96c64d3a6562",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.345_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:c6814b1ef9d5b2695c40c20d1282429963ddf4632809a77be492cccbcca1e7cc",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.346_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:c1862ae3a1e23d56781731ea7b3a6bd07314e0403c2dbac08132b3dcc28d9d9f",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.347_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:075bd6a6ebb6713aa46b21087cba02f410fa2420e68bcfa59d3919b58ea88f2e",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.348_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:63e57bce2e07c578bef678e50a120dbe0433cadc94d10c485acd7c0a1478fc6a",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.349_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:b3519e818adddf040e6f1d599137968b9470f5c2c35d9e129caa9ac2483c552b",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.350_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:c6814b1ef9d5b2695c40c20d1282429963ddf4632809a77be492cccbcca1e7cc",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.351_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:7ec66455c4621e0f64fc53d4efd183009dc42b5f61d36d9188d3d4c707b1775a",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.352_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:83b4b2a987befb34122ceb98923ab3d03825514e4d59e8b2087e47367d81d4d9",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.353_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:efbdab33276ca9643b50e09dd68ffbe105e74ebba19de6bec1a3f58cd34481ec",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.354_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:8c9b439f8fbf11e8a54c023ada121205e022d45931b5d823f0a6c9e1378eb92c",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.355_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:11f044032e823ca914a12fc517daf1dbd0da6e1dac8c7c9163a063374d4206cf",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.356_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:3c25f6020961ad522a396f8cbbc91721f019d4cbb3a7737fc780ded3b704d63b",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.357_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:5d58346b3ba63e993bdea37fb78993db9b8ed72b36e251865cdc85dcf45865f2",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.358_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:9833a4ff5ffc916be335f4b62b74d4190eb0f9d870e2082978ea836c2fea774c",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.359_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:c880230ae6dd1263664ff4910ffa3c76f83047bbc7ac3b6d44f5bc89f83fc80e",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.360_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:a71d28433bb34013795ed5926bf6df9dc0e5c78dbf037431ade80fc870d861e9",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/EP27MR26.361_original_size.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:759abd15ca4ba9ee926d50b1391eb6b97426dcdf4d6cb9e603908eaedfe7de6e",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/Universal-Federated-Analytics-Min.js",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:2f05feed2065b7385b156ebf3a7c6c19def3d412227cee0d46e8a53fb3e9ac41",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/analytics.js",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:f1a61277e3f902f50ab42015d8b07218db9b7601bb0967e54a52bfdcb4fa7e81",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/application_pipeline-de83bfa29d015dada0aa62050b0cb61b321d74dbd0dfbeb77e99ee0da16ef133.js",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:de83bfa29d015dada0aa62050b0cb61b321d74dbd0dfbeb77e99ee0da16ef133",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/css2",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:76ffa375caf0cbbed0c500f8628a599326634f72d5b0e1c6bef72dd5f625883b",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/js",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:11f0af38197d777c4ba7bd4ebd96ac9423b252713d9fcd446964c7d7fe86e31d",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/js(1)",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:21cfc98b8db05879ee9a2ca97138c91010a0f1a53bf1a4365271551a6df0c3e9",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/js(2)",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:09f2cd4dceaac26cc3c68b3e43414e1f9460e9f4522c3925294c53af57a09733",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/js(3)",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:f365327dcb58a9d5c809ee888f3ca42e8a3ceaed93de559eb75ac1f9138d7b41",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/regulations_dot_gov_logo_sidebar-8dc5c757298949c20377261a36634705ced0a7eac7c0f1623af8223c8a57c3b2.png",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:8dc5c757298949c20377261a36634705ced0a7eac7c0f1623af8223c8a57c3b2",
+      "source_url": null
+    },
+    {
+      "path": "reference/US-NPR-2026/US-NPR-2026_files/vendor-f85646c5f313ac76ccdb22b09e7f5747049d66ceb43f0de1429435f5288a2f59.js",
+      "retrieved_at": "2026-05-22T06:23:11.119873+00:00",
+      "sha256": "sha256:f85646c5f313ac76ccdb22b09e7f5747049d66ceb43f0de1429435f5288a2f59",
+      "source_url": null
+    }
+  ],
+  "generated_at": "2026-05-22T06:23:11.119873+00:00"
+}

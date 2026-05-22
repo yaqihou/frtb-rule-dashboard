@@ -1,0 +1,13 @@
+{
+  "cache_hit_rate": 0.0,
+  "cache_hits": 0,
+  "cache_total": 654,
+  "doc_id": "BCBS",
+  "generated_at": "2026-05-22T14:23:10.980668+00:00",
+  "scope_counts": {
+    "cva": 92,
+    "market-risk": 457,
+    "other": 105
+  },
+  "stage_version": "enrich.heuristic.v1"
+}
