@@ -54,6 +54,9 @@ def build_dictionary(enriched_root: Path, output_root: Path) -> int:
     )
     for doc_dir in sorted(path for path in enriched_root.iterdir() if path.is_dir()):
         for jsonl_path in sorted(doc_dir.glob("*.jsonl")):
+            # Skip agent-written side-cars; they have a different schema.
+            if jsonl_path.name == "semantic_enrichment.jsonl":
+                continue
             for row in read_jsonl(jsonl_path):
                 node = EnrichedNode.model_validate(row)
                 terms = set(node.definitions) | set(_candidate_terms(node))

@@ -7,7 +7,7 @@ from dataclasses import dataclass
 from datetime import UTC, datetime
 from html import unescape
 from pathlib import Path
-from typing import Any
+from typing import Any, Literal
 
 from selectolax.parser import HTMLParser
 from selectolax.parser import Node as HtmlNode
@@ -95,11 +95,8 @@ def parse_file(config: BcbsConfig) -> BcbsParseResult:
                 heading = _heading_text(content) or _section_heading_from_anchor(raw_anchor)
                 active_section_by_chapter[active_chapter.label] = heading
 
-            text = clean_text(content) if content is not None else ""
+            text, formulas = _content_text_and_formulas(content, child)
             tables = [parse_bcbs_table(table) for table in child.css("table.bcbstable")]
-            formulas = [
-                Formula(format="mathml", content=formula.html) for formula in _formula_nodes(child)
-            ]
             footnotes = [
                 _resolve_footnote(link, footnote_lookup)
                 for link in child.css("a.basel_framework_fn")
@@ -189,12 +186,71 @@ def write_outputs(result: BcbsParseResult, output_dir: Path) -> None:
 def clean_text(node: HtmlNode | None) -> str:
     if node is None:
         return ""
-    html = node.html or ""
+    return _clean_html(node.html or "")
+
+
+def _clean_html(html: str) -> str:
     html = re.sub(r"<\s*(em|i)\b[^>]*>(.*?)<\s*/\s*\1\s*>", r"*\2*", html, flags=re.I | re.S)
     html = re.sub(r"<\s*br\s*/?\s*>", " ", html, flags=re.I)
     text = HTMLParser(html).text(separator=" ")
     text = unescape(text)
     return re.sub(r"\s+", " ", text).strip()
+
+
+def _content_text_and_formulas(
+    content: HtmlNode | None, paragraph: HtmlNode
+) -> tuple[str, list[Formula]]:
+    """Build ``Node.text`` with inline formula placeholders and the formula list.
+
+    Formulas are emitted in document order as ``[FORMULA:<gid>]`` tokens inside
+    the text. ``<gid>`` is the SVG filename stem (e.g. ``MAR21_20220101_7``)
+    when available, otherwise an ordinal fallback (``idx0``, ``idx1``, ...).
+    This keeps normative sentences readable even when the parser cannot render
+    the formula content itself.
+    """
+    if content is None:
+        return "", []
+
+    formula_nodes = _formula_nodes(paragraph)
+    content_html = content.html or ""
+    formulas: list[Formula] = []
+    for ordinal, fnode in enumerate(formula_nodes):
+        fhtml = fnode.html or ""
+        gid = _formula_gid(fnode, ordinal)
+        image_path = _formula_image_path(fnode)
+        fmt: Literal["mathml", "image"] = "image" if image_path else "mathml"
+        formulas.append(
+            Formula(format=fmt, content=fhtml, gid=gid, image_path=image_path)
+        )
+        if fhtml and fhtml in content_html:
+            content_html = content_html.replace(fhtml, f" [FORMULA:{gid}] ", 1)
+
+    text = _clean_html(content_html)
+    return text, formulas
+
+
+def _formula_gid(formula_node: HtmlNode, ordinal: int) -> str:
+    src = _formula_src(formula_node)
+    if src:
+        stem = Path(src).stem
+        if stem:
+            return stem
+    return f"idx{ordinal}"
+
+
+def _formula_image_path(formula_node: HtmlNode) -> str | None:
+    return _formula_src(formula_node)
+
+
+def _formula_src(formula_node: HtmlNode) -> str | None:
+    if formula_node.tag == "img":
+        src = formula_node.attributes.get("src")
+        return src or None
+    img = formula_node.css_first("img")
+    if img is not None:
+        src = img.attributes.get("src")
+        return src or None
+    return None
 
 
 def _chapter_context(node: HtmlNode) -> ChapterContext:

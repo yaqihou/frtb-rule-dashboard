@@ -12,6 +12,10 @@ def test_generated_enriched_outputs_validate() -> None:
         return
 
     for jsonl_path in sorted(enriched_root.glob("*/*.jsonl")):
+        # Skip agent-written side-car files; they follow a different schema
+        # (semantic enrichment records, not deterministic EnrichedNode).
+        if jsonl_path.name == "semantic_enrichment.jsonl":
+            continue
         rows = 0
         for row in read_jsonl(jsonl_path):
             EnrichedNode.model_validate(row)

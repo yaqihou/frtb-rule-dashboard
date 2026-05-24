@@ -746,11 +746,11 @@
     }
   },
   "doc_id": "BCBS",
-  "generated_at": "2026-05-22T06:22:19.042559+00:00",
+  "generated_at": "2026-05-24T21:57:09.532341+00:00",
   "hash_manifest": {
-    "cva": "sha256:3c106e47e5b42ec35db4e950da6c53cacefcb24c9e82f04032f0eff5b99433dc",
-    "market-risk": "sha256:348a6022d51613b9955d83d848bbfe4ea0902c0e96b06d2b50dfd50bb9ff3342",
-    "other": "sha256:e54e334f04d68838c5fe991c895f94961f15f279e48d8c1d22b40836198d8216"
+    "cva": "sha256:78439fe6206ebcbf77834b2f7aa0e44d7ab4474d80aa5428baf4a8d218ccdb14",
+    "market-risk": "sha256:b14f56209e4e880b8e071dfb3e1e7ea542d0224a4e43a2f9526af4c93063ab82",
+    "other": "sha256:b03a9aa71f073c65cfc4335ccebd375839d1e15bd45fac6d18a43a4b46317a13"
   },
   "parser_version": "bcbs.v1",
   "scope_counts": {
