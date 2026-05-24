@@ -1,3 +1,25 @@
+"""Deterministic lexical enrichment stage.
+
+This module is intentionally LEXICAL AND HARDCODED ONLY. It does not call any
+LLM, does not maintain any prompt or model identifier, and does not use any
+remote API. All enrichment outputs (`text_summary`, `keywords`, `obligations`,
+`definitions`) are computed by the pure-Python helpers in
+`frtb_align.common.text`. Output is fully reproducible from parsed inputs
+alone.
+
+LLM-powered enrichment of these outputs is performed OUTSIDE this package, by
+an OpenCode agent operating per `.opencode/agent/frtb-pipeline-orchestrator.md`
+and the `frtb-ingestion-pipeline` skill. That agent reads the records this
+stage produces and writes side-car JSONL files under
+`data/enriched/<DOC>/semantic_enrichment.jsonl`. Nothing in this package
+should ever be modified to perform LLM inference itself.
+
+The "semantic" content of the output (the meanings carried by the lexical
+keyword and obligation lists) reflects the semantic structure of the JSONL
+schema designed by humans + LLM together. The values are computed
+deterministically; only the *shape* of those values was a semantic decision.
+"""
+
 from __future__ import annotations
 
 import json
@@ -10,9 +32,8 @@ import click
 
 from frtb_align.common.hashing import stable_content_hash
 from frtb_align.common.io import read_jsonl, read_yaml_config, write_jsonl_atomic
-from frtb_align.common.llm import CachedJsonClient
 from frtb_align.common.logging import configure_logging, stage_timer
-from frtb_align.common.schema import EnrichedNode, Node, NodeKind
+from frtb_align.common.schema import EnrichedNode, Node
 from frtb_align.common.text import (
     definition_terms,
     keyword_list,
@@ -20,7 +41,7 @@ from frtb_align.common.text import (
     summarize_text,
 )
 
-STAGE_VERSION = "enrich.heuristic.v1"
+STAGE_VERSION = "enrich.lexical.v1"
 
 
 @click.command()
@@ -38,39 +59,28 @@ def main(doc_id: str | None = None) -> None:
     )
     for doc in docs:
         with stage_timer("enrich", run_id=run_id, doc_id=doc):
-            counts = enrich_doc(doc, parsed_root / doc, enriched_root / doc, config)
+            counts = enrich_doc(doc, parsed_root / doc, enriched_root / doc)
         click.echo(f"enriched {doc}: {counts}")
 
 
-def enrich_doc(
-    doc_id: str, parsed_dir: Path, output_dir: Path, config: dict[str, Any]
-) -> dict[str, int]:
+def enrich_doc(doc_id: str, parsed_dir: Path, output_dir: Path) -> dict[str, int]:
     if not parsed_dir.exists():
         raise click.ClickException(f"parsed doc not found: {parsed_dir}")
-    client = CachedJsonClient(Path("data/.cache/llm"))
     counts: Counter[str] = Counter()
-    cache_hits = 0
-    cache_total = 0
 
     for jsonl_path in sorted(parsed_dir.glob("*.jsonl")):
         scope = jsonl_path.stem
         enriched: list[EnrichedNode] = []
         for row in read_jsonl(jsonl_path):
             node = Node.model_validate(row)
-            item, was_cache_hit = enrich_node(node, config, client)
-            enriched.append(item)
+            enriched.append(enrich_node(node))
             counts[scope] += 1
-            cache_hits += int(was_cache_hit)
-            cache_total += 1
         write_jsonl_atomic(output_dir / f"{scope}.jsonl", enriched)
 
     index = {
         "doc_id": doc_id,
         "scope_counts": dict(sorted(counts.items())),
         "stage_version": STAGE_VERSION,
-        "cache_hits": cache_hits,
-        "cache_total": cache_total,
-        "cache_hit_rate": round(cache_hits / cache_total, 4) if cache_total else 0.0,
         "generated_at": datetime.now(UTC).isoformat(),
     }
     output_dir.mkdir(parents=True, exist_ok=True)
@@ -80,53 +90,29 @@ def enrich_doc(
     return dict(sorted(counts.items()))
 
 
-def enrich_node(
-    node: Node, config: dict[str, Any], client: CachedJsonClient
-) -> tuple[EnrichedNode, bool]:
-    prompt_name = "summarize_section" if node.node_kind == NodeKind.SECTION else "summarize_clause"
-    prompt_version = _prompt_version(config, prompt_name)
-    prompt_path = Path("prompts") / f"{prompt_version}.md"
-    prompt_text = (
-        prompt_path.read_text(encoding="utf-8") if prompt_path.exists() else prompt_version
-    )
-    model_id = _model_id(config)
-    text = _node_text(node)
-    input_payload = {
-        "doc_id": node.doc_id,
-        "node_id": node.node_id,
-        "node_kind": node.node_kind.value,
-        "heading": node.heading,
-        "text": text,
-        "source_hash": node.hash,
-    }
-    payload, cache_key, was_cache_hit = client.complete_json(
-        prompt_name=prompt_name,
-        prompt_text=prompt_text,
-        input_payload=input_payload,
-        model_id=model_id,
-        compute=_heuristic_enrichment,
-    )
-    enriched = EnrichedNode(
+def enrich_node(node: Node) -> EnrichedNode:
+    """Compute lexical enrichment for one parsed node.
+
+    Pure function: same parsed node always yields the same enriched record.
+    No LLM, no network, no cache.
+    """
+    payload = _lexical_enrichment(_node_text(node))
+    return EnrichedNode(
         doc_id=node.doc_id,
         scope=node.scope,
         node_id=node.node_id,
         node_kind=node.node_kind,
         heading=node.heading,
-        text_summary=str(payload["text_summary"]),
-        keywords=[str(item) for item in payload.get("keywords", [])],
-        obligations=[str(item) for item in payload.get("obligations", [])],
-        definitions=[str(item) for item in payload.get("definitions", [])],
+        text_summary=payload["text_summary"],
+        keywords=payload["keywords"],
+        obligations=payload["obligations"],
+        definitions=payload["definitions"],
         source_hash=node.hash,
-        prompt_version=prompt_version,
-        model_id=model_id,
-        cache_key=cache_key,
-        hash=stable_content_hash(payload, node.hash, prompt_version, model_id),
+        hash=stable_content_hash(payload, node.hash, STAGE_VERSION),
     )
-    return enriched, was_cache_hit
 
 
-def _heuristic_enrichment(payload: dict[str, Any]) -> dict[str, Any]:
-    text = str(payload.get("text", ""))
+def _lexical_enrichment(text: str) -> dict[str, Any]:
     return {
         "text_summary": summarize_text(text),
         "keywords": keyword_list(text),
@@ -141,20 +127,6 @@ def _node_text(node: Node) -> str:
     return " ".join(
         part for part in [node.heading or "", node.text, formula_text, table_text] if part
     )
-
-
-def _prompt_version(config: dict[str, Any], prompt_name: str) -> str:
-    prompts = config.get("prompts", {})
-    if not isinstance(prompts, dict):
-        return f"{prompt_name}.v1"
-    return str(prompts.get(prompt_name, f"{prompt_name}.v1"))
-
-
-def _model_id(config: dict[str, Any]) -> str:
-    model = config.get("model", {})
-    if not isinstance(model, dict):
-        return "heuristic-local"
-    return str(model.get("id", "heuristic-local"))
 
 
 if __name__ == "__main__":

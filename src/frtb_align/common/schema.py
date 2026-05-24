@@ -113,9 +113,6 @@ class EnrichedNode(BaseModel):
     obligations: list[str] = Field(default_factory=list)
     definitions: list[str] = Field(default_factory=list)
     source_hash: str
-    prompt_version: str
-    model_id: str
-    cache_key: str
     hash: str
 
 

@@ -6,13 +6,10 @@ paths:
   dictionary_dir: data/dictionary
   reports_dir: reports
 
-model:
-  provider: opencode
-  id: claude-sonnet
-
-prompts:
-  summarize_clause: summarize_clause.v1
-  summarize_section: summarize_section.v1
+# NOTE: This package is intentionally lexical and hardcoded only.
+# It does not call any LLM and has no prompt or model configuration.
+# LLM-powered polish is performed by an OpenCode agent outside this package,
+# writing side-car artifacts under data/enriched/<DOC>/semantic_enrichment.jsonl.
 
 bcbs:
   doc_id: BCBS

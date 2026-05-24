@@ -1,14 +1,11 @@
 {
-  "cache_hit_rate": 0.0,
-  "cache_hits": 0,
-  "cache_total": 4606,
   "doc_id": "US_NPR_2026",
-  "generated_at": "2026-05-22T14:24:30.886392+00:00",
+  "generated_at": "2026-05-24T19:35:10.217720+00:00",
   "scope_counts": {
     "commentary": 3200,
     "cva": 297,
     "market-risk": 1012,
     "other": 97
   },
-  "stage_version": "enrich.heuristic.v1"
+  "stage_version": "enrich.lexical.v1"
 }

@@ -7,7 +7,7 @@
 - `make parse DOC=US_NPR_2023` writes `data/parsed/US_NPR_2023/{market-risk,cva,other,commentary}.jsonl` and `index.json`.
 - `make parse DOC=EU` writes `data/parsed/EU/market-risk.jsonl` and `index.json`.
 - `make parse DOC=US_NPR_2026` writes `data/parsed/US_NPR_2026/{market-risk,cva,other,commentary}.jsonl` and `index.json`.
-- `make enrich DOC=<doc>` writes deterministic cache-backed enrichments under `data/enriched/<doc>/`.
+- `make enrich DOC=<doc>` writes deterministic lexical enrichments under `data/enriched/<doc>/`. No LLM is called; the stage is pure-Python.
 - `make align` writes lexical BM25 alignments from BCBS market-risk anchors to US NPR 2023, EU, and US NPR 2026 under `data/alignments/`.
 - `make dictionary` writes heuristic term extraction to `data/dictionary/terms.jsonl` and `index.json`.
 - `make report` writes an HTML run report to `reports/run_<timestamp>.html` and `reports/latest.html`.
@@ -31,7 +31,7 @@
 ## Source Layout
 - `config/pipeline.yaml` is the source for input/output paths, BCBS URL snapshot params (`published=20200327`, `inforce=20230101`), and Federal Register URL params.
 - `src/frtb_align/parse/run.py` dispatches parse CLIs; active adapters are `parse/adapters/bcbs.py`, `parse/adapters/fedreg.py`, and `parse/adapters/eurlex.py`.
-- `src/frtb_align/enrich/run.py` is deterministic heuristic enrichment with disk cache under `data/.cache/llm/`; it records prompt/model metadata but does not call an external LLM yet.
+- `src/frtb_align/enrich/run.py` is deterministic, pure-Python lexical enrichment. It does NOT call an LLM, load a prompt, or maintain a model cache. LLM-powered semantic enrichment lives in the OpenCode agent harness (`.opencode/agent/frtb-pipeline-orchestrator.md` + `frtb-ingestion-pipeline` skill) and writes side-car JSONL under `data/enriched/<doc>/semantic_enrichment.jsonl`.
 - `src/frtb_align/align/run.py` uses BM25 lexical retrieval over enriched market-risk nodes; it is a first-pass alignment surface, not a reviewed legal equivalence classifier.
 - `src/frtb_align/dictionary/run.py` extracts heuristic term candidates from enriched summaries and definitions.
 - `src/frtb_align/report/run.py` summarizes generated outputs into HTML.
