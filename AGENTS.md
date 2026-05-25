@@ -22,6 +22,7 @@
 - Build HTML report: `make report`.
 - Run dictionary triage (Stage A): `make dictionary-triage` (optionally `DOC=BCBS`).
 - Validate Stage B dictionary output: `make dictionary-extract` (validator + agent invocation hint; with no `DOC=`, missing per-doc output is reported as `pending` and is not an error).
+- Merge per-doc dictionaries into cross-doc index: `make dictionary-merge` (writes `data/dictionary/cross_doc/{terms.jsonl,terms_index.json}`).
 - Install OpenCode skill symlinks: `make install-opencode-links` (idempotent; links `.opencode/skills/<name>` to `.agents/skills/<name>`).
 - Run all tests: `make test`.
 - Run a focused test: `uv run pytest tests/test_bcbs_parser.py -k <name>`.

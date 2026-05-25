@@ -1,0 +1,42 @@
+{
+  "terms_total": 200,
+  "by_category": {
+    "instrument": 46,
+    "legal_entity": 10,
+    "methodology": 29,
+    "metric": 47,
+    "regulatory_construct": 41,
+    "risk_class": 12,
+    "risk_factor": 15
+  },
+  "by_review_status": {
+    "auto": 157,
+    "needs_review": 43
+  },
+  "by_doc_count": {
+    "1": 80,
+    "2": 98,
+    "3": 14,
+    "4": 8
+  },
+  "per_doc_coverage": {
+    "BCBS": {
+      "terms_in_doc": 50,
+      "shared_with_other_docs": 20
+    },
+    "EU": {
+      "terms_in_doc": 32,
+      "shared_with_other_docs": 17
+    },
+    "US_NPR_2023": {
+      "terms_in_doc": 127,
+      "shared_with_other_docs": 116
+    },
+    "US_NPR_2026": {
+      "terms_in_doc": 141,
+      "shared_with_other_docs": 117
+    }
+  },
+  "stage_version": "dictionary.merge.v1",
+  "generated_at": "2026-05-25T21:53:20.808276+00:00"
+}

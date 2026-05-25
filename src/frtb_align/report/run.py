@@ -52,8 +52,25 @@ th{background:#f6f6f6}
 {% endfor %}
 </table>
 <h2>Dictionary</h2>
-<p>{{ dictionary.status }}
-{% if dictionary.term_count is defined %} — {{ dictionary.term_count }} terms.{% endif %}</p>
+<p>{{ dictionary.status }}</p>
+{% if dictionary.per_doc %}
+<h3>Per-doc Stage B output</h3>
+<table>
+<tr><th>Document</th><th>Terms</th><th>By category</th><th>By review status</th></tr>
+{% for row in dictionary.per_doc %}
+<tr><td>{{ row.doc }}</td><td>{{ row.terms_total }}</td>
+<td><code>{{ row.by_category }}</code></td>
+<td><code>{{ row.by_review_status }}</code></td></tr>
+{% endfor %}
+</table>
+{% endif %}
+{% if dictionary.cross_doc %}
+<h3>Cross-doc merged dictionary</h3>
+<p>{{ dictionary.cross_doc.terms_total }} merged terms.
+By doc count: <code>{{ dictionary.cross_doc.by_doc_count }}</code>.
+By category: <code>{{ dictionary.cross_doc.by_category }}</code>.
+By review status: <code>{{ dictionary.cross_doc.by_review_status }}</code>.</p>
+{% endif %}
 </body></html>
 """
 
@@ -118,19 +135,47 @@ def _alignment_rows(root: Path) -> list[dict[str, Any]]:
 
 def _dictionary_summary(root: Path) -> dict[str, Any]:
     # The regex dictionary stage was retired in sprint
-    # 2026-05-24-llm-dictionary-extraction. The replacement (triage candidates
-    # + agent-extracted terms) lands in later phases of that sprint.
+    # 2026-05-24-llm-dictionary-extraction. The replacement (triage
+    # candidates + agent-extracted terms + cross-doc merge) is the live
+    # pipeline.
     if not root.exists():
         return {"status": "pending (regex stage retired; triage + LLM stage in progress)"}
-    index_path = root / "terms_index.json"
-    if index_path.exists():
-        payload = json.loads(index_path.read_text(encoding="utf-8"))
-        return {"status": "ok", **payload}
-    candidates_index = root / "candidates_index.json"
-    if candidates_index.exists():
-        payload = json.loads(candidates_index.read_text(encoding="utf-8"))
-        return {"status": "triage only (terms.jsonl not yet produced)", **payload}
-    return {"status": "pending"}
+
+    per_doc: list[dict[str, Any]] = []
+    for doc_dir in sorted(p for p in root.iterdir() if p.is_dir() and p.name != "cross_doc"):
+        idx_path = doc_dir / "terms_index.json"
+        if not idx_path.exists():
+            continue
+        payload = json.loads(idx_path.read_text(encoding="utf-8"))
+        per_doc.append(
+            {
+                "doc": doc_dir.name,
+                "terms_total": payload.get("terms_total", 0),
+                "by_category": payload.get("by_category", {}),
+                "by_review_status": payload.get("by_review_status", {}),
+            }
+        )
+
+    cross_doc_payload: dict[str, Any] | None = None
+    cross_doc_index = root / "cross_doc" / "terms_index.json"
+    if cross_doc_index.exists():
+        cross_doc_payload = json.loads(cross_doc_index.read_text(encoding="utf-8"))
+
+    if per_doc or cross_doc_payload:
+        status = "ok (Stage A triage + Stage B extraction + Stage C merge)"
+    else:
+        # Legacy fallbacks (single combined terms_index.json or triage only)
+        legacy_index = root / "terms_index.json"
+        if legacy_index.exists():
+            payload = json.loads(legacy_index.read_text(encoding="utf-8"))
+            return {"status": "ok (legacy single-doc)", **payload}
+        candidates_index = root / "candidates_index.json"
+        if candidates_index.exists():
+            payload = json.loads(candidates_index.read_text(encoding="utf-8"))
+            return {"status": "triage only (terms.jsonl not yet produced)", **payload}
+        return {"status": "pending"}
+
+    return {"status": status, "per_doc": per_doc, "cross_doc": cross_doc_payload}
 
 
 if __name__ == "__main__":

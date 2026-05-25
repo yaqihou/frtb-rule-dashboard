@@ -1,6 +1,6 @@
 DOC ?=
 
-.PHONY: parse enrich align dictionary-triage dictionary-extract report test lint install-opencode-links
+.PHONY: parse enrich align dictionary-triage dictionary-extract dictionary-merge report test lint install-opencode-links
 
 parse:
 	uv run python -m frtb_align.parse $(if $(DOC),--doc $(DOC),)
@@ -31,6 +31,11 @@ dictionary-extract:
 	@echo
 	@echo "Validating any existing Stage B output:"
 	uv run python scripts/validate_dictionary_terms.py $(if $(DOC),--doc $(DOC),)
+
+# Cross-doc merge (Phase 5): collapse per-doc terms.jsonl into a single
+# cross_doc dictionary keyed by term_id. Deterministic, pure-Python.
+dictionary-merge:
+	uv run python -m frtb_align.dictionary.merge
 
 report:
 	uv run python -m frtb_align.report
