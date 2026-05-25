@@ -52,7 +52,8 @@ th{background:#f6f6f6}
 {% endfor %}
 </table>
 <h2>Dictionary</h2>
-<p>{{ dictionary.term_count }} terms.</p>
+<p>{{ dictionary.status }}
+{% if dictionary.term_count is defined %} — {{ dictionary.term_count }} terms.{% endif %}</p>
 </body></html>
 """
 
@@ -116,10 +117,20 @@ def _alignment_rows(root: Path) -> list[dict[str, Any]]:
 
 
 def _dictionary_summary(root: Path) -> dict[str, Any]:
-    index_path = root / "index.json"
-    if not index_path.exists():
-        return {"term_count": 0}
-    return json.loads(index_path.read_text(encoding="utf-8"))
+    # The regex dictionary stage was retired in sprint
+    # 2026-05-24-llm-dictionary-extraction. The replacement (triage candidates
+    # + agent-extracted terms) lands in later phases of that sprint.
+    if not root.exists():
+        return {"status": "pending (regex stage retired; triage + LLM stage in progress)"}
+    index_path = root / "terms_index.json"
+    if index_path.exists():
+        payload = json.loads(index_path.read_text(encoding="utf-8"))
+        return {"status": "ok", **payload}
+    candidates_index = root / "candidates_index.json"
+    if candidates_index.exists():
+        payload = json.loads(candidates_index.read_text(encoding="utf-8"))
+        return {"status": "triage only (terms.jsonl not yet produced)", **payload}
+    return {"status": "pending"}
 
 
 if __name__ == "__main__":

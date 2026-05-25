@@ -121,13 +121,14 @@ class AlignmentRelation(StrEnum):
     RELATED = "related"
     PARTIAL = "partial"
     NO_MATCH = "no_match"
+    UNMATCHED_CANDIDATE = "unmatched_candidate"
 
 
 class AlignmentRecord(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
     anchor_doc_id: str
-    anchor_node_id: str
+    anchor_node_id: str | None = None
     candidate_doc_id: str
     candidate_node_id: str
     rank: int
@@ -139,18 +140,9 @@ class AlignmentRecord(BaseModel):
     hash: str
 
 
-class DictionaryTerm(BaseModel):
-    model_config = ConfigDict(extra="forbid")
-
-    term_id: str
-    term: str
-    normalized_term: str
-    docs: list[str]
-    node_ids: list[str]
-    definitions: list[str] = Field(default_factory=list)
-    keywords: list[str] = Field(default_factory=list)
-    occurrence_count: int
-    hash: str
+# DictionaryTerm model removed in sprint 2026-05-24-llm-dictionary-extraction.
+# A new schema for triage candidates and LLM-extracted terms is introduced in
+# Phase 2 of that sprint. Until then, no dictionary-related model lives here.
 
 
 def export_json_schema(path: Path) -> None:

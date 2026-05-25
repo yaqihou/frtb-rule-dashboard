@@ -3,7 +3,7 @@ from __future__ import annotations
 from pathlib import Path
 
 from frtb_align.common.io import read_jsonl
-from frtb_align.common.schema import AlignmentRecord, DictionaryTerm, EnrichedNode
+from frtb_align.common.schema import AlignmentRecord, EnrichedNode
 
 
 def test_generated_enriched_outputs_validate() -> None:
@@ -14,7 +14,7 @@ def test_generated_enriched_outputs_validate() -> None:
     for jsonl_path in sorted(enriched_root.glob("*/*.jsonl")):
         # Skip agent-written side-car files; they follow a different schema
         # (semantic enrichment records, not deterministic EnrichedNode).
-        if jsonl_path.name == "semantic_enrichment.jsonl":
+        if "semantic_enrichment" in jsonl_path.name:
             continue
         rows = 0
         for row in read_jsonl(jsonl_path):
@@ -39,13 +39,6 @@ def test_generated_alignment_outputs_validate() -> None:
         assert anchors
 
 
-def test_generated_dictionary_outputs_validate() -> None:
-    dictionary_path = Path("data/dictionary/terms.jsonl")
-    if not dictionary_path.exists():
-        return
-
-    rows = 0
-    for row in read_jsonl(dictionary_path):
-        DictionaryTerm.model_validate(row)
-        rows += 1
-    assert rows > 0
+# Dictionary output test removed in sprint 2026-05-24-llm-dictionary-extraction.
+# The regex stage was retired; a new test covering triage candidates and
+# LLM-extracted terms will be added in Phase 2/3 of that sprint.

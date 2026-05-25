@@ -26,6 +26,12 @@ frtb-align = "frtb_align:main"
 [tool.ruff]
 line-length = 100
 target-version = "py312"
+extend-exclude = [
+    ".agents",
+    ".opencode",
+    "workspace",
+    "dev-docs",
+]
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B", "SIM"]
