@@ -1,0 +1,35 @@
+{
+  "doc_id": "US_NPR_2026",
+  "terms_total": 141,
+  "by_category": {
+    "instrument": 35,
+    "legal_entity": 7,
+    "methodology": 20,
+    "metric": 29,
+    "regulatory_construct": 28,
+    "risk_class": 10,
+    "risk_factor": 12
+  },
+  "by_review_status": {
+    "auto": 130,
+    "needs_review": 11
+  },
+  "source_hashes": {
+    "candidates.jsonl": "5b7610972bf4c56b48b4855ecb84636f38166f0d510f510802b144d1e78dbe6f"
+  },
+  "stage_version": "dictionary.llm.v1",
+  "generated_at": "2026-05-25T21:33:39.699010+00:00",
+  "runs": [
+    {
+      "run_id": "phase4-us_npr_2026-all",
+      "started_at": "2026-05-25T21:33:39.699010+00:00",
+      "finished_at": "2026-05-25T21:33:39.699010+00:00",
+      "candidates_processed": 751,
+      "terms_added": 141,
+      "terms_merged": 0,
+      "rejected": 610,
+      "agent": "frtb-dictionary-extractor",
+      "model": "claude-opus-4.7"
+    }
+  ]
+}

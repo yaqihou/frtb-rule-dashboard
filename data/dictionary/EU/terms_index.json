@@ -1,0 +1,35 @@
+{
+  "doc_id": "EU",
+  "terms_total": 32,
+  "by_category": {
+    "instrument": 8,
+    "legal_entity": 2,
+    "methodology": 3,
+    "metric": 6,
+    "regulatory_construct": 2,
+    "risk_class": 7,
+    "risk_factor": 4
+  },
+  "by_review_status": {
+    "auto": 25,
+    "needs_review": 7
+  },
+  "source_hashes": {
+    "candidates.jsonl": "22a08dd17677aeb44ecc6c13db190dfe45d522560155990fc9028a162c93e948"
+  },
+  "stage_version": "dictionary.llm.v1",
+  "generated_at": "2026-05-25T21:27:19.812495+00:00",
+  "runs": [
+    {
+      "run_id": "phase4-eu-all",
+      "started_at": "2026-05-25T21:27:19.812495+00:00",
+      "finished_at": "2026-05-25T21:27:19.812495+00:00",
+      "candidates_processed": 382,
+      "terms_added": 32,
+      "terms_merged": 0,
+      "rejected": 350,
+      "agent": "frtb-dictionary-extractor",
+      "model": "claude-opus-4.7"
+    }
+  ]
+}

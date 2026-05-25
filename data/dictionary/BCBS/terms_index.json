@@ -1,0 +1,45 @@
+{
+  "doc_id": "BCBS",
+  "terms_total": 50,
+  "by_category": {
+    "instrument": 5,
+    "methodology": 9,
+    "metric": 15,
+    "regulatory_construct": 9,
+    "risk_class": 7,
+    "risk_factor": 5
+  },
+  "by_review_status": {
+    "auto": 40,
+    "needs_review": 10
+  },
+  "source_hashes": {
+    "candidates.jsonl": "f7158ba5014c1d80ec4b02d3bfaa6e559c8f8a545dc571e0eda87b25af0ed221"
+  },
+  "stage_version": "dictionary.llm.v1",
+  "generated_at": "2026-05-25T21:24:42.845685+00:00",
+  "runs": [
+    {
+      "run_id": "phase4-batch1-acronyms",
+      "started_at": "2026-05-25T21:24:42.845685+00:00",
+      "finished_at": "2026-05-25T21:24:42.845685+00:00",
+      "candidates_processed": 42,
+      "terms_added": 33,
+      "terms_merged": 0,
+      "rejected": 9,
+      "agent": "frtb-dictionary-extractor",
+      "model": "claude-opus-4.7"
+    },
+    {
+      "run_id": "phase4-batches2-4-definedterm-keyword-nounphrase",
+      "started_at": "2026-05-25T21:24:42.845685+00:00",
+      "finished_at": "2026-05-25T21:24:42.845685+00:00",
+      "candidates_processed": 420,
+      "terms_added": 17,
+      "terms_merged": 0,
+      "rejected": 403,
+      "agent": "frtb-dictionary-extractor",
+      "model": "claude-opus-4.7"
+    }
+  ]
+}

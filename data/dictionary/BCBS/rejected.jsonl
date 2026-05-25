@@ -1,0 +1,412 @@
+{"candidate_id": "005971f7ed4b494e", "surface": "measurement", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "00fbe9717f79b461", "surface": "should", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "01a439e80da7a412", "surface": "application", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "020079a9375d93b8", "surface": "delta risk buckets", "reason": "duplicate_of:9825b97fd2c67e0d", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "02bf8cfad3fb2556", "surface": "underlying", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "031b053ee50095c3", "surface": "multiplying", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "04b15d004ffdf2c5", "surface": "hedge", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "05d8801a4aa97c9b", "surface": "within", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "0627134f6c42ef39", "surface": "over", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "06ff475e81d07f1a", "surface": "determined", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "073a9e9754a81bad", "surface": "holding", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "0767217dbb3bbe72", "surface": "instrument", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "07e4c5f6b27d8b25", "surface": "external", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "081db6d7d87ea6a4", "surface": "non modellable risk factors", "reason": "duplicate_of:e48f2d783581c0db", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "08b33befbe9c5fac", "surface": "including", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "08bbcb5ad61cf08c", "surface": "currencies", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "0938d1a7e9b2bca3", "surface": "foreign", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "095eecf5cea651eb", "surface": "class", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "098d186e1881a90b", "surface": "profits", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "09a76e3996e62125", "surface": "its compliance", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "09d37c28752a2699", "surface": "non-modellable", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "0a34e0ae9f24ba46", "surface": "commodities", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "0aab6cb9c5954ecb", "surface": "aggregated", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "0bda2ff330f4b413", "surface": "rate", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "0d05d27942b1f9c0", "surface": "risk factors", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "0e7ea69a67cdf7af", "surface": "two", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "0eb591091533947f", "surface": "risk factor eligibility", "reason": "duplicate_of:d83f5ee8bcc9aef0", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "0ecacd11ccb01d5f", "surface": "credit valuation adjustment risk", "reason": "duplicate_of:c18b2693a8462e1c", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "0f1a6656447b2370", "surface": "regulatory capital requirements", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "13ab3e444fe7d8fd", "surface": "zones", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "140702ace7ea5a81", "surface": "empirical", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "15158dff74702879", "surface": "traders", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "15a02a5510c08b3f", "surface": "credit spreads", "reason": "duplicate_of:8f2d155d15bd836e", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "16e32c644690a080", "surface": "IH", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "16e6b95c03a883b3", "surface": "being capitalised on a stand-alone basis", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "16ed1a4d96f132b6", "surface": "method", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "174636609c03ba9e", "surface": "default", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "1852a24745eb0441", "surface": "observations", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "18c0c20c9670e2ad", "surface": "estimates", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "193920677e912b3b", "surface": "trading", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "1a1af989b0eec76a", "surface": "hedges", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "1ae97428e3c56c67", "surface": "multi-underlying", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "1af092707c8928b6", "surface": "full", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "1d51c904238adff4", "surface": "approval", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "1d980190f69d9498", "surface": "tenor", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "1e14b4710c05822a", "surface": "gold", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "1e5f1f8182ac01ab", "surface": "DS", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "1f36fe00f1298fd1", "surface": "cross-bucket", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "1fb87f330cf46017", "surface": "range", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "1fb90bc529f64d74", "surface": "criteria", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "1fb9b9c05b9c0c6c", "surface": "factor", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "1fe7ea4fa0aab405", "surface": "month", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "1feff614cf342abd", "surface": "pricing models", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "207f7adfa9b785ba", "surface": "risk weights", "reason": "duplicate_of:3bb29ae240c87ec8", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "214dc3cd359f4a12", "surface": "associated", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "21c011bbc910b17d", "surface": "market", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "236920bff79b48c7", "surface": "outcomes", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "23ed10ec24ce2a23", "surface": "accounting", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "241697ff56e83e12", "surface": "either", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "24776ef51accc4a6", "surface": "income", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "24ec2582de9231bb", "surface": "significant", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "24eebde0d7a91e58", "surface": "there", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "2536d681e1c84653", "surface": "approach", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "255b1b1b32ca9e15", "surface": "given", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "257039f973500494", "surface": "results", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "258cb844f93a14c1", "surface": "option", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "2654941572180d43", "surface": "bucket numbers", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "2673183d57598317", "surface": "day", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "2777bbb93f97467e", "surface": "securitisations", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "279d15f3a6b27c2a", "surface": "supervisory approval", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "280a72f7a9c294d8", "surface": "one-day", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "28b740080b591015", "surface": "computed", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "2981735b123aef7b", "surface": "included", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "299cee8922e97bbd", "surface": "default risk", "reason": "duplicate_of:8f685917e452e560", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "29aa8d9894afa63a", "surface": "derivative", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "2a0cec3f0a4a844e", "surface": "due", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "2a487f01aa0eab9e", "surface": "defined", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "2b9c140f74722213", "surface": "requirements", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "2c68f3919351a02a", "surface": "sector", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "2ceaff890b51dbcb", "surface": "spread", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "2d329a89b32791b0", "surface": "adjustments", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "2d43e382241b779e", "surface": "correspond", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "2d75eef027d760c0", "surface": "basis", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "2d7ac6f7397659e6", "surface": "index instruments", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "2dff83114432ac41", "surface": "exchange", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "2e7e8f6bddc6259a", "surface": "currency", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "2ff948a2c29935ac", "surface": "internal models", "reason": "duplicate_of:86e9534e9597b147", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "30e2eca1945f8741", "surface": "BA", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "311ef4606ddc6dc5", "surface": "names", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "31435d3f83b16df5", "surface": "otherwise", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "31eb12fc88ab1347", "surface": "standardised", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "336a8d670b6fa5de", "surface": "two sensitivities", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "337904efa58aa4a0", "surface": "supervisors", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "340955b209c3bb4a", "surface": "eligible", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "341b8d379b81154c", "surface": "long", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "34674f1f7e97eb3f", "surface": "three", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "35c9f2733a51d1a0", "surface": "This", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "36e3d3ffcaae3ca3", "surface": "instruments", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "373954d22e88c750", "surface": "securitisation", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "373e40066fef9245", "surface": "assign", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "37a9ca5d017e2937", "surface": "accurate", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "37abfda402c2b7b6", "surface": "aggregation", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "3850f2955f064adb", "surface": "BA-CVA is also part of the full BA-CVA capital calculations as a conservative", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "394ca726b9e9721e", "surface": "delta", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "3ae04ea263c3c0e1", "surface": "use", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "3b13dedae680a9c8", "surface": "curvature risk buckets", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "3b22b0230b7d857f", "surface": "sets", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "3b7ace670e9a32fd", "surface": "volatilities", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "3bbc6393547cbba0", "surface": "backtesting", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "3c5339d442ec1102", "surface": "general market risk", "reason": "duplicate_of:c525473a8c649aea", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "3c907bd7cac109b9", "surface": "sensitivity computations", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "3d0898b43cbaa4c3", "surface": "desks", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "3d5480b528638f04", "surface": "calculating", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "3da8f13a549a8092", "surface": "days", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "3dbbe55271a3fa41", "surface": "amber", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "3e276ca00df4643b", "surface": "hedging", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "3e35298987452ffd", "surface": "trading accounts", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "3e7ef44ad6112ccb", "surface": "sum", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "3f5a4d894f8ddd92", "surface": "loss", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "405d6f5d4d753d89", "surface": "probability", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "40a89749f4ecb366", "surface": "definition", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "41ab70dcf61767a2", "surface": "eligibility", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "42750531070da88d", "surface": "counterparty c", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "4279ad7073650e8b", "surface": "bucket", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "435af1dda1eba6e5", "surface": "capital requirement", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "436ca3f6824b1725", "surface": "government-backed", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "43a1265f0b0dc718", "surface": "authority", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "479c9b9d9855ff90", "surface": "time", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "48a2dec322a64f71", "surface": "terminology", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "497f57bdd27ee5ac", "surface": "scope", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "4a7bd5b6763670a6", "surface": "vega risk capital requirement", "reason": "duplicate_of:d498fba94cc2fb73", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "4ad570b6d31117c1", "surface": "calculated", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "4b5fcb985992e2e2", "surface": "foreign currency positions", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "4db87ef651d2984f", "surface": "zone", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "4e7c8722922d57ff", "surface": "using", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "4ef6563b83908a94", "surface": "sensitivities-based", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "4feace09bb0c572d", "surface": "used", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "50925cfdb3170497", "surface": "approaches", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "5147d6c99915679c", "surface": "futures", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "51ab5c110e788c64", "surface": "short", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "52159b9195c66ca4", "surface": "coverage", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "525950e347f570b0", "surface": "determine", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "52d9407c54850165", "surface": "include", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "536aa2164ef04bd3", "surface": "simplified", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "538fce38339d64cb", "surface": "weights", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "53ab035167de1e14", "surface": "price", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "53c1d2830c80a084", "surface": "curve", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "546a6d3e18c783a3", "surface": "book", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "5489a13fae69752f", "surface": "shortfall", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "548a660e3ff341bf", "surface": "diversification", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "565a9080f73255e2", "surface": "requirement", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "568abe637d079526", "surface": "case", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "57d914bc79890bd2", "surface": "out", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "580d782ad7afc2f3", "surface": "transaction", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "58eb710ecef95f56", "surface": "validation", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "59244e582e09e8e9", "surface": "measure", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "5ac85c040e5239fb", "surface": "portfolio", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "5b3b184b7b74af76", "surface": "inflation", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "5b473e07ec3d73e6", "surface": "specification", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "5b95294bdb321a7c", "surface": "value", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "5bf7fbfacd2d5b2d", "surface": "specific", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "5c1e5eb7840bb585", "surface": "green", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "5c763ff23dcc40d3", "surface": "set", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "5de99bbbcc992070", "surface": "parameters", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "5e4c7e404f1cb284", "surface": "table", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "5fd372ebac0dae03", "surface": "weighted sensitivities", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "5fd67d9b1294e37a", "surface": "buckets", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "61a5868190b4abb1", "surface": "distribution", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "6332b81d91c9e3af", "surface": "NMR", "reason": "duplicate_of:e48f2d783581c0db", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "651539f15ba3af9b", "surface": "offset", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "6539f21d7f752e02", "surface": "modellable", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "65eb6309e843ef98", "surface": "constituents", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "65f3a856192556b0", "surface": "regulatory", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "66676db87116b4aa", "surface": "horizon", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "66710f7c7fe54d3c", "surface": "jump-to-default", "reason": "duplicate_of:1bfcb3f6eef3c0f1", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "67a4a1c5ef015222", "surface": "provisions", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "68be80ce70fcef88", "surface": "correlations", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "69059cc2e14e17f2", "surface": "positions", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "6ac2fa9d0863b982", "surface": "apply", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "6af31585da20c78d", "surface": "year", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "6b1869496b9b9e31", "surface": "financial", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "6d2dfceea1ae77be", "surface": "methods", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "6d39e5ed9a33dbb8", "surface": "credit", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "6d4f01f49d20934d", "surface": "entity", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "6d87df379beb217d", "surface": "indices", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "702d3c5e9515c708", "surface": "EQ", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "7045088c3889b70b", "surface": "scenario", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "71d7aa38ea6d05e7", "surface": "independent", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "71e058921be8ce0a", "surface": "correlation", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "722199862cb3b598", "surface": "standalone", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "72b5d880126db34a", "surface": "data", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "72cc617364011a95", "surface": "weighted", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "7310a9f2c846cc33", "surface": "implied", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "737f294dc6588661", "surface": "percentile", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "74137e300ce54d6d", "surface": "gross", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "74902627ddbc901b", "surface": "process", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "7589b311329627a9", "surface": "desk-level", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "758e4165329c7768", "surface": "daily", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "769f771c667a471d", "surface": "market risk factors", "reason": "duplicate_of:bd1b7c1bf6a08c83", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "7708cc17cdabb7d1", "surface": "management", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "7741055aee1b87df", "surface": "multiplier", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "7824b3b5a3224ec1", "surface": "sensitivity", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "783e4921f7d47d8b", "surface": "calculate", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "7867da8022b1d847", "surface": "cumulative", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "78aa0a35dee78a1c", "surface": "losses", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "78e520cdddf99a16", "surface": "tranche", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "7977110c5535d9c0", "surface": "non-securitisation", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "7a4e93659e60d9fc", "surface": "cash", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "7abc1fc36490e8c1", "surface": "equal", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "7afd506d83a60e1a", "surface": "advanced", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "7b35236baea265f2", "surface": "actual", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "7b824b18b77ac02d", "surface": "individual", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "7d20ed4b6fe8f545", "surface": "recognised", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "7d7ad0d76f8ec150", "surface": "formula", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "7e96cf2f9ba0979d", "surface": "\u03b3 bc", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "7efe86a99811b014", "surface": "real", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "7f40f423426836dd", "surface": "instrument price", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "8000dcea627f42ac", "surface": "one", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "80dc47a2f191dbad", "surface": "cap", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "80e0d05fb3982ac8", "surface": "modellability", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "815190a1daa63874", "surface": "offsetting", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "82ed017c1275902e", "surface": "vega risk buckets", "reason": "duplicate_of:d498fba94cc2fb73", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "836417dc23fec462", "surface": "cross bucket correlation", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "83cb636210c0c860", "surface": "period", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "84c4735a5c938f96", "surface": "energy", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "85f6ebc959750638", "surface": "calibrated", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "85f97920f251e4f0", "surface": "metric", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "86a115c248fa557d", "surface": "relative terms", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "873edabafba70bea", "surface": "stress", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "8866c3354a92229a", "surface": "bond", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "891b6d9e89212ca6", "surface": "total", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "89a0a2c80cf3cc32", "surface": "counterparty", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "89e285a45187d673", "surface": "models", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "8af2565e473b6945", "surface": "relative", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "8b400a522958b77c", "surface": "level", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "8d52cc75614fde96", "surface": "standards", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "8f0c1053f07c659e", "surface": "exceptions", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "91062d68010b2149", "surface": "its supervisory authority", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "912b58ad25f04bdf", "surface": "two dimensions", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "914afc9514e634dd", "surface": "expected", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "91be4691f60f1e98", "surface": "testing", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "93b1f7db84d817cb", "surface": "separately", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "93b5e6704264d7bd", "surface": "aggregate", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "947d9b09def42dce", "surface": "years", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "9498b2e3e4af1425", "surface": "market risk capital requirements", "reason": "duplicate_of:04085703472dec9b", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "96391a0d9154f03c", "surface": "vega risks", "reason": "duplicate_of:d498fba94cc2fb73", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "969238b4bb79aade", "surface": "current", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "96a4a8e1086c4a07", "surface": "risk-weighted", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "96cf5180e8803cc1", "surface": "includes", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "97d1db34723f1d88", "surface": "eligible hedges", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "97e16054f4cac67e", "surface": "factors", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "997af1f4aab57bf8", "surface": "reduced", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "99abcb32dee6ce40", "surface": "subject", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "99b25b9b6e67bc81", "surface": "contract", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "99e945771f4311f4", "surface": "pricing", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "9a5d10b3a79a37a1", "surface": "calculations", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "9a6a9d1113a07824", "surface": "outlier", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "9b49fcb60ad4a6b2", "surface": "funds", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "9b874882a4b600fc", "surface": "vega", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "9be63f1686e92734", "surface": "version", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "9c74bd7678da0e38", "surface": "threshold", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "9f08f85ec87aab15", "surface": "particular", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "9f682f16c99f2ec9", "surface": "cases", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "a056db58990b6a23", "surface": "usd", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "a0c8d2347e0ba9b7", "surface": "internal", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "a101f209949d473c", "surface": "introduction", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "a29a97ba5ca7b213", "surface": "determining", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "a3731a7e72acfc0f", "surface": "model", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "a5239d32d8215b85", "surface": "authorities", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "a66638f484869aa8", "surface": "the term CVA in this document", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "a89116e576827599", "surface": "supervisory", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "aa0f5f3d9a54eac4", "surface": "expected shortfall", "reason": "duplicate_of:7806297188f7ea92", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "aa69027b7dfce2ac", "surface": "input", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "ab96b599cc213da5", "surface": "risk metrics", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "ac42f01207833c92", "surface": "notional", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "acccf41795597d89", "surface": "index", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "ad02a3fb2b4e9f2c", "surface": "series", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "ad6abc89fca2c62d", "surface": "securities", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "ae20337af627161a", "surface": "metals", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "af50ed1fd33bced7", "surface": "add-on", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "af621ed3573770f1", "surface": "position", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "af6b4f3cd49199e1", "surface": "covered", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "b0e54d36c57e8e1d", "surface": "definitions", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "b102f9dde744b4ae", "surface": "spot", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "b1992adbd77909e4", "surface": "interest", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "b1f213796a0399fd", "surface": "test", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "b23b2583ec747bc9", "surface": "protect", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "b255b5fa57d29e55", "surface": "capital requirements", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "b3c943426070c79e", "surface": "reports", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "b4c7d489a2cd34ea", "surface": "prices", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "b4e7f61865806e45", "surface": "below", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "b534394157b5d8a2", "surface": "counterparties", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "b637c12b792b1ce7", "surface": "two weighted sensitivities", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "b63a582bb5a39d4a", "surface": "overview", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "ba1e300a45ac0824", "surface": "forward", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "bbfaafcb5ec36172", "surface": "interest rate risk", "reason": "duplicate_of:187e90f08cc0e022", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "bd19aef3834fcbba", "surface": "calculation", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "bdbf62c10ffe4cef", "surface": "category", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "bf87b0464750ee54", "surface": "risk-free", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "bfa9fc5980f93efc", "surface": "ie 1", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "bfcb4df67d1d0b96", "surface": "liquidity", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "bfeb45574745eabc", "surface": "netting", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "c01219c4a823852d", "surface": "spearman", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "c0af6256a0c95abe", "surface": "non-securitisations", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "c156872391bbac0f", "surface": "debt", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "c181425a08711c83", "surface": "increase", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "c1bed1202c84be65", "surface": "different", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "c21042a682414f89", "surface": "reference", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "c24fd205230b70a5", "surface": "tests", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "c2f81387a8946a0b", "surface": "measuring", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "c441a90dcf9defe5", "surface": "treatment", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "c4f1ab38bd8c2dd9", "surface": "listed", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "c58f46732e36162b", "surface": "principles", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "c641304824794bca", "surface": "business", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "c6c0661f955cb213", "surface": "qualitative", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "c82bb809a9e51993", "surface": "qualifying", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "c8b57b38a7278ae5", "surface": "both", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "c9c708f416695ca7", "surface": "measures", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "c9cf36807c51713c", "surface": "options", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "c9d0161531d4924e", "surface": "bucketing", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "c9efa11a5cf59119", "surface": "HMA", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "ca66d2b4d72c7609", "surface": "market data", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "ca7447afdca3e482", "surface": "fund", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "ca906e1dc45824e8", "surface": "covered transactions", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "cab6395db73e8b13", "surface": "balance sheet", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "cadeee7686066e3b", "surface": "commodity", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "cb870c2783bb32f2", "surface": "maturity", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "cbc09c51dd34b509", "surface": "bank-wide", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "cbd9a757cbfc78c5", "surface": "HBR", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "cc2c24e8f86051fc", "surface": "interest rates", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "cd09ac55ee5a7499", "surface": "changes", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "cd6469d92a040432", "surface": "computations", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "ce27b04aa250e0b6", "surface": "change", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "ce66bf2ce055c570", "surface": "that", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "ce7faf93fde3e281", "surface": "obligor", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "ce8fce576604bcad", "surface": "banks", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "ce9795b84f1e65d6", "surface": "swaps", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "cf1b2fa1df4a1534", "surface": "relevant", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "cf67d427c17f7bd8", "surface": "weight", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "d0e9ed898a8c6e50", "surface": "based", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "d104f7b8c3a57b84", "surface": "equity investments", "reason": "duplicate_of:ecb4bdc213820ed8", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "d322576cb8f91dc0", "surface": "activities", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "d33feca6a2a959e1", "surface": "risks", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "d535aabb305a8366", "surface": "default risk capital requirement", "reason": "duplicate_of:8f685917e452e560", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "d7a0ff0a385aee8c", "surface": "supervisor", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "d8b2c10a50696aac", "surface": "exposure", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "d9291c143bf82169", "surface": "exposures", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "d94edcf9efc60cd0", "surface": "metrics", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "da576c72478eaba6", "surface": "assumed", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "dac8816df59bd63f", "surface": "group", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "dbb74b741f6a3947", "surface": "potential", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "dc0c365e60968907", "surface": "adjustment", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "dd50f46d9eb7ff6a", "surface": "type", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "dd5de663f87b3393", "surface": "different buckets", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "dedd3e76940df270", "surface": "described", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "defa516cdb0d8750", "surface": "non-ctp", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "e0ea524c62b046ee", "surface": "sensitivity calculation", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "e131f50d09b9d1d6", "surface": "additional", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "e214492d68ff4c2e", "surface": "issuer", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "e36f74ab8d904f2d", "surface": "deemed", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "e45baa9627737332", "surface": "arising", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "e55d94099680e2af", "surface": "ladder", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "e5747393ce9025fb", "surface": "assigned", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "e5a88e8fdc5df3eb", "surface": "unit", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "e65861a065f3ca51", "surface": "specified", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "e6a48f5013fd0023", "surface": "transactions", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "e735c0f51edb6b26", "surface": "reported", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "e748b9f303149529", "surface": "inaccurate", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "e7891240e4eed5b9", "surface": "residual", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "e7a66f4bc05339bb", "surface": "mar50", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "e98796edece14863", "surface": "derivatives", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "e9b608788a9083af", "surface": "yield", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "eb4db82847f5e940", "surface": "financial instruments", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "ebe6e0c7b939a2c3", "surface": "mar40", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "ebf7e7af6a7899f0", "surface": "well", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "ec7448b13d4fc872", "surface": "pairs", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "ed7f69bfad1f01c1", "surface": "mar30", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "eeaef28c1d5d7bc8", "surface": "kolmogorov-smirnov", "reason": "duplicate_of:a0aec9033726132e", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "f03e0ad39f70987a", "surface": "valuation", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "f03ebde0b23d567b", "surface": "volatility", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "f0854322340a3416", "surface": "separate", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "f127b9bc1058945f", "surface": "look-through", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "f1c5d6c8f787c684", "surface": "market prices", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "f2c0547610ab73c1", "surface": "control", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "f2c4483fe1a84833", "surface": "number", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "f37ad6cdbf10c975", "surface": "single-name", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "f3d9b72c74927e20", "surface": "SNH", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "f42cb34fb9c5b055", "surface": "CTY", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "f4cac031d09ed6ea", "surface": "term", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "f51d502176249f62", "surface": "reporting", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "f5f8f14b5c0ae13e", "surface": "purposes", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "f74bf656cc0e7aaa", "surface": "ie bucket", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "f7a84b2889499a1b", "surface": "net", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "f80aab09936a923a", "surface": "months", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "f856841cae2b3287", "surface": "curvature", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "f91654868fd6fec1", "surface": "equity", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "fa4bcacc5d537c2b", "surface": "structure", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "fab7182000e4d02d", "surface": "applies", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "faeac4d2f523fc62", "surface": "assets", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "fb0320c272431f77", "surface": "stocks", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "fb3e0b41cb962fce", "surface": "mar21", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "fb8d3efec292302e", "surface": "aggregating", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "fbec2e4ca7516b74", "surface": "considered", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "fc8754fe1d2f2bc1", "surface": "component", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "fcbbc68ac9412da0", "surface": "national", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "fcd6766a70d30f56", "surface": "sensitivities", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "fce60cf488038291", "surface": "financials", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "fd3ab5f3a9e9d743", "surface": "government", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "fe2303e7ccd81bda", "surface": "rates", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "fe5ded9e47de4c02", "surface": "desk", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "ff4080e60abae334", "surface": "general", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
+{"candidate_id": "ff5403b367a7903e", "surface": "future", "reason": "not_a_term", "stage_version": "dictionary.llm.v1"}
