@@ -141,8 +141,98 @@ class AlignmentRecord(BaseModel):
 
 
 # DictionaryTerm model removed in sprint 2026-05-24-llm-dictionary-extraction.
-# Phase 2 introduces triage candidates below; Phase 3 will reintroduce a
-# DictionaryTerm model owned by the LLM-extraction agent.
+# Phase 2 introduces triage candidates below; Phase 3 reintroduces a new
+# DictionaryTerm produced by the LLM-extraction agent (Stage B).
+
+
+class TermCategory(StrEnum):
+    METRIC = "metric"
+    METHODOLOGY = "methodology"
+    LEGAL_ENTITY = "legal_entity"
+    RISK_FACTOR = "risk_factor"
+    RISK_CLASS = "risk_class"
+    INSTRUMENT = "instrument"
+    REGULATORY_CONSTRUCT = "regulatory_construct"
+
+
+class ReviewStatus(StrEnum):
+    AUTO = "auto"
+    NEEDS_REVIEW = "needs_review"
+
+
+class SourceQuote(BaseModel):
+    """A verbatim citation from a Stage A candidate's evidence."""
+
+    model_config = ConfigDict(extra="forbid")
+
+    doc: str
+    node_id: str
+    quote: str  # must appear verbatim in some Stage A evidence row
+
+
+class DictionaryTerm(BaseModel):
+    """Output of Stage B (agent-driven LLM extraction).
+
+    Produced per-doc into data/dictionary/<DOC>/terms.jsonl. A cross-doc
+    merged view is built in Phase 4 (data/dictionary/cross_doc/terms.jsonl).
+    """
+
+    model_config = ConfigDict(extra="forbid")
+
+    term_id: str  # stable id; sha256 of canonical_term + category, first 16 hex chars
+    canonical_term: str
+    aliases: list[str] = Field(default_factory=list)
+    definition: str
+    category: TermCategory
+    docs: list[str]  # docs this term is sourced from
+    source_candidate_ids: list[str]  # Stage A candidate ids that contributed
+    source_quotes: list[SourceQuote]  # at least one verbatim citation required
+    confidence: float = Field(ge=0.0, le=1.0)
+    review_status: ReviewStatus = ReviewStatus.AUTO
+    stage_version: Literal["dictionary.llm.v1"] = "dictionary.llm.v1"
+    hash: str
+
+
+class RejectedCandidate(BaseModel):
+    """A Stage A candidate the agent explicitly chose not to promote.
+
+    rejected.jsonl + DictionaryTerm.source_candidate_ids must together cover
+    every candidate_id in candidates.jsonl (no silent drops).
+    """
+
+    model_config = ConfigDict(extra="forbid")
+
+    candidate_id: str
+    surface: str
+    reason: str  # e.g. "not_a_term", "credit_rating", "ambiguous", "duplicate_of:<term_id>"
+    stage_version: Literal["dictionary.llm.v1"] = "dictionary.llm.v1"
+
+
+class TermsRun(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    run_id: str
+    started_at: str
+    finished_at: str
+    candidates_processed: int
+    terms_added: int
+    terms_merged: int
+    rejected: int
+    agent: str
+    model: str | None = None
+
+
+class TermsIndex(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    doc_id: str
+    terms_total: int
+    by_category: dict[str, int]
+    by_review_status: dict[str, int]
+    source_hashes: dict[str, str]  # of candidates.jsonl etc.
+    stage_version: Literal["dictionary.llm.v1"] = "dictionary.llm.v1"
+    generated_at: str
+    runs: list[TermsRun] = Field(default_factory=list)
 
 
 class CandidateType(StrEnum):

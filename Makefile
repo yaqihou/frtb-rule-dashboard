@@ -1,6 +1,6 @@
 DOC ?=
 
-.PHONY: parse enrich align dictionary-triage report test lint install-opencode-links
+.PHONY: parse enrich align dictionary-triage dictionary-extract report test lint install-opencode-links
 
 parse:
 	uv run python -m frtb_align.parse $(if $(DOC),--doc $(DOC),)
@@ -17,6 +17,20 @@ align:
 # agent-driven and lives in the frtb-dictionary-extraction skill.
 dictionary-triage:
 	uv run python -m frtb_align.dictionary $(if $(DOC),--doc $(DOC),)
+
+# `dictionary-extract` (Stage B) is agent-driven. This target validates any
+# existing Stage B output and prints the agent invocation instructions; it
+# does not call an LLM from Python. See
+# .agents/skills/frtb-dictionary-extraction/SKILL.md and
+# .opencode/agent/frtb-dictionary-extractor.md.
+dictionary-extract:
+	@echo "Stage B (dictionary extraction) is agent-driven."
+	@echo "To run it, invoke the OpenCode agent: frtb-dictionary-extractor"
+	@echo "  e.g. ask the orchestrator to hand off to it for $(if $(DOC),$(DOC),each doc),"
+	@echo "  or invoke the subagent directly per doc."
+	@echo
+	@echo "Validating any existing Stage B output:"
+	uv run python scripts/validate_dictionary_terms.py $(if $(DOC),--doc $(DOC),)
 
 report:
 	uv run python -m frtb_align.report
