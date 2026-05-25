@@ -2,14 +2,14 @@
   "doc_id": "BCBS",
   "dropped_counts": {
     "keyword": 681,
-    "noun_phrase": 773
+    "noun_phrase": 535
   },
-  "generated_at": "2026-05-25T04:09:57.966576+00:00",
+  "generated_at": "2026-05-25T15:00:16.838824+00:00",
   "kept_counts": {
-    "acronym": 53,
+    "acronym": 42,
     "defined_term": 5,
-    "keyword": 347,
-    "noun_phrase": 112
+    "keyword": 348,
+    "noun_phrase": 67
   },
   "source_hashes": {
     "cva": "sha256:014d1a0cec23635ee97cd280e0639aaa759499b6618eba8bc344821cb2766410",

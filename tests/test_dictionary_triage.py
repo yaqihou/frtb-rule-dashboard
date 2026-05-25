@@ -288,3 +288,73 @@ def test_unused_candidate_type_enum_round_trips() -> None:
 )
 def test_noun_phrase_extraction_smoke(text: str, expected_in: str) -> None:
     assert expected_in in list(triage._extract_noun_phrases(text))
+
+
+# ---------------------------------------------------------------------------
+# Phase 3.5b filters (IR06): acronym deny-list + noun-phrase digit/camelCase.
+# ---------------------------------------------------------------------------
+
+
+@pytest.mark.parametrize("rating", ["AAA", "AA", "BBB", "CCC", "D"])
+def test_acronym_denylist_drops_credit_ratings(tmp_path: Path, rating: str) -> None:
+    enriched_dir = tmp_path / "enriched" / "DOC"
+    enriched_dir.mkdir(parents=True)
+    parsed_dir = tmp_path / "parsed" / "DOC"
+    parsed_dir.mkdir(parents=True)
+    node = _make_enriched(
+        "n1",
+        f"Issuers rated {rating} receive a lower risk weight under MAR21.",
+        doc_id="DOC",
+    )
+    (enriched_dir / "market-risk.jsonl").write_text(
+        node.model_dump_json() + "\n", encoding="utf-8"
+    )
+    out = tmp_path / "dictionary" / "DOC"
+    triage.triage_doc("DOC", parsed_dir, enriched_dir, out)
+    kept = [
+        Candidate.model_validate(json.loads(line))
+        for line in (out / "candidates.jsonl").read_text().splitlines()
+    ]
+    assert not any(c.surface == rating for c in kept)
+
+
+@pytest.mark.parametrize("currency", ["AUD", "USD", "EUR", "JPY", "CAD"])
+def test_acronym_denylist_drops_iso_currencies(tmp_path: Path, currency: str) -> None:
+    enriched_dir = tmp_path / "enriched" / "DOC"
+    enriched_dir.mkdir(parents=True)
+    parsed_dir = tmp_path / "parsed" / "DOC"
+    parsed_dir.mkdir(parents=True)
+    node = _make_enriched(
+        "n1",
+        f"The bucket includes USD, EUR, GBP, {currency}, CAD, SEK or JPY interest-rate factors.",
+        doc_id="DOC",
+    )
+    (enriched_dir / "market-risk.jsonl").write_text(
+        node.model_dump_json() + "\n", encoding="utf-8"
+    )
+    out = tmp_path / "dictionary" / "DOC"
+    triage.triage_doc("DOC", parsed_dir, enriched_dir, out)
+    kept = [
+        Candidate.model_validate(json.loads(line))
+        for line in (out / "candidates.jsonl").read_text().splitlines()
+    ]
+    assert not any(c.surface == currency for c in kept)
+
+
+def test_acronym_denylist_does_not_drop_real_terms() -> None:
+    # Regression guard: ensure the deny-list isn't accidentally over-broad.
+    for term in ("ACR", "APL", "HPL", "ES", "DRC", "GIRR", "FRTB", "PLA"):
+        assert term not in triage.ACRONYM_DENYLIST
+
+
+def test_noun_phrase_filter_rejects_digit_leading() -> None:
+    phrases = list(triage._extract_noun_phrases(
+        "The bank uses 1 year holding period and 2 percentage point shocks."
+    ))
+    assert "1 year" not in phrases
+    assert "2 percentage point" not in phrases
+
+
+def test_noun_phrase_filter_rejects_camelcase_mid() -> None:
+    phrases = list(triage._extract_noun_phrases("application Banks must hold capital."))
+    assert "application Banks" not in phrases

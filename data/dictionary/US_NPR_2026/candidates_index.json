@@ -2,14 +2,14 @@
   "doc_id": "US_NPR_2026",
   "dropped_counts": {
     "keyword": 620,
-    "noun_phrase": 839
+    "noun_phrase": 554
   },
-  "generated_at": "2026-05-25T04:10:07.254168+00:00",
+  "generated_at": "2026-05-25T15:00:25.661221+00:00",
   "kept_counts": {
-    "acronym": 64,
+    "acronym": 62,
     "defined_term": 93,
     "keyword": 483,
-    "noun_phrase": 163
+    "noun_phrase": 113
   },
   "source_hashes": {
     "cva": "sha256:5e085871a56f8abb009e3e93b705dc3d75a1d8cbd2874b8f3dda210288a178de",

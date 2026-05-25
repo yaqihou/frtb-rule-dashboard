@@ -131,6 +131,7 @@ Re-extraction from scratch is allowed when Stage A has materially changed (diffe
 - **Do not** merge BCBS and US/EU concepts when the rule text shows they are scoped differently. Keep separate terms with `needs_review` if uncertain.
 - **Do not** silently drop a candidate; the validator will fail and the run must be redone.
 - **Do not** rewrite Stage A candidates or the triage code from this skill.
+- **Do not** promote a term that is only mentioned inside another candidate's surface (e.g. promoting `CVA` from a candidate whose surface is `the term CVA in this document`). A term may only be promoted from a candidate whose surface IS that term or one of its attested aliases. If the term is real but absent from the candidate set, that is a Stage A gap to log, not a Stage B promotion path.
 
 ## Reporting
 

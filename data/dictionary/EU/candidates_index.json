@@ -2,14 +2,14 @@
   "doc_id": "EU",
   "dropped_counts": {
     "keyword": 396,
-    "noun_phrase": 325
+    "noun_phrase": 234
   },
-  "generated_at": "2026-05-25T04:09:59.470615+00:00",
+  "generated_at": "2026-05-25T15:00:18.293149+00:00",
   "kept_counts": {
     "acronym": 19,
     "defined_term": 2,
     "keyword": 304,
-    "noun_phrase": 88
+    "noun_phrase": 57
   },
   "source_hashes": {
     "market-risk": "sha256:a0b6fe7b721ffab2db536fa7db47310de948d2dc17975020e3c6a4bf84fd4b80"

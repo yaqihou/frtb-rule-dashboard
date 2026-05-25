@@ -58,6 +58,51 @@ IN_SCOPE: frozenset[str] = frozenset({"market-risk", "cva", "other"})
 # Acronym pattern (2–6 uppercase letters, word-bounded).
 ACRONYM_RE = re.compile(r"\b([A-Z]{2,6})\b")
 
+# Acronym deny-lists. Surfaced by the Phase 3.5 dry-run (IR05): the bare
+# acronym pattern over-captures credit ratings and ISO 4217 currency codes,
+# both of which are not standalone FRTB defined terms. Filtered before the
+# evidence floor and before reaching candidates.jsonl.
+CREDIT_RATING_DENYLIST: frozenset[str] = frozenset({
+    "AAA", "AA", "A",
+    "BBB", "BB", "B",
+    "CCC", "CC", "C",
+    "D",
+    # +/- and Moody's-style suffixed variants surface as separate tokens once
+    # the punctuation is stripped by tokenization; the bare base codes are
+    # what the acronym regex catches, so the base set is sufficient.
+})
+ISO_CURRENCY_DENYLIST: frozenset[str] = frozenset({
+    # ISO 4217 codes that show up in FRTB rule text (MAR21, MAR50, etc.) as
+    # reporting-currency enumerations rather than defined terms.
+    "AUD", "BRL", "CAD", "CHF", "CNH", "CNY", "DKK", "EUR", "GBP", "HKD",
+    "IDR", "INR", "JPY", "KRW", "MXN", "MYR", "NOK", "NZD", "PLN", "RUB",
+    "SAR", "SEK", "SGD", "THB", "TRY", "TWD", "USD", "ZAR",
+})
+ACRONYM_DENYLIST: frozenset[str] = CREDIT_RATING_DENYLIST | ISO_CURRENCY_DENYLIST
+
+# Noun-phrase filters added in Phase 3.5b (IR06). Reject phrases whose first
+# token is digit-leading ("1 year", "2 percentage point") — these are numeric
+# measurements, not terms — and phrases with inconsistent capitalization
+# across tokens ("application Banks"), which are usually parse artefacts
+# rather than real noun phrases (real noun phrases are either all lowercase
+# or Title Case throughout, not mixed).
+DIGIT_LEADING_RE = re.compile(r"^\d")
+
+
+def _has_mixed_case_tokens(tokens: list[str]) -> bool:
+    """True if tokens mix lowercase-leading and uppercase-leading words.
+
+    Distinguishes "trading desk" (all lowercase, ok) and "Trading Desk"
+    (all Title Case, ok) from "application Banks" (mixed, reject) and from
+    intra-token camelCase like "riskWeight" (also reject).
+    """
+    starts_lower = [tok[0].islower() for tok in tokens if tok and tok[0].isalpha()]
+    starts_upper = [tok[0].isupper() for tok in tokens if tok and tok[0].isalpha()]
+    if any(starts_lower) and any(starts_upper):
+        return True
+    # Intra-token camelCase ("riskWeight").
+    return any(re.search(r"[a-z][A-Z]", tok) for tok in tokens)
+
 # Inline expansion patterns:
 #   <Capitalized Phrase> (ACRONYM)
 #   ACRONYM (<expansion phrase>)
@@ -208,10 +253,14 @@ def _collect_from_node(
     seen_acronyms: dict[str, str | None] = {}
     for match in EXPANSION_AFTER_RE.finditer(parsed_text):
         expansion, acronym = match.group(1).strip(), match.group(2)
+        if acronym in ACRONYM_DENYLIST:
+            continue
         expansion = _trim_leading_stopwords(expansion)
         seen_acronyms.setdefault(acronym, expansion)
     for match in EXPANSION_BEFORE_RE.finditer(parsed_text):
         acronym, expansion = match.group(1), match.group(2).strip()
+        if acronym in ACRONYM_DENYLIST:
+            continue
         expansion = _trim_leading_stopwords(expansion)
         seen_acronyms.setdefault(acronym, expansion)
     # Bare acronym occurrences over summary + heading + definitions.
@@ -219,7 +268,10 @@ def _collect_from_node(
         part for part in [summary, enriched.heading or "", *enriched.definitions] if part
     )
     for match in ACRONYM_RE.finditer(acronym_haystack):
-        seen_acronyms.setdefault(match.group(1), None)
+        acronym = match.group(1)
+        if acronym in ACRONYM_DENYLIST:
+            continue
+        seen_acronyms.setdefault(acronym, None)
     for acronym, expansion in seen_acronyms.items():
         key = (acronym.lower(), CandidateType.ACRONYM)
         agg = aggregates.setdefault(
@@ -292,6 +344,11 @@ def _extract_noun_phrases(text: str) -> Iterator[str]:
             continue
         # Skip phrases with no alphabetic content.
         if not any(t.isalpha() for t in tokens):
+            continue
+        # Phase 3.5b (IR06): reject digit-leading and mixed-case phrases.
+        if DIGIT_LEADING_RE.match(tokens[0]):
+            continue
+        if _has_mixed_case_tokens(tokens):
             continue
         yield " ".join(tokens)
 
