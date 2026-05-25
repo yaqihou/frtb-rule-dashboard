@@ -1,0 +1,3 @@
+Phase 4 Batch 1 (acronyms): 33 promoted, 9 rejected.
+Remaining: 5 defined_term + 348 keyword + 67 noun_phrase = 420 candidates.
+DO NOT atomic-rename to data/dictionary/BCBS/{terms,rejected,terms_index} until the full doc is processed (validator coverage rule).
