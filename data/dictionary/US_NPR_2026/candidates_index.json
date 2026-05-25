@@ -1,0 +1,20 @@
+{
+  "doc_id": "US_NPR_2026",
+  "dropped_counts": {
+    "keyword": 620,
+    "noun_phrase": 839
+  },
+  "generated_at": "2026-05-25T04:10:07.254168+00:00",
+  "kept_counts": {
+    "acronym": 64,
+    "defined_term": 93,
+    "keyword": 483,
+    "noun_phrase": 163
+  },
+  "source_hashes": {
+    "cva": "sha256:5e085871a56f8abb009e3e93b705dc3d75a1d8cbd2874b8f3dda210288a178de",
+    "market-risk": "sha256:6c122526d507e1c016af5629037fae7de874ef27d54c29e3975bfd31ea45f668",
+    "other": "sha256:4a7525f5e0b0583a0d4c35d3e8a71dd9ac75dd2492af6b9715288382fa632cfe"
+  },
+  "stage_version": "dictionary.triage.v1"
+}

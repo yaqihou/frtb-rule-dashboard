@@ -2,7 +2,7 @@
 
 ## Project State
 - This is a `uv` Python 3.12 package named `frtb-align`; run Python, tests, lint, and scripts through `uv run` or Make targets.
-- Current implemented pipeline stages are parse, enrich, align, and report. The regex-based dictionary stage was retired in sprint `workspace/2026-05-24-llm-dictionary-extraction/`; the replacement (deterministic triage + agent-driven LLM extraction) is in progress.
+- Current implemented pipeline stages are parse, enrich, align, dictionary-triage (Stage A), and report. The legacy regex dictionary stage was retired in sprint `workspace/2026-05-24-llm-dictionary-extraction/`; Stage B (LLM term extraction) is agent-driven and still in progress.
 - `make parse DOC=BCBS` writes `data/parsed/BCBS/{market-risk,cva,other}.jsonl` and `index.json`.
 - `make parse DOC=US_NPR_2023` writes `data/parsed/US_NPR_2023/{market-risk,cva,other,commentary}.jsonl` and `index.json`.
 - `make parse DOC=EU` writes `data/parsed/EU/market-risk.jsonl` and `index.json`.

@@ -1,6 +1,6 @@
 DOC ?=
 
-.PHONY: parse enrich align report test lint
+.PHONY: parse enrich align dictionary-triage report test lint
 
 parse:
 	uv run python -m frtb_align.parse $(if $(DOC),--doc $(DOC),)
@@ -12,9 +12,11 @@ align:
 	uv run python -m frtb_align.align
 
 # `make dictionary` (regex stage) was retired in sprint
-# 2026-05-24-llm-dictionary-extraction. The replacement targets
-# `dictionary-triage` (deterministic) and `dictionary-extract` (agent-driven)
-# land in later phases of that sprint.
+# 2026-05-24-llm-dictionary-extraction. `dictionary-triage` is its
+# deterministic Stage A replacement. Stage B (`dictionary-extract`) is
+# agent-driven and lives in the frtb-dictionary-extraction skill.
+dictionary-triage:
+	uv run python -m frtb_align.dictionary $(if $(DOC),--doc $(DOC),)
 
 report:
 	uv run python -m frtb_align.report

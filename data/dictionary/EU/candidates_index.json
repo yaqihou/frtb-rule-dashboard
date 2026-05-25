@@ -1,0 +1,18 @@
+{
+  "doc_id": "EU",
+  "dropped_counts": {
+    "keyword": 396,
+    "noun_phrase": 325
+  },
+  "generated_at": "2026-05-25T04:09:59.470615+00:00",
+  "kept_counts": {
+    "acronym": 19,
+    "defined_term": 2,
+    "keyword": 304,
+    "noun_phrase": 88
+  },
+  "source_hashes": {
+    "market-risk": "sha256:a0b6fe7b721ffab2db536fa7db47310de948d2dc17975020e3c6a4bf84fd4b80"
+  },
+  "stage_version": "dictionary.triage.v1"
+}

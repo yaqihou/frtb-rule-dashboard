@@ -141,8 +141,63 @@ class AlignmentRecord(BaseModel):
 
 
 # DictionaryTerm model removed in sprint 2026-05-24-llm-dictionary-extraction.
-# A new schema for triage candidates and LLM-extracted terms is introduced in
-# Phase 2 of that sprint. Until then, no dictionary-related model lives here.
+# Phase 2 introduces triage candidates below; Phase 3 will reintroduce a
+# DictionaryTerm model owned by the LLM-extraction agent.
+
+
+class CandidateType(StrEnum):
+    ACRONYM = "acronym"
+    DEFINED_TERM = "defined_term"
+    KEYWORD = "keyword"
+    NOUN_PHRASE = "noun_phrase"
+
+
+class CandidateEvidence(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    doc: str
+    node_id: str
+    context_before: str
+    context_match: str
+    context_after: str
+
+
+class Candidate(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    candidate_id: str
+    surface: str
+    candidate_type: CandidateType
+    proposed_expansion: str | None = None
+    docs: list[str]
+    occurrence_count: int
+    evidence: list[CandidateEvidence]
+    evidence_truncated: bool = False
+    stage_version: Literal["dictionary.triage.v1"] = "dictionary.triage.v1"
+    hash: str
+
+
+class DroppedCandidate(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    candidate_id: str
+    surface: str
+    candidate_type: CandidateType
+    docs: list[str]
+    occurrence_count: int
+    reason: str
+    stage_version: Literal["dictionary.triage.v1"] = "dictionary.triage.v1"
+
+
+class CandidatesIndex(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    doc_id: str
+    kept_counts: dict[str, int]
+    dropped_counts: dict[str, int]
+    source_hashes: dict[str, str]
+    stage_version: Literal["dictionary.triage.v1"] = "dictionary.triage.v1"
+    generated_at: str
 
 
 def export_json_schema(path: Path) -> None:

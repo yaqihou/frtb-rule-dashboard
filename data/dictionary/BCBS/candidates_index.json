@@ -1,0 +1,20 @@
+{
+  "doc_id": "BCBS",
+  "dropped_counts": {
+    "keyword": 681,
+    "noun_phrase": 773
+  },
+  "generated_at": "2026-05-25T04:09:57.966576+00:00",
+  "kept_counts": {
+    "acronym": 53,
+    "defined_term": 5,
+    "keyword": 347,
+    "noun_phrase": 112
+  },
+  "source_hashes": {
+    "cva": "sha256:014d1a0cec23635ee97cd280e0639aaa759499b6618eba8bc344821cb2766410",
+    "market-risk": "sha256:17d232c4bd9f338b3baba97ef672c7898e7386923fee528103303bc00bdcdb0b",
+    "other": "sha256:31a9dce424215c06faa3472eadd708a800fb0208dd290737b30ef945c4fc1dc9"
+  },
+  "stage_version": "dictionary.triage.v1"
+}
