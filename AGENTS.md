@@ -20,6 +20,8 @@
 - Enrich one parsed doc: `make enrich DOC=BCBS` or another doc ID.
 - Run all alignments: `make align`.
 - Build HTML report: `make report`.
+- Run dictionary triage (Stage A): `make dictionary-triage` (optionally `DOC=BCBS`).
+- Install OpenCode skill symlinks: `make install-opencode-links` (idempotent; links `.opencode/skills/<name>` to `.agents/skills/<name>`).
 - Run all tests: `make test`.
 - Run a focused test: `uv run pytest tests/test_bcbs_parser.py -k <name>`.
 - Update parser snapshots intentionally: `uv run pytest --snapshot-update`; this command reports snapshot writes as errors, then rerun `make test` to verify.
