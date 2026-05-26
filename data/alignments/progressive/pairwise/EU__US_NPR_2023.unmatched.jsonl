@@ -1,0 +1,43 @@
+{"doc_id":"EU","unit_id":"EU:unit:Article.325bl","reason":"Internal default risk model scope — EU-specific IMA component with no US NPR 2023 counterpart (US only has standardized default risk in §__.210)"}
+{"doc_id":"EU","unit_id":"EU:unit:Article.325bm","reason":"Internal default risk model permission — EU-specific IMA component with no US NPR 2023 counterpart"}
+{"doc_id":"EU","unit_id":"EU:unit:Article.325bn","reason":"Internal default risk model own funds calculation — EU-specific IMA component with no US NPR 2023 counterpart"}
+{"doc_id":"EU","unit_id":"EU:unit:Article.325bo","reason":"Internal default risk model hedge recognition — EU-specific IMA component with no US NPR 2023 counterpart"}
+{"doc_id":"EU","unit_id":"EU:unit:Article.325bp","reason":"Internal default risk model particular requirements — EU-specific IMA component with no US NPR 2023 counterpart"}
+{"doc_id":"EU","unit_id":"EU:unit:Article.326","reason":"Legacy simplified approach — position risk overview (Art. 326-361 have no US NPR 2023 counterpart)"}
+{"doc_id":"EU","unit_id":"EU:unit:Article.327","reason":"Legacy simplified approach — netting rules"}
+{"doc_id":"EU","unit_id":"EU:unit:Article.328","reason":"Legacy simplified approach — interest rate futures and forwards"}
+{"doc_id":"EU","unit_id":"EU:unit:Article.329","reason":"Legacy simplified approach — options and warrants"}
+{"doc_id":"EU","unit_id":"EU:unit:Article.330","reason":"Legacy simplified approach — swaps"}
+{"doc_id":"EU","unit_id":"EU:unit:Article.331","reason":"Legacy simplified approach — interest rate risk on derivative instruments"}
+{"doc_id":"EU","unit_id":"EU:unit:Article.332","reason":"Legacy simplified approach — credit derivatives"}
+{"doc_id":"EU","unit_id":"EU:unit:Article.333","reason":"Legacy simplified approach — securities sold under repo or lent"}
+{"doc_id":"EU","unit_id":"EU:unit:Article.334","reason":"Legacy simplified approach — net positions in debt instruments"}
+{"doc_id":"EU","unit_id":"EU:unit:Article.335","reason":"Legacy simplified approach — cap on own funds requirement for net position"}
+{"doc_id":"EU","unit_id":"EU:unit:Article.336","reason":"Legacy simplified approach — non-securitisation debt instruments risk weights"}
+{"doc_id":"EU","unit_id":"EU:unit:Article.337","reason":"Legacy simplified approach — securitisation instruments risk weights"}
+{"doc_id":"EU","unit_id":"EU:unit:Article.338","reason":"Legacy simplified approach — correlation trading portfolio"}
+{"doc_id":"EU","unit_id":"EU:unit:Article.339","reason":"Legacy simplified approach — maturity-based general risk calculation"}
+{"doc_id":"EU","unit_id":"EU:unit:Article.340","reason":"Legacy simplified approach — duration-based general risk calculation"}
+{"doc_id":"EU","unit_id":"EU:unit:Article.341","reason":"Legacy simplified approach — net positions in equity instruments"}
+{"doc_id":"EU","unit_id":"EU:unit:Article.342","reason":"Legacy simplified approach — specific risk of equity instruments"}
+{"doc_id":"EU","unit_id":"EU:unit:Article.343","reason":"Legacy simplified approach — general risk of equity instruments"}
+{"doc_id":"EU","unit_id":"EU:unit:Article.344","reason":"Legacy simplified approach — stock indices"}
+{"doc_id":"EU","unit_id":"EU:unit:Article.345","reason":"Legacy simplified approach — reduction of net positions (underwriting)"}
+{"doc_id":"EU","unit_id":"EU:unit:Article.346","reason":"Legacy simplified approach — credit derivative hedges"}
+{"doc_id":"EU","unit_id":"EU:unit:Article.347","reason":"Legacy simplified approach — nth-to-default credit derivatives"}
+{"doc_id":"EU","unit_id":"EU:unit:Article.348","reason":"Legacy simplified approach — CIU position risk requirements"}
+{"doc_id":"EU","unit_id":"EU:unit:Article.349","reason":"Legacy simplified approach — CIU eligibility criteria"}
+{"doc_id":"EU","unit_id":"EU:unit:Article.350","reason":"Legacy simplified approach — CIU look-through methods"}
+{"doc_id":"EU","unit_id":"EU:unit:Article.351","reason":"Legacy simplified approach — FX de minimis and weighting"}
+{"doc_id":"EU","unit_id":"EU:unit:Article.352","reason":"Legacy simplified approach — net FX position calculation"}
+{"doc_id":"EU","unit_id":"EU:unit:Article.353","reason":"Legacy simplified approach — FX risk of CIUs"}
+{"doc_id":"EU","unit_id":"EU:unit:Article.354","reason":"Legacy simplified approach — closely correlated currencies"}
+{"doc_id":"EU","unit_id":"EU:unit:Article.355","reason":"Legacy simplified approach — commodity risk method choice"}
+{"doc_id":"EU","unit_id":"EU:unit:Article.356","reason":"Legacy simplified approach — ancillary commodities business"}
+{"doc_id":"EU","unit_id":"EU:unit:Article.357","reason":"Legacy simplified approach — commodity positions"}
+{"doc_id":"EU","unit_id":"EU:unit:Article.358","reason":"Legacy simplified approach — commodity instruments"}
+{"doc_id":"EU","unit_id":"EU:unit:Article.359","reason":"Legacy simplified approach — maturity ladder approach"}
+{"doc_id":"EU","unit_id":"EU:unit:Article.360","reason":"Legacy simplified approach — simplified commodity approach"}
+{"doc_id":"EU","unit_id":"EU:unit:Article.361","reason":"Legacy simplified approach — extended maturity ladder approach"}
+{"doc_id":"US_NPR_2023","unit_id":"US_NPR_2023:unit:§__.216","reason":"Section is [RESERVED] with no content and no EU counterpart"}
+{"doc_id":"US_NPR_2023","unit_id":"US_NPR_2023:unit:§__.217","reason":"US-specific reporting and disclosures; EU reporting requirements are in separate CRR Part Seven, outside Articles 325-325bp"}

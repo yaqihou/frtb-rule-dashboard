@@ -1,0 +1,3903 @@
+[
+  {
+    "alignment_id": "pa.us2023_bcbs.001",
+    "pair_key": "US_NPR_2023__BCBS",
+    "topic_label": "Purpose, applicability, and scope of market risk rules",
+    "members": [
+      {
+        "doc_id": "US_NPR_2023",
+        "groups": [
+          {
+            "group_id": "pa.us2023_bcbs.001.US_NPR_2023.smg01",
+            "label": "Purpose of market risk and CVA requirements",
+            "node_ids": [
+              "US_NPR_2023:§__.201:p1",
+              "US_NPR_2023:§__.201:p2",
+              "US_NPR_2023:§__.201:p3"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.001.US_NPR_2023.smg02",
+            "label": "Market risk applicability thresholds",
+            "node_ids": [
+              "US_NPR_2023:§__.201:p4",
+              "US_NPR_2023:§__.201:p5",
+              "US_NPR_2023:§__.201:p6",
+              "US_NPR_2023:§__.201:p7",
+              "US_NPR_2023:§__.201:p8",
+              "US_NPR_2023:§__.201:p9",
+              "US_NPR_2023:§__.201:p10"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.001.US_NPR_2023.smg03",
+            "label": "CVA applicability and applicability lifecycle",
+            "node_ids": [
+              "US_NPR_2023:§__.201:p11",
+              "US_NPR_2023:§__.201:p12",
+              "US_NPR_2023:§__.201:p13",
+              "US_NPR_2023:§__.201:p14",
+              "US_NPR_2023:§__.201:p15",
+              "US_NPR_2023:§__.201:p16",
+              "US_NPR_2023:§__.201:p17"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.001.US_NPR_2023.smg04",
+            "label": "Reservations of supervisory authority",
+            "node_ids": [
+              "US_NPR_2023:§__.201:p18",
+              "US_NPR_2023:§__.201:p19",
+              "US_NPR_2023:§__.201:p20",
+              "US_NPR_2023:§__.201:p21",
+              "US_NPR_2023:§__.201:p22",
+              "US_NPR_2023:§__.201:p23",
+              "US_NPR_2023:§__.201:p24"
+            ]
+          }
+        ],
+        "omitted_nodes": [
+          {
+            "node_id": "US_NPR_2023:§__.201",
+            "reason": "LLM marked this node as omitted without a reason."
+          }
+        ]
+      },
+      {
+        "doc_id": "BCBS",
+        "groups": [
+          {
+            "group_id": "pa.us2023_bcbs.001.BCBS.smg01",
+            "label": "Definition and scope of market risk",
+            "node_ids": [
+              "MAR11.1",
+              "MAR11.2",
+              "MAR11.3",
+              "MAR11.4",
+              "MAR11.5",
+              "MAR11.6"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.001.BCBS.smg02",
+            "label": "Market risk measurement methodologies",
+            "node_ids": [
+              "MAR11.7",
+              "MAR11.8",
+              "MAR11.9"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.001.BCBS.smg03",
+            "label": "Trading desk definition and governance",
+            "node_ids": [
+              "MAR12.1",
+              "MAR12.2",
+              "MAR12.3",
+              "MAR12.4",
+              "MAR12.5",
+              "MAR12.6"
+            ]
+          }
+        ],
+        "omitted_nodes": [
+          {
+            "node_id": "MAR11#definition-and-scope-of-application",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR11#methods-of-measuring-market-risk",
+            "reason": "LLM marked this node as omitted without a reason."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.us2023_bcbs.002",
+    "pair_key": "US_NPR_2023__BCBS",
+    "topic_label": "Definitions for market risk capital requirements",
+    "members": [
+      {
+        "doc_id": "US_NPR_2023",
+        "groups": [
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg01",
+            "label": "Definition scope and incorporation",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p1",
+              "US_NPR_2023:§__.202:p2"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg02",
+            "label": "Actual profit and loss",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p3"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg03",
+            "label": "Backtesting",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p4"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg04",
+            "label": "Basic CVA hedge",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p5"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg05",
+            "label": "Basic CVA risk covered position",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p6"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg06",
+            "label": "Cash equity position",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p7"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg07",
+            "label": "Committed quote",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p8"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg08",
+            "label": "Commodity position",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p9"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg09",
+            "label": "Commodity risk",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p10"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg10",
+            "label": "Corporate position",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p11"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg11",
+            "label": "Correlation trading position",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p12",
+              "US_NPR_2023:§__.202:p13",
+              "US_NPR_2023:§__.202:p14",
+              "US_NPR_2023:§__.202:p15",
+              "US_NPR_2023:§__.202:p16",
+              "US_NPR_2023:§__.202:p17",
+              "US_NPR_2023:§__.202:p18",
+              "US_NPR_2023:§__.202:p19"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg12",
+            "label": "Counterparty credit spread risk",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p20"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg13",
+            "label": "Covered bond",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p21",
+              "US_NPR_2023:§__.202:p22",
+              "US_NPR_2023:§__.202:p23",
+              "US_NPR_2023:§__.202:p24",
+              "US_NPR_2023:§__.202:p25",
+              "US_NPR_2023:§__.202:p26",
+              "US_NPR_2023:§__.202:p27",
+              "US_NPR_2023:§__.202:p28",
+              "US_NPR_2023:§__.202:p29",
+              "US_NPR_2023:§__.202:p30",
+              "US_NPR_2023:§__.202:p31",
+              "US_NPR_2023:§__.202:p32",
+              "US_NPR_2023:§__.202:p33",
+              "US_NPR_2023:§__.202:p34",
+              "US_NPR_2023:§__.202:p35"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg14",
+            "label": "Credit spread risk",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p36"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg15",
+            "label": "Credit valuation adjustment",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p37"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg16",
+            "label": "Cross-currency basis",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p38"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg17",
+            "label": "Currency union",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p39"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg18",
+            "label": "Curvature risk",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p40"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg19",
+            "label": "Customer and proprietary broker-dealer reserve bank accounts",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p41"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg20",
+            "label": "CVA hedge",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p42"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg21",
+            "label": "CVA risk",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p43"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg22",
+            "label": "CVA risk covered position",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p44"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg23",
+            "label": "Default risk",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p45"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg24",
+            "label": "Delta risk",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p46"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg25",
+            "label": "Eligible CVA hedge",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p47",
+              "US_NPR_2023:§__.202:p48",
+              "US_NPR_2023:§__.202:p49",
+              "US_NPR_2023:§__.202:p50",
+              "US_NPR_2023:§__.202:p51",
+              "US_NPR_2023:§__.202:p52",
+              "US_NPR_2023:§__.202:p53",
+              "US_NPR_2023:§__.202:p54",
+              "US_NPR_2023:§__.202:p55",
+              "US_NPR_2023:§__.202:p56",
+              "US_NPR_2023:§__.202:p57",
+              "US_NPR_2023:§__.202:p58",
+              "US_NPR_2023:§__.202:p59",
+              "US_NPR_2023:§__.202:p60"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg26",
+            "label": "Emerging market economy",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p61"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg27",
+            "label": "Equity position",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p62"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg28",
+            "label": "Equity risk",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p63"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg29",
+            "label": "Equity repo rate",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p64"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg30",
+            "label": "Exotic exposure",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p65"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg31",
+            "label": "Expected shortfall",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p66"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg32",
+            "label": "Exposure model",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p67"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg33",
+            "label": "Foreign exchange risk",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p68"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg34",
+            "label": "Foreign exchange position",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p69"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg35",
+            "label": "GSE debt",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p70"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg36",
+            "label": "Hedge",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p71"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg37",
+            "label": "Hybrid instrument",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p72"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg38",
+            "label": "Hypothetical profit and loss",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p73"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg39",
+            "label": "Idiosyncratic risk",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p74"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg40",
+            "label": "Idiosyncratic risk factor",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p75"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg41",
+            "label": "Interest rate risk",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p76"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg42",
+            "label": "Internal risk management model",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p77"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg43",
+            "label": "Internal risk transfer",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p78",
+              "US_NPR_2023:§__.202:p79",
+              "US_NPR_2023:§__.202:p80"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg44",
+            "label": "Large market cap",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p81"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg45",
+            "label": "Liquid market economy",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p82",
+              "US_NPR_2023:§__.202:p83",
+              "US_NPR_2023:§__.202:p84",
+              "US_NPR_2023:§__.202:p85",
+              "US_NPR_2023:§__.202:p86",
+              "US_NPR_2023:§__.202:p87",
+              "US_NPR_2023:§__.202:p88",
+              "US_NPR_2023:§__.202:p89"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg46",
+            "label": "Liquidity horizon",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p90"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg47",
+            "label": "Look-through approach",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p91"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg48",
+            "label": "Market capitalization",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p92"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg49",
+            "label": "Market risk",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p93"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg50",
+            "label": "Market risk covered position",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p94",
+              "US_NPR_2023:§__.202:p95",
+              "US_NPR_2023:§__.202:p96",
+              "US_NPR_2023:§__.202:p97",
+              "US_NPR_2023:§__.202:p98",
+              "US_NPR_2023:§__.202:p99",
+              "US_NPR_2023:§__.202:p100",
+              "US_NPR_2023:§__.202:p101",
+              "US_NPR_2023:§__.202:p102",
+              "US_NPR_2023:§__.202:p103",
+              "US_NPR_2023:§__.202:p104",
+              "US_NPR_2023:§__.202:p105",
+              "US_NPR_2023:§__.202:p106",
+              "US_NPR_2023:§__.202:p107",
+              "US_NPR_2023:§__.202:p108",
+              "US_NPR_2023:§__.202:p109",
+              "US_NPR_2023:§__.202:p110",
+              "US_NPR_2023:§__.202:p111",
+              "US_NPR_2023:§__.202:p112",
+              "US_NPR_2023:§__.202:p113",
+              "US_NPR_2023:§__.202:p114",
+              "US_NPR_2023:§__.202:p115",
+              "US_NPR_2023:§__.202:p116",
+              "US_NPR_2023:§__.202:p117",
+              "US_NPR_2023:§__.202:p118",
+              "US_NPR_2023:§__.202:p119",
+              "US_NPR_2023:§__.202:p120",
+              "US_NPR_2023:§__.202:p121",
+              "US_NPR_2023:§__.202:p122",
+              "US_NPR_2023:§__.202:p123",
+              "US_NPR_2023:§__.202:p124",
+              "US_NPR_2023:§__.202:p125",
+              "US_NPR_2023:§__.202:p126",
+              "US_NPR_2023:§__.202:p127",
+              "US_NPR_2023:§__.202:p128",
+              "US_NPR_2023:§__.202:p129"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg51",
+            "label": "Mid-prime RMBS",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p130"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg52",
+            "label": "Model-eligible trading desk",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p131"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg53",
+            "label": "Model-ineligible trading desk",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p132"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg54",
+            "label": "Modellable risk factor",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p133"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg55",
+            "label": "Net short risk position",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p134",
+              "US_NPR_2023:§__.202:p135",
+              "US_NPR_2023:§__.202:p136",
+              "US_NPR_2023:§__.202:p137",
+              "US_NPR_2023:§__.202:p138",
+              "US_NPR_2023:§__.202:p139",
+              "US_NPR_2023:§__.202:p140"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg56",
+            "label": "Non-modellable risk factor",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p141"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg57",
+            "label": "Non-securitization position",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p142"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg58",
+            "label": "Non-securitization debt or equity position",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p143"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg59",
+            "label": "Notional trading desk",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p144"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg60",
+            "label": "Pricing model",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p145",
+              "US_NPR_2023:§__.202:p146",
+              "US_NPR_2023:§__.202:p147"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg61",
+            "label": "Prime RMBS",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p148"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg62",
+            "label": "Profit and loss attribution",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p149"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg63",
+            "label": "PSE position",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p150"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg64",
+            "label": "p-value",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p151"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg65",
+            "label": "Real price",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p152",
+              "US_NPR_2023:§__.202:p153",
+              "US_NPR_2023:§__.202:p154",
+              "US_NPR_2023:§__.202:p155",
+              "US_NPR_2023:§__.202:p156",
+              "US_NPR_2023:§__.202:p157"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg66",
+            "label": "Reference credit spread risk",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p158"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg67",
+            "label": "Resecuritization position",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p159"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg68",
+            "label": "Risk class",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p160"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg69",
+            "label": "Risk factor",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p161"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg70",
+            "label": "Risk factor classes",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p162"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg71",
+            "label": "Risk-theoretical profit and loss",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p163"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg72",
+            "label": "Residential mortgage-backed security",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p164"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg73",
+            "label": "Securitization position",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p165"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg74",
+            "label": "Securitization position non-CTP",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p166"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg75",
+            "label": "Small market cap",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p167"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg76",
+            "label": "Sovereign position",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p168"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg77",
+            "label": "Standardized CVA hedge",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p169"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg78",
+            "label": "Standardized CVA risk covered position",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p170"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg79",
+            "label": "Structural position in a foreign currency",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p171",
+              "US_NPR_2023:§__.202:p172",
+              "US_NPR_2023:§__.202:p173",
+              "US_NPR_2023:§__.202:p174",
+              "US_NPR_2023:§__.202:p175"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg80",
+            "label": "Sub-prime RMBS",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p176"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg81",
+            "label": "Systematic risk",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p177"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg82",
+            "label": "Systematic risk factors",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p178"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg83",
+            "label": "Term repo-style transaction",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p179"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg84",
+            "label": "Trading desk",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p180",
+              "US_NPR_2023:§__.202:p181",
+              "US_NPR_2023:§__.202:p182",
+              "US_NPR_2023:§__.202:p183",
+              "US_NPR_2023:§__.202:p184",
+              "US_NPR_2023:§__.202:p185",
+              "US_NPR_2023:§__.202:p186",
+              "US_NPR_2023:§__.202:p187"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg85",
+            "label": "Trading position",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p188"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg86",
+            "label": "Two-way market",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p189"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg87",
+            "label": "Value-at-Risk",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p190"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.US_NPR_2023.smg88",
+            "label": "Vega risk",
+            "node_ids": [
+              "US_NPR_2023:§__.202:p191"
+            ]
+          }
+        ],
+        "omitted_nodes": [
+          {
+            "node_id": "US_NPR_2023:§__.202",
+            "reason": "LLM marked this node as omitted without a reason."
+          }
+        ]
+      },
+      {
+        "doc_id": "BCBS",
+        "groups": [
+          {
+            "group_id": "pa.us2023_bcbs.002.BCBS.smg01",
+            "label": "General terminology",
+            "node_ids": [
+              "MAR10.1",
+              "MAR10.2",
+              "MAR10.3",
+              "MAR10.4"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.BCBS.smg02",
+            "label": "Financial instruments",
+            "node_ids": [
+              "MAR10.5",
+              "MAR10.6",
+              "MAR10.7",
+              "MAR10.8"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.BCBS.smg03",
+            "label": "Market risk capital calculation terms",
+            "node_ids": [
+              "MAR10.9",
+              "MAR10.10",
+              "MAR10.11",
+              "MAR10.12"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.BCBS.smg04",
+            "label": "Risk metrics",
+            "node_ids": [
+              "MAR10.13",
+              "MAR10.14",
+              "MAR10.15",
+              "MAR10.16",
+              "MAR10.17",
+              "MAR10.18",
+              "MAR10.19",
+              "MAR10.20"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.BCBS.smg05",
+            "label": "Hedging and diversification",
+            "node_ids": [
+              "MAR10.21",
+              "MAR10.22",
+              "MAR10.23",
+              "MAR10.24",
+              "MAR10.25"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.BCBS.smg06",
+            "label": "Risk factor eligibility and modellability",
+            "node_ids": [
+              "MAR10.26",
+              "MAR10.27"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.BCBS.smg07",
+            "label": "Internal model validation",
+            "node_ids": [
+              "MAR10.28",
+              "MAR10.29",
+              "MAR10.30",
+              "MAR10.31",
+              "MAR10.32",
+              "MAR10.33"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.002.BCBS.smg08",
+            "label": "Credit valuation adjustment risk",
+            "node_ids": [
+              "MAR10.34",
+              "MAR10.35"
+            ]
+          }
+        ],
+        "omitted_nodes": [
+          {
+            "node_id": "MAR10#general-terminology",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR10#terminology-for-financial-instruments",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR10#terminology-for-market-risk-capital-requirement-calculations",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR10#terminology-for-risk-metrics",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR10#terminology-for-hedging-and-diversification",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR10#terminology-for-risk-factor-eligibility-and-modellability",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR10#terminology-for-internal-model-validation",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR10#terminology-for-credit-valuation-adjustment-risk",
+            "reason": "LLM marked this node as omitted without a reason."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.us2023_bcbs.003",
+    "pair_key": "US_NPR_2023__BCBS",
+    "topic_label": "General requirements and scope of market risk covered positions",
+    "members": [
+      {
+        "doc_id": "US_NPR_2023",
+        "groups": [
+          {
+            "group_id": "pa.us2023_bcbs.003.US_NPR_2023.smg01",
+            "label": "Market risk covered position identification",
+            "node_ids": [
+              "US_NPR_2023:§__.203:p1",
+              "US_NPR_2023:§__.203:p2",
+              "US_NPR_2023:§__.203:p3",
+              "US_NPR_2023:§__.203:p4",
+              "US_NPR_2023:§__.203:p5",
+              "US_NPR_2023:§__.203:p6",
+              "US_NPR_2023:§__.203:p7",
+              "US_NPR_2023:§__.203:p8",
+              "US_NPR_2023:§__.203:p9"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.003.US_NPR_2023.smg02",
+            "label": "Trading and hedging strategies",
+            "node_ids": [
+              "US_NPR_2023:§__.203:p10",
+              "US_NPR_2023:§__.203:p11",
+              "US_NPR_2023:§__.203:p12"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.003.US_NPR_2023.smg03",
+            "label": "Trading desk structure",
+            "node_ids": [
+              "US_NPR_2023:§__.203:p13",
+              "US_NPR_2023:§__.203:p14",
+              "US_NPR_2023:§__.203:p15",
+              "US_NPR_2023:§__.203:p16",
+              "US_NPR_2023:§__.203:p17",
+              "US_NPR_2023:§__.203:p18"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.003.US_NPR_2023.smg04",
+            "label": "Trading desk policies",
+            "node_ids": [
+              "US_NPR_2023:§__.203:p19",
+              "US_NPR_2023:§__.203:p20",
+              "US_NPR_2023:§__.203:p21",
+              "US_NPR_2023:§__.203:p22",
+              "US_NPR_2023:§__.203:p23",
+              "US_NPR_2023:§__.203:p24"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.003.US_NPR_2023.smg05",
+            "label": "Active management of market risk covered positions",
+            "node_ids": [
+              "US_NPR_2023:§__.203:p25",
+              "US_NPR_2023:§__.203:p26",
+              "US_NPR_2023:§__.203:p27",
+              "US_NPR_2023:§__.203:p28",
+              "US_NPR_2023:§__.203:p29",
+              "US_NPR_2023:§__.203:p30",
+              "US_NPR_2023:§__.203:p31",
+              "US_NPR_2023:§__.203:p32",
+              "US_NPR_2023:§__.203:p33",
+              "US_NPR_2023:§__.203:p34",
+              "US_NPR_2023:§__.203:p35",
+              "US_NPR_2023:§__.203:p36",
+              "US_NPR_2023:§__.203:p37",
+              "US_NPR_2023:§__.203:p38",
+              "US_NPR_2023:§__.203:p39",
+              "US_NPR_2023:§__.203:p40"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.003.US_NPR_2023.smg06",
+            "label": "Stress testing",
+            "node_ids": [
+              "US_NPR_2023:§__.203:p41",
+              "US_NPR_2023:§__.203:p42"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.003.US_NPR_2023.smg07",
+            "label": "Control and oversight",
+            "node_ids": [
+              "US_NPR_2023:§__.203:p43",
+              "US_NPR_2023:§__.203:p44",
+              "US_NPR_2023:§__.203:p45"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.003.US_NPR_2023.smg08",
+            "label": "Prudent valuation",
+            "node_ids": [
+              "US_NPR_2023:§__.203:p46"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.003.US_NPR_2023.smg09",
+            "label": "Internal capital adequacy assessment",
+            "node_ids": [
+              "US_NPR_2023:§__.203:p47"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.003.US_NPR_2023.smg10",
+            "label": "Securitization due diligence",
+            "node_ids": [
+              "US_NPR_2023:§__.203:p48",
+              "US_NPR_2023:§__.203:p49",
+              "US_NPR_2023:§__.203:p50",
+              "US_NPR_2023:§__.203:p51",
+              "US_NPR_2023:§__.203:p52",
+              "US_NPR_2023:§__.203:p53",
+              "US_NPR_2023:§__.203:p54",
+              "US_NPR_2023:§__.203:p55",
+              "US_NPR_2023:§__.203:p56"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.003.US_NPR_2023.smg11",
+            "label": "Documentation",
+            "node_ids": [
+              "US_NPR_2023:§__.203:p57",
+              "US_NPR_2023:§__.203:p58",
+              "US_NPR_2023:§__.203:p59",
+              "US_NPR_2023:§__.203:p60",
+              "US_NPR_2023:§__.203:p61",
+              "US_NPR_2023:§__.203:p62",
+              "US_NPR_2023:§__.203:p63"
+            ]
+          }
+        ],
+        "omitted_nodes": [
+          {
+            "node_id": "US_NPR_2023:§__.203",
+            "reason": "LLM marked this node as omitted without a reason."
+          }
+        ]
+      },
+      {
+        "doc_id": "BCBS",
+        "groups": [
+          {
+            "group_id": "pa.us2023_bcbs.003.BCBS.smg01",
+            "label": "Standardised approach calculation and reporting",
+            "node_ids": [
+              "MAR20.1",
+              "MAR20.2",
+              "MAR20.3"
+            ]
+          }
+        ],
+        "omitted_nodes": [
+          {
+            "node_id": "MAR20#general-provisions",
+            "reason": "LLM marked this node as omitted without a reason."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.us2023_bcbs.004",
+    "pair_key": "US_NPR_2023__BCBS",
+    "topic_label": "Measure for market risk and standardised approach structure",
+    "members": [
+      {
+        "doc_id": "US_NPR_2023",
+        "groups": [
+          {
+            "group_id": "pa.us2023_bcbs.004.US_NPR_2023.smg01",
+            "label": "Measure for market risk general requirement",
+            "node_ids": [
+              "US_NPR_2023:§__.204:p1"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.004.US_NPR_2023.smg02",
+            "label": "Standardized measure components",
+            "node_ids": [
+              "US_NPR_2023:§__.204:p2",
+              "US_NPR_2023:§__.204:p3",
+              "US_NPR_2023:§__.204:p4",
+              "US_NPR_2023:§__.204:p5"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.004.US_NPR_2023.smg03",
+            "label": "Models-based measure formula and components",
+            "node_ids": [
+              "US_NPR_2023:§__.204:p6",
+              "US_NPR_2023:§__.204:p7",
+              "US_NPR_2023:§__.204:p8",
+              "US_NPR_2023:§__.204:p9",
+              "US_NPR_2023:§__.204:p10",
+              "US_NPR_2023:§__.204:p11",
+              "US_NPR_2023:§__.204:p12",
+              "US_NPR_2023:§__.204:p13",
+              "US_NPR_2023:§__.204:p14",
+              "US_NPR_2023:§__.204:p15",
+              "US_NPR_2023:§__.204:p16",
+              "US_NPR_2023:§__.204:p17",
+              "US_NPR_2023:§__.204:p18",
+              "US_NPR_2023:§__.204:p19",
+              "US_NPR_2023:§__.204:p20",
+              "US_NPR_2023:§__.204:p21",
+              "US_NPR_2023:§__.204:p22",
+              "US_NPR_2023:§__.204:formula1"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.004.US_NPR_2023.smg04",
+            "label": "Fallback capital requirement",
+            "node_ids": [
+              "US_NPR_2023:§__.204:p23",
+              "US_NPR_2023:§__.204:p24",
+              "US_NPR_2023:§__.204:p25",
+              "US_NPR_2023:§__.204:p26",
+              "US_NPR_2023:§__.204:p27",
+              "US_NPR_2023:§__.204:p28",
+              "US_NPR_2023:§__.204:p29",
+              "US_NPR_2023:§__.204:p30",
+              "US_NPR_2023:§__.204:p31",
+              "US_NPR_2023:§__.204:p32",
+              "US_NPR_2023:§__.204:p33",
+              "US_NPR_2023:§__.204:p34"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.004.US_NPR_2023.smg05",
+            "label": "Capital add-ons for re-designations",
+            "node_ids": [
+              "US_NPR_2023:§__.204:p35",
+              "US_NPR_2023:§__.204:p36",
+              "US_NPR_2023:§__.204:p37",
+              "US_NPR_2023:§__.204:p38",
+              "US_NPR_2023:§__.204:p39",
+              "US_NPR_2023:§__.204:p40",
+              "US_NPR_2023:§__.204:p41",
+              "US_NPR_2023:§__.204:p42",
+              "US_NPR_2023:§__.204:p43",
+              "US_NPR_2023:§__.204:p44"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.004.US_NPR_2023.smg06",
+            "label": "Capital add-on for ineligible positions",
+            "node_ids": [
+              "US_NPR_2023:§__.204:p45"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.004.US_NPR_2023.smg07",
+            "label": "Aggregate trading portfolio backtesting and capital multiplier",
+            "node_ids": [
+              "US_NPR_2023:§__.204:p46",
+              "US_NPR_2023:§__.204:p47",
+              "US_NPR_2023:§__.204:p48",
+              "US_NPR_2023:§__.204:p49",
+              "US_NPR_2023:§__.204:p50",
+              "US_NPR_2023:§__.204:p51",
+              "US_NPR_2023:§__.204:p52",
+              "US_NPR_2023:§__.204:p53",
+              "US_NPR_2023:§__.204:p54"
+            ]
+          }
+        ],
+        "omitted_nodes": [
+          {
+            "node_id": "US_NPR_2023:§__.204",
+            "reason": "LLM marked this node as omitted without a reason."
+          }
+        ]
+      },
+      {
+        "doc_id": "BCBS",
+        "groups": [
+          {
+            "group_id": "pa.us2023_bcbs.004.BCBS.smg01",
+            "label": "Standardised approach components",
+            "node_ids": [
+              "MAR20.4"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.004.BCBS.smg02",
+            "label": "Correlation trading portfolio definition",
+            "node_ids": [
+              "MAR20.5"
+            ]
+          }
+        ],
+        "omitted_nodes": [
+          {
+            "node_id": "MAR20#structure-of-the-standardised-approach",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR20#definition-of-correlation-trading-portfolio",
+            "reason": "LLM marked this node as omitted without a reason."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.us2023_bcbs.005",
+    "pair_key": "US_NPR_2023__BCBS",
+    "topic_label": "Treatment of certain market risk positions (index instruments, funds, hybrid, securitisations)",
+    "members": [
+      {
+        "doc_id": "US_NPR_2023",
+        "groups": [
+          {
+            "group_id": "pa.us2023_bcbs.005.US_NPR_2023.smg01",
+            "label": "Net short risk positions",
+            "node_ids": [
+              "US_NPR_2023:§__.205:p1"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.005.US_NPR_2023.smg02",
+            "label": "Securitization and distressed positions",
+            "node_ids": [
+              "US_NPR_2023:§__.205:p2",
+              "US_NPR_2023:§__.205:p3"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.005.US_NPR_2023.smg03",
+            "label": "Hybrid instruments in the standardized approach",
+            "node_ids": [
+              "US_NPR_2023:§__.205:p4"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.005.US_NPR_2023.smg04",
+            "label": "Index instruments and multi-underlying options",
+            "node_ids": [
+              "US_NPR_2023:§__.205:p5",
+              "US_NPR_2023:§__.205:p6",
+              "US_NPR_2023:§__.205:p7",
+              "US_NPR_2023:§__.205:p8",
+              "US_NPR_2023:§__.205:p9",
+              "US_NPR_2023:§__.205:p10",
+              "US_NPR_2023:§__.205:p11",
+              "US_NPR_2023:§__.205:p12",
+              "US_NPR_2023:§__.205:p13",
+              "US_NPR_2023:§__.205:p14",
+              "US_NPR_2023:§__.205:p15",
+              "US_NPR_2023:§__.205:p16",
+              "US_NPR_2023:§__.205:p17"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.005.US_NPR_2023.smg05",
+            "label": "Investment funds in the standardized approach",
+            "node_ids": [
+              "US_NPR_2023:§__.205:p18",
+              "US_NPR_2023:§__.205:p19",
+              "US_NPR_2023:§__.205:p20",
+              "US_NPR_2023:§__.205:p21",
+              "US_NPR_2023:§__.205:p22",
+              "US_NPR_2023:§__.205:p23",
+              "US_NPR_2023:§__.205:p24",
+              "US_NPR_2023:§__.205:p25",
+              "US_NPR_2023:§__.205:p26",
+              "US_NPR_2023:§__.205:p27",
+              "US_NPR_2023:§__.205:p28",
+              "US_NPR_2023:§__.205:p29",
+              "US_NPR_2023:§__.205:p30",
+              "US_NPR_2023:§__.205:p31",
+              "US_NPR_2023:§__.205:p32"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.005.US_NPR_2023.smg06",
+            "label": "Investment funds in the models-based measure",
+            "node_ids": [
+              "US_NPR_2023:§__.205:p33",
+              "US_NPR_2023:§__.205:p34",
+              "US_NPR_2023:§__.205:p35",
+              "US_NPR_2023:§__.205:p36"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.005.US_NPR_2023.smg07",
+            "label": "Term repo-style transactions included in market risk",
+            "node_ids": [
+              "US_NPR_2023:§__.205:p37",
+              "US_NPR_2023:§__.205:p38",
+              "US_NPR_2023:§__.205:p39",
+              "US_NPR_2023:§__.205:p40",
+              "US_NPR_2023:§__.205:p41",
+              "US_NPR_2023:§__.205:p42",
+              "US_NPR_2023:§__.205:p43",
+              "US_NPR_2023:§__.205:p44",
+              "US_NPR_2023:§__.205:p45",
+              "US_NPR_2023:§__.205:p46",
+              "US_NPR_2023:§__.205:p47",
+              "US_NPR_2023:§__.205:p48"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.005.US_NPR_2023.smg08",
+            "label": "Internal risk transfers for credit and interest rate risk",
+            "node_ids": [
+              "US_NPR_2023:§__.205:p49",
+              "US_NPR_2023:§__.205:p50",
+              "US_NPR_2023:§__.205:p51",
+              "US_NPR_2023:§__.205:p52",
+              "US_NPR_2023:§__.205:p53",
+              "US_NPR_2023:§__.205:p54",
+              "US_NPR_2023:§__.205:p55",
+              "US_NPR_2023:§__.205:p56",
+              "US_NPR_2023:§__.205:p57",
+              "US_NPR_2023:§__.205:p58",
+              "US_NPR_2023:§__.205:p59",
+              "US_NPR_2023:§__.205:p60",
+              "US_NPR_2023:§__.205:p61"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.005.US_NPR_2023.smg09",
+            "label": "Internal risk transfers for CVA risk",
+            "node_ids": [
+              "US_NPR_2023:§__.205:p62",
+              "US_NPR_2023:§__.205:p63",
+              "US_NPR_2023:§__.205:p64",
+              "US_NPR_2023:§__.205:p65",
+              "US_NPR_2023:§__.205:p66",
+              "US_NPR_2023:§__.205:p67"
+            ]
+          }
+        ],
+        "omitted_nodes": [
+          {
+            "node_id": "US_NPR_2023:§__.205",
+            "reason": "LLM marked this node as omitted without a reason."
+          }
+        ]
+      },
+      {
+        "doc_id": "BCBS",
+        "groups": [
+          {
+            "group_id": "pa.us2023_bcbs.005.BCBS.smg01",
+            "label": "Index instruments and multi-underlying options",
+            "node_ids": [
+              "MAR21.31",
+              "MAR21.32",
+              "MAR21.33",
+              "MAR21.34"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.005.BCBS.smg02",
+            "label": "Equity investments in funds",
+            "node_ids": [
+              "MAR21.35",
+              "MAR21.36",
+              "MAR21.37"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.005.BCBS.smg03",
+            "label": "Hybrid instruments",
+            "node_ids": [
+              "MAR21.38"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.005.BCBS.smg04",
+            "label": "Correlation trading portfolio definition",
+            "node_ids": [
+              "MAR20.5"
+            ]
+          }
+        ],
+        "omitted_nodes": [
+          {
+            "node_id": "MAR21#empty44",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR21#empty49",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR21#empty53",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR20#definition-of-correlation-trading-portfolio",
+            "reason": "LLM marked this node as omitted without a reason."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.us2023_bcbs.006",
+    "pair_key": "US_NPR_2023__BCBS",
+    "topic_label": "Sensitivities-based method overview and calculation process",
+    "members": [
+      {
+        "doc_id": "US_NPR_2023",
+        "groups": [
+          {
+            "group_id": "pa.us2023_bcbs.006.US_NPR_2023.smg01",
+            "label": "Sensitivities-based calculation overview",
+            "node_ids": [
+              "US_NPR_2023:§__.206:p1",
+              "US_NPR_2023:§__.206:p2",
+              "US_NPR_2023:§__.206:p3",
+              "US_NPR_2023:§__.206:p4",
+              "US_NPR_2023:§__.206:p5",
+              "US_NPR_2023:§__.206:p6",
+              "US_NPR_2023:§__.206:p7",
+              "US_NPR_2023:§__.206:p8",
+              "US_NPR_2023:§__.206:p9",
+              "US_NPR_2023:§__.206:p10",
+              "US_NPR_2023:§__.206:p11",
+              "US_NPR_2023:§__.206:p12",
+              "US_NPR_2023:§__.206:p13",
+              "US_NPR_2023:§__.206:p14",
+              "US_NPR_2023:§__.206:p15",
+              "US_NPR_2023:§__.206:p16",
+              "US_NPR_2023:§__.206:p17",
+              "US_NPR_2023:§__.206:p18"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.006.US_NPR_2023.smg02",
+            "label": "Delta capital requirement",
+            "node_ids": [
+              "US_NPR_2023:§__.206:p19",
+              "US_NPR_2023:§__.206:p20",
+              "US_NPR_2023:§__.206:p21",
+              "US_NPR_2023:§__.206:p22",
+              "US_NPR_2023:§__.206:p23",
+              "US_NPR_2023:§__.206:p24",
+              "US_NPR_2023:§__.206:p25",
+              "US_NPR_2023:§__.206:p26",
+              "US_NPR_2023:§__.206:p27",
+              "US_NPR_2023:§__.206:formula1",
+              "US_NPR_2023:§__.206:formula2"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.006.US_NPR_2023.smg03",
+            "label": "Vega capital requirement",
+            "node_ids": [
+              "US_NPR_2023:§__.206:p28",
+              "US_NPR_2023:§__.206:p29",
+              "US_NPR_2023:§__.206:p30",
+              "US_NPR_2023:§__.206:p31",
+              "US_NPR_2023:§__.206:p32",
+              "US_NPR_2023:§__.206:p33",
+              "US_NPR_2023:§__.206:p34",
+              "US_NPR_2023:§__.206:p35",
+              "US_NPR_2023:§__.206:p36",
+              "US_NPR_2023:§__.206:formula3",
+              "US_NPR_2023:§__.206:formula4"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.006.US_NPR_2023.smg04",
+            "label": "Curvature capital requirement",
+            "node_ids": [
+              "US_NPR_2023:§__.206:p37",
+              "US_NPR_2023:§__.206:p38",
+              "US_NPR_2023:§__.206:p39",
+              "US_NPR_2023:§__.206:p40",
+              "US_NPR_2023:§__.206:p41",
+              "US_NPR_2023:§__.206:p42",
+              "US_NPR_2023:§__.206:p43",
+              "US_NPR_2023:§__.206:p44",
+              "US_NPR_2023:§__.206:p45",
+              "US_NPR_2023:§__.206:p46",
+              "US_NPR_2023:§__.206:p47",
+              "US_NPR_2023:§__.206:p48",
+              "US_NPR_2023:§__.206:p49",
+              "US_NPR_2023:§__.206:p50",
+              "US_NPR_2023:§__.206:p51",
+              "US_NPR_2023:§__.206:p52",
+              "US_NPR_2023:§__.206:p53",
+              "US_NPR_2023:§__.206:p54",
+              "US_NPR_2023:§__.206:p55",
+              "US_NPR_2023:§__.206:p56",
+              "US_NPR_2023:§__.206:p57",
+              "US_NPR_2023:§__.206:p58",
+              "US_NPR_2023:§__.206:p59",
+              "US_NPR_2023:§__.206:p60",
+              "US_NPR_2023:§__.206:p61",
+              "US_NPR_2023:§__.206:p62",
+              "US_NPR_2023:§__.206:p63",
+              "US_NPR_2023:§__.206:p64",
+              "US_NPR_2023:§__.206:formula5",
+              "US_NPR_2023:§__.206:formula6",
+              "US_NPR_2023:§__.206:formula7"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.006.US_NPR_2023.smg05",
+            "label": "Correlation scenarios",
+            "node_ids": [
+              "US_NPR_2023:§__.206:p65",
+              "US_NPR_2023:§__.206:p66",
+              "US_NPR_2023:§__.206:p67",
+              "US_NPR_2023:§__.206:p68",
+              "US_NPR_2023:§__.206:p69",
+              "US_NPR_2023:§__.206:p70"
+            ]
+          }
+        ],
+        "omitted_nodes": [
+          {
+            "node_id": "US_NPR_2023:§__.206",
+            "reason": "LLM marked this node as omitted without a reason."
+          }
+        ]
+      },
+      {
+        "doc_id": "BCBS",
+        "groups": [
+          {
+            "group_id": "pa.us2023_bcbs.006.BCBS.smg01",
+            "label": "Sensitivities-based method concepts",
+            "node_ids": [
+              "MAR21.1"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.006.BCBS.smg02",
+            "label": "Instruments subject to sensitivities-based components",
+            "node_ids": [
+              "MAR21.2"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.006.BCBS.smg03",
+            "label": "Sensitivities-based calculation process",
+            "node_ids": [
+              "MAR21.3"
+            ]
+          }
+        ],
+        "omitted_nodes": [
+          {
+            "node_id": "MAR21#main-concepts-of-the-sensitivities-based-method",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR21#instruments-subject-to-each-component-of-the-sensitivities-based-method",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR21#process-to-calculate-the-capital-requirement-under-the-sensitivities-based-method",
+            "reason": "LLM marked this node as omitted without a reason."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.us2023_bcbs.007",
+    "pair_key": "US_NPR_2023__BCBS",
+    "topic_label": "Calculation of delta, vega sensitivities and curvature scenarios",
+    "members": [
+      {
+        "doc_id": "US_NPR_2023",
+        "groups": [
+          {
+            "group_id": "pa.us2023_bcbs.007.US_NPR_2023.smg01",
+            "label": "General sensitivity and curvature requirements",
+            "node_ids": [
+              "US_NPR_2023:§__.207:p1",
+              "US_NPR_2023:§__.207:p2",
+              "US_NPR_2023:§__.207:p3",
+              "US_NPR_2023:§__.207:p4",
+              "US_NPR_2023:§__.207:p5",
+              "US_NPR_2023:§__.207:p6",
+              "US_NPR_2023:§__.207:p7",
+              "US_NPR_2023:§__.207:p8",
+              "US_NPR_2023:§__.207:p9",
+              "US_NPR_2023:§__.207:p10",
+              "US_NPR_2023:§__.207:p11",
+              "US_NPR_2023:§__.207:p12",
+              "US_NPR_2023:§__.207:p13"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.007.US_NPR_2023.smg02",
+            "label": "Interest rate and credit spread delta sensitivities",
+            "node_ids": [
+              "US_NPR_2023:§__.207:p14",
+              "US_NPR_2023:§__.207:p15",
+              "US_NPR_2023:§__.207:p16",
+              "US_NPR_2023:§__.207:p17",
+              "US_NPR_2023:§__.207:p18",
+              "US_NPR_2023:§__.207:p19",
+              "US_NPR_2023:§__.207:p20",
+              "US_NPR_2023:§__.207:p21",
+              "US_NPR_2023:§__.207:p22",
+              "US_NPR_2023:§__.207:p23",
+              "US_NPR_2023:§__.207:p24",
+              "US_NPR_2023:§__.207:p25",
+              "US_NPR_2023:§__.207:p26",
+              "US_NPR_2023:§__.207:p27",
+              "US_NPR_2023:§__.207:formula1",
+              "US_NPR_2023:§__.207:formula2"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.007.US_NPR_2023.smg03",
+            "label": "Equity delta sensitivities",
+            "node_ids": [
+              "US_NPR_2023:§__.207:p28",
+              "US_NPR_2023:§__.207:p29",
+              "US_NPR_2023:§__.207:p30",
+              "US_NPR_2023:§__.207:p31",
+              "US_NPR_2023:§__.207:p32",
+              "US_NPR_2023:§__.207:p33",
+              "US_NPR_2023:§__.207:p34",
+              "US_NPR_2023:§__.207:p35",
+              "US_NPR_2023:§__.207:p36",
+              "US_NPR_2023:§__.207:p37",
+              "US_NPR_2023:§__.207:p38",
+              "US_NPR_2023:§__.207:p39",
+              "US_NPR_2023:§__.207:formula3",
+              "US_NPR_2023:§__.207:formula4"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.007.US_NPR_2023.smg04",
+            "label": "Commodity and foreign exchange delta sensitivities",
+            "node_ids": [
+              "US_NPR_2023:§__.207:p40",
+              "US_NPR_2023:§__.207:p41",
+              "US_NPR_2023:§__.207:p42",
+              "US_NPR_2023:§__.207:p43",
+              "US_NPR_2023:§__.207:p44",
+              "US_NPR_2023:§__.207:p45",
+              "US_NPR_2023:§__.207:p46",
+              "US_NPR_2023:§__.207:p47",
+              "US_NPR_2023:§__.207:p48",
+              "US_NPR_2023:§__.207:p49",
+              "US_NPR_2023:§__.207:formula5",
+              "US_NPR_2023:§__.207:formula6"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.007.US_NPR_2023.smg05",
+            "label": "Vega sensitivity definitions",
+            "node_ids": [
+              "US_NPR_2023:§__.207:p50",
+              "US_NPR_2023:§__.207:p51",
+              "US_NPR_2023:§__.207:p52",
+              "US_NPR_2023:§__.207:p53",
+              "US_NPR_2023:§__.207:p54",
+              "US_NPR_2023:§__.207:p55",
+              "US_NPR_2023:§__.207:p56",
+              "US_NPR_2023:§__.207:p57"
+            ]
+          }
+        ],
+        "omitted_nodes": [
+          {
+            "node_id": "US_NPR_2023:§__.207",
+            "reason": "LLM marked this node as omitted without a reason."
+          }
+        ]
+      },
+      {
+        "doc_id": "BCBS",
+        "groups": [
+          {
+            "group_id": "pa.us2023_bcbs.007.BCBS.smg01",
+            "label": "Delta and vega risk capital calculation",
+            "node_ids": [
+              "MAR21.4"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.007.BCBS.smg02",
+            "label": "Curvature risk capital calculation",
+            "node_ids": [
+              "MAR21.5"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.007.BCBS.smg03",
+            "label": "Aggregate sensitivities-based capital requirement",
+            "node_ids": [
+              "MAR21.6",
+              "MAR21.7"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.007.BCBS.smg04",
+            "label": "Sensitivity definitions",
+            "node_ids": [
+              "MAR21.15",
+              "MAR21.16",
+              "MAR21.17",
+              "MAR21.18",
+              "MAR21.19",
+              "MAR21.20",
+              "MAR21.21",
+              "MAR21.22",
+              "MAR21.23",
+              "MAR21.24",
+              "MAR21.25",
+              "MAR21.26",
+              "MAR21.27",
+              "MAR21.28",
+              "MAR21.29",
+              "MAR21.30"
+            ]
+          }
+        ],
+        "omitted_nodes": [
+          {
+            "node_id": "MAR21#empty7",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR21#empty9",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR21#empty11",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR21#empty23",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR21#empty26",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR21#empty29",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR21#empty36",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR21#empty39",
+            "reason": "LLM marked this node as omitted without a reason."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.us2023_bcbs.008",
+    "pair_key": "US_NPR_2023__BCBS",
+    "topic_label": "Risk factor definitions for sensitivities-based method",
+    "members": [
+      {
+        "doc_id": "US_NPR_2023",
+        "groups": [
+          {
+            "group_id": "pa.us2023_bcbs.008.US_NPR_2023.smg01",
+            "label": "Risk factor identification requirement",
+            "node_ids": [
+              "US_NPR_2023:§__.208:p1"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.008.US_NPR_2023.smg02",
+            "label": "Interest rate risk factors",
+            "node_ids": [
+              "US_NPR_2023:§__.208:p2",
+              "US_NPR_2023:§__.208:p3",
+              "US_NPR_2023:§__.208:p4",
+              "US_NPR_2023:§__.208:p5",
+              "US_NPR_2023:§__.208:p6",
+              "US_NPR_2023:§__.208:p7",
+              "US_NPR_2023:§__.208:p8",
+              "US_NPR_2023:§__.208:p9",
+              "US_NPR_2023:§__.208:p10",
+              "US_NPR_2023:§__.208:p11",
+              "US_NPR_2023:§__.208:p12",
+              "US_NPR_2023:§__.208:p13"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.008.US_NPR_2023.smg03",
+            "label": "Credit spread risk factors",
+            "node_ids": [
+              "US_NPR_2023:§__.208:p14",
+              "US_NPR_2023:§__.208:p15",
+              "US_NPR_2023:§__.208:p16",
+              "US_NPR_2023:§__.208:p17",
+              "US_NPR_2023:§__.208:p18",
+              "US_NPR_2023:§__.208:p19",
+              "US_NPR_2023:§__.208:p20",
+              "US_NPR_2023:§__.208:p21",
+              "US_NPR_2023:§__.208:p22",
+              "US_NPR_2023:§__.208:p23",
+              "US_NPR_2023:§__.208:p24",
+              "US_NPR_2023:§__.208:p25",
+              "US_NPR_2023:§__.208:p26"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.008.US_NPR_2023.smg04",
+            "label": "Equity risk factors",
+            "node_ids": [
+              "US_NPR_2023:§__.208:p27",
+              "US_NPR_2023:§__.208:p28",
+              "US_NPR_2023:§__.208:p29",
+              "US_NPR_2023:§__.208:p30",
+              "US_NPR_2023:§__.208:p31",
+              "US_NPR_2023:§__.208:p32",
+              "US_NPR_2023:§__.208:p33"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.008.US_NPR_2023.smg05",
+            "label": "Commodity risk factors",
+            "node_ids": [
+              "US_NPR_2023:§__.208:p34",
+              "US_NPR_2023:§__.208:p35",
+              "US_NPR_2023:§__.208:p36",
+              "US_NPR_2023:§__.208:p37",
+              "US_NPR_2023:§__.208:p38",
+              "US_NPR_2023:§__.208:p39",
+              "US_NPR_2023:§__.208:p40",
+              "US_NPR_2023:§__.208:p41",
+              "US_NPR_2023:§__.208:p42"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.008.US_NPR_2023.smg06",
+            "label": "Foreign exchange risk factors",
+            "node_ids": [
+              "US_NPR_2023:§__.208:p43",
+              "US_NPR_2023:§__.208:p44",
+              "US_NPR_2023:§__.208:p45",
+              "US_NPR_2023:§__.208:p46",
+              "US_NPR_2023:§__.208:p47",
+              "US_NPR_2023:§__.208:p48",
+              "US_NPR_2023:§__.208:p49",
+              "US_NPR_2023:§__.208:p50",
+              "US_NPR_2023:§__.208:p51",
+              "US_NPR_2023:§__.208:p52",
+              "US_NPR_2023:§__.208:p53"
+            ]
+          }
+        ],
+        "omitted_nodes": [
+          {
+            "node_id": "US_NPR_2023:§__.208",
+            "reason": "LLM marked this node as omitted without a reason."
+          }
+        ]
+      },
+      {
+        "doc_id": "BCBS",
+        "groups": [
+          {
+            "group_id": "pa.us2023_bcbs.008.BCBS.smg01",
+            "label": "GIRR factors",
+            "node_ids": [
+              "MAR21.8"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.008.BCBS.smg02",
+            "label": "Credit spread risk factors",
+            "node_ids": [
+              "MAR21.9",
+              "MAR21.10",
+              "MAR21.11"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.008.BCBS.smg03",
+            "label": "Equity risk factors",
+            "node_ids": [
+              "MAR21.12"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.008.BCBS.smg04",
+            "label": "Commodity risk factors",
+            "node_ids": [
+              "MAR21.13"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.008.BCBS.smg05",
+            "label": "FX risk factors",
+            "node_ids": [
+              "MAR21.14"
+            ]
+          }
+        ],
+        "omitted_nodes": [
+          {
+            "node_id": "MAR21#empty15",
+            "reason": "LLM marked this node as omitted without a reason."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.us2023_bcbs.009",
+    "pair_key": "US_NPR_2023__BCBS",
+    "topic_label": "SBM buckets, risk weights and correlation parameters",
+    "members": [
+      {
+        "doc_id": "US_NPR_2023",
+        "groups": [
+          {
+            "group_id": "pa.us2023_bcbs.009.US_NPR_2023.smg01",
+            "label": "Bucket, risk weight, and correlation identification",
+            "node_ids": [
+              "US_NPR_2023:§__.209:p1"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.009.US_NPR_2023.smg02",
+            "label": "Delta interest rate risk parameters",
+            "node_ids": [
+              "US_NPR_2023:§__.209:p2",
+              "US_NPR_2023:§__.209:p3",
+              "US_NPR_2023:§__.209:p4",
+              "US_NPR_2023:§__.209:p5",
+              "US_NPR_2023:§__.209:p6",
+              "US_NPR_2023:§__.209:p7",
+              "US_NPR_2023:§__.209:p8",
+              "US_NPR_2023:§__.209:p9",
+              "US_NPR_2023:§__.209:p10",
+              "US_NPR_2023:§__.209:p11",
+              "US_NPR_2023:§__.209:p12",
+              "US_NPR_2023:§__.209:p13",
+              "US_NPR_2023:§__.209:p14",
+              "US_NPR_2023:§__.209:p15",
+              "US_NPR_2023:§__.209:p16",
+              "US_NPR_2023:§__.209:formula1",
+              "US_NPR_2023:§__.209:formula2"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.009.US_NPR_2023.smg03",
+            "label": "Delta credit spread risk parameters for non-securitizations",
+            "node_ids": [
+              "US_NPR_2023:§__.209:p17",
+              "US_NPR_2023:§__.209:p18",
+              "US_NPR_2023:§__.209:p19",
+              "US_NPR_2023:§__.209:p20",
+              "US_NPR_2023:§__.209:p21",
+              "US_NPR_2023:§__.209:p22",
+              "US_NPR_2023:§__.209:p23",
+              "US_NPR_2023:§__.209:p24",
+              "US_NPR_2023:§__.209:p25",
+              "US_NPR_2023:§__.209:p26",
+              "US_NPR_2023:§__.209:p27",
+              "US_NPR_2023:§__.209:p28",
+              "US_NPR_2023:§__.209:p29",
+              "US_NPR_2023:§__.209:p30",
+              "US_NPR_2023:§__.209:p31",
+              "US_NPR_2023:§__.209:p32",
+              "US_NPR_2023:§__.209:p33",
+              "US_NPR_2023:§__.209:p34",
+              "US_NPR_2023:§__.209:p35",
+              "US_NPR_2023:§__.209:p36",
+              "US_NPR_2023:§__.209:p37",
+              "US_NPR_2023:§__.209:formula3",
+              "US_NPR_2023:§__.209:formula4",
+              "US_NPR_2023:§__.209:formula5"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.009.US_NPR_2023.smg04",
+            "label": "Delta credit spread risk parameters for correlation trading positions",
+            "node_ids": [
+              "US_NPR_2023:§__.209:p38",
+              "US_NPR_2023:§__.209:p39",
+              "US_NPR_2023:§__.209:p40",
+              "US_NPR_2023:§__.209:p41",
+              "US_NPR_2023:§__.209:p42",
+              "US_NPR_2023:§__.209:p43",
+              "US_NPR_2023:§__.209:p44",
+              "US_NPR_2023:§__.209:p45",
+              "US_NPR_2023:§__.209:p46",
+              "US_NPR_2023:§__.209:p47",
+              "US_NPR_2023:§__.209:p48",
+              "US_NPR_2023:§__.209:p49",
+              "US_NPR_2023:§__.209:p50",
+              "US_NPR_2023:§__.209:p51",
+              "US_NPR_2023:§__.209:p52",
+              "US_NPR_2023:§__.209:formula6",
+              "US_NPR_2023:§__.209:formula7",
+              "US_NPR_2023:§__.209:formula8"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.009.US_NPR_2023.smg05",
+            "label": "Delta credit spread risk parameters for securitization positions non-CTP",
+            "node_ids": [
+              "US_NPR_2023:§__.209:p53",
+              "US_NPR_2023:§__.209:p54",
+              "US_NPR_2023:§__.209:p55",
+              "US_NPR_2023:§__.209:p56",
+              "US_NPR_2023:§__.209:p57",
+              "US_NPR_2023:§__.209:p58",
+              "US_NPR_2023:§__.209:p59",
+              "US_NPR_2023:§__.209:p60",
+              "US_NPR_2023:§__.209:p61",
+              "US_NPR_2023:§__.209:p62",
+              "US_NPR_2023:§__.209:p63",
+              "US_NPR_2023:§__.209:formula9",
+              "US_NPR_2023:§__.209:formula10"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.009.US_NPR_2023.smg06",
+            "label": "Delta equity risk parameters",
+            "node_ids": [
+              "US_NPR_2023:§__.209:p64",
+              "US_NPR_2023:§__.209:p65",
+              "US_NPR_2023:§__.209:p66",
+              "US_NPR_2023:§__.209:p67",
+              "US_NPR_2023:§__.209:p68",
+              "US_NPR_2023:§__.209:p69",
+              "US_NPR_2023:§__.209:p70",
+              "US_NPR_2023:§__.209:p71",
+              "US_NPR_2023:§__.209:p72",
+              "US_NPR_2023:§__.209:p73",
+              "US_NPR_2023:§__.209:p74",
+              "US_NPR_2023:§__.209:p75",
+              "US_NPR_2023:§__.209:p76",
+              "US_NPR_2023:§__.209:p77",
+              "US_NPR_2023:§__.209:p78",
+              "US_NPR_2023:§__.209:p79",
+              "US_NPR_2023:§__.209:p80",
+              "US_NPR_2023:§__.209:p81",
+              "US_NPR_2023:§__.209:formula11",
+              "US_NPR_2023:§__.209:formula12"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.009.US_NPR_2023.smg07",
+            "label": "Delta commodity risk parameters",
+            "node_ids": [
+              "US_NPR_2023:§__.209:p82",
+              "US_NPR_2023:§__.209:p83",
+              "US_NPR_2023:§__.209:p84",
+              "US_NPR_2023:§__.209:p85",
+              "US_NPR_2023:§__.209:p86",
+              "US_NPR_2023:§__.209:p87",
+              "US_NPR_2023:§__.209:p88",
+              "US_NPR_2023:§__.209:p89",
+              "US_NPR_2023:§__.209:p90",
+              "US_NPR_2023:§__.209:p91",
+              "US_NPR_2023:§__.209:p92",
+              "US_NPR_2023:§__.209:p93",
+              "US_NPR_2023:§__.209:p94",
+              "US_NPR_2023:§__.209:formula13",
+              "US_NPR_2023:§__.209:formula14"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.009.US_NPR_2023.smg08",
+            "label": "Delta foreign exchange risk parameters",
+            "node_ids": [
+              "US_NPR_2023:§__.209:p95",
+              "US_NPR_2023:§__.209:p96",
+              "US_NPR_2023:§__.209:p97"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.009.US_NPR_2023.smg09",
+            "label": "Vega risk buckets, weights, and correlations",
+            "node_ids": [
+              "US_NPR_2023:§__.209:p98",
+              "US_NPR_2023:§__.209:p99",
+              "US_NPR_2023:§__.209:p100",
+              "US_NPR_2023:§__.209:p101",
+              "US_NPR_2023:§__.209:p102",
+              "US_NPR_2023:§__.209:p103",
+              "US_NPR_2023:§__.209:p104",
+              "US_NPR_2023:§__.209:p105",
+              "US_NPR_2023:§__.209:p106",
+              "US_NPR_2023:§__.209:p107",
+              "US_NPR_2023:§__.209:p108",
+              "US_NPR_2023:§__.209:p109",
+              "US_NPR_2023:§__.209:p110",
+              "US_NPR_2023:§__.209:p111",
+              "US_NPR_2023:§__.209:p112",
+              "US_NPR_2023:§__.209:p113",
+              "US_NPR_2023:§__.209:p114",
+              "US_NPR_2023:§__.209:p115",
+              "US_NPR_2023:§__.209:p116",
+              "US_NPR_2023:§__.209:p117",
+              "US_NPR_2023:§__.209:p118",
+              "US_NPR_2023:§__.209:p119",
+              "US_NPR_2023:§__.209:p120",
+              "US_NPR_2023:§__.209:p121",
+              "US_NPR_2023:§__.209:p122",
+              "US_NPR_2023:§__.209:formula15",
+              "US_NPR_2023:§__.209:formula16",
+              "US_NPR_2023:§__.209:formula17",
+              "US_NPR_2023:§__.209:formula18"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.009.US_NPR_2023.smg10",
+            "label": "Curvature risk buckets, weights, and correlations",
+            "node_ids": [
+              "US_NPR_2023:§__.209:p123",
+              "US_NPR_2023:§__.209:p124",
+              "US_NPR_2023:§__.209:p125",
+              "US_NPR_2023:§__.209:p126",
+              "US_NPR_2023:§__.209:p127",
+              "US_NPR_2023:§__.209:p128",
+              "US_NPR_2023:§__.209:p129",
+              "US_NPR_2023:§__.209:p130",
+              "US_NPR_2023:§__.209:p131",
+              "US_NPR_2023:§__.209:p132",
+              "US_NPR_2023:§__.209:p133",
+              "US_NPR_2023:§__.209:p134",
+              "US_NPR_2023:§__.209:p135",
+              "US_NPR_2023:§__.209:p136",
+              "US_NPR_2023:§__.209:p137",
+              "US_NPR_2023:§__.209:p138",
+              "US_NPR_2023:§__.209:p139",
+              "US_NPR_2023:§__.209:p140",
+              "US_NPR_2023:§__.209:p141",
+              "US_NPR_2023:§__.209:p142",
+              "US_NPR_2023:§__.209:formula19"
+            ]
+          }
+        ],
+        "omitted_nodes": [
+          {
+            "node_id": "US_NPR_2023:§__.209",
+            "reason": "LLM marked this node as omitted without a reason."
+          }
+        ]
+      },
+      {
+        "doc_id": "BCBS",
+        "groups": [
+          {
+            "group_id": "pa.us2023_bcbs.009.BCBS.smg01",
+            "label": "Delta risk parameter overview",
+            "node_ids": [
+              "MAR21.39",
+              "MAR21.40"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.009.BCBS.smg02",
+            "label": "Delta GIRR parameters",
+            "node_ids": [
+              "MAR21.41",
+              "MAR21.42",
+              "MAR21.43",
+              "MAR21.44",
+              "MAR21.45",
+              "MAR21.46",
+              "MAR21.47",
+              "MAR21.48",
+              "MAR21.49",
+              "MAR21.50"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.009.BCBS.smg03",
+            "label": "Delta CSR non-securitisation parameters",
+            "node_ids": [
+              "MAR21.51",
+              "MAR21.52",
+              "MAR21.53",
+              "MAR21.54",
+              "MAR21.55",
+              "MAR21.56",
+              "MAR21.57"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.009.BCBS.smg04",
+            "label": "Delta CSR correlation trading parameters",
+            "node_ids": [
+              "MAR21.58",
+              "MAR21.59",
+              "MAR21.60",
+              "MAR21.61"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.009.BCBS.smg05",
+            "label": "Delta CSR securitisation non-CTP parameters",
+            "node_ids": [
+              "MAR21.62",
+              "MAR21.63",
+              "MAR21.64",
+              "MAR21.65",
+              "MAR21.66",
+              "MAR21.67",
+              "MAR21.68",
+              "MAR21.69",
+              "MAR21.70",
+              "MAR21.71"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.009.BCBS.smg06",
+            "label": "Delta equity parameters",
+            "node_ids": [
+              "MAR21.72",
+              "MAR21.73",
+              "MAR21.74",
+              "MAR21.75",
+              "MAR21.76",
+              "MAR21.77",
+              "MAR21.78",
+              "MAR21.79",
+              "MAR21.80"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.009.BCBS.smg07",
+            "label": "Delta commodity parameters",
+            "node_ids": [
+              "MAR21.81",
+              "MAR21.82",
+              "MAR21.83",
+              "MAR21.84",
+              "MAR21.85"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.009.BCBS.smg08",
+            "label": "Delta FX parameters",
+            "node_ids": [
+              "MAR21.86",
+              "MAR21.87",
+              "MAR21.88",
+              "MAR21.89"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.009.BCBS.smg09",
+            "label": "Vega risk buckets, weights, and correlations",
+            "node_ids": [
+              "MAR21.90",
+              "MAR21.91",
+              "MAR21.92",
+              "MAR21.93",
+              "MAR21.94",
+              "MAR21.95"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.009.BCBS.smg10",
+            "label": "Curvature risk buckets, weights, and correlations",
+            "node_ids": [
+              "MAR21.96",
+              "MAR21.97",
+              "MAR21.98",
+              "MAR21.99",
+              "MAR21.100",
+              "MAR21.101"
+            ]
+          }
+        ],
+        "omitted_nodes": [
+          {
+            "node_id": "MAR21#sensitivities-based-method-definition-of-delta-risk-buckets-risk-weights-and-correlations",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR21#empty58",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR21#empty69",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR21#empty77",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR21#empty82",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR21#empty93",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR21#empty103",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR21#empty109",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR21#sensitivities-based-method-definition-of-vega-risk-buckets-risk-weights-and-correlations",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR21#sensitivities-based-method-definition-of-curvature-risk-buckets-risk-weights-and-correlations",
+            "reason": "LLM marked this node as omitted without a reason."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.us2023_bcbs.010",
+    "pair_key": "US_NPR_2023__BCBS",
+    "topic_label": "Standardized default risk capital requirement",
+    "members": [
+      {
+        "doc_id": "US_NPR_2023",
+        "groups": [
+          {
+            "group_id": "pa.us2023_bcbs.010.US_NPR_2023.smg01",
+            "label": "Standardized default risk overview",
+            "node_ids": [
+              "US_NPR_2023:§__.210:p1",
+              "US_NPR_2023:§__.210:p2",
+              "US_NPR_2023:§__.210:p3",
+              "US_NPR_2023:§__.210:p4",
+              "US_NPR_2023:§__.210:p5",
+              "US_NPR_2023:§__.210:p6",
+              "US_NPR_2023:§__.210:p7",
+              "US_NPR_2023:§__.210:p8",
+              "US_NPR_2023:§__.210:p9",
+              "US_NPR_2023:§__.210:p10",
+              "US_NPR_2023:§__.210:p11",
+              "US_NPR_2023:§__.210:p12",
+              "US_NPR_2023:§__.210:p13",
+              "US_NPR_2023:§__.210:p14",
+              "US_NPR_2023:§__.210:p15",
+              "US_NPR_2023:§__.210:p16",
+              "US_NPR_2023:§__.210:p17",
+              "US_NPR_2023:§__.210:p18",
+              "US_NPR_2023:§__.210:p19",
+              "US_NPR_2023:§__.210:p20",
+              "US_NPR_2023:§__.210:p21",
+              "US_NPR_2023:§__.210:p22",
+              "US_NPR_2023:§__.210:p23",
+              "US_NPR_2023:§__.210:p24",
+              "US_NPR_2023:§__.210:formula1"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.010.US_NPR_2023.smg02",
+            "label": "Non-securitization debt and equity default risk",
+            "node_ids": [
+              "US_NPR_2023:§__.210:p25",
+              "US_NPR_2023:§__.210:p26",
+              "US_NPR_2023:§__.210:p27",
+              "US_NPR_2023:§__.210:p28",
+              "US_NPR_2023:§__.210:p29",
+              "US_NPR_2023:§__.210:p30",
+              "US_NPR_2023:§__.210:p31",
+              "US_NPR_2023:§__.210:p32",
+              "US_NPR_2023:§__.210:p33",
+              "US_NPR_2023:§__.210:p34",
+              "US_NPR_2023:§__.210:p35",
+              "US_NPR_2023:§__.210:p36",
+              "US_NPR_2023:§__.210:p37",
+              "US_NPR_2023:§__.210:p38",
+              "US_NPR_2023:§__.210:p39",
+              "US_NPR_2023:§__.210:p40",
+              "US_NPR_2023:§__.210:p41",
+              "US_NPR_2023:§__.210:p42",
+              "US_NPR_2023:§__.210:p43",
+              "US_NPR_2023:§__.210:p44",
+              "US_NPR_2023:§__.210:p45",
+              "US_NPR_2023:§__.210:p46",
+              "US_NPR_2023:§__.210:p47",
+              "US_NPR_2023:§__.210:p48",
+              "US_NPR_2023:§__.210:p49",
+              "US_NPR_2023:§__.210:formula2",
+              "US_NPR_2023:§__.210:formula3"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.010.US_NPR_2023.smg03",
+            "label": "Securitization positions non-CTP default risk",
+            "node_ids": [
+              "US_NPR_2023:§__.210:p50",
+              "US_NPR_2023:§__.210:p51",
+              "US_NPR_2023:§__.210:p52",
+              "US_NPR_2023:§__.210:p53",
+              "US_NPR_2023:§__.210:p54",
+              "US_NPR_2023:§__.210:p55",
+              "US_NPR_2023:§__.210:p56",
+              "US_NPR_2023:§__.210:p57",
+              "US_NPR_2023:§__.210:p58",
+              "US_NPR_2023:§__.210:p59",
+              "US_NPR_2023:§__.210:p60",
+              "US_NPR_2023:§__.210:p61",
+              "US_NPR_2023:§__.210:p62",
+              "US_NPR_2023:§__.210:p63",
+              "US_NPR_2023:§__.210:p64",
+              "US_NPR_2023:§__.210:p65",
+              "US_NPR_2023:§__.210:p66",
+              "US_NPR_2023:§__.210:p67",
+              "US_NPR_2023:§__.210:p68",
+              "US_NPR_2023:§__.210:p69",
+              "US_NPR_2023:§__.210:p70",
+              "US_NPR_2023:§__.210:formula4"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.010.US_NPR_2023.smg04",
+            "label": "Correlation trading positions default risk",
+            "node_ids": [
+              "US_NPR_2023:§__.210:p71",
+              "US_NPR_2023:§__.210:p72",
+              "US_NPR_2023:§__.210:p73",
+              "US_NPR_2023:§__.210:p74",
+              "US_NPR_2023:§__.210:p75",
+              "US_NPR_2023:§__.210:p76",
+              "US_NPR_2023:§__.210:p77",
+              "US_NPR_2023:§__.210:p78",
+              "US_NPR_2023:§__.210:p79",
+              "US_NPR_2023:§__.210:p80",
+              "US_NPR_2023:§__.210:p81",
+              "US_NPR_2023:§__.210:p82",
+              "US_NPR_2023:§__.210:p83",
+              "US_NPR_2023:§__.210:p84",
+              "US_NPR_2023:§__.210:p85",
+              "US_NPR_2023:§__.210:p86",
+              "US_NPR_2023:§__.210:p87",
+              "US_NPR_2023:§__.210:p88",
+              "US_NPR_2023:§__.210:p89",
+              "US_NPR_2023:§__.210:p90",
+              "US_NPR_2023:§__.210:p91",
+              "US_NPR_2023:§__.210:formula5",
+              "US_NPR_2023:§__.210:formula6",
+              "US_NPR_2023:§__.210:formula7"
+            ]
+          }
+        ],
+        "omitted_nodes": [
+          {
+            "node_id": "US_NPR_2023:§__.210",
+            "reason": "LLM marked this node as omitted without a reason."
+          }
+        ]
+      },
+      {
+        "doc_id": "BCBS",
+        "groups": [
+          {
+            "group_id": "pa.us2023_bcbs.010.BCBS.smg01",
+            "label": "Default risk capital concepts",
+            "node_ids": [
+              "MAR22.1"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.010.BCBS.smg02",
+            "label": "Instruments subject to default risk capital",
+            "node_ids": [
+              "MAR22.2"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.010.BCBS.smg03",
+            "label": "Default risk calculation overview",
+            "node_ids": [
+              "MAR22.3",
+              "MAR22.4",
+              "MAR22.5",
+              "MAR22.6",
+              "MAR22.7",
+              "MAR22.8"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.010.BCBS.smg04",
+            "label": "Default risk capital for non-securitisations",
+            "node_ids": [
+              "MAR22.9",
+              "MAR22.10",
+              "MAR22.11",
+              "MAR22.12",
+              "MAR22.13",
+              "MAR22.14",
+              "MAR22.15",
+              "MAR22.16",
+              "MAR22.17",
+              "MAR22.18",
+              "MAR22.19",
+              "MAR22.20",
+              "MAR22.21",
+              "MAR22.22",
+              "MAR22.23",
+              "MAR22.24",
+              "MAR22.25",
+              "MAR22.26"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.010.BCBS.smg05",
+            "label": "Default risk capital for securitisations non-CTP",
+            "node_ids": [
+              "MAR22.27",
+              "MAR22.28",
+              "MAR22.29",
+              "MAR22.30",
+              "MAR22.31",
+              "MAR22.32",
+              "MAR22.33",
+              "MAR22.34",
+              "MAR22.35"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.010.BCBS.smg06",
+            "label": "Default risk capital for securitisations CTP",
+            "node_ids": [
+              "MAR22.36",
+              "MAR22.37",
+              "MAR22.38",
+              "MAR22.39",
+              "MAR22.40",
+              "MAR22.41",
+              "MAR22.42",
+              "MAR22.43",
+              "MAR22.44",
+              "MAR22.45"
+            ]
+          }
+        ],
+        "omitted_nodes": [
+          {
+            "node_id": "MAR22#main-concepts-of-default-risk-capital-requirements",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR22#instruments-subject-to-the-default-risk-capital-requirement",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR22#overview-of-drc-requirement-calculation",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR22#default-risk-capital-requirement-for-non-securitisations",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR22#empty13",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR22#empty24",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR22#empty28",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR22#default-risk-capital-requirement-for-securitisations-non-ctp",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR22#empty35",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR22#empty38",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR22#empty41",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR22#default-risk-capital-requirement-for-securitisations-ctp",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR22#empty48",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR22#empty52",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR22#empty54",
+            "reason": "LLM marked this node as omitted without a reason."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.us2023_bcbs.011",
+    "pair_key": "US_NPR_2023__BCBS",
+    "topic_label": "Residual risk add-on (RRAO)",
+    "members": [
+      {
+        "doc_id": "US_NPR_2023",
+        "groups": [
+          {
+            "group_id": "pa.us2023_bcbs.011.US_NPR_2023.smg01",
+            "label": "Residual risk add-on scope",
+            "node_ids": [
+              "US_NPR_2023:§__.211:p1",
+              "US_NPR_2023:§__.211:p2",
+              "US_NPR_2023:§__.211:p3",
+              "US_NPR_2023:§__.211:p4",
+              "US_NPR_2023:§__.211:p5",
+              "US_NPR_2023:§__.211:p6",
+              "US_NPR_2023:§__.211:p7",
+              "US_NPR_2023:§__.211:p8"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.011.US_NPR_2023.smg02",
+            "label": "Residual risk exclusions",
+            "node_ids": [
+              "US_NPR_2023:§__.211:p9",
+              "US_NPR_2023:§__.211:p10",
+              "US_NPR_2023:§__.211:p11",
+              "US_NPR_2023:§__.211:p12",
+              "US_NPR_2023:§__.211:p13",
+              "US_NPR_2023:§__.211:p14",
+              "US_NPR_2023:§__.211:p15",
+              "US_NPR_2023:§__.211:p16",
+              "US_NPR_2023:§__.211:p17",
+              "US_NPR_2023:§__.211:p18",
+              "US_NPR_2023:§__.211:p19"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.011.US_NPR_2023.smg03",
+            "label": "Residual risk add-on calculation",
+            "node_ids": [
+              "US_NPR_2023:§__.211:p20",
+              "US_NPR_2023:§__.211:p21",
+              "US_NPR_2023:§__.211:p22",
+              "US_NPR_2023:§__.211:p23"
+            ]
+          }
+        ],
+        "omitted_nodes": [
+          {
+            "node_id": "US_NPR_2023:§__.211",
+            "reason": "LLM marked this node as omitted without a reason."
+          }
+        ]
+      },
+      {
+        "doc_id": "BCBS",
+        "groups": [
+          {
+            "group_id": "pa.us2023_bcbs.011.BCBS.smg01",
+            "label": "Residual risk add-on introduction",
+            "node_ids": [
+              "MAR23.1"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.011.BCBS.smg02",
+            "label": "Instruments subject to residual risk add-on",
+            "node_ids": [
+              "MAR23.2",
+              "MAR23.3",
+              "MAR23.4",
+              "MAR23.5",
+              "MAR23.6",
+              "MAR23.7"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.011.BCBS.smg03",
+            "label": "Residual risk add-on calculation",
+            "node_ids": [
+              "MAR23.8"
+            ]
+          }
+        ],
+        "omitted_nodes": [
+          {
+            "node_id": "MAR23#introduction",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR23#instruments-subject-to-the-residual-risk-add-on",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR23#calculation-of-the-residual-risk-add-on",
+            "reason": "LLM marked this node as omitted without a reason."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.us2023_bcbs.012",
+    "pair_key": "US_NPR_2023__BCBS",
+    "topic_label": "Operational requirements and qualitative standards for IMA",
+    "members": [
+      {
+        "doc_id": "US_NPR_2023",
+        "groups": [
+          {
+            "group_id": "pa.us2023_bcbs.012.US_NPR_2023.smg01",
+            "label": "Models-based measure eligibility and approval prerequisites",
+            "node_ids": [
+              "US_NPR_2023:§__.212:p1",
+              "US_NPR_2023:§__.212:p2",
+              "US_NPR_2023:§__.212:p3"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.012.US_NPR_2023.smg02",
+            "label": "Trading desk identification and approval",
+            "node_ids": [
+              "US_NPR_2023:§__.212:p4",
+              "US_NPR_2023:§__.212:p5",
+              "US_NPR_2023:§__.212:p6",
+              "US_NPR_2023:§__.212:p7",
+              "US_NPR_2023:§__.212:p8",
+              "US_NPR_2023:§__.212:p9",
+              "US_NPR_2023:§__.212:p10",
+              "US_NPR_2023:§__.212:p11",
+              "US_NPR_2023:§__.212:p12",
+              "US_NPR_2023:§__.212:p13",
+              "US_NPR_2023:§__.212:p14",
+              "US_NPR_2023:§__.212:p15",
+              "US_NPR_2023:§__.212:p16",
+              "US_NPR_2023:§__.212:p17",
+              "US_NPR_2023:§__.212:p18",
+              "US_NPR_2023:§__.212:p19",
+              "US_NPR_2023:§__.212:p20"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.012.US_NPR_2023.smg03",
+            "label": "Internal model and SES methodology approval",
+            "node_ids": [
+              "US_NPR_2023:§__.212:p21",
+              "US_NPR_2023:§__.212:p22",
+              "US_NPR_2023:§__.212:p23",
+              "US_NPR_2023:§__.212:p24",
+              "US_NPR_2023:§__.212:p25",
+              "US_NPR_2023:§__.212:p26",
+              "US_NPR_2023:§__.212:p27",
+              "US_NPR_2023:§__.212:p28"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.012.US_NPR_2023.smg04",
+            "label": "Review, risk management, and validation",
+            "node_ids": [
+              "US_NPR_2023:§__.212:p29",
+              "US_NPR_2023:§__.212:p30",
+              "US_NPR_2023:§__.212:p31",
+              "US_NPR_2023:§__.212:p32",
+              "US_NPR_2023:§__.212:p33",
+              "US_NPR_2023:§__.212:p34",
+              "US_NPR_2023:§__.212:p35",
+              "US_NPR_2023:§__.212:p36"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.012.US_NPR_2023.smg05",
+            "label": "Supervisory action for model-eligible trading desks",
+            "node_ids": [
+              "US_NPR_2023:§__.212:p37"
+            ]
+          }
+        ],
+        "omitted_nodes": [
+          {
+            "node_id": "US_NPR_2023:§__.212",
+            "reason": "LLM marked this node as omitted without a reason."
+          }
+        ]
+      },
+      {
+        "doc_id": "BCBS",
+        "groups": [
+          {
+            "group_id": "pa.us2023_bcbs.012.BCBS.smg01",
+            "label": "Internal model approval criteria",
+            "node_ids": [
+              "MAR30.1",
+              "MAR30.2",
+              "MAR30.3",
+              "MAR30.4"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.012.BCBS.smg02",
+            "label": "Qualitative standards for IMA",
+            "node_ids": [
+              "MAR30.5",
+              "MAR30.6",
+              "MAR30.7",
+              "MAR30.8",
+              "MAR30.9",
+              "MAR30.10",
+              "MAR30.11",
+              "MAR30.12",
+              "MAR30.13",
+              "MAR30.14",
+              "MAR30.15",
+              "MAR30.16"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.012.BCBS.smg03",
+            "label": "Model validation standards",
+            "node_ids": [
+              "MAR30.17"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.012.BCBS.smg04",
+            "label": "External validation",
+            "node_ids": [
+              "MAR30.18"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.012.BCBS.smg05",
+            "label": "Stress testing",
+            "node_ids": [
+              "MAR30.19",
+              "MAR30.20",
+              "MAR30.21",
+              "MAR30.22",
+              "MAR30.23"
+            ]
+          }
+        ],
+        "omitted_nodes": [
+          {
+            "node_id": "MAR30#general-criteria",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR30#qualitative-standards",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR30#model-validation-standards",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR30#external-validation",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR30#stress-testing",
+            "reason": "LLM marked this node as omitted without a reason."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.us2023_bcbs.013",
+    "pair_key": "US_NPR_2023__BCBS",
+    "topic_label": "Trading desk backtesting and P&L attribution testing",
+    "members": [
+      {
+        "doc_id": "US_NPR_2023",
+        "groups": [
+          {
+            "group_id": "pa.us2023_bcbs.013.US_NPR_2023.smg01",
+            "label": "Trading desk testing requirement",
+            "node_ids": [
+              "US_NPR_2023:§__.213:p1"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.013.US_NPR_2023.smg02",
+            "label": "Trading desk backtesting requirements",
+            "node_ids": [
+              "US_NPR_2023:§__.213:p2",
+              "US_NPR_2023:§__.213:p3",
+              "US_NPR_2023:§__.213:p4",
+              "US_NPR_2023:§__.213:p5",
+              "US_NPR_2023:§__.213:p6",
+              "US_NPR_2023:§__.213:p7",
+              "US_NPR_2023:§__.213:p8",
+              "US_NPR_2023:§__.213:p9",
+              "US_NPR_2023:§__.213:p10",
+              "US_NPR_2023:§__.213:p11",
+              "US_NPR_2023:§__.213:p12",
+              "US_NPR_2023:§__.213:p13",
+              "US_NPR_2023:§__.213:p14",
+              "US_NPR_2023:§__.213:p15"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.013.US_NPR_2023.smg03",
+            "label": "PLA test general requirements",
+            "node_ids": [
+              "US_NPR_2023:§__.213:p16",
+              "US_NPR_2023:§__.213:p17",
+              "US_NPR_2023:§__.213:p18",
+              "US_NPR_2023:§__.213:p19"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.013.US_NPR_2023.smg04",
+            "label": "PLA test metrics",
+            "node_ids": [
+              "US_NPR_2023:§__.213:p20",
+              "US_NPR_2023:§__.213:p21",
+              "US_NPR_2023:§__.213:p22",
+              "US_NPR_2023:§__.213:p23",
+              "US_NPR_2023:§__.213:p24",
+              "US_NPR_2023:§__.213:p25",
+              "US_NPR_2023:§__.213:p26",
+              "US_NPR_2023:§__.213:p27",
+              "US_NPR_2023:§__.213:p28",
+              "US_NPR_2023:§__.213:p29",
+              "US_NPR_2023:§__.213:p30",
+              "US_NPR_2023:§__.213:formula1"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.013.US_NPR_2023.smg05",
+            "label": "PLA test metric evaluation",
+            "node_ids": [
+              "US_NPR_2023:§__.213:p31",
+              "US_NPR_2023:§__.213:p32",
+              "US_NPR_2023:§__.213:p33",
+              "US_NPR_2023:§__.213:p34",
+              "US_NPR_2023:§__.213:p35",
+              "US_NPR_2023:§__.213:p36",
+              "US_NPR_2023:§__.213:formula2"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.013.US_NPR_2023.smg06",
+            "label": "PLA add-on calculation",
+            "node_ids": [
+              "US_NPR_2023:§__.213:p37",
+              "US_NPR_2023:§__.213:p38",
+              "US_NPR_2023:§__.213:p39",
+              "US_NPR_2023:§__.213:p40",
+              "US_NPR_2023:§__.213:p41",
+              "US_NPR_2023:§__.213:p42",
+              "US_NPR_2023:§__.213:formula3"
+            ]
+          }
+        ],
+        "omitted_nodes": [
+          {
+            "node_id": "US_NPR_2023:§__.213",
+            "reason": "LLM marked this node as omitted without a reason."
+          }
+        ]
+      },
+      {
+        "doc_id": "BCBS",
+        "groups": [
+          {
+            "group_id": "pa.us2023_bcbs.013.BCBS.smg01",
+            "label": "IMA backtesting and PLA introduction",
+            "node_ids": [
+              "MAR32.1",
+              "MAR32.2",
+              "MAR32.3"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.013.BCBS.smg02",
+            "label": "Bank-wide backtesting requirements",
+            "node_ids": [
+              "MAR32.4",
+              "MAR32.5",
+              "MAR32.6",
+              "MAR32.7",
+              "MAR32.8",
+              "MAR32.9",
+              "MAR32.10",
+              "MAR32.11",
+              "MAR32.12",
+              "MAR32.13",
+              "MAR32.14",
+              "MAR32.15"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.013.BCBS.smg03",
+            "label": "Trading desk backtesting",
+            "node_ids": [
+              "MAR32.16",
+              "MAR32.17",
+              "MAR32.18",
+              "MAR32.19"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.013.BCBS.smg04",
+            "label": "PLA test requirements",
+            "node_ids": [
+              "MAR32.20",
+              "MAR32.21"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.013.BCBS.smg05",
+            "label": "P&L definitions for PLA and backtesting",
+            "node_ids": [
+              "MAR32.22",
+              "MAR32.23",
+              "MAR32.24",
+              "MAR32.25",
+              "MAR32.26",
+              "MAR32.27",
+              "MAR32.28",
+              "MAR32.29"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.013.BCBS.smg06",
+            "label": "PLA test data input alignment",
+            "node_ids": [
+              "MAR32.30",
+              "MAR32.31",
+              "MAR32.32",
+              "MAR32.33"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.013.BCBS.smg07",
+            "label": "PLA test metrics",
+            "node_ids": [
+              "MAR32.34",
+              "MAR32.35"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.013.BCBS.smg08",
+            "label": "Spearman correlation metric",
+            "node_ids": [
+              "MAR32.36",
+              "MAR32.37",
+              "MAR32.38"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.013.BCBS.smg09",
+            "label": "Kolmogorov-Smirnov metric",
+            "node_ids": [
+              "MAR32.39",
+              "MAR32.40",
+              "MAR32.41"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.013.BCBS.smg10",
+            "label": "PLA test metrics evaluation",
+            "node_ids": [
+              "MAR32.42",
+              "MAR32.43",
+              "MAR32.44"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.013.BCBS.smg11",
+            "label": "Exceptional situations",
+            "node_ids": [
+              "MAR32.45"
+            ]
+          }
+        ],
+        "omitted_nodes": [
+          {
+            "node_id": "MAR32#introduction",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR32#backtesting-requirements",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR32#empty18",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR32#pla-test-requirements",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR32#empty26",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR32#empty35",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR32#empty40",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR32#empty43",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR32#empty47",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR32#empty51",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR32#treatment-for-exceptional-situations",
+            "reason": "LLM marked this node as omitted without a reason."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.us2023_bcbs.014",
+    "pair_key": "US_NPR_2023__BCBS",
+    "topic_label": "Risk factor identification and model eligibility (RFET)",
+    "members": [
+      {
+        "doc_id": "US_NPR_2023",
+        "groups": [
+          {
+            "group_id": "pa.us2023_bcbs.014.US_NPR_2023.smg01",
+            "label": "Risk factor identification",
+            "node_ids": [
+              "US_NPR_2023:§__.214:p1",
+              "US_NPR_2023:§__.214:p2",
+              "US_NPR_2023:§__.214:p3",
+              "US_NPR_2023:§__.214:p4"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.014.US_NPR_2023.smg02",
+            "label": "Risk factor eligibility test",
+            "node_ids": [
+              "US_NPR_2023:§__.214:p5",
+              "US_NPR_2023:§__.214:p6",
+              "US_NPR_2023:§__.214:p7",
+              "US_NPR_2023:§__.214:p8",
+              "US_NPR_2023:§__.214:p9",
+              "US_NPR_2023:§__.214:p10",
+              "US_NPR_2023:§__.214:p11",
+              "US_NPR_2023:§__.214:p12",
+              "US_NPR_2023:§__.214:p13",
+              "US_NPR_2023:§__.214:p14"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.014.US_NPR_2023.smg03",
+            "label": "RFET bucketing approaches",
+            "node_ids": [
+              "US_NPR_2023:§__.214:p15",
+              "US_NPR_2023:§__.214:p16",
+              "US_NPR_2023:§__.214:p17",
+              "US_NPR_2023:§__.214:p18",
+              "US_NPR_2023:§__.214:p19",
+              "US_NPR_2023:§__.214:p20",
+              "US_NPR_2023:§__.214:p21",
+              "US_NPR_2023:§__.214:p22",
+              "US_NPR_2023:§__.214:p23",
+              "US_NPR_2023:§__.214:p24",
+              "US_NPR_2023:§__.214:p25",
+              "US_NPR_2023:§__.214:p26",
+              "US_NPR_2023:§__.214:formula1"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.014.US_NPR_2023.smg04",
+            "label": "Modellable risk factor calibration",
+            "node_ids": [
+              "US_NPR_2023:§__.214:p27"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.014.US_NPR_2023.smg05",
+            "label": "Data for modellable risk factors",
+            "node_ids": [
+              "US_NPR_2023:§__.214:p28",
+              "US_NPR_2023:§__.214:p29",
+              "US_NPR_2023:§__.214:p30",
+              "US_NPR_2023:§__.214:p31",
+              "US_NPR_2023:§__.214:p32",
+              "US_NPR_2023:§__.214:p33",
+              "US_NPR_2023:§__.214:p34",
+              "US_NPR_2023:§__.214:p35",
+              "US_NPR_2023:§__.214:p36",
+              "US_NPR_2023:§__.214:p37",
+              "US_NPR_2023:§__.214:p38",
+              "US_NPR_2023:§__.214:p39",
+              "US_NPR_2023:§__.214:p40"
+            ]
+          }
+        ],
+        "omitted_nodes": [
+          {
+            "node_id": "US_NPR_2023:§__.214",
+            "reason": "LLM marked this node as omitted without a reason."
+          }
+        ]
+      },
+      {
+        "doc_id": "BCBS",
+        "groups": [
+          {
+            "group_id": "pa.us2023_bcbs.014.BCBS.smg01",
+            "label": "Specification of market risk factors",
+            "node_ids": [
+              "MAR31.1",
+              "MAR31.2",
+              "MAR31.3",
+              "MAR31.4",
+              "MAR31.5",
+              "MAR31.6",
+              "MAR31.7",
+              "MAR31.8",
+              "MAR31.9",
+              "MAR31.10",
+              "MAR31.11"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.014.BCBS.smg02",
+            "label": "Model eligibility of risk factors",
+            "node_ids": [
+              "MAR31.12",
+              "MAR31.13",
+              "MAR31.14",
+              "MAR31.15"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.014.BCBS.smg03",
+            "label": "RFET bucketing approach",
+            "node_ids": [
+              "MAR31.16",
+              "MAR31.17",
+              "MAR31.18",
+              "MAR31.19",
+              "MAR31.20",
+              "MAR31.21",
+              "MAR31.22",
+              "MAR31.23",
+              "MAR31.24"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.014.BCBS.smg04",
+            "label": "Principles for modellable risk factors",
+            "node_ids": [
+              "MAR31.25",
+              "MAR31.26"
+            ]
+          }
+        ],
+        "omitted_nodes": [
+          {
+            "node_id": "MAR31#specification-of-market-risk-factors",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR31#model-eligibility-of-risk-factors",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR31#empty18",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR31#empty28",
+            "reason": "LLM marked this node as omitted without a reason."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.us2023_bcbs.015",
+    "pair_key": "US_NPR_2023__BCBS",
+    "topic_label": "Non-default risk capital measure (ES, IMCC, SES)",
+    "members": [
+      {
+        "doc_id": "US_NPR_2023",
+        "groups": [
+          {
+            "group_id": "pa.us2023_bcbs.015.US_NPR_2023.smg01",
+            "label": "Non-default risk capital measure overview",
+            "node_ids": [
+              "US_NPR_2023:§__.215:p1"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.015.US_NPR_2023.smg02",
+            "label": "Expected shortfall calculation standards",
+            "node_ids": [
+              "US_NPR_2023:§__.215:p2",
+              "US_NPR_2023:§__.215:p3",
+              "US_NPR_2023:§__.215:p4",
+              "US_NPR_2023:§__.215:p5",
+              "US_NPR_2023:§__.215:p6",
+              "US_NPR_2023:§__.215:p7",
+              "US_NPR_2023:§__.215:p8",
+              "US_NPR_2023:§__.215:p9",
+              "US_NPR_2023:§__.215:p10",
+              "US_NPR_2023:§__.215:p11",
+              "US_NPR_2023:§__.215:p12",
+              "US_NPR_2023:§__.215:formula1",
+              "US_NPR_2023:§__.215:formula2"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.015.US_NPR_2023.smg03",
+            "label": "Stress period identification",
+            "node_ids": [
+              "US_NPR_2023:§__.215:p13",
+              "US_NPR_2023:§__.215:p14",
+              "US_NPR_2023:§__.215:p15",
+              "US_NPR_2023:§__.215:p16",
+              "US_NPR_2023:§__.215:p17",
+              "US_NPR_2023:§__.215:p18",
+              "US_NPR_2023:§__.215:p19",
+              "US_NPR_2023:§__.215:p20",
+              "US_NPR_2023:§__.215:p21",
+              "US_NPR_2023:§__.215:p22",
+              "US_NPR_2023:§__.215:p23",
+              "US_NPR_2023:§__.215:p24",
+              "US_NPR_2023:§__.215:p25",
+              "US_NPR_2023:§__.215:formula3"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.015.US_NPR_2023.smg04",
+            "label": "Liquidity horizon-adjusted ES measure",
+            "node_ids": [
+              "US_NPR_2023:§__.215:p26",
+              "US_NPR_2023:§__.215:p27",
+              "US_NPR_2023:§__.215:p28",
+              "US_NPR_2023:§__.215:p29",
+              "US_NPR_2023:§__.215:p30",
+              "US_NPR_2023:§__.215:p31",
+              "US_NPR_2023:§__.215:p32",
+              "US_NPR_2023:§__.215:p33",
+              "US_NPR_2023:§__.215:p34",
+              "US_NPR_2023:§__.215:p35",
+              "US_NPR_2023:§__.215:p36",
+              "US_NPR_2023:§__.215:p37",
+              "US_NPR_2023:§__.215:p38",
+              "US_NPR_2023:§__.215:p39",
+              "US_NPR_2023:§__.215:p40",
+              "US_NPR_2023:§__.215:p41",
+              "US_NPR_2023:§__.215:p42",
+              "US_NPR_2023:§__.215:p43",
+              "US_NPR_2023:§__.215:p44",
+              "US_NPR_2023:§__.215:p45",
+              "US_NPR_2023:§__.215:p46",
+              "US_NPR_2023:§__.215:p47",
+              "US_NPR_2023:§__.215:p48",
+              "US_NPR_2023:§__.215:formula4",
+              "US_NPR_2023:§__.215:formula5"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.015.US_NPR_2023.smg05",
+            "label": "Modellable risk factor capital measure",
+            "node_ids": [
+              "US_NPR_2023:§__.215:p49",
+              "US_NPR_2023:§__.215:p50",
+              "US_NPR_2023:§__.215:p51",
+              "US_NPR_2023:§__.215:p52",
+              "US_NPR_2023:§__.215:p53",
+              "US_NPR_2023:§__.215:p54",
+              "US_NPR_2023:§__.215:p55",
+              "US_NPR_2023:§__.215:p56",
+              "US_NPR_2023:§__.215:p57",
+              "US_NPR_2023:§__.215:p58",
+              "US_NPR_2023:§__.215:p59",
+              "US_NPR_2023:§__.215:formula6"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.015.US_NPR_2023.smg06",
+            "label": "Non-modellable risk factor stressed expected shortfall",
+            "node_ids": [
+              "US_NPR_2023:§__.215:p60",
+              "US_NPR_2023:§__.215:p61",
+              "US_NPR_2023:§__.215:p62",
+              "US_NPR_2023:§__.215:p63",
+              "US_NPR_2023:§__.215:p64",
+              "US_NPR_2023:§__.215:p65",
+              "US_NPR_2023:§__.215:p66",
+              "US_NPR_2023:§__.215:p67",
+              "US_NPR_2023:§__.215:p68",
+              "US_NPR_2023:§__.215:p69",
+              "US_NPR_2023:§__.215:p70",
+              "US_NPR_2023:§__.215:p71",
+              "US_NPR_2023:§__.215:p72",
+              "US_NPR_2023:§__.215:p73",
+              "US_NPR_2023:§__.215:p74",
+              "US_NPR_2023:§__.215:formula7"
+            ]
+          }
+        ],
+        "omitted_nodes": [
+          {
+            "node_id": "US_NPR_2023:§__.215",
+            "reason": "LLM marked this node as omitted without a reason."
+          }
+        ]
+      },
+      {
+        "doc_id": "BCBS",
+        "groups": [
+          {
+            "group_id": "pa.us2023_bcbs.015.BCBS.smg01",
+            "label": "Expected shortfall calculation",
+            "node_ids": [
+              "MAR33.1",
+              "MAR33.2",
+              "MAR33.3",
+              "MAR33.4",
+              "MAR33.5",
+              "MAR33.6",
+              "MAR33.7",
+              "MAR33.8",
+              "MAR33.9",
+              "MAR33.10",
+              "MAR33.11",
+              "MAR33.12"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.015.BCBS.smg02",
+            "label": "Capital requirement for modellable risk factors",
+            "node_ids": [
+              "MAR33.13",
+              "MAR33.14",
+              "MAR33.15"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.015.BCBS.smg03",
+            "label": "Capital requirement for non-modellable risk factors",
+            "node_ids": [
+              "MAR33.16",
+              "MAR33.17"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.015.BCBS.smg04",
+            "label": "Capital requirement for model-ineligible trading desks",
+            "node_ids": [
+              "MAR33.40"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.015.BCBS.smg05",
+            "label": "Aggregation of IMA capital requirement",
+            "node_ids": [
+              "MAR33.41",
+              "MAR33.42",
+              "MAR33.43",
+              "MAR33.44",
+              "MAR33.45",
+              "MAR33.46"
+            ]
+          }
+        ],
+        "omitted_nodes": [
+          {
+            "node_id": "MAR33#calculation-of-expected-shortfall",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR33#calculation-of-capital-requirement-for-modellable-risk-factors",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR33#calculation-of-capital-requirement-for-non-modellable-risk-factors",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR33#calculation-of-capital-requirement-for-model-ineligible-trading-desks",
+            "reason": "LLM marked this node as omitted without a reason."
+          },
+          {
+            "node_id": "MAR33#aggregation-of-capital-requirement",
+            "reason": "LLM marked this node as omitted without a reason."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.us2023_bcbs.016",
+    "pair_key": "US_NPR_2023__BCBS",
+    "topic_label": "Default risk capital requirement under IMA",
+    "members": [
+      {
+        "doc_id": "US_NPR_2023",
+        "groups": [
+          {
+            "group_id": "pa.us2023_bcbs.016.US_NPR_2023.smg01",
+            "label": "Non-default risk capital measure overview",
+            "node_ids": [
+              "US_NPR_2023:§__.215:p1"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.016.US_NPR_2023.smg02",
+            "label": "Expected shortfall calculation standards",
+            "node_ids": [
+              "US_NPR_2023:§__.215:p2",
+              "US_NPR_2023:§__.215:p3",
+              "US_NPR_2023:§__.215:p4",
+              "US_NPR_2023:§__.215:p5",
+              "US_NPR_2023:§__.215:p6",
+              "US_NPR_2023:§__.215:p7",
+              "US_NPR_2023:§__.215:p8",
+              "US_NPR_2023:§__.215:p9",
+              "US_NPR_2023:§__.215:p10",
+              "US_NPR_2023:§__.215:p11",
+              "US_NPR_2023:§__.215:p12",
+              "US_NPR_2023:§__.215:formula1",
+              "US_NPR_2023:§__.215:formula2"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.016.US_NPR_2023.smg03",
+            "label": "Stress period identification",
+            "node_ids": [
+              "US_NPR_2023:§__.215:p13",
+              "US_NPR_2023:§__.215:p14",
+              "US_NPR_2023:§__.215:p15",
+              "US_NPR_2023:§__.215:p16",
+              "US_NPR_2023:§__.215:p17",
+              "US_NPR_2023:§__.215:p18",
+              "US_NPR_2023:§__.215:p19",
+              "US_NPR_2023:§__.215:p20",
+              "US_NPR_2023:§__.215:p21",
+              "US_NPR_2023:§__.215:p22",
+              "US_NPR_2023:§__.215:p23",
+              "US_NPR_2023:§__.215:p24",
+              "US_NPR_2023:§__.215:p25",
+              "US_NPR_2023:§__.215:formula3"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.016.US_NPR_2023.smg04",
+            "label": "Liquidity horizon-adjusted ES measure",
+            "node_ids": [
+              "US_NPR_2023:§__.215:p26",
+              "US_NPR_2023:§__.215:p27",
+              "US_NPR_2023:§__.215:p28",
+              "US_NPR_2023:§__.215:p29",
+              "US_NPR_2023:§__.215:p30",
+              "US_NPR_2023:§__.215:p31",
+              "US_NPR_2023:§__.215:p32",
+              "US_NPR_2023:§__.215:p33",
+              "US_NPR_2023:§__.215:p34",
+              "US_NPR_2023:§__.215:p35",
+              "US_NPR_2023:§__.215:p36",
+              "US_NPR_2023:§__.215:p37",
+              "US_NPR_2023:§__.215:p38",
+              "US_NPR_2023:§__.215:p39",
+              "US_NPR_2023:§__.215:p40",
+              "US_NPR_2023:§__.215:p41",
+              "US_NPR_2023:§__.215:p42",
+              "US_NPR_2023:§__.215:p43",
+              "US_NPR_2023:§__.215:p44",
+              "US_NPR_2023:§__.215:p45",
+              "US_NPR_2023:§__.215:p46",
+              "US_NPR_2023:§__.215:p47",
+              "US_NPR_2023:§__.215:p48",
+              "US_NPR_2023:§__.215:formula4",
+              "US_NPR_2023:§__.215:formula5"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.016.US_NPR_2023.smg05",
+            "label": "Modellable risk factor capital measure",
+            "node_ids": [
+              "US_NPR_2023:§__.215:p49",
+              "US_NPR_2023:§__.215:p50",
+              "US_NPR_2023:§__.215:p51",
+              "US_NPR_2023:§__.215:p52",
+              "US_NPR_2023:§__.215:p53",
+              "US_NPR_2023:§__.215:p54",
+              "US_NPR_2023:§__.215:p55",
+              "US_NPR_2023:§__.215:p56",
+              "US_NPR_2023:§__.215:p57",
+              "US_NPR_2023:§__.215:p58",
+              "US_NPR_2023:§__.215:p59",
+              "US_NPR_2023:§__.215:formula6"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.016.US_NPR_2023.smg06",
+            "label": "Non-modellable risk factor stressed expected shortfall",
+            "node_ids": [
+              "US_NPR_2023:§__.215:p60",
+              "US_NPR_2023:§__.215:p61",
+              "US_NPR_2023:§__.215:p62",
+              "US_NPR_2023:§__.215:p63",
+              "US_NPR_2023:§__.215:p64",
+              "US_NPR_2023:§__.215:p65",
+              "US_NPR_2023:§__.215:p66",
+              "US_NPR_2023:§__.215:p67",
+              "US_NPR_2023:§__.215:p68",
+              "US_NPR_2023:§__.215:p69",
+              "US_NPR_2023:§__.215:p70",
+              "US_NPR_2023:§__.215:p71",
+              "US_NPR_2023:§__.215:p72",
+              "US_NPR_2023:§__.215:p73",
+              "US_NPR_2023:§__.215:p74",
+              "US_NPR_2023:§__.215:formula7"
+            ]
+          }
+        ],
+        "omitted_nodes": [
+          {
+            "node_id": "US_NPR_2023:§__.215",
+            "reason": "LLM marked this node as omitted without a reason."
+          }
+        ]
+      },
+      {
+        "doc_id": "BCBS",
+        "groups": [
+          {
+            "group_id": "pa.us2023_bcbs.016.BCBS.smg01",
+            "label": "Default risk model criteria and scope",
+            "node_ids": [
+              "MAR33.18",
+              "MAR33.19",
+              "MAR33.20",
+              "MAR33.21",
+              "MAR33.22",
+              "MAR33.23"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.016.BCBS.smg02",
+            "label": "Obligor-level default risk modelling",
+            "node_ids": [
+              "MAR33.24",
+              "MAR33.25",
+              "MAR33.26",
+              "MAR33.27",
+              "MAR33.28",
+              "MAR33.29",
+              "MAR33.30",
+              "MAR33.31",
+              "MAR33.32",
+              "MAR33.33"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.016.BCBS.smg03",
+            "label": "DRC model validation and approval",
+            "node_ids": [
+              "MAR33.34",
+              "MAR33.35",
+              "MAR33.36"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.016.BCBS.smg04",
+            "label": "PD and LGD data hierarchy",
+            "node_ids": [
+              "MAR33.37",
+              "MAR33.38",
+              "MAR33.39"
+            ]
+          }
+        ],
+        "omitted_nodes": [
+          {
+            "node_id": "MAR33#calculation-of-default-risk-capital-requirement",
+            "reason": "LLM marked this node as omitted without a reason."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.us2023_bcbs.017",
+    "pair_key": "US_NPR_2023__BCBS",
+    "topic_label": "Market risk reporting and disclosures",
+    "members": [
+      {
+        "doc_id": "US_NPR_2023",
+        "groups": [
+          {
+            "group_id": "pa.us2023_bcbs.017.US_NPR_2023.smg01",
+            "label": "Reporting and disclosure scope and governance",
+            "node_ids": [
+              "US_NPR_2023:§__.217:p1",
+              "US_NPR_2023:§__.217:p2",
+              "US_NPR_2023:§__.217:p3",
+              "US_NPR_2023:§__.217:p4",
+              "US_NPR_2023:§__.217:p5"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.017.US_NPR_2023.smg02",
+            "label": "Quarterly public disclosures",
+            "node_ids": [
+              "US_NPR_2023:§__.217:p6",
+              "US_NPR_2023:§__.217:p7",
+              "US_NPR_2023:§__.217:p8",
+              "US_NPR_2023:§__.217:p9",
+              "US_NPR_2023:§__.217:p10"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.017.US_NPR_2023.smg03",
+            "label": "Annual public disclosures",
+            "node_ids": [
+              "US_NPR_2023:§__.217:p11",
+              "US_NPR_2023:§__.217:p12",
+              "US_NPR_2023:§__.217:p13",
+              "US_NPR_2023:§__.217:p14",
+              "US_NPR_2023:§__.217:p15",
+              "US_NPR_2023:§__.217:p16",
+              "US_NPR_2023:§__.217:p17",
+              "US_NPR_2023:§__.217:p18",
+              "US_NPR_2023:§__.217:p19",
+              "US_NPR_2023:§__.217:p20",
+              "US_NPR_2023:§__.217:p21",
+              "US_NPR_2023:§__.217:p22",
+              "US_NPR_2023:§__.217:p23",
+              "US_NPR_2023:§__.217:p24",
+              "US_NPR_2023:§__.217:p25"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.017.US_NPR_2023.smg04",
+            "label": "Public reports",
+            "node_ids": [
+              "US_NPR_2023:§__.217:p26"
+            ]
+          },
+          {
+            "group_id": "pa.us2023_bcbs.017.US_NPR_2023.smg05",
+            "label": "Confidential supervisory reports",
+            "node_ids": [
+              "US_NPR_2023:§__.217:p27",
+              "US_NPR_2023:§__.217:p28",
+              "US_NPR_2023:§__.217:p29",
+              "US_NPR_2023:§__.217:p30",
+              "US_NPR_2023:§__.217:p31",
+              "US_NPR_2023:§__.217:p32",
+              "US_NPR_2023:§__.217:p33",
+              "US_NPR_2023:§__.217:p34",
+              "US_NPR_2023:§__.217:p35",
+              "US_NPR_2023:§__.217:p36",
+              "US_NPR_2023:§__.217:p37",
+              "US_NPR_2023:§__.217:p38",
+              "US_NPR_2023:§__.217:p39",
+              "US_NPR_2023:§__.217:p40"
+            ]
+          }
+        ],
+        "omitted_nodes": [
+          {
+            "node_id": "US_NPR_2023:§__.217",
+            "reason": "LLM marked this node as omitted without a reason."
+          }
+        ]
+      },
+      {
+        "doc_id": "BCBS",
+        "groups": [
+          {
+            "group_id": "pa.us2023_bcbs.017.BCBS.smg01",
+            "label": "Aggregation of IMA capital requirement",
+            "node_ids": [
+              "MAR33.41",
+              "MAR33.42",
+              "MAR33.43",
+              "MAR33.44",
+              "MAR33.45",
+              "MAR33.46"
+            ]
+          }
+        ],
+        "omitted_nodes": [
+          {
+            "node_id": "MAR33#aggregation-of-capital-requirement",
+            "reason": "LLM marked this node as omitted without a reason."
+          }
+        ]
+      }
+    ]
+  }
+]

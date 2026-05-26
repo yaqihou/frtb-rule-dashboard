@@ -1,0 +1,2867 @@
+[
+  {
+    "alignment_id": "pa.us2026_bcbs.001",
+    "pair_key": "US_NPR_2026__BCBS",
+    "topic_label": "Scope and applicability of market risk capital requirements",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.us2026_bcbs.001.ga01",
+        "group_label": "measurement framework purpose",
+        "relation": "partial_overlap",
+        "member_groups": [
+          {
+            "doc_id": "US_NPR_2026",
+            "group_ids": [
+              "pa.us2026_bcbs.001.US_NPR_2026.smg01"
+            ],
+            "node_ids": [
+              "US_NPR_2026:\u00a7__.201:p1",
+              "US_NPR_2026:\u00a7__.201:p2",
+              "US_NPR_2026:\u00a7__.201:p3"
+            ]
+          },
+          {
+            "doc_id": "BCBS",
+            "group_ids": [
+              "pa.us2026_bcbs.001.BCBS.smg02"
+            ],
+            "node_ids": [
+              "MAR11.7",
+              "MAR11.8",
+              "MAR11.9",
+              "MAR12.1",
+              "MAR12.2",
+              "MAR12.3",
+              "MAR12.4",
+              "MAR12.5",
+              "MAR12.6"
+            ]
+          }
+        ],
+        "rationale": "The member groups address the same broad topic, but the documents differ in drafting scope, level of detail, or jurisdiction-specific implementation.",
+        "confidence": 0.74
+      },
+      {
+        "group_alignment_id": "pa.us2026_bcbs.001.ga02",
+        "group_label": "applicability scope",
+        "relation": "partial_overlap",
+        "member_groups": [
+          {
+            "doc_id": "US_NPR_2026",
+            "group_ids": [
+              "pa.us2026_bcbs.001.US_NPR_2026.smg02",
+              "pa.us2026_bcbs.001.US_NPR_2026.smg03",
+              "pa.us2026_bcbs.001.US_NPR_2026.smg04"
+            ],
+            "node_ids": [
+              "US_NPR_2026:\u00a7__.201:p4",
+              "US_NPR_2026:\u00a7__.201:p5",
+              "US_NPR_2026:\u00a7__.201:p6",
+              "US_NPR_2026:\u00a7__.201:p7",
+              "US_NPR_2026:\u00a7__.201:p8",
+              "US_NPR_2026:\u00a7__.201:p9",
+              "US_NPR_2026:\u00a7__.201:p10",
+              "US_NPR_2026:\u00a7__.201:p11",
+              "US_NPR_2026:\u00a7__.201:p12",
+              "US_NPR_2026:\u00a7__.201:p13",
+              "US_NPR_2026:\u00a7__.201:p14",
+              "US_NPR_2026:\u00a7__.201:p15",
+              "US_NPR_2026:\u00a7__.201:p16",
+              "US_NPR_2026:\u00a7__.201:p17",
+              "US_NPR_2026:\u00a7__.201:p18"
+            ]
+          },
+          {
+            "doc_id": "BCBS",
+            "group_ids": [
+              "pa.us2026_bcbs.001.BCBS.smg01"
+            ],
+            "node_ids": [
+              "MAR11.1",
+              "MAR11.2",
+              "MAR11.3",
+              "MAR11.4",
+              "MAR11.5",
+              "MAR11.6"
+            ]
+          }
+        ],
+        "rationale": "The member groups address the same broad topic, but the documents differ in drafting scope, level of detail, or jurisdiction-specific implementation.",
+        "confidence": 0.72
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.001.US_NPR_2026.smg05"
+        ],
+        "reason": "US-specific supervisory process or disclosure/reporting requirement with no BCBS counterpart in this alignment_id."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.001.US_NPR_2026.smg06"
+        ],
+        "reason": "No sufficiently specific counterpart in the paired SMGs for this alignment_id."
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.us2026_bcbs.002",
+    "pair_key": "US_NPR_2026__BCBS",
+    "topic_label": "Definitions and terminology for market risk",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.us2026_bcbs.002.ga01",
+        "group_label": "general and calculation terminology",
+        "relation": "partial_overlap",
+        "member_groups": [
+          {
+            "doc_id": "US_NPR_2026",
+            "group_ids": [
+              "pa.us2026_bcbs.002.US_NPR_2026.smg01",
+              "pa.us2026_bcbs.002.US_NPR_2026.smg02"
+            ],
+            "node_ids": [
+              "US_NPR_2026:\u00a7__.202:p1",
+              "US_NPR_2026:\u00a7__.202:p2",
+              "US_NPR_2026:\u00a7__.202:p3",
+              "US_NPR_2026:\u00a7__.202:p4",
+              "US_NPR_2026:\u00a7__.202:p5",
+              "US_NPR_2026:\u00a7__.202:p6",
+              "US_NPR_2026:\u00a7__.202:p7",
+              "US_NPR_2026:\u00a7__.202:p8",
+              "US_NPR_2026:\u00a7__.202:p9",
+              "US_NPR_2026:\u00a7__.202:p10",
+              "US_NPR_2026:\u00a7__.202:p11",
+              "US_NPR_2026:\u00a7__.202:p12"
+            ]
+          },
+          {
+            "doc_id": "BCBS",
+            "group_ids": [
+              "pa.us2026_bcbs.002.BCBS.smg01",
+              "pa.us2026_bcbs.002.BCBS.smg03",
+              "pa.us2026_bcbs.002.BCBS.smg04"
+            ],
+            "node_ids": [
+              "MAR10.1",
+              "MAR10.2",
+              "MAR10.3",
+              "MAR10.4",
+              "MAR10.9",
+              "MAR10.10",
+              "MAR10.11",
+              "MAR10.12",
+              "MAR10.13",
+              "MAR10.14",
+              "MAR10.15",
+              "MAR10.16",
+              "MAR10.17",
+              "MAR10.18",
+              "MAR10.19",
+              "MAR10.20"
+            ]
+          }
+        ],
+        "rationale": "The member groups address the same broad topic, but the documents differ in drafting scope, level of detail, or jurisdiction-specific implementation.",
+        "confidence": 0.72
+      },
+      {
+        "group_alignment_id": "pa.us2026_bcbs.002.ga02",
+        "group_label": "financial instrument and securitization terminology",
+        "relation": "partial_overlap",
+        "member_groups": [
+          {
+            "doc_id": "US_NPR_2026",
+            "group_ids": [
+              "pa.us2026_bcbs.002.US_NPR_2026.smg03",
+              "pa.us2026_bcbs.002.US_NPR_2026.smg04",
+              "pa.us2026_bcbs.002.US_NPR_2026.smg12"
+            ],
+            "node_ids": [
+              "US_NPR_2026:\u00a7__.202:p13",
+              "US_NPR_2026:\u00a7__.202:p14",
+              "US_NPR_2026:\u00a7__.202:p15",
+              "US_NPR_2026:\u00a7__.202:p16",
+              "US_NPR_2026:\u00a7__.202:p17",
+              "US_NPR_2026:\u00a7__.202:p18",
+              "US_NPR_2026:\u00a7__.202:p19",
+              "US_NPR_2026:\u00a7__.202:p20",
+              "US_NPR_2026:\u00a7__.202:p21",
+              "US_NPR_2026:\u00a7__.202:p22",
+              "US_NPR_2026:\u00a7__.202:p96",
+              "US_NPR_2026:\u00a7__.202:p97",
+              "US_NPR_2026:\u00a7__.202:p98",
+              "US_NPR_2026:\u00a7__.202:p99",
+              "US_NPR_2026:\u00a7__.202:p100",
+              "US_NPR_2026:\u00a7__.202:p101",
+              "US_NPR_2026:\u00a7__.202:p102",
+              "US_NPR_2026:\u00a7__.202:p103",
+              "US_NPR_2026:\u00a7__.202:p104",
+              "US_NPR_2026:\u00a7__.202:p105",
+              "US_NPR_2026:\u00a7__.202:p106",
+              "US_NPR_2026:\u00a7__.202:p107",
+              "US_NPR_2026:\u00a7__.202:p108",
+              "US_NPR_2026:\u00a7__.202:p109",
+              "US_NPR_2026:\u00a7__.202:p110",
+              "US_NPR_2026:\u00a7__.202:p111",
+              "US_NPR_2026:\u00a7__.202:p112",
+              "US_NPR_2026:\u00a7__.202:p113"
+            ]
+          },
+          {
+            "doc_id": "BCBS",
+            "group_ids": [
+              "pa.us2026_bcbs.002.BCBS.smg02"
+            ],
+            "node_ids": [
+              "MAR10.5",
+              "MAR10.6",
+              "MAR10.7",
+              "MAR10.8"
+            ]
+          }
+        ],
+        "rationale": "The member groups address the same broad topic, but the documents differ in drafting scope, level of detail, or jurisdiction-specific implementation.",
+        "confidence": 0.67
+      },
+      {
+        "group_alignment_id": "pa.us2026_bcbs.002.ga03",
+        "group_label": "CVA terminology",
+        "relation": "partial_overlap",
+        "member_groups": [
+          {
+            "doc_id": "US_NPR_2026",
+            "group_ids": [
+              "pa.us2026_bcbs.002.US_NPR_2026.smg08",
+              "pa.us2026_bcbs.002.US_NPR_2026.smg09"
+            ],
+            "node_ids": [
+              "US_NPR_2026:\u00a7__.202:p48",
+              "US_NPR_2026:\u00a7__.202:p49",
+              "US_NPR_2026:\u00a7__.202:p50",
+              "US_NPR_2026:\u00a7__.202:p51",
+              "US_NPR_2026:\u00a7__.202:p52",
+              "US_NPR_2026:\u00a7__.202:p53",
+              "US_NPR_2026:\u00a7__.202:p54",
+              "US_NPR_2026:\u00a7__.202:p55",
+              "US_NPR_2026:\u00a7__.202:p56",
+              "US_NPR_2026:\u00a7__.202:p57",
+              "US_NPR_2026:\u00a7__.202:p58",
+              "US_NPR_2026:\u00a7__.202:p59",
+              "US_NPR_2026:\u00a7__.202:p60",
+              "US_NPR_2026:\u00a7__.202:p61",
+              "US_NPR_2026:\u00a7__.202:p62",
+              "US_NPR_2026:\u00a7__.202:p63",
+              "US_NPR_2026:\u00a7__.202:p64",
+              "US_NPR_2026:\u00a7__.202:p65",
+              "US_NPR_2026:\u00a7__.202:p66",
+              "US_NPR_2026:\u00a7__.202:p67",
+              "US_NPR_2026:\u00a7__.202:p68",
+              "US_NPR_2026:\u00a7__.202:p69",
+              "US_NPR_2026:\u00a7__.202:p70",
+              "US_NPR_2026:\u00a7__.202:p71",
+              "US_NPR_2026:\u00a7__.202:p72",
+              "US_NPR_2026:\u00a7__.202:p73",
+              "US_NPR_2026:\u00a7__.202:p74",
+              "US_NPR_2026:\u00a7__.202:p75",
+              "US_NPR_2026:\u00a7__.202:p76",
+              "US_NPR_2026:\u00a7__.202:p77",
+              "US_NPR_2026:\u00a7__.202:p78",
+              "US_NPR_2026:\u00a7__.202:p79",
+              "US_NPR_2026:\u00a7__.202:p80",
+              "US_NPR_2026:\u00a7__.202:p81",
+              "US_NPR_2026:\u00a7__.202:p82",
+              "US_NPR_2026:\u00a7__.202:p83",
+              "US_NPR_2026:\u00a7__.202:p84"
+            ]
+          },
+          {
+            "doc_id": "BCBS",
+            "group_ids": [
+              "pa.us2026_bcbs.002.BCBS.smg08"
+            ],
+            "node_ids": [
+              "MAR10.34",
+              "MAR10.35"
+            ]
+          }
+        ],
+        "rationale": "The member groups address the same broad topic, but the documents differ in drafting scope, level of detail, or jurisdiction-specific implementation.",
+        "confidence": 0.69
+      },
+      {
+        "group_alignment_id": "pa.us2026_bcbs.002.ga04",
+        "group_label": "hedging and diversification terminology",
+        "relation": "related_topic",
+        "member_groups": [
+          {
+            "doc_id": "US_NPR_2026",
+            "group_ids": [
+              "pa.us2026_bcbs.002.US_NPR_2026.smg16"
+            ],
+            "node_ids": [
+              "US_NPR_2026:\u00a7__.202:p141",
+              "US_NPR_2026:\u00a7__.202:p142",
+              "US_NPR_2026:\u00a7__.202:p143",
+              "US_NPR_2026:\u00a7__.202:p144",
+              "US_NPR_2026:\u00a7__.202:p145",
+              "US_NPR_2026:\u00a7__.202:p146",
+              "US_NPR_2026:\u00a7__.202:p147",
+              "US_NPR_2026:\u00a7__.202:p148",
+              "US_NPR_2026:\u00a7__.202:p149",
+              "US_NPR_2026:\u00a7__.202:p150",
+              "US_NPR_2026:\u00a7__.202:p151",
+              "US_NPR_2026:\u00a7__.202:p152",
+              "US_NPR_2026:\u00a7__.202:p153",
+              "US_NPR_2026:\u00a7__.202:p154",
+              "US_NPR_2026:\u00a7__.202:p155",
+              "US_NPR_2026:\u00a7__.202:p156",
+              "US_NPR_2026:\u00a7__.202:p157",
+              "US_NPR_2026:\u00a7__.202:p158",
+              "US_NPR_2026:\u00a7__.202:p159",
+              "US_NPR_2026:\u00a7__.202:p160",
+              "US_NPR_2026:\u00a7__.202:p161"
+            ]
+          },
+          {
+            "doc_id": "BCBS",
+            "group_ids": [
+              "pa.us2026_bcbs.002.BCBS.smg05"
+            ],
+            "node_ids": [
+              "MAR10.21",
+              "MAR10.22",
+              "MAR10.23",
+              "MAR10.24",
+              "MAR10.25"
+            ]
+          }
+        ],
+        "rationale": "The member groups are substantively related, but the connection is indirect or only covers part of the SMG content.",
+        "confidence": 0.63
+      },
+      {
+        "group_alignment_id": "pa.us2026_bcbs.002.ga05",
+        "group_label": "risk factor eligibility terminology",
+        "relation": "related_topic",
+        "member_groups": [
+          {
+            "doc_id": "US_NPR_2026",
+            "group_ids": [
+              "pa.us2026_bcbs.002.US_NPR_2026.smg17"
+            ],
+            "node_ids": [
+              "US_NPR_2026:\u00a7__.202:p162",
+              "US_NPR_2026:\u00a7__.202:p163",
+              "US_NPR_2026:\u00a7__.202:p164",
+              "US_NPR_2026:\u00a7__.202:p165",
+              "US_NPR_2026:\u00a7__.202:p166",
+              "US_NPR_2026:\u00a7__.202:p167",
+              "US_NPR_2026:\u00a7__.202:p168",
+              "US_NPR_2026:\u00a7__.202:p169",
+              "US_NPR_2026:\u00a7__.202:p170",
+              "US_NPR_2026:\u00a7__.202:p171",
+              "US_NPR_2026:\u00a7__.202:p172",
+              "US_NPR_2026:\u00a7__.202:p173",
+              "US_NPR_2026:\u00a7__.202:p174",
+              "US_NPR_2026:\u00a7__.202:p175",
+              "US_NPR_2026:\u00a7__.202:p176",
+              "US_NPR_2026:\u00a7__.202:p177",
+              "US_NPR_2026:\u00a7__.202:p178",
+              "US_NPR_2026:\u00a7__.202:p179",
+              "US_NPR_2026:\u00a7__.202:p180",
+              "US_NPR_2026:\u00a7__.202:p181",
+              "US_NPR_2026:\u00a7__.202:p182",
+              "US_NPR_2026:\u00a7__.202:p183",
+              "US_NPR_2026:\u00a7__.202:p184",
+              "US_NPR_2026:\u00a7__.202:p185",
+              "US_NPR_2026:\u00a7__.202:p186",
+              "US_NPR_2026:\u00a7__.202:p187",
+              "US_NPR_2026:\u00a7__.202:p188",
+              "US_NPR_2026:\u00a7__.202:p189",
+              "US_NPR_2026:\u00a7__.202:p190",
+              "US_NPR_2026:\u00a7__.202:p191",
+              "US_NPR_2026:\u00a7__.202:p192",
+              "US_NPR_2026:\u00a7__.202:p193",
+              "US_NPR_2026:\u00a7__.202:p194"
+            ]
+          },
+          {
+            "doc_id": "BCBS",
+            "group_ids": [
+              "pa.us2026_bcbs.002.BCBS.smg06"
+            ],
+            "node_ids": [
+              "MAR10.26",
+              "MAR10.27"
+            ]
+          }
+        ],
+        "rationale": "The member groups are substantively related, but the connection is indirect or only covers part of the SMG content.",
+        "confidence": 0.61
+      },
+      {
+        "group_alignment_id": "pa.us2026_bcbs.002.ga06",
+        "group_label": "trading desk and model governance terminology",
+        "relation": "related_topic",
+        "member_groups": [
+          {
+            "doc_id": "US_NPR_2026",
+            "group_ids": [
+              "pa.us2026_bcbs.002.US_NPR_2026.smg18"
+            ],
+            "node_ids": [
+              "US_NPR_2026:\u00a7__.202:p195",
+              "US_NPR_2026:\u00a7__.202:p196",
+              "US_NPR_2026:\u00a7__.202:p197",
+              "US_NPR_2026:\u00a7__.202:p198",
+              "US_NPR_2026:\u00a7__.202:p199",
+              "US_NPR_2026:\u00a7__.202:p200",
+              "US_NPR_2026:\u00a7__.202:p201",
+              "US_NPR_2026:\u00a7__.202:p202",
+              "US_NPR_2026:\u00a7__.202:p203",
+              "US_NPR_2026:\u00a7__.202:p204"
+            ]
+          },
+          {
+            "doc_id": "BCBS",
+            "group_ids": [
+              "pa.us2026_bcbs.002.BCBS.smg07"
+            ],
+            "node_ids": [
+              "MAR10.28",
+              "MAR10.29",
+              "MAR10.30",
+              "MAR10.31",
+              "MAR10.32",
+              "MAR10.33"
+            ]
+          }
+        ],
+        "rationale": "The member groups are substantively related, but the connection is indirect or only covers part of the SMG content.",
+        "confidence": 0.55
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.002.US_NPR_2026.smg05"
+        ],
+        "reason": "No sufficiently specific counterpart in the paired SMGs for this alignment_id."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.002.US_NPR_2026.smg06"
+        ],
+        "reason": "No sufficiently specific counterpart in the paired SMGs for this alignment_id."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.002.US_NPR_2026.smg07"
+        ],
+        "reason": "No sufficiently specific counterpart in the paired SMGs for this alignment_id."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.002.US_NPR_2026.smg10"
+        ],
+        "reason": "No sufficiently specific counterpart in the paired SMGs for this alignment_id."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.002.US_NPR_2026.smg11"
+        ],
+        "reason": "No sufficiently specific counterpart in the paired SMGs for this alignment_id."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.002.US_NPR_2026.smg13"
+        ],
+        "reason": "No sufficiently specific counterpart in the paired SMGs for this alignment_id."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.002.US_NPR_2026.smg14"
+        ],
+        "reason": "No sufficiently specific counterpart in the paired SMGs for this alignment_id."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.002.US_NPR_2026.smg15"
+        ],
+        "reason": "No sufficiently specific counterpart in the paired SMGs for this alignment_id."
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.us2026_bcbs.003",
+    "pair_key": "US_NPR_2026__BCBS",
+    "topic_label": "General requirements and standardised approach structure",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.us2026_bcbs.003.ga01",
+        "group_label": "market risk covered position identification",
+        "relation": "partial_overlap",
+        "member_groups": [
+          {
+            "doc_id": "US_NPR_2026",
+            "group_ids": [
+              "pa.us2026_bcbs.003.US_NPR_2026.smg01",
+              "pa.us2026_bcbs.003.US_NPR_2026.smg02",
+              "pa.us2026_bcbs.003.US_NPR_2026.smg03",
+              "pa.us2026_bcbs.003.US_NPR_2026.smg04"
+            ],
+            "node_ids": [
+              "US_NPR_2026:\u00a7__.203:p1",
+              "US_NPR_2026:\u00a7__.203:p2",
+              "US_NPR_2026:\u00a7__.203:p3",
+              "US_NPR_2026:\u00a7__.203:p4",
+              "US_NPR_2026:\u00a7__.203:p5",
+              "US_NPR_2026:\u00a7__.203:p6",
+              "US_NPR_2026:\u00a7__.203:p7",
+              "US_NPR_2026:\u00a7__.203:p8",
+              "US_NPR_2026:\u00a7__.203:p9",
+              "US_NPR_2026:\u00a7__.203:p10",
+              "US_NPR_2026:\u00a7__.203:p11",
+              "US_NPR_2026:\u00a7__.203:p12"
+            ]
+          },
+          {
+            "doc_id": "BCBS",
+            "group_ids": [
+              "pa.us2026_bcbs.003.BCBS.smg01"
+            ],
+            "node_ids": [
+              "MAR20.1",
+              "MAR20.2",
+              "MAR20.3"
+            ]
+          }
+        ],
+        "rationale": "The member groups address the same broad topic, but the documents differ in drafting scope, level of detail, or jurisdiction-specific implementation.",
+        "confidence": 0.68
+      },
+      {
+        "group_alignment_id": "pa.us2026_bcbs.003.ga02",
+        "group_label": "securitization and correlation trading controls",
+        "relation": "related_topic",
+        "member_groups": [
+          {
+            "doc_id": "US_NPR_2026",
+            "group_ids": [
+              "pa.us2026_bcbs.003.US_NPR_2026.smg16",
+              "pa.us2026_bcbs.003.US_NPR_2026.smg17"
+            ],
+            "node_ids": [
+              "US_NPR_2026:\u00a7__.203:p47",
+              "US_NPR_2026:\u00a7__.203:p48",
+              "US_NPR_2026:\u00a7__.203:p49",
+              "US_NPR_2026:\u00a7__.203:p50",
+              "US_NPR_2026:\u00a7__.203:p51",
+              "US_NPR_2026:\u00a7__.203:p52",
+              "US_NPR_2026:\u00a7__.203:p53",
+              "US_NPR_2026:\u00a7__.203:p54",
+              "US_NPR_2026:\u00a7__.203:p55"
+            ]
+          },
+          {
+            "doc_id": "BCBS",
+            "group_ids": [
+              "pa.us2026_bcbs.003.BCBS.smg03"
+            ],
+            "node_ids": [
+              "MAR20.5"
+            ]
+          }
+        ],
+        "rationale": "The member groups are substantively related, but the connection is indirect or only covers part of the SMG content.",
+        "confidence": 0.51
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.003.US_NPR_2026.smg05"
+        ],
+        "reason": "No sufficiently specific counterpart in the paired SMGs for this alignment_id."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.003.US_NPR_2026.smg06"
+        ],
+        "reason": "No sufficiently specific counterpart in the paired SMGs for this alignment_id."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.003.US_NPR_2026.smg07"
+        ],
+        "reason": "No sufficiently specific counterpart in the paired SMGs for this alignment_id."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.003.US_NPR_2026.smg08"
+        ],
+        "reason": "No sufficiently specific counterpart in the paired SMGs for this alignment_id."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.003.US_NPR_2026.smg09"
+        ],
+        "reason": "No sufficiently specific counterpart in the paired SMGs for this alignment_id."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.003.US_NPR_2026.smg10"
+        ],
+        "reason": "No sufficiently specific counterpart in the paired SMGs for this alignment_id."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.003.US_NPR_2026.smg11"
+        ],
+        "reason": "No sufficiently specific counterpart in the paired SMGs for this alignment_id."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.003.US_NPR_2026.smg12"
+        ],
+        "reason": "No sufficiently specific counterpart in the paired SMGs for this alignment_id."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.003.US_NPR_2026.smg13"
+        ],
+        "reason": "No sufficiently specific counterpart in the paired SMGs for this alignment_id."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.003.US_NPR_2026.smg14"
+        ],
+        "reason": "No sufficiently specific counterpart in the paired SMGs for this alignment_id."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.003.US_NPR_2026.smg15"
+        ],
+        "reason": "No sufficiently specific counterpart in the paired SMGs for this alignment_id."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.003.US_NPR_2026.smg18"
+        ],
+        "reason": "No sufficiently specific counterpart in the paired SMGs for this alignment_id."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.003.US_NPR_2026.smg19"
+        ],
+        "reason": "No sufficiently specific counterpart in the paired SMGs for this alignment_id."
+      },
+      {
+        "doc_id": "BCBS",
+        "group_ids": [
+          "pa.us2026_bcbs.003.BCBS.smg02"
+        ],
+        "reason": "BCBS-only guidance or topic detail that does not have a specific US_NPR_2026 SMG counterpart in this alignment_id."
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.us2026_bcbs.004",
+    "pair_key": "US_NPR_2026__BCBS",
+    "topic_label": "Measure for market risk: standardized vs models-based",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.us2026_bcbs.004.ga01",
+        "group_label": "market risk capital measure structure",
+        "relation": "partial_overlap",
+        "member_groups": [
+          {
+            "doc_id": "US_NPR_2026",
+            "group_ids": [
+              "pa.us2026_bcbs.004.US_NPR_2026.smg01",
+              "pa.us2026_bcbs.004.US_NPR_2026.smg02",
+              "pa.us2026_bcbs.004.US_NPR_2026.smg03",
+              "pa.us2026_bcbs.004.US_NPR_2026.smg04",
+              "pa.us2026_bcbs.004.US_NPR_2026.smg05",
+              "pa.us2026_bcbs.004.US_NPR_2026.smg06",
+              "pa.us2026_bcbs.004.US_NPR_2026.smg07"
+            ],
+            "node_ids": [
+              "US_NPR_2026:\u00a7__.204:p1",
+              "US_NPR_2026:\u00a7__.204:p2",
+              "US_NPR_2026:\u00a7__.204:p3",
+              "US_NPR_2026:\u00a7__.204:p4",
+              "US_NPR_2026:\u00a7__.204:p5",
+              "US_NPR_2026:\u00a7__.204:p6",
+              "US_NPR_2026:\u00a7__.204:p7",
+              "US_NPR_2026:\u00a7__.204:p8",
+              "US_NPR_2026:\u00a7__.204:p9",
+              "US_NPR_2026:\u00a7__.204:p10",
+              "US_NPR_2026:\u00a7__.204:p11",
+              "US_NPR_2026:\u00a7__.204:p12",
+              "US_NPR_2026:\u00a7__.204:p13",
+              "US_NPR_2026:\u00a7__.204:p14",
+              "US_NPR_2026:\u00a7__.204:p15",
+              "US_NPR_2026:\u00a7__.204:p16",
+              "US_NPR_2026:\u00a7__.204:p17",
+              "US_NPR_2026:\u00a7__.204:p18",
+              "US_NPR_2026:\u00a7__.204:p19",
+              "US_NPR_2026:\u00a7__.204:p20",
+              "US_NPR_2026:\u00a7__.204:p21",
+              "US_NPR_2026:\u00a7__.204:p22"
+            ]
+          },
+          {
+            "doc_id": "BCBS",
+            "group_ids": [
+              "pa.us2026_bcbs.004.BCBS.smg01",
+              "pa.us2026_bcbs.004.BCBS.smg02"
+            ],
+            "node_ids": [
+              "MAR20.1",
+              "MAR20.2",
+              "MAR20.3",
+              "MAR20.4"
+            ]
+          }
+        ],
+        "rationale": "The member groups address the same broad topic, but the documents differ in drafting scope, level of detail, or jurisdiction-specific implementation.",
+        "confidence": 0.72
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.004.US_NPR_2026.smg08"
+        ],
+        "reason": "No sufficiently specific counterpart in the paired SMGs for this alignment_id."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.004.US_NPR_2026.smg09"
+        ],
+        "reason": "US-specific supervisory process or disclosure/reporting requirement with no BCBS counterpart in this alignment_id."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.004.US_NPR_2026.smg10"
+        ],
+        "reason": "No sufficiently specific counterpart in the paired SMGs for this alignment_id."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.004.US_NPR_2026.smg11"
+        ],
+        "reason": "No sufficiently specific counterpart in the paired SMGs for this alignment_id."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.004.US_NPR_2026.smg12"
+        ],
+        "reason": "No sufficiently specific counterpart in the paired SMGs for this alignment_id."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.004.US_NPR_2026.smg13"
+        ],
+        "reason": "No sufficiently specific counterpart in the paired SMGs for this alignment_id."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.004.US_NPR_2026.smg14"
+        ],
+        "reason": "No sufficiently specific counterpart in the paired SMGs for this alignment_id."
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.us2026_bcbs.005",
+    "pair_key": "US_NPR_2026__BCBS",
+    "topic_label": "Treatment of specific position types and instruments",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.us2026_bcbs.005.ga01",
+        "group_label": "index instruments and multi-underlying options",
+        "relation": "equivalent_topic",
+        "member_groups": [
+          {
+            "doc_id": "US_NPR_2026",
+            "group_ids": [
+              "pa.us2026_bcbs.005.US_NPR_2026.smg04",
+              "pa.us2026_bcbs.005.US_NPR_2026.smg05"
+            ],
+            "node_ids": [
+              "US_NPR_2026:\u00a7__.205:p6",
+              "US_NPR_2026:\u00a7__.205:p7",
+              "US_NPR_2026:\u00a7__.205:p8",
+              "US_NPR_2026:\u00a7__.205:p9",
+              "US_NPR_2026:\u00a7__.205:p10",
+              "US_NPR_2026:\u00a7__.205:p11",
+              "US_NPR_2026:\u00a7__.205:p12",
+              "US_NPR_2026:\u00a7__.205:p13",
+              "US_NPR_2026:\u00a7__.205:p14",
+              "US_NPR_2026:\u00a7__.205:p15",
+              "US_NPR_2026:\u00a7__.205:p16",
+              "US_NPR_2026:\u00a7__.205:p17",
+              "US_NPR_2026:\u00a7__.205:p18",
+              "US_NPR_2026:\u00a7__.205:p19",
+              "US_NPR_2026:\u00a7__.205:p20",
+              "US_NPR_2026:\u00a7__.205:p21"
+            ]
+          },
+          {
+            "doc_id": "BCBS",
+            "group_ids": [
+              "pa.us2026_bcbs.005.BCBS.smg01"
+            ],
+            "node_ids": [
+              "MAR21.31",
+              "MAR21.32",
+              "MAR21.33",
+              "MAR21.34"
+            ]
+          }
+        ],
+        "rationale": "The member groups address the same Stage 2 topic at the SMG granularity.",
+        "confidence": 0.82
+      },
+      {
+        "group_alignment_id": "pa.us2026_bcbs.005.ga02",
+        "group_label": "look-through and fund equity treatment",
+        "relation": "partial_overlap",
+        "member_groups": [
+          {
+            "doc_id": "US_NPR_2026",
+            "group_ids": [
+              "pa.us2026_bcbs.005.US_NPR_2026.smg06",
+              "pa.us2026_bcbs.005.US_NPR_2026.smg07",
+              "pa.us2026_bcbs.005.US_NPR_2026.smg08",
+              "pa.us2026_bcbs.005.US_NPR_2026.smg09"
+            ],
+            "node_ids": [
+              "US_NPR_2026:\u00a7__.205:p22",
+              "US_NPR_2026:\u00a7__.205:p23",
+              "US_NPR_2026:\u00a7__.205:p24",
+              "US_NPR_2026:\u00a7__.205:p25",
+              "US_NPR_2026:\u00a7__.205:p26",
+              "US_NPR_2026:\u00a7__.205:p27",
+              "US_NPR_2026:\u00a7__.205:p28",
+              "US_NPR_2026:\u00a7__.205:p29",
+              "US_NPR_2026:\u00a7__.205:p30",
+              "US_NPR_2026:\u00a7__.205:p31",
+              "US_NPR_2026:\u00a7__.205:p32",
+              "US_NPR_2026:\u00a7__.205:p33",
+              "US_NPR_2026:\u00a7__.205:p34",
+              "US_NPR_2026:\u00a7__.205:p35",
+              "US_NPR_2026:\u00a7__.205:p36",
+              "US_NPR_2026:\u00a7__.205:p37",
+              "US_NPR_2026:\u00a7__.205:p38",
+              "US_NPR_2026:\u00a7__.205:p39",
+              "US_NPR_2026:\u00a7__.205:p40"
+            ]
+          },
+          {
+            "doc_id": "BCBS",
+            "group_ids": [
+              "pa.us2026_bcbs.005.BCBS.smg02"
+            ],
+            "node_ids": [
+              "MAR21.35",
+              "MAR21.36",
+              "MAR21.37"
+            ]
+          }
+        ],
+        "rationale": "The member groups address the same broad topic, but the documents differ in drafting scope, level of detail, or jurisdiction-specific implementation.",
+        "confidence": 0.76
+      },
+      {
+        "group_alignment_id": "pa.us2026_bcbs.005.ga03",
+        "group_label": "vega treatment for multi-underlying instruments",
+        "relation": "related_topic",
+        "member_groups": [
+          {
+            "doc_id": "US_NPR_2026",
+            "group_ids": [
+              "pa.us2026_bcbs.005.US_NPR_2026.smg11"
+            ],
+            "node_ids": [
+              "US_NPR_2026:\u00a7__.205:p45",
+              "US_NPR_2026:\u00a7__.205:p46",
+              "US_NPR_2026:\u00a7__.205:p47",
+              "US_NPR_2026:\u00a7__.205:p48",
+              "US_NPR_2026:\u00a7__.205:p49"
+            ]
+          },
+          {
+            "doc_id": "BCBS",
+            "group_ids": [
+              "pa.us2026_bcbs.005.BCBS.smg03"
+            ],
+            "node_ids": [
+              "MAR21.38"
+            ]
+          }
+        ],
+        "rationale": "The member groups are substantively related, but the connection is indirect or only covers part of the SMG content.",
+        "confidence": 0.58
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.005.US_NPR_2026.smg01"
+        ],
+        "reason": "No sufficiently specific counterpart in the paired SMGs for this alignment_id."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.005.US_NPR_2026.smg02"
+        ],
+        "reason": "No sufficiently specific counterpart in the paired SMGs for this alignment_id."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.005.US_NPR_2026.smg03"
+        ],
+        "reason": "No sufficiently specific counterpart in the paired SMGs for this alignment_id."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.005.US_NPR_2026.smg10"
+        ],
+        "reason": "No sufficiently specific counterpart in the paired SMGs for this alignment_id."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.005.US_NPR_2026.smg12"
+        ],
+        "reason": "No sufficiently specific counterpart in the paired SMGs for this alignment_id."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.005.US_NPR_2026.smg13"
+        ],
+        "reason": "No sufficiently specific counterpart in the paired SMGs for this alignment_id."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.005.US_NPR_2026.smg14"
+        ],
+        "reason": "No sufficiently specific counterpart in the paired SMGs for this alignment_id."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.005.US_NPR_2026.smg15"
+        ],
+        "reason": "No sufficiently specific counterpart in the paired SMGs for this alignment_id."
+      },
+      {
+        "doc_id": "BCBS",
+        "group_ids": [
+          "pa.us2026_bcbs.005.BCBS.smg04"
+        ],
+        "reason": "BCBS-only guidance or topic detail that does not have a specific US_NPR_2026 SMG counterpart in this alignment_id."
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.us2026_bcbs.006",
+    "pair_key": "US_NPR_2026__BCBS",
+    "topic_label": "Sensitivities-based method: overview and aggregation",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.us2026_bcbs.006.ga01",
+        "group_label": "SBM overview and instrument scope",
+        "relation": "partial_overlap",
+        "member_groups": [
+          {
+            "doc_id": "US_NPR_2026",
+            "group_ids": [
+              "pa.us2026_bcbs.006.US_NPR_2026.smg01",
+              "pa.us2026_bcbs.006.US_NPR_2026.smg02",
+              "pa.us2026_bcbs.006.US_NPR_2026.smg03"
+            ],
+            "node_ids": [
+              "US_NPR_2026:\u00a7__.206:p1",
+              "US_NPR_2026:\u00a7__.206:p2",
+              "US_NPR_2026:\u00a7__.206:p3",
+              "US_NPR_2026:\u00a7__.206:p4",
+              "US_NPR_2026:\u00a7__.206:p5",
+              "US_NPR_2026:\u00a7__.206:p6",
+              "US_NPR_2026:\u00a7__.206:p7",
+              "US_NPR_2026:\u00a7__.206:p8",
+              "US_NPR_2026:\u00a7__.206:p9",
+              "US_NPR_2026:\u00a7__.206:p10",
+              "US_NPR_2026:\u00a7__.206:p11",
+              "US_NPR_2026:\u00a7__.206:p12",
+              "US_NPR_2026:\u00a7__.206:p13"
+            ]
+          },
+          {
+            "doc_id": "BCBS",
+            "group_ids": [
+              "pa.us2026_bcbs.006.BCBS.smg01",
+              "pa.us2026_bcbs.006.BCBS.smg02",
+              "pa.us2026_bcbs.006.BCBS.smg03"
+            ],
+            "node_ids": [
+              "MAR21.1",
+              "MAR21.2",
+              "MAR21.3"
+            ]
+          }
+        ],
+        "rationale": "The member groups address the same broad topic, but the documents differ in drafting scope, level of detail, or jurisdiction-specific implementation.",
+        "confidence": 0.75
+      },
+      {
+        "group_alignment_id": "pa.us2026_bcbs.006.ga02",
+        "group_label": "delta and vega capital requirements",
+        "relation": "equivalent_topic",
+        "member_groups": [
+          {
+            "doc_id": "US_NPR_2026",
+            "group_ids": [
+              "pa.us2026_bcbs.006.US_NPR_2026.smg04",
+              "pa.us2026_bcbs.006.US_NPR_2026.smg05",
+              "pa.us2026_bcbs.006.US_NPR_2026.smg06"
+            ],
+            "node_ids": [
+              "US_NPR_2026:\u00a7__.206:p14",
+              "US_NPR_2026:\u00a7__.206:p15",
+              "US_NPR_2026:\u00a7__.206:p16",
+              "US_NPR_2026:\u00a7__.206:p17",
+              "US_NPR_2026:\u00a7__.206:p18",
+              "US_NPR_2026:\u00a7__.206:p19",
+              "US_NPR_2026:\u00a7__.206:p20",
+              "US_NPR_2026:\u00a7__.206:p21",
+              "US_NPR_2026:\u00a7__.206:formula1",
+              "US_NPR_2026:\u00a7__.206:p22",
+              "US_NPR_2026:\u00a7__.206:formula2",
+              "US_NPR_2026:\u00a7__.206:p23",
+              "US_NPR_2026:\u00a7__.206:p24",
+              "US_NPR_2026:\u00a7__.206:formula3",
+              "US_NPR_2026:\u00a7__.206:p25",
+              "US_NPR_2026:\u00a7__.206:p26",
+              "US_NPR_2026:\u00a7__.206:p27",
+              "US_NPR_2026:\u00a7__.206:formula4",
+              "US_NPR_2026:\u00a7__.206:p28",
+              "US_NPR_2026:\u00a7__.206:formula5"
+            ]
+          },
+          {
+            "doc_id": "BCBS",
+            "group_ids": [
+              "pa.us2026_bcbs.006.BCBS.smg04"
+            ],
+            "node_ids": [
+              "MAR21.4"
+            ]
+          }
+        ],
+        "rationale": "The member groups address the same Stage 2 topic at the SMG granularity.",
+        "confidence": 0.84
+      },
+      {
+        "group_alignment_id": "pa.us2026_bcbs.006.ga03",
+        "group_label": "curvature capital requirement",
+        "relation": "equivalent_topic",
+        "member_groups": [
+          {
+            "doc_id": "US_NPR_2026",
+            "group_ids": [
+              "pa.us2026_bcbs.006.US_NPR_2026.smg07"
+            ],
+            "node_ids": [
+              "US_NPR_2026:\u00a7__.206:p29",
+              "US_NPR_2026:\u00a7__.206:p30",
+              "US_NPR_2026:\u00a7__.206:formula6",
+              "US_NPR_2026:\u00a7__.206:p31",
+              "US_NPR_2026:\u00a7__.206:p32",
+              "US_NPR_2026:\u00a7__.206:p33",
+              "US_NPR_2026:\u00a7__.206:p34",
+              "US_NPR_2026:\u00a7__.206:p35",
+              "US_NPR_2026:\u00a7__.206:p36",
+              "US_NPR_2026:\u00a7__.206:p37",
+              "US_NPR_2026:\u00a7__.206:p38",
+              "US_NPR_2026:\u00a7__.206:p39",
+              "US_NPR_2026:\u00a7__.206:p40",
+              "US_NPR_2026:\u00a7__.206:p41",
+              "US_NPR_2026:\u00a7__.206:p42",
+              "US_NPR_2026:\u00a7__.206:formula7",
+              "US_NPR_2026:\u00a7__.206:p43"
+            ]
+          },
+          {
+            "doc_id": "BCBS",
+            "group_ids": [
+              "pa.us2026_bcbs.006.BCBS.smg05"
+            ],
+            "node_ids": [
+              "MAR21.5"
+            ]
+          }
+        ],
+        "rationale": "The member groups address the same Stage 2 topic at the SMG granularity.",
+        "confidence": 0.86
+      },
+      {
+        "group_alignment_id": "pa.us2026_bcbs.006.ga04",
+        "group_label": "SBM aggregation and correlation scenarios",
+        "relation": "equivalent_topic",
+        "member_groups": [
+          {
+            "doc_id": "US_NPR_2026",
+            "group_ids": [
+              "pa.us2026_bcbs.006.US_NPR_2026.smg08",
+              "pa.us2026_bcbs.006.US_NPR_2026.smg09"
+            ],
+            "node_ids": [
+              "US_NPR_2026:\u00a7__.206:p44",
+              "US_NPR_2026:\u00a7__.206:p45",
+              "US_NPR_2026:\u00a7__.206:p46",
+              "US_NPR_2026:\u00a7__.206:p47",
+              "US_NPR_2026:\u00a7__.206:formula8",
+              "US_NPR_2026:\u00a7__.206:p48",
+              "US_NPR_2026:\u00a7__.206:p49",
+              "US_NPR_2026:\u00a7__.206:p50",
+              "US_NPR_2026:\u00a7__.206:p51",
+              "US_NPR_2026:\u00a7__.206:formula9"
+            ]
+          },
+          {
+            "doc_id": "BCBS",
+            "group_ids": [
+              "pa.us2026_bcbs.006.BCBS.smg06"
+            ],
+            "node_ids": [
+              "MAR21.6",
+              "MAR21.7"
+            ]
+          }
+        ],
+        "rationale": "The member groups address the same Stage 2 topic at the SMG granularity.",
+        "confidence": 0.82
+      }
+    ],
+    "unmatched_groups": []
+  },
+  {
+    "alignment_id": "pa.us2026_bcbs.007",
+    "pair_key": "US_NPR_2026__BCBS",
+    "topic_label": "Sensitivity calculation methods: delta, vega, curvature",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.us2026_bcbs.007.ga01",
+        "group_label": "sensitivity computation requirements",
+        "relation": "partial_overlap",
+        "member_groups": [
+          {
+            "doc_id": "US_NPR_2026",
+            "group_ids": [
+              "pa.us2026_bcbs.007.US_NPR_2026.smg01",
+              "pa.us2026_bcbs.007.US_NPR_2026.smg02"
+            ],
+            "node_ids": [
+              "US_NPR_2026:\u00a7__.207:p1",
+              "US_NPR_2026:\u00a7__.207:p2",
+              "US_NPR_2026:\u00a7__.207:p3",
+              "US_NPR_2026:\u00a7__.207:p4",
+              "US_NPR_2026:\u00a7__.207:p5",
+              "US_NPR_2026:\u00a7__.207:p6",
+              "US_NPR_2026:\u00a7__.207:p7",
+              "US_NPR_2026:\u00a7__.207:p8",
+              "US_NPR_2026:\u00a7__.207:p9",
+              "US_NPR_2026:\u00a7__.207:p10",
+              "US_NPR_2026:\u00a7__.207:p11",
+              "US_NPR_2026:\u00a7__.207:p12",
+              "US_NPR_2026:\u00a7__.207:p13"
+            ]
+          },
+          {
+            "doc_id": "BCBS",
+            "group_ids": [
+              "pa.us2026_bcbs.007.BCBS.smg01",
+              "pa.us2026_bcbs.007.BCBS.smg02",
+              "pa.us2026_bcbs.007.BCBS.smg05"
+            ],
+            "node_ids": [
+              "MAR21.15",
+              "MAR21.16",
+              "MAR21.17",
+              "MAR21.18",
+              "MAR21.27",
+              "MAR21.28",
+              "MAR21.29",
+              "MAR21.30"
+            ]
+          }
+        ],
+        "rationale": "The member groups address the same broad topic, but the documents differ in drafting scope, level of detail, or jurisdiction-specific implementation.",
+        "confidence": 0.78
+      },
+      {
+        "group_alignment_id": "pa.us2026_bcbs.007.ga02",
+        "group_label": "delta sensitivity definitions",
+        "relation": "equivalent_topic",
+        "member_groups": [
+          {
+            "doc_id": "US_NPR_2026",
+            "group_ids": [
+              "pa.us2026_bcbs.007.US_NPR_2026.smg03",
+              "pa.us2026_bcbs.007.US_NPR_2026.smg04"
+            ],
+            "node_ids": [
+              "US_NPR_2026:\u00a7__.207:p14",
+              "US_NPR_2026:\u00a7__.207:formula1",
+              "US_NPR_2026:\u00a7__.207:p15",
+              "US_NPR_2026:\u00a7__.207:formula2",
+              "US_NPR_2026:\u00a7__.207:p16",
+              "US_NPR_2026:\u00a7__.207:p17",
+              "US_NPR_2026:\u00a7__.207:formula3",
+              "US_NPR_2026:\u00a7__.207:p18",
+              "US_NPR_2026:\u00a7__.207:formula4",
+              "US_NPR_2026:\u00a7__.207:p19",
+              "US_NPR_2026:\u00a7__.207:formula5",
+              "US_NPR_2026:\u00a7__.207:p20",
+              "US_NPR_2026:\u00a7__.207:formula6"
+            ]
+          },
+          {
+            "doc_id": "BCBS",
+            "group_ids": [
+              "pa.us2026_bcbs.007.BCBS.smg03"
+            ],
+            "node_ids": [
+              "MAR21.19",
+              "MAR21.20",
+              "MAR21.21",
+              "MAR21.22",
+              "MAR21.23",
+              "MAR21.24"
+            ]
+          }
+        ],
+        "rationale": "The member groups address the same Stage 2 topic at the SMG granularity.",
+        "confidence": 0.86
+      },
+      {
+        "group_alignment_id": "pa.us2026_bcbs.007.ga03",
+        "group_label": "vega sensitivity definitions",
+        "relation": "equivalent_topic",
+        "member_groups": [
+          {
+            "doc_id": "US_NPR_2026",
+            "group_ids": [
+              "pa.us2026_bcbs.007.US_NPR_2026.smg05"
+            ],
+            "node_ids": [
+              "US_NPR_2026:\u00a7__.207:p21",
+              "US_NPR_2026:\u00a7__.207:p22",
+              "US_NPR_2026:\u00a7__.207:formula7",
+              "US_NPR_2026:\u00a7__.207:p23",
+              "US_NPR_2026:\u00a7__.207:p24",
+              "US_NPR_2026:\u00a7__.207:p25"
+            ]
+          },
+          {
+            "doc_id": "BCBS",
+            "group_ids": [
+              "pa.us2026_bcbs.007.BCBS.smg04"
+            ],
+            "node_ids": [
+              "MAR21.25",
+              "MAR21.26"
+            ]
+          }
+        ],
+        "rationale": "The member groups address the same Stage 2 topic at the SMG granularity.",
+        "confidence": 0.85
+      }
+    ],
+    "unmatched_groups": []
+  },
+  {
+    "alignment_id": "pa.us2026_bcbs.008",
+    "pair_key": "US_NPR_2026__BCBS",
+    "topic_label": "SBM risk factor definitions across risk classes",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.us2026_bcbs.008.ga01",
+        "group_label": "risk factor definitions across risk classes",
+        "relation": "equivalent_topic",
+        "member_groups": [
+          {
+            "doc_id": "US_NPR_2026",
+            "group_ids": [
+              "pa.us2026_bcbs.008.US_NPR_2026.smg01",
+              "pa.us2026_bcbs.008.US_NPR_2026.smg02",
+              "pa.us2026_bcbs.008.US_NPR_2026.smg03",
+              "pa.us2026_bcbs.008.US_NPR_2026.smg04",
+              "pa.us2026_bcbs.008.US_NPR_2026.smg05",
+              "pa.us2026_bcbs.008.US_NPR_2026.smg06",
+              "pa.us2026_bcbs.008.US_NPR_2026.smg07",
+              "pa.us2026_bcbs.008.US_NPR_2026.smg08",
+              "pa.us2026_bcbs.008.US_NPR_2026.smg09",
+              "pa.us2026_bcbs.008.US_NPR_2026.smg10",
+              "pa.us2026_bcbs.008.US_NPR_2026.smg11",
+              "pa.us2026_bcbs.008.US_NPR_2026.smg12",
+              "pa.us2026_bcbs.008.US_NPR_2026.smg13",
+              "pa.us2026_bcbs.008.US_NPR_2026.smg14",
+              "pa.us2026_bcbs.008.US_NPR_2026.smg15",
+              "pa.us2026_bcbs.008.US_NPR_2026.smg16"
+            ],
+            "node_ids": [
+              "US_NPR_2026:\u00a7__.208:p1",
+              "US_NPR_2026:\u00a7__.208:p2",
+              "US_NPR_2026:\u00a7__.208:p3",
+              "US_NPR_2026:\u00a7__.208:p4",
+              "US_NPR_2026:\u00a7__.208:p5",
+              "US_NPR_2026:\u00a7__.208:p6",
+              "US_NPR_2026:\u00a7__.208:p7",
+              "US_NPR_2026:\u00a7__.208:p8",
+              "US_NPR_2026:\u00a7__.208:p9",
+              "US_NPR_2026:\u00a7__.208:p10",
+              "US_NPR_2026:\u00a7__.208:p11",
+              "US_NPR_2026:\u00a7__.208:p12",
+              "US_NPR_2026:\u00a7__.208:p13",
+              "US_NPR_2026:\u00a7__.208:p14",
+              "US_NPR_2026:\u00a7__.208:p15",
+              "US_NPR_2026:\u00a7__.208:p16",
+              "US_NPR_2026:\u00a7__.208:p17",
+              "US_NPR_2026:\u00a7__.208:p18",
+              "US_NPR_2026:\u00a7__.208:p19",
+              "US_NPR_2026:\u00a7__.208:p20",
+              "US_NPR_2026:\u00a7__.208:p21",
+              "US_NPR_2026:\u00a7__.208:p22",
+              "US_NPR_2026:\u00a7__.208:p23",
+              "US_NPR_2026:\u00a7__.208:p24",
+              "US_NPR_2026:\u00a7__.208:p25",
+              "US_NPR_2026:\u00a7__.208:p26",
+              "US_NPR_2026:\u00a7__.208:p27",
+              "US_NPR_2026:\u00a7__.208:p28",
+              "US_NPR_2026:\u00a7__.208:p29",
+              "US_NPR_2026:\u00a7__.208:p30",
+              "US_NPR_2026:\u00a7__.208:p31",
+              "US_NPR_2026:\u00a7__.208:p32",
+              "US_NPR_2026:\u00a7__.208:p33",
+              "US_NPR_2026:\u00a7__.208:p34",
+              "US_NPR_2026:\u00a7__.208:p35",
+              "US_NPR_2026:\u00a7__.208:p36",
+              "US_NPR_2026:\u00a7__.208:p37",
+              "US_NPR_2026:\u00a7__.208:p38",
+              "US_NPR_2026:\u00a7__.208:p39",
+              "US_NPR_2026:\u00a7__.208:p40",
+              "US_NPR_2026:\u00a7__.208:p41",
+              "US_NPR_2026:\u00a7__.208:p42",
+              "US_NPR_2026:\u00a7__.208:p43",
+              "US_NPR_2026:\u00a7__.208:p44",
+              "US_NPR_2026:\u00a7__.208:p45",
+              "US_NPR_2026:\u00a7__.208:p46",
+              "US_NPR_2026:\u00a7__.208:p47",
+              "US_NPR_2026:\u00a7__.208:p48",
+              "US_NPR_2026:\u00a7__.208:p49",
+              "US_NPR_2026:\u00a7__.208:p50",
+              "US_NPR_2026:\u00a7__.208:p51"
+            ]
+          },
+          {
+            "doc_id": "BCBS",
+            "group_ids": [
+              "pa.us2026_bcbs.008.BCBS.smg01"
+            ],
+            "node_ids": [
+              "MAR21.8",
+              "MAR21.9",
+              "MAR21.10",
+              "MAR21.11",
+              "MAR21.12",
+              "MAR21.13",
+              "MAR21.14"
+            ]
+          }
+        ],
+        "rationale": "The member groups address the same Stage 2 topic at the SMG granularity.",
+        "confidence": 0.87
+      }
+    ],
+    "unmatched_groups": []
+  },
+  {
+    "alignment_id": "pa.us2026_bcbs.009",
+    "pair_key": "US_NPR_2026__BCBS",
+    "topic_label": "SBM buckets, risk weights, and correlation parameters (delta/vega/curvature)",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.us2026_bcbs.009.ga01",
+        "group_label": "delta bucket framework",
+        "relation": "partial_overlap",
+        "member_groups": [
+          {
+            "doc_id": "US_NPR_2026",
+            "group_ids": [
+              "pa.us2026_bcbs.009.US_NPR_2026.smg01",
+              "pa.us2026_bcbs.009.US_NPR_2026.smg02"
+            ],
+            "node_ids": [
+              "US_NPR_2026:\u00a7__.209:p1",
+              "US_NPR_2026:\u00a7__.209:p2",
+              "US_NPR_2026:\u00a7__.209:p3",
+              "US_NPR_2026:\u00a7__.209:formula1",
+              "US_NPR_2026:\u00a7__.209:p4",
+              "US_NPR_2026:\u00a7__.209:p5"
+            ]
+          },
+          {
+            "doc_id": "BCBS",
+            "group_ids": [
+              "pa.us2026_bcbs.009.BCBS.smg01"
+            ],
+            "node_ids": [
+              "MAR21.39",
+              "MAR21.40"
+            ]
+          }
+        ],
+        "rationale": "The member groups address the same broad topic, but the documents differ in drafting scope, level of detail, or jurisdiction-specific implementation.",
+        "confidence": 0.73
+      },
+      {
+        "group_alignment_id": "pa.us2026_bcbs.009.ga02",
+        "group_label": "delta GIRR buckets and correlations",
+        "relation": "equivalent_topic",
+        "member_groups": [
+          {
+            "doc_id": "US_NPR_2026",
+            "group_ids": [
+              "pa.us2026_bcbs.009.US_NPR_2026.smg03"
+            ],
+            "node_ids": [
+              "US_NPR_2026:\u00a7__.209:p6",
+              "US_NPR_2026:\u00a7__.209:p7",
+              "US_NPR_2026:\u00a7__.209:p8",
+              "US_NPR_2026:\u00a7__.209:formula2",
+              "US_NPR_2026:\u00a7__.209:p9",
+              "US_NPR_2026:\u00a7__.209:p10",
+              "US_NPR_2026:\u00a7__.209:p11",
+              "US_NPR_2026:\u00a7__.209:p12",
+              "US_NPR_2026:\u00a7__.209:p13",
+              "US_NPR_2026:\u00a7__.209:p14",
+              "US_NPR_2026:\u00a7__.209:p15",
+              "US_NPR_2026:\u00a7__.209:p16",
+              "US_NPR_2026:\u00a7__.209:p17",
+              "US_NPR_2026:\u00a7__.209:p18",
+              "US_NPR_2026:\u00a7__.209:formula3",
+              "US_NPR_2026:\u00a7__.209:formula4",
+              "US_NPR_2026:\u00a7__.209:p19",
+              "US_NPR_2026:\u00a7__.209:p20",
+              "US_NPR_2026:\u00a7__.209:formula5",
+              "US_NPR_2026:\u00a7__.209:p21",
+              "US_NPR_2026:\u00a7__.209:formula6",
+              "US_NPR_2026:\u00a7__.209:p22",
+              "US_NPR_2026:\u00a7__.209:formula7",
+              "US_NPR_2026:\u00a7__.209:p23",
+              "US_NPR_2026:\u00a7__.209:formula8",
+              "US_NPR_2026:\u00a7__.209:formula9",
+              "US_NPR_2026:\u00a7__.209:formula10",
+              "US_NPR_2026:\u00a7__.209:formula11",
+              "US_NPR_2026:\u00a7__.209:p24",
+              "US_NPR_2026:\u00a7__.209:p25",
+              "US_NPR_2026:\u00a7__.209:formula12",
+              "US_NPR_2026:\u00a7__.209:p26",
+              "US_NPR_2026:\u00a7__.209:p27",
+              "US_NPR_2026:\u00a7__.209:formula13",
+              "US_NPR_2026:\u00a7__.209:formula14",
+              "US_NPR_2026:\u00a7__.209:p28",
+              "US_NPR_2026:\u00a7__.209:formula15",
+              "US_NPR_2026:\u00a7__.209:p29",
+              "US_NPR_2026:\u00a7__.209:formula16",
+              "US_NPR_2026:\u00a7__.209:formula17",
+              "US_NPR_2026:\u00a7__.209:formula18",
+              "US_NPR_2026:\u00a7__.209:p30",
+              "US_NPR_2026:\u00a7__.209:p31",
+              "US_NPR_2026:\u00a7__.209:formula19",
+              "US_NPR_2026:\u00a7__.209:p32",
+              "US_NPR_2026:\u00a7__.209:p33",
+              "US_NPR_2026:\u00a7__.209:formula20",
+              "US_NPR_2026:\u00a7__.209:formula21",
+              "US_NPR_2026:\u00a7__.209:p34",
+              "US_NPR_2026:\u00a7__.209:formula22",
+              "US_NPR_2026:\u00a7__.209:p35",
+              "US_NPR_2026:\u00a7__.209:p36",
+              "US_NPR_2026:\u00a7__.209:p37",
+              "US_NPR_2026:\u00a7__.209:formula23",
+              "US_NPR_2026:\u00a7__.209:p38",
+              "US_NPR_2026:\u00a7__.209:p39",
+              "US_NPR_2026:\u00a7__.209:p40",
+              "US_NPR_2026:\u00a7__.209:p41"
+            ]
+          },
+          {
+            "doc_id": "BCBS",
+            "group_ids": [
+              "pa.us2026_bcbs.009.BCBS.smg02"
+            ],
+            "node_ids": [
+              "MAR21.41",
+              "MAR21.42",
+              "MAR21.43",
+              "MAR21.44",
+              "MAR21.45",
+              "MAR21.46",
+              "MAR21.47",
+              "MAR21.48",
+              "MAR21.49",
+              "MAR21.50"
+            ]
+          }
+        ],
+        "rationale": "The member groups address the same Stage 2 topic at the SMG granularity.",
+        "confidence": 0.82
+      },
+      {
+        "group_alignment_id": "pa.us2026_bcbs.009.ga03",
+        "group_label": "delta CSR buckets and correlations",
+        "relation": "partial_overlap",
+        "member_groups": [
+          {
+            "doc_id": "US_NPR_2026",
+            "group_ids": [
+              "pa.us2026_bcbs.009.US_NPR_2026.smg04"
+            ],
+            "node_ids": [
+              "US_NPR_2026:\u00a7__.209:p42",
+              "US_NPR_2026:\u00a7__.209:p43",
+              "US_NPR_2026:\u00a7__.209:p44",
+              "US_NPR_2026:\u00a7__.209:p45"
+            ]
+          },
+          {
+            "doc_id": "BCBS",
+            "group_ids": [
+              "pa.us2026_bcbs.009.BCBS.smg03",
+              "pa.us2026_bcbs.009.BCBS.smg04",
+              "pa.us2026_bcbs.009.BCBS.smg05"
+            ],
+            "node_ids": [
+              "MAR21.51",
+              "MAR21.52",
+              "MAR21.53",
+              "MAR21.54",
+              "MAR21.55",
+              "MAR21.56",
+              "MAR21.57",
+              "MAR21.58",
+              "MAR21.59",
+              "MAR21.60",
+              "MAR21.61",
+              "MAR21.62",
+              "MAR21.63",
+              "MAR21.64",
+              "MAR21.65",
+              "MAR21.66",
+              "MAR21.67",
+              "MAR21.68",
+              "MAR21.69",
+              "MAR21.70",
+              "MAR21.71"
+            ]
+          }
+        ],
+        "rationale": "The member groups address the same broad topic, but the documents differ in drafting scope, level of detail, or jurisdiction-specific implementation.",
+        "confidence": 0.72
+      },
+      {
+        "group_alignment_id": "pa.us2026_bcbs.009.ga04",
+        "group_label": "equity buckets and correlations",
+        "relation": "partial_overlap",
+        "member_groups": [
+          {
+            "doc_id": "US_NPR_2026",
+            "group_ids": [
+              "pa.us2026_bcbs.009.US_NPR_2026.smg05"
+            ],
+            "node_ids": [
+              "US_NPR_2026:\u00a7__.209:p46",
+              "US_NPR_2026:\u00a7__.209:p47",
+              "US_NPR_2026:\u00a7__.209:p48",
+              "US_NPR_2026:\u00a7__.209:formula24",
+              "US_NPR_2026:\u00a7__.209:p49",
+              "US_NPR_2026:\u00a7__.209:p50",
+              "US_NPR_2026:\u00a7__.209:p51",
+              "US_NPR_2026:\u00a7__.209:p52",
+              "US_NPR_2026:\u00a7__.209:p53",
+              "US_NPR_2026:\u00a7__.209:p54"
+            ]
+          },
+          {
+            "doc_id": "BCBS",
+            "group_ids": [
+              "pa.us2026_bcbs.009.BCBS.smg06"
+            ],
+            "node_ids": [
+              "MAR21.72",
+              "MAR21.73",
+              "MAR21.74",
+              "MAR21.75",
+              "MAR21.76",
+              "MAR21.77",
+              "MAR21.78",
+              "MAR21.79",
+              "MAR21.80"
+            ]
+          }
+        ],
+        "rationale": "The member groups address the same broad topic, but the documents differ in drafting scope, level of detail, or jurisdiction-specific implementation.",
+        "confidence": 0.7
+      },
+      {
+        "group_alignment_id": "pa.us2026_bcbs.009.ga05",
+        "group_label": "commodity buckets and correlations",
+        "relation": "equivalent_topic",
+        "member_groups": [
+          {
+            "doc_id": "US_NPR_2026",
+            "group_ids": [
+              "pa.us2026_bcbs.009.US_NPR_2026.smg06"
+            ],
+            "node_ids": [
+              "US_NPR_2026:\u00a7__.209:p55",
+              "US_NPR_2026:\u00a7__.209:p56",
+              "US_NPR_2026:\u00a7__.209:formula25",
+              "US_NPR_2026:\u00a7__.209:p57",
+              "US_NPR_2026:\u00a7__.209:p58",
+              "US_NPR_2026:\u00a7__.209:formula26",
+              "US_NPR_2026:\u00a7__.209:formula27",
+              "US_NPR_2026:\u00a7__.209:formula28",
+              "US_NPR_2026:\u00a7__.209:p59",
+              "US_NPR_2026:\u00a7__.209:p60",
+              "US_NPR_2026:\u00a7__.209:p61",
+              "US_NPR_2026:\u00a7__.209:p62",
+              "US_NPR_2026:\u00a7__.209:p63",
+              "US_NPR_2026:\u00a7__.209:p64"
+            ]
+          },
+          {
+            "doc_id": "BCBS",
+            "group_ids": [
+              "pa.us2026_bcbs.009.BCBS.smg07"
+            ],
+            "node_ids": [
+              "MAR21.81",
+              "MAR21.82",
+              "MAR21.83",
+              "MAR21.84",
+              "MAR21.85"
+            ]
+          }
+        ],
+        "rationale": "The member groups address the same Stage 2 topic at the SMG granularity.",
+        "confidence": 0.81
+      },
+      {
+        "group_alignment_id": "pa.us2026_bcbs.009.ga06",
+        "group_label": "vega buckets, weights, and correlations",
+        "relation": "partial_overlap",
+        "member_groups": [
+          {
+            "doc_id": "US_NPR_2026",
+            "group_ids": [
+              "pa.us2026_bcbs.009.US_NPR_2026.smg07",
+              "pa.us2026_bcbs.009.US_NPR_2026.smg08",
+              "pa.us2026_bcbs.009.US_NPR_2026.smg09"
+            ],
+            "node_ids": [
+              "US_NPR_2026:\u00a7__.209:p65",
+              "US_NPR_2026:\u00a7__.209:p66",
+              "US_NPR_2026:\u00a7__.209:p67",
+              "US_NPR_2026:\u00a7__.209:p68",
+              "US_NPR_2026:\u00a7__.209:formula29",
+              "US_NPR_2026:\u00a7__.209:p69",
+              "US_NPR_2026:\u00a7__.209:p70",
+              "US_NPR_2026:\u00a7__.209:formula30",
+              "US_NPR_2026:\u00a7__.209:formula31",
+              "US_NPR_2026:\u00a7__.209:p71",
+              "US_NPR_2026:\u00a7__.209:p72",
+              "US_NPR_2026:\u00a7__.209:p73",
+              "US_NPR_2026:\u00a7__.209:formula32",
+              "US_NPR_2026:\u00a7__.209:formula33",
+              "US_NPR_2026:\u00a7__.209:formula34",
+              "US_NPR_2026:\u00a7__.209:p74",
+              "US_NPR_2026:\u00a7__.209:p75"
+            ]
+          },
+          {
+            "doc_id": "BCBS",
+            "group_ids": [
+              "pa.us2026_bcbs.009.BCBS.smg09"
+            ],
+            "node_ids": [
+              "MAR21.90",
+              "MAR21.91",
+              "MAR21.92",
+              "MAR21.93",
+              "MAR21.94",
+              "MAR21.95"
+            ]
+          }
+        ],
+        "rationale": "The member groups address the same broad topic, but the documents differ in drafting scope, level of detail, or jurisdiction-specific implementation.",
+        "confidence": 0.78
+      },
+      {
+        "group_alignment_id": "pa.us2026_bcbs.009.ga07",
+        "group_label": "curvature buckets, weights, and correlations",
+        "relation": "partial_overlap",
+        "member_groups": [
+          {
+            "doc_id": "US_NPR_2026",
+            "group_ids": [
+              "pa.us2026_bcbs.009.US_NPR_2026.smg10",
+              "pa.us2026_bcbs.009.US_NPR_2026.smg11",
+              "pa.us2026_bcbs.009.US_NPR_2026.smg12"
+            ],
+            "node_ids": [
+              "US_NPR_2026:\u00a7__.209:p76",
+              "US_NPR_2026:\u00a7__.209:p77",
+              "US_NPR_2026:\u00a7__.209:p78",
+              "US_NPR_2026:\u00a7__.209:p79",
+              "US_NPR_2026:\u00a7__.209:p80",
+              "US_NPR_2026:\u00a7__.209:p81",
+              "US_NPR_2026:\u00a7__.209:p82",
+              "US_NPR_2026:\u00a7__.209:p83",
+              "US_NPR_2026:\u00a7__.209:p84",
+              "US_NPR_2026:\u00a7__.209:p85",
+              "US_NPR_2026:\u00a7__.209:p86",
+              "US_NPR_2026:\u00a7__.209:p87",
+              "US_NPR_2026:\u00a7__.209:p88",
+              "US_NPR_2026:\u00a7__.209:p89",
+              "US_NPR_2026:\u00a7__.209:formula35",
+              "US_NPR_2026:\u00a7__.209:p90",
+              "US_NPR_2026:\u00a7__.209:p91",
+              "US_NPR_2026:\u00a7__.209:formula36",
+              "US_NPR_2026:\u00a7__.209:p92",
+              "US_NPR_2026:\u00a7__.209:p93",
+              "US_NPR_2026:\u00a7__.209:formula37",
+              "US_NPR_2026:\u00a7__.209:p94",
+              "US_NPR_2026:\u00a7__.209:p95",
+              "US_NPR_2026:\u00a7__.209:p96",
+              "US_NPR_2026:\u00a7__.209:formula38",
+              "US_NPR_2026:\u00a7__.209:p97",
+              "US_NPR_2026:\u00a7__.209:p98"
+            ]
+          },
+          {
+            "doc_id": "BCBS",
+            "group_ids": [
+              "pa.us2026_bcbs.009.BCBS.smg10"
+            ],
+            "node_ids": [
+              "MAR21.96",
+              "MAR21.97",
+              "MAR21.98",
+              "MAR21.99",
+              "MAR21.100",
+              "MAR21.101"
+            ]
+          }
+        ],
+        "rationale": "The member groups address the same broad topic, but the documents differ in drafting scope, level of detail, or jurisdiction-specific implementation.",
+        "confidence": 0.78
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "BCBS",
+        "group_ids": [
+          "pa.us2026_bcbs.009.BCBS.smg08"
+        ],
+        "reason": "BCBS-only guidance or topic detail that does not have a specific US_NPR_2026 SMG counterpart in this alignment_id."
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.us2026_bcbs.010",
+    "pair_key": "US_NPR_2026__BCBS",
+    "topic_label": "Default risk capital requirement (DRC)",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.us2026_bcbs.010.ga01",
+        "group_label": "DRC overview and instrument scope",
+        "relation": "partial_overlap",
+        "member_groups": [
+          {
+            "doc_id": "US_NPR_2026",
+            "group_ids": [
+              "pa.us2026_bcbs.010.US_NPR_2026.smg01"
+            ],
+            "node_ids": [
+              "US_NPR_2026:\u00a7__.210:p1"
+            ]
+          },
+          {
+            "doc_id": "BCBS",
+            "group_ids": [
+              "pa.us2026_bcbs.010.BCBS.smg01",
+              "pa.us2026_bcbs.010.BCBS.smg02",
+              "pa.us2026_bcbs.010.BCBS.smg03"
+            ],
+            "node_ids": [
+              "MAR22.1",
+              "MAR22.2",
+              "MAR22.3",
+              "MAR22.4",
+              "MAR22.5",
+              "MAR22.6",
+              "MAR22.7",
+              "MAR22.8"
+            ]
+          }
+        ],
+        "rationale": "The member groups address the same broad topic, but the documents differ in drafting scope, level of detail, or jurisdiction-specific implementation.",
+        "confidence": 0.76
+      },
+      {
+        "group_alignment_id": "pa.us2026_bcbs.010.ga02",
+        "group_label": "DRC for non-securitization positions",
+        "relation": "equivalent_topic",
+        "member_groups": [
+          {
+            "doc_id": "US_NPR_2026",
+            "group_ids": [
+              "pa.us2026_bcbs.010.US_NPR_2026.smg02",
+              "pa.us2026_bcbs.010.US_NPR_2026.smg03",
+              "pa.us2026_bcbs.010.US_NPR_2026.smg04",
+              "pa.us2026_bcbs.010.US_NPR_2026.smg05",
+              "pa.us2026_bcbs.010.US_NPR_2026.smg06"
+            ],
+            "node_ids": [
+              "US_NPR_2026:\u00a7__.210:p2",
+              "US_NPR_2026:\u00a7__.210:p3",
+              "US_NPR_2026:\u00a7__.210:p4",
+              "US_NPR_2026:\u00a7__.210:p5",
+              "US_NPR_2026:\u00a7__.210:p6",
+              "US_NPR_2026:\u00a7__.210:p7",
+              "US_NPR_2026:\u00a7__.210:p8",
+              "US_NPR_2026:\u00a7__.210:p9",
+              "US_NPR_2026:\u00a7__.210:p10",
+              "US_NPR_2026:\u00a7__.210:p11",
+              "US_NPR_2026:\u00a7__.210:p12",
+              "US_NPR_2026:\u00a7__.210:p13",
+              "US_NPR_2026:\u00a7__.210:p14",
+              "US_NPR_2026:\u00a7__.210:p15",
+              "US_NPR_2026:\u00a7__.210:p16",
+              "US_NPR_2026:\u00a7__.210:formula1",
+              "US_NPR_2026:\u00a7__.210:p17",
+              "US_NPR_2026:\u00a7__.210:p18",
+              "US_NPR_2026:\u00a7__.210:p19",
+              "US_NPR_2026:\u00a7__.210:p20",
+              "US_NPR_2026:\u00a7__.210:p21",
+              "US_NPR_2026:\u00a7__.210:p22",
+              "US_NPR_2026:\u00a7__.210:p23",
+              "US_NPR_2026:\u00a7__.210:p24",
+              "US_NPR_2026:\u00a7__.210:p25",
+              "US_NPR_2026:\u00a7__.210:p26",
+              "US_NPR_2026:\u00a7__.210:p27",
+              "US_NPR_2026:\u00a7__.210:p28",
+              "US_NPR_2026:\u00a7__.210:p29",
+              "US_NPR_2026:\u00a7__.210:p30",
+              "US_NPR_2026:\u00a7__.210:p31",
+              "US_NPR_2026:\u00a7__.210:p32",
+              "US_NPR_2026:\u00a7__.210:p33",
+              "US_NPR_2026:\u00a7__.210:p34",
+              "US_NPR_2026:\u00a7__.210:p35",
+              "US_NPR_2026:\u00a7__.210:p36",
+              "US_NPR_2026:\u00a7__.210:p37",
+              "US_NPR_2026:\u00a7__.210:p38",
+              "US_NPR_2026:\u00a7__.210:p39",
+              "US_NPR_2026:\u00a7__.210:p40",
+              "US_NPR_2026:\u00a7__.210:p41",
+              "US_NPR_2026:\u00a7__.210:p42",
+              "US_NPR_2026:\u00a7__.210:p43",
+              "US_NPR_2026:\u00a7__.210:p44",
+              "US_NPR_2026:\u00a7__.210:formula2",
+              "US_NPR_2026:\u00a7__.210:formula3",
+              "US_NPR_2026:\u00a7__.210:p45"
+            ]
+          },
+          {
+            "doc_id": "BCBS",
+            "group_ids": [
+              "pa.us2026_bcbs.010.BCBS.smg04",
+              "pa.us2026_bcbs.010.BCBS.smg05",
+              "pa.us2026_bcbs.010.BCBS.smg06"
+            ],
+            "node_ids": [
+              "MAR22.9",
+              "MAR22.10",
+              "MAR22.11",
+              "MAR22.12",
+              "MAR22.13",
+              "MAR22.14",
+              "MAR22.15",
+              "MAR22.16",
+              "MAR22.17",
+              "MAR22.18",
+              "MAR22.19",
+              "MAR22.20",
+              "MAR22.21",
+              "MAR22.22",
+              "MAR22.23",
+              "MAR22.24",
+              "MAR22.25",
+              "MAR22.26"
+            ]
+          }
+        ],
+        "rationale": "The member groups address the same Stage 2 topic at the SMG granularity.",
+        "confidence": 0.83
+      },
+      {
+        "group_alignment_id": "pa.us2026_bcbs.010.ga03",
+        "group_label": "DRC for securitization non-CTP positions",
+        "relation": "equivalent_topic",
+        "member_groups": [
+          {
+            "doc_id": "US_NPR_2026",
+            "group_ids": [
+              "pa.us2026_bcbs.010.US_NPR_2026.smg07"
+            ],
+            "node_ids": [
+              "US_NPR_2026:\u00a7__.210:p46",
+              "US_NPR_2026:\u00a7__.210:p47",
+              "US_NPR_2026:\u00a7__.210:p48",
+              "US_NPR_2026:\u00a7__.210:p49",
+              "US_NPR_2026:\u00a7__.210:p50",
+              "US_NPR_2026:\u00a7__.210:p51",
+              "US_NPR_2026:\u00a7__.210:p52",
+              "US_NPR_2026:\u00a7__.210:p53",
+              "US_NPR_2026:\u00a7__.210:p54",
+              "US_NPR_2026:\u00a7__.210:p55",
+              "US_NPR_2026:\u00a7__.210:p56",
+              "US_NPR_2026:\u00a7__.210:p57",
+              "US_NPR_2026:\u00a7__.210:p58",
+              "US_NPR_2026:\u00a7__.210:formula4",
+              "US_NPR_2026:\u00a7__.210:p59"
+            ]
+          },
+          {
+            "doc_id": "BCBS",
+            "group_ids": [
+              "pa.us2026_bcbs.010.BCBS.smg07",
+              "pa.us2026_bcbs.010.BCBS.smg08",
+              "pa.us2026_bcbs.010.BCBS.smg09"
+            ],
+            "node_ids": [
+              "MAR22.27",
+              "MAR22.28",
+              "MAR22.29",
+              "MAR22.30",
+              "MAR22.31",
+              "MAR22.32",
+              "MAR22.33",
+              "MAR22.34",
+              "MAR22.35"
+            ]
+          }
+        ],
+        "rationale": "The member groups address the same Stage 2 topic at the SMG granularity.",
+        "confidence": 0.82
+      },
+      {
+        "group_alignment_id": "pa.us2026_bcbs.010.ga04",
+        "group_label": "DRC for correlation trading positions",
+        "relation": "equivalent_topic",
+        "member_groups": [
+          {
+            "doc_id": "US_NPR_2026",
+            "group_ids": [
+              "pa.us2026_bcbs.010.US_NPR_2026.smg08",
+              "pa.us2026_bcbs.010.US_NPR_2026.smg09"
+            ],
+            "node_ids": [
+              "US_NPR_2026:\u00a7__.210:p60",
+              "US_NPR_2026:\u00a7__.210:p61",
+              "US_NPR_2026:\u00a7__.210:formula5",
+              "US_NPR_2026:\u00a7__.210:p62",
+              "US_NPR_2026:\u00a7__.210:p63",
+              "US_NPR_2026:\u00a7__.210:p64",
+              "US_NPR_2026:\u00a7__.210:p65",
+              "US_NPR_2026:\u00a7__.210:p66",
+              "US_NPR_2026:\u00a7__.210:p67",
+              "US_NPR_2026:\u00a7__.210:p68",
+              "US_NPR_2026:\u00a7__.210:p69",
+              "US_NPR_2026:\u00a7__.210:formula6",
+              "US_NPR_2026:\u00a7__.210:p70",
+              "US_NPR_2026:\u00a7__.210:formula7"
+            ]
+          },
+          {
+            "doc_id": "BCBS",
+            "group_ids": [
+              "pa.us2026_bcbs.010.BCBS.smg10",
+              "pa.us2026_bcbs.010.BCBS.smg11",
+              "pa.us2026_bcbs.010.BCBS.smg12"
+            ],
+            "node_ids": [
+              "MAR22.36",
+              "MAR22.37",
+              "MAR22.38",
+              "MAR22.39",
+              "MAR22.40",
+              "MAR22.41",
+              "MAR22.42",
+              "MAR22.43",
+              "MAR22.44",
+              "MAR22.45"
+            ]
+          }
+        ],
+        "rationale": "The member groups address the same Stage 2 topic at the SMG granularity.",
+        "confidence": 0.82
+      }
+    ],
+    "unmatched_groups": []
+  },
+  {
+    "alignment_id": "pa.us2026_bcbs.011",
+    "pair_key": "US_NPR_2026__BCBS",
+    "topic_label": "Residual risk add-on (RRAO)",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.us2026_bcbs.011.ga01",
+        "group_label": "RRAO included and excluded positions",
+        "relation": "partial_overlap",
+        "member_groups": [
+          {
+            "doc_id": "US_NPR_2026",
+            "group_ids": [
+              "pa.us2026_bcbs.011.US_NPR_2026.smg01",
+              "pa.us2026_bcbs.011.US_NPR_2026.smg02",
+              "pa.us2026_bcbs.011.US_NPR_2026.smg03",
+              "pa.us2026_bcbs.011.US_NPR_2026.smg04",
+              "pa.us2026_bcbs.011.US_NPR_2026.smg05",
+              "pa.us2026_bcbs.011.US_NPR_2026.smg06"
+            ],
+            "node_ids": [
+              "US_NPR_2026:\u00a7__.211:p1",
+              "US_NPR_2026:\u00a7__.211:p2",
+              "US_NPR_2026:\u00a7__.211:p3",
+              "US_NPR_2026:\u00a7__.211:p4",
+              "US_NPR_2026:\u00a7__.211:p5",
+              "US_NPR_2026:\u00a7__.211:p6",
+              "US_NPR_2026:\u00a7__.211:p7",
+              "US_NPR_2026:\u00a7__.211:p8",
+              "US_NPR_2026:\u00a7__.211:p9",
+              "US_NPR_2026:\u00a7__.211:p10",
+              "US_NPR_2026:\u00a7__.211:p11",
+              "US_NPR_2026:\u00a7__.211:p12",
+              "US_NPR_2026:\u00a7__.211:p13",
+              "US_NPR_2026:\u00a7__.211:p14",
+              "US_NPR_2026:\u00a7__.211:p15",
+              "US_NPR_2026:\u00a7__.211:p16",
+              "US_NPR_2026:\u00a7__.211:p17",
+              "US_NPR_2026:\u00a7__.211:p18",
+              "US_NPR_2026:\u00a7__.211:p19",
+              "US_NPR_2026:\u00a7__.211:p20"
+            ]
+          },
+          {
+            "doc_id": "BCBS",
+            "group_ids": [
+              "pa.us2026_bcbs.011.BCBS.smg01",
+              "pa.us2026_bcbs.011.BCBS.smg02"
+            ],
+            "node_ids": [
+              "MAR23.1",
+              "MAR23.2",
+              "MAR23.3",
+              "MAR23.4",
+              "MAR23.5",
+              "MAR23.6",
+              "MAR23.7"
+            ]
+          }
+        ],
+        "rationale": "The member groups address the same broad topic, but the documents differ in drafting scope, level of detail, or jurisdiction-specific implementation.",
+        "confidence": 0.79
+      },
+      {
+        "group_alignment_id": "pa.us2026_bcbs.011.ga02",
+        "group_label": "RRAO calculation",
+        "relation": "equivalent_topic",
+        "member_groups": [
+          {
+            "doc_id": "US_NPR_2026",
+            "group_ids": [
+              "pa.us2026_bcbs.011.US_NPR_2026.smg07",
+              "pa.us2026_bcbs.011.US_NPR_2026.smg08"
+            ],
+            "node_ids": [
+              "US_NPR_2026:\u00a7__.211:p21",
+              "US_NPR_2026:\u00a7__.211:p22",
+              "US_NPR_2026:\u00a7__.211:p23",
+              "US_NPR_2026:\u00a7__.211:p24"
+            ]
+          },
+          {
+            "doc_id": "BCBS",
+            "group_ids": [
+              "pa.us2026_bcbs.011.BCBS.smg03"
+            ],
+            "node_ids": [
+              "MAR23.8"
+            ]
+          }
+        ],
+        "rationale": "The member groups address the same Stage 2 topic at the SMG granularity.",
+        "confidence": 0.86
+      }
+    ],
+    "unmatched_groups": []
+  },
+  {
+    "alignment_id": "pa.us2026_bcbs.012",
+    "pair_key": "US_NPR_2026__BCBS",
+    "topic_label": "Operational and qualitative requirements for internal models",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.us2026_bcbs.012.ga01",
+        "group_label": "IMA general approval and desk eligibility",
+        "relation": "partial_overlap",
+        "member_groups": [
+          {
+            "doc_id": "US_NPR_2026",
+            "group_ids": [
+              "pa.us2026_bcbs.012.US_NPR_2026.smg01",
+              "pa.us2026_bcbs.012.US_NPR_2026.smg02",
+              "pa.us2026_bcbs.012.US_NPR_2026.smg03",
+              "pa.us2026_bcbs.012.US_NPR_2026.smg04",
+              "pa.us2026_bcbs.012.US_NPR_2026.smg05",
+              "pa.us2026_bcbs.012.US_NPR_2026.smg10"
+            ],
+            "node_ids": [
+              "US_NPR_2026:\u00a7__.212:p1",
+              "US_NPR_2026:\u00a7__.212:p2",
+              "US_NPR_2026:\u00a7__.212:p3",
+              "US_NPR_2026:\u00a7__.212:p4",
+              "US_NPR_2026:\u00a7__.212:p5",
+              "US_NPR_2026:\u00a7__.212:p6",
+              "US_NPR_2026:\u00a7__.212:p7",
+              "US_NPR_2026:\u00a7__.212:p8",
+              "US_NPR_2026:\u00a7__.212:p9",
+              "US_NPR_2026:\u00a7__.212:p10",
+              "US_NPR_2026:\u00a7__.212:p11",
+              "US_NPR_2026:\u00a7__.212:p12",
+              "US_NPR_2026:\u00a7__.212:p13",
+              "US_NPR_2026:\u00a7__.212:p14",
+              "US_NPR_2026:\u00a7__.212:p15",
+              "US_NPR_2026:\u00a7__.212:p16",
+              "US_NPR_2026:\u00a7__.212:p17",
+              "US_NPR_2026:\u00a7__.212:p18",
+              "US_NPR_2026:\u00a7__.212:p19",
+              "US_NPR_2026:\u00a7__.212:p20",
+              "US_NPR_2026:\u00a7__.212:p36"
+            ]
+          },
+          {
+            "doc_id": "BCBS",
+            "group_ids": [
+              "pa.us2026_bcbs.012.BCBS.smg01"
+            ],
+            "node_ids": [
+              "MAR30.1",
+              "MAR30.2",
+              "MAR30.3",
+              "MAR30.4"
+            ]
+          }
+        ],
+        "rationale": "The member groups address the same broad topic, but the documents differ in drafting scope, level of detail, or jurisdiction-specific implementation.",
+        "confidence": 0.69
+      },
+      {
+        "group_alignment_id": "pa.us2026_bcbs.012.ga02",
+        "group_label": "IMA risk management and validation standards",
+        "relation": "partial_overlap",
+        "member_groups": [
+          {
+            "doc_id": "US_NPR_2026",
+            "group_ids": [
+              "pa.us2026_bcbs.012.US_NPR_2026.smg06",
+              "pa.us2026_bcbs.012.US_NPR_2026.smg07",
+              "pa.us2026_bcbs.012.US_NPR_2026.smg08",
+              "pa.us2026_bcbs.012.US_NPR_2026.smg09"
+            ],
+            "node_ids": [
+              "US_NPR_2026:\u00a7__.212:p21",
+              "US_NPR_2026:\u00a7__.212:p22",
+              "US_NPR_2026:\u00a7__.212:p23",
+              "US_NPR_2026:\u00a7__.212:p24",
+              "US_NPR_2026:\u00a7__.212:p25",
+              "US_NPR_2026:\u00a7__.212:p26",
+              "US_NPR_2026:\u00a7__.212:p27",
+              "US_NPR_2026:\u00a7__.212:p28",
+              "US_NPR_2026:\u00a7__.212:p29",
+              "US_NPR_2026:\u00a7__.212:p30",
+              "US_NPR_2026:\u00a7__.212:p31",
+              "US_NPR_2026:\u00a7__.212:p32",
+              "US_NPR_2026:\u00a7__.212:p33",
+              "US_NPR_2026:\u00a7__.212:p34",
+              "US_NPR_2026:\u00a7__.212:p35"
+            ]
+          },
+          {
+            "doc_id": "BCBS",
+            "group_ids": [
+              "pa.us2026_bcbs.012.BCBS.smg02",
+              "pa.us2026_bcbs.012.BCBS.smg03",
+              "pa.us2026_bcbs.012.BCBS.smg04"
+            ],
+            "node_ids": [
+              "MAR30.5",
+              "MAR30.6",
+              "MAR30.7",
+              "MAR30.8",
+              "MAR30.9",
+              "MAR30.10",
+              "MAR30.11",
+              "MAR30.12",
+              "MAR30.13",
+              "MAR30.14",
+              "MAR30.15",
+              "MAR30.16",
+              "MAR30.17",
+              "MAR30.18"
+            ]
+          }
+        ],
+        "rationale": "The member groups address the same broad topic, but the documents differ in drafting scope, level of detail, or jurisdiction-specific implementation.",
+        "confidence": 0.78
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "BCBS",
+        "group_ids": [
+          "pa.us2026_bcbs.012.BCBS.smg05"
+        ],
+        "reason": "BCBS-only guidance or topic detail that does not have a specific US_NPR_2026 SMG counterpart in this alignment_id."
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.us2026_bcbs.013",
+    "pair_key": "US_NPR_2026__BCBS",
+    "topic_label": "Trading desk-level backtesting and P&L attribution testing",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.us2026_bcbs.013.ga01",
+        "group_label": "trading desk backtesting requirements",
+        "relation": "partial_overlap",
+        "member_groups": [
+          {
+            "doc_id": "US_NPR_2026",
+            "group_ids": [
+              "pa.us2026_bcbs.013.US_NPR_2026.smg01",
+              "pa.us2026_bcbs.013.US_NPR_2026.smg02",
+              "pa.us2026_bcbs.013.US_NPR_2026.smg03",
+              "pa.us2026_bcbs.013.US_NPR_2026.smg04",
+              "pa.us2026_bcbs.013.US_NPR_2026.smg05"
+            ],
+            "node_ids": [
+              "US_NPR_2026:\u00a7__.213:p1",
+              "US_NPR_2026:\u00a7__.213:p2",
+              "US_NPR_2026:\u00a7__.213:p3",
+              "US_NPR_2026:\u00a7__.213:p4",
+              "US_NPR_2026:\u00a7__.213:p5",
+              "US_NPR_2026:\u00a7__.213:p6",
+              "US_NPR_2026:\u00a7__.213:p7",
+              "US_NPR_2026:\u00a7__.213:p8",
+              "US_NPR_2026:\u00a7__.213:p9",
+              "US_NPR_2026:\u00a7__.213:p10",
+              "US_NPR_2026:\u00a7__.213:p11",
+              "US_NPR_2026:\u00a7__.213:p12",
+              "US_NPR_2026:\u00a7__.213:p13",
+              "US_NPR_2026:\u00a7__.213:p14",
+              "US_NPR_2026:\u00a7__.213:p15"
+            ]
+          },
+          {
+            "doc_id": "BCBS",
+            "group_ids": [
+              "pa.us2026_bcbs.013.BCBS.smg01",
+              "pa.us2026_bcbs.013.BCBS.smg02",
+              "pa.us2026_bcbs.013.BCBS.smg03"
+            ],
+            "node_ids": [
+              "MAR32.1",
+              "MAR32.2",
+              "MAR32.3",
+              "MAR32.4",
+              "MAR32.5",
+              "MAR32.6",
+              "MAR32.7",
+              "MAR32.8",
+              "MAR32.9",
+              "MAR32.10",
+              "MAR32.11",
+              "MAR32.12",
+              "MAR32.13",
+              "MAR32.14",
+              "MAR32.15",
+              "MAR32.16",
+              "MAR32.17",
+              "MAR32.18",
+              "MAR32.19"
+            ]
+          }
+        ],
+        "rationale": "The member groups address the same broad topic, but the documents differ in drafting scope, level of detail, or jurisdiction-specific implementation.",
+        "confidence": 0.8
+      },
+      {
+        "group_alignment_id": "pa.us2026_bcbs.013.ga02",
+        "group_label": "PLA testing and desk eligibility treatment",
+        "relation": "partial_overlap",
+        "member_groups": [
+          {
+            "doc_id": "US_NPR_2026",
+            "group_ids": [
+              "pa.us2026_bcbs.013.US_NPR_2026.smg06",
+              "pa.us2026_bcbs.013.US_NPR_2026.smg07",
+              "pa.us2026_bcbs.013.US_NPR_2026.smg08"
+            ],
+            "node_ids": [
+              "US_NPR_2026:\u00a7__.213:p16",
+              "US_NPR_2026:\u00a7__.213:p17",
+              "US_NPR_2026:\u00a7__.213:p18",
+              "US_NPR_2026:\u00a7__.213:p19",
+              "US_NPR_2026:\u00a7__.213:p20",
+              "US_NPR_2026:\u00a7__.213:p21",
+              "US_NPR_2026:\u00a7__.213:p22",
+              "US_NPR_2026:\u00a7__.213:p23",
+              "US_NPR_2026:\u00a7__.213:p24",
+              "US_NPR_2026:\u00a7__.213:formula1",
+              "US_NPR_2026:\u00a7__.213:p25",
+              "US_NPR_2026:\u00a7__.213:p26",
+              "US_NPR_2026:\u00a7__.213:p27",
+              "US_NPR_2026:\u00a7__.213:p28",
+              "US_NPR_2026:\u00a7__.213:p29",
+              "US_NPR_2026:\u00a7__.213:p30",
+              "US_NPR_2026:\u00a7__.213:p31",
+              "US_NPR_2026:\u00a7__.213:formula2"
+            ]
+          },
+          {
+            "doc_id": "BCBS",
+            "group_ids": [
+              "pa.us2026_bcbs.013.BCBS.smg04",
+              "pa.us2026_bcbs.013.BCBS.smg05",
+              "pa.us2026_bcbs.013.BCBS.smg06",
+              "pa.us2026_bcbs.013.BCBS.smg07",
+              "pa.us2026_bcbs.013.BCBS.smg08",
+              "pa.us2026_bcbs.013.BCBS.smg09",
+              "pa.us2026_bcbs.013.BCBS.smg10",
+              "pa.us2026_bcbs.013.BCBS.smg11"
+            ],
+            "node_ids": [
+              "MAR32.20",
+              "MAR32.21",
+              "MAR32.22",
+              "MAR32.23",
+              "MAR32.24",
+              "MAR32.25",
+              "MAR32.26",
+              "MAR32.27",
+              "MAR32.28",
+              "MAR32.29",
+              "MAR32.30",
+              "MAR32.31",
+              "MAR32.32",
+              "MAR32.33",
+              "MAR32.34",
+              "MAR32.35",
+              "MAR32.36",
+              "MAR32.37",
+              "MAR32.38",
+              "MAR32.39",
+              "MAR32.40",
+              "MAR32.41",
+              "MAR32.42",
+              "MAR32.43",
+              "MAR32.44",
+              "MAR32.45"
+            ]
+          }
+        ],
+        "rationale": "The member groups address the same broad topic, but the documents differ in drafting scope, level of detail, or jurisdiction-specific implementation.",
+        "confidence": 0.78
+      }
+    ],
+    "unmatched_groups": []
+  },
+  {
+    "alignment_id": "pa.us2026_bcbs.014",
+    "pair_key": "US_NPR_2026__BCBS",
+    "topic_label": "Risk factor identification and modellability (IMA)",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.us2026_bcbs.014.ga01",
+        "group_label": "risk factor identification",
+        "relation": "equivalent_topic",
+        "member_groups": [
+          {
+            "doc_id": "US_NPR_2026",
+            "group_ids": [
+              "pa.us2026_bcbs.014.US_NPR_2026.smg01"
+            ],
+            "node_ids": [
+              "US_NPR_2026:\u00a7__.214:p1",
+              "US_NPR_2026:\u00a7__.214:p2",
+              "US_NPR_2026:\u00a7__.214:p3",
+              "US_NPR_2026:\u00a7__.214:p4"
+            ]
+          },
+          {
+            "doc_id": "BCBS",
+            "group_ids": [
+              "pa.us2026_bcbs.014.BCBS.smg01"
+            ],
+            "node_ids": [
+              "MAR31.1",
+              "MAR31.2",
+              "MAR31.3",
+              "MAR31.4",
+              "MAR31.5",
+              "MAR31.6",
+              "MAR31.7",
+              "MAR31.8",
+              "MAR31.9",
+              "MAR31.10",
+              "MAR31.11"
+            ]
+          }
+        ],
+        "rationale": "The member groups address the same Stage 2 topic at the SMG granularity.",
+        "confidence": 0.86
+      },
+      {
+        "group_alignment_id": "pa.us2026_bcbs.014.ga02",
+        "group_label": "risk factor eligibility and modellability",
+        "relation": "partial_overlap",
+        "member_groups": [
+          {
+            "doc_id": "US_NPR_2026",
+            "group_ids": [
+              "pa.us2026_bcbs.014.US_NPR_2026.smg02",
+              "pa.us2026_bcbs.014.US_NPR_2026.smg03",
+              "pa.us2026_bcbs.014.US_NPR_2026.smg04",
+              "pa.us2026_bcbs.014.US_NPR_2026.smg05",
+              "pa.us2026_bcbs.014.US_NPR_2026.smg06",
+              "pa.us2026_bcbs.014.US_NPR_2026.smg07"
+            ],
+            "node_ids": [
+              "US_NPR_2026:\u00a7__.214:p5",
+              "US_NPR_2026:\u00a7__.214:p6",
+              "US_NPR_2026:\u00a7__.214:p7",
+              "US_NPR_2026:\u00a7__.214:p8",
+              "US_NPR_2026:\u00a7__.214:p9",
+              "US_NPR_2026:\u00a7__.214:p10",
+              "US_NPR_2026:\u00a7__.214:p11",
+              "US_NPR_2026:\u00a7__.214:p12",
+              "US_NPR_2026:\u00a7__.214:p13",
+              "US_NPR_2026:\u00a7__.214:p14",
+              "US_NPR_2026:\u00a7__.214:p15",
+              "US_NPR_2026:\u00a7__.214:p16",
+              "US_NPR_2026:\u00a7__.214:p17",
+              "US_NPR_2026:\u00a7__.214:p18",
+              "US_NPR_2026:\u00a7__.214:p19",
+              "US_NPR_2026:\u00a7__.214:p20",
+              "US_NPR_2026:\u00a7__.214:p21",
+              "US_NPR_2026:\u00a7__.214:p22",
+              "US_NPR_2026:\u00a7__.214:p23",
+              "US_NPR_2026:\u00a7__.214:p24",
+              "US_NPR_2026:\u00a7__.214:p25",
+              "US_NPR_2026:\u00a7__.214:p26",
+              "US_NPR_2026:\u00a7__.214:p27",
+              "US_NPR_2026:\u00a7__.214:p28",
+              "US_NPR_2026:\u00a7__.214:p29",
+              "US_NPR_2026:\u00a7__.214:p30",
+              "US_NPR_2026:\u00a7__.214:p31",
+              "US_NPR_2026:\u00a7__.214:p32",
+              "US_NPR_2026:\u00a7__.214:p33",
+              "US_NPR_2026:\u00a7__.214:p34",
+              "US_NPR_2026:\u00a7__.214:p35",
+              "US_NPR_2026:\u00a7__.214:p36",
+              "US_NPR_2026:\u00a7__.214:p37",
+              "US_NPR_2026:\u00a7__.214:formula1",
+              "US_NPR_2026:\u00a7__.214:p38",
+              "US_NPR_2026:\u00a7__.214:p39",
+              "US_NPR_2026:\u00a7__.214:p40",
+              "US_NPR_2026:\u00a7__.214:p41",
+              "US_NPR_2026:\u00a7__.214:p42",
+              "US_NPR_2026:\u00a7__.214:p43",
+              "US_NPR_2026:\u00a7__.214:p44",
+              "US_NPR_2026:\u00a7__.214:p45"
+            ]
+          },
+          {
+            "doc_id": "BCBS",
+            "group_ids": [
+              "pa.us2026_bcbs.014.BCBS.smg02",
+              "pa.us2026_bcbs.014.BCBS.smg03",
+              "pa.us2026_bcbs.014.BCBS.smg04"
+            ],
+            "node_ids": [
+              "MAR31.12",
+              "MAR31.13",
+              "MAR31.14",
+              "MAR31.15",
+              "MAR31.16",
+              "MAR31.17",
+              "MAR31.18",
+              "MAR31.19",
+              "MAR31.20",
+              "MAR31.21",
+              "MAR31.22",
+              "MAR31.23",
+              "MAR31.24",
+              "MAR31.25",
+              "MAR31.26"
+            ]
+          }
+        ],
+        "rationale": "The member groups address the same broad topic, but the documents differ in drafting scope, level of detail, or jurisdiction-specific implementation.",
+        "confidence": 0.82
+      }
+    ],
+    "unmatched_groups": []
+  },
+  {
+    "alignment_id": "pa.us2026_bcbs.015",
+    "pair_key": "US_NPR_2026__BCBS",
+    "topic_label": "Models-based capital: ES, IMCC, SES and aggregation",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.us2026_bcbs.015.ga01",
+        "group_label": "expected shortfall calculation",
+        "relation": "partial_overlap",
+        "member_groups": [
+          {
+            "doc_id": "US_NPR_2026",
+            "group_ids": [
+              "pa.us2026_bcbs.015.US_NPR_2026.smg01",
+              "pa.us2026_bcbs.015.US_NPR_2026.smg02",
+              "pa.us2026_bcbs.015.US_NPR_2026.smg03",
+              "pa.us2026_bcbs.015.US_NPR_2026.smg04",
+              "pa.us2026_bcbs.015.US_NPR_2026.smg05",
+              "pa.us2026_bcbs.015.US_NPR_2026.smg06",
+              "pa.us2026_bcbs.015.US_NPR_2026.smg07"
+            ],
+            "node_ids": [
+              "US_NPR_2026:\u00a7__.215:p1",
+              "US_NPR_2026:\u00a7__.215:p2",
+              "US_NPR_2026:\u00a7__.215:p3",
+              "US_NPR_2026:\u00a7__.215:p4",
+              "US_NPR_2026:\u00a7__.215:p5",
+              "US_NPR_2026:\u00a7__.215:formula1",
+              "US_NPR_2026:\u00a7__.215:formula2",
+              "US_NPR_2026:\u00a7__.215:p6",
+              "US_NPR_2026:\u00a7__.215:p7",
+              "US_NPR_2026:\u00a7__.215:p8",
+              "US_NPR_2026:\u00a7__.215:p9",
+              "US_NPR_2026:\u00a7__.215:p10",
+              "US_NPR_2026:\u00a7__.215:p11",
+              "US_NPR_2026:\u00a7__.215:p12",
+              "US_NPR_2026:\u00a7__.215:p13",
+              "US_NPR_2026:\u00a7__.215:p14",
+              "US_NPR_2026:\u00a7__.215:p15",
+              "US_NPR_2026:\u00a7__.215:formula3",
+              "US_NPR_2026:\u00a7__.215:p16",
+              "US_NPR_2026:\u00a7__.215:p17",
+              "US_NPR_2026:\u00a7__.215:p18",
+              "US_NPR_2026:\u00a7__.215:p19",
+              "US_NPR_2026:\u00a7__.215:p20",
+              "US_NPR_2026:\u00a7__.215:p21",
+              "US_NPR_2026:\u00a7__.215:p22",
+              "US_NPR_2026:\u00a7__.215:p23",
+              "US_NPR_2026:\u00a7__.215:formula4",
+              "US_NPR_2026:\u00a7__.215:p24",
+              "US_NPR_2026:\u00a7__.215:p25",
+              "US_NPR_2026:\u00a7__.215:p26",
+              "US_NPR_2026:\u00a7__.215:p27",
+              "US_NPR_2026:\u00a7__.215:p28",
+              "US_NPR_2026:\u00a7__.215:p29",
+              "US_NPR_2026:\u00a7__.215:p30",
+              "US_NPR_2026:\u00a7__.215:p31",
+              "US_NPR_2026:\u00a7__.215:p32",
+              "US_NPR_2026:\u00a7__.215:p33",
+              "US_NPR_2026:\u00a7__.215:p34",
+              "US_NPR_2026:\u00a7__.215:formula5"
+            ]
+          },
+          {
+            "doc_id": "BCBS",
+            "group_ids": [
+              "pa.us2026_bcbs.015.BCBS.smg01"
+            ],
+            "node_ids": [
+              "MAR33.1",
+              "MAR33.2",
+              "MAR33.3",
+              "MAR33.4",
+              "MAR33.5",
+              "MAR33.6",
+              "MAR33.7",
+              "MAR33.8",
+              "MAR33.9",
+              "MAR33.10",
+              "MAR33.11",
+              "MAR33.12"
+            ]
+          }
+        ],
+        "rationale": "The member groups address the same broad topic, but the documents differ in drafting scope, level of detail, or jurisdiction-specific implementation.",
+        "confidence": 0.79
+      },
+      {
+        "group_alignment_id": "pa.us2026_bcbs.015.ga02",
+        "group_label": "modellable-risk capital and aggregation",
+        "relation": "partial_overlap",
+        "member_groups": [
+          {
+            "doc_id": "US_NPR_2026",
+            "group_ids": [
+              "pa.us2026_bcbs.015.US_NPR_2026.smg08"
+            ],
+            "node_ids": [
+              "US_NPR_2026:\u00a7__.215:p35",
+              "US_NPR_2026:\u00a7__.215:p36",
+              "US_NPR_2026:\u00a7__.215:p37",
+              "US_NPR_2026:\u00a7__.215:p38",
+              "US_NPR_2026:\u00a7__.215:p39",
+              "US_NPR_2026:\u00a7__.215:formula6"
+            ]
+          },
+          {
+            "doc_id": "BCBS",
+            "group_ids": [
+              "pa.us2026_bcbs.015.BCBS.smg02",
+              "pa.us2026_bcbs.015.BCBS.smg06"
+            ],
+            "node_ids": [
+              "MAR33.13",
+              "MAR33.14",
+              "MAR33.15",
+              "MAR33.41",
+              "MAR33.42",
+              "MAR33.43",
+              "MAR33.44",
+              "MAR33.45",
+              "MAR33.46"
+            ]
+          }
+        ],
+        "rationale": "The member groups address the same broad topic, but the documents differ in drafting scope, level of detail, or jurisdiction-specific implementation.",
+        "confidence": 0.77
+      },
+      {
+        "group_alignment_id": "pa.us2026_bcbs.015.ga03",
+        "group_label": "stressed expected shortfall and non-modellable risks",
+        "relation": "related_topic",
+        "member_groups": [
+          {
+            "doc_id": "US_NPR_2026",
+            "group_ids": [
+              "pa.us2026_bcbs.015.US_NPR_2026.smg09",
+              "pa.us2026_bcbs.015.US_NPR_2026.smg10"
+            ],
+            "node_ids": [
+              "US_NPR_2026:\u00a7__.215:p40",
+              "US_NPR_2026:\u00a7__.215:p41",
+              "US_NPR_2026:\u00a7__.215:p42",
+              "US_NPR_2026:\u00a7__.215:p43",
+              "US_NPR_2026:\u00a7__.215:p44",
+              "US_NPR_2026:\u00a7__.215:p45",
+              "US_NPR_2026:\u00a7__.215:p46",
+              "US_NPR_2026:\u00a7__.215:p47",
+              "US_NPR_2026:\u00a7__.215:p48",
+              "US_NPR_2026:\u00a7__.215:formula7"
+            ]
+          },
+          {
+            "doc_id": "BCBS",
+            "group_ids": [
+              "pa.us2026_bcbs.015.BCBS.smg03"
+            ],
+            "node_ids": [
+              "MAR33.16",
+              "MAR33.17"
+            ]
+          }
+        ],
+        "rationale": "The member groups are substantively related, but the connection is indirect or only covers part of the SMG content.",
+        "confidence": 0.64
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "BCBS",
+        "group_ids": [
+          "pa.us2026_bcbs.015.BCBS.smg04"
+        ],
+        "reason": "BCBS-only guidance or topic detail that does not have a specific US_NPR_2026 SMG counterpart in this alignment_id."
+      },
+      {
+        "doc_id": "BCBS",
+        "group_ids": [
+          "pa.us2026_bcbs.015.BCBS.smg05"
+        ],
+        "reason": "BCBS-only guidance or topic detail that does not have a specific US_NPR_2026 SMG counterpart in this alignment_id."
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.us2026_bcbs.016",
+    "pair_key": "US_NPR_2026__BCBS",
+    "topic_label": "Market risk reporting and disclosures",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.016.US_NPR_2026.smg01"
+        ],
+        "reason": "No sufficiently specific counterpart in the paired SMGs for this alignment_id."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.016.US_NPR_2026.smg02"
+        ],
+        "reason": "No sufficiently specific counterpart in the paired SMGs for this alignment_id."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.016.US_NPR_2026.smg03"
+        ],
+        "reason": "US-specific supervisory process or disclosure/reporting requirement with no BCBS counterpart in this alignment_id."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.016.US_NPR_2026.smg04"
+        ],
+        "reason": "US-specific supervisory process or disclosure/reporting requirement with no BCBS counterpart in this alignment_id."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.016.US_NPR_2026.smg05"
+        ],
+        "reason": "No sufficiently specific counterpart in the paired SMGs for this alignment_id."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.016.US_NPR_2026.smg06"
+        ],
+        "reason": "US-specific supervisory process or disclosure/reporting requirement with no BCBS counterpart in this alignment_id."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.016.US_NPR_2026.smg07"
+        ],
+        "reason": "No sufficiently specific counterpart in the paired SMGs for this alignment_id."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.016.US_NPR_2026.smg08"
+        ],
+        "reason": "No sufficiently specific counterpart in the paired SMGs for this alignment_id."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.016.US_NPR_2026.smg09"
+        ],
+        "reason": "No sufficiently specific counterpart in the paired SMGs for this alignment_id."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.016.US_NPR_2026.smg10"
+        ],
+        "reason": "No sufficiently specific counterpart in the paired SMGs for this alignment_id."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "group_ids": [
+          "pa.us2026_bcbs.016.US_NPR_2026.smg11"
+        ],
+        "reason": "US-specific supervisory process or disclosure/reporting requirement with no BCBS counterpart in this alignment_id."
+      }
+    ]
+  }
+]

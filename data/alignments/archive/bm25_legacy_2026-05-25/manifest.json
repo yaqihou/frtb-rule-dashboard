@@ -1,0 +1,16 @@
+{
+  "archive_id": "bm25_legacy_2026-05-25",
+  "reason": "Replacing BCBS-anchored BM25 lexical alignment with pairwise progressive alignment (LLM-authored). Legacy alignments had poor quality due to different drafting order and granularity across rules.",
+  "stage_version": "align.lexical.v1",
+  "archived_at": "2026-05-25T00:00:00Z",
+  "files": [
+    "BCBS_index.json",
+    "BCBS_vs_EU.jsonl",
+    "BCBS_vs_US_NPR_2023.jsonl",
+    "BCBS_vs_US_NPR_2026.jsonl",
+    "EU_index.json",
+    "EU_vs_US_NPR_2026.jsonl",
+    "US_NPR_2026_index.json",
+    "US_NPR_2026_vs_EU.jsonl"
+  ]
+}

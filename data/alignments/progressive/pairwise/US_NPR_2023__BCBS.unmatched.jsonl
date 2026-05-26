@@ -1,0 +1,4 @@
+{"doc_id": "US_NPR_2023", "unit_id": "US_NPR_2023:unit:§__.216", "reason": "Section is [RESERVED] with no substantive content; no BCBS counterpart."}
+{"doc_id": "BCBS", "unit_id": "BCBS:unit:MAR99#trading-desk-level-backtesting", "reason": "BCBS guidance on trading desk-level backtesting; supplementary to MAR32 but not codified as a separate regulatory requirement in US NPR 2023."}
+{"doc_id": "BCBS", "unit_id": "BCBS:unit:MAR99#bank-wide-backtesting", "reason": "BCBS guidance on bank-wide backtesting zones and exception probabilities; not separately codified in US NPR 2023 which addresses backtesting within §__.213."}
+{"doc_id": "BCBS", "unit_id": "BCBS:unit:MAR99#examples-of-the-application-of-the-principles-for-risk-factor-modellability", "reason": "BCBS illustrative guidance on risk factor modellability evidence; not codified in US NPR 2023."}

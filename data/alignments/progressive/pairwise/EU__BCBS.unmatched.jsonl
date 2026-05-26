@@ -1,0 +1,42 @@
+{"doc_id":"EU","unit_id":"EU:unit:Article.326","reason":"Legacy simplified approach for position risk (debt/equity). BCBS MAR does not include simplified approaches; these were retired in FRTB."}
+{"doc_id":"EU","unit_id":"EU:unit:Article.327","reason":"Legacy simplified netting rules for debt/equity positions. Not present in BCBS FRTB MAR."}
+{"doc_id":"EU","unit_id":"EU:unit:Article.328","reason":"Legacy simplified treatment of interest rate futures and forwards. Not present in BCBS FRTB MAR."}
+{"doc_id":"EU","unit_id":"EU:unit:Article.329","reason":"Legacy simplified treatment of options and warrants. Not present in BCBS FRTB MAR."}
+{"doc_id":"EU","unit_id":"EU:unit:Article.330","reason":"Legacy simplified treatment of swaps. Not present in BCBS FRTB MAR."}
+{"doc_id":"EU","unit_id":"EU:unit:Article.331","reason":"Legacy simplified interest rate risk on derivatives. Not present in BCBS FRTB MAR."}
+{"doc_id":"EU","unit_id":"EU:unit:Article.332","reason":"Legacy simplified treatment of credit derivatives. Not present in BCBS FRTB MAR."}
+{"doc_id":"EU","unit_id":"EU:unit:Article.333","reason":"Legacy simplified treatment of securities under repurchase agreements. Not present in BCBS FRTB MAR."}
+{"doc_id":"EU","unit_id":"EU:unit:Article.334","reason":"Legacy simplified net positions in debt instruments. Not present in BCBS FRTB MAR."}
+{"doc_id":"EU","unit_id":"EU:unit:Article.335","reason":"Legacy simplified cap on own funds requirement for net positions. Not present in BCBS FRTB MAR."}
+{"doc_id":"EU","unit_id":"EU:unit:Article.336","reason":"Legacy simplified own funds requirement for non-securitisation debt instruments. Not present in BCBS FRTB MAR."}
+{"doc_id":"EU","unit_id":"EU:unit:Article.337","reason":"Legacy simplified own funds requirement for securitisation instruments. Not present in BCBS FRTB MAR."}
+{"doc_id":"EU","unit_id":"EU:unit:Article.338","reason":"Legacy simplified own funds requirement for the correlation trading portfolio. Not present in BCBS FRTB MAR."}
+{"doc_id":"EU","unit_id":"EU:unit:Article.339","reason":"Legacy simplified maturity-based calculation of general risk for debt. Not present in BCBS FRTB MAR."}
+{"doc_id":"EU","unit_id":"EU:unit:Article.340","reason":"Legacy simplified duration-based calculation of general risk for debt. Not present in BCBS FRTB MAR."}
+{"doc_id":"EU","unit_id":"EU:unit:Article.341","reason":"Legacy simplified net positions in equity instruments. Not present in BCBS FRTB MAR."}
+{"doc_id":"EU","unit_id":"EU:unit:Article.342","reason":"Legacy simplified specific risk of equity instruments. Not present in BCBS FRTB MAR."}
+{"doc_id":"EU","unit_id":"EU:unit:Article.343","reason":"Legacy simplified general risk of equity instruments. Not present in BCBS FRTB MAR."}
+{"doc_id":"EU","unit_id":"EU:unit:Article.344","reason":"Legacy simplified treatment of stock indices. Not present in BCBS FRTB MAR."}
+{"doc_id":"EU","unit_id":"EU:unit:Article.345","reason":"Legacy simplified reduction of net positions for underwriting. Not present in BCBS FRTB MAR."}
+{"doc_id":"EU","unit_id":"EU:unit:Article.346","reason":"Legacy simplified allowance for hedges by credit derivatives. Not present in BCBS FRTB MAR."}
+{"doc_id":"EU","unit_id":"EU:unit:Article.347","reason":"Legacy simplified allowance for first/nth-to-default credit derivatives. Not present in BCBS FRTB MAR."}
+{"doc_id":"EU","unit_id":"EU:unit:Article.348","reason":"Legacy simplified own funds requirements for CIUs. Not present in BCBS FRTB MAR."}
+{"doc_id":"EU","unit_id":"EU:unit:Article.349","reason":"Legacy simplified general criteria for CIUs. Not present in BCBS FRTB MAR."}
+{"doc_id":"EU","unit_id":"EU:unit:Article.350","reason":"Legacy simplified specific methods for CIUs. Not present in BCBS FRTB MAR."}
+{"doc_id":"EU","unit_id":"EU:unit:Article.351","reason":"Legacy simplified de minimis and weighting for foreign exchange risk. Not present in BCBS FRTB MAR."}
+{"doc_id":"EU","unit_id":"EU:unit:Article.352","reason":"Legacy simplified calculation of overall net foreign exchange position. Not present in BCBS FRTB MAR."}
+{"doc_id":"EU","unit_id":"EU:unit:Article.353","reason":"Legacy simplified foreign exchange risk of CIUs. Not present in BCBS FRTB MAR."}
+{"doc_id":"EU","unit_id":"EU:unit:Article.354","reason":"Legacy simplified treatment of closely correlated currencies. Not present in BCBS FRTB MAR."}
+{"doc_id":"EU","unit_id":"EU:unit:Article.355","reason":"Legacy simplified choice of method for commodities risk. Not present in BCBS FRTB MAR."}
+{"doc_id":"EU","unit_id":"EU:unit:Article.356","reason":"Legacy simplified ancillary commodities business treatment. Not present in BCBS FRTB MAR."}
+{"doc_id":"EU","unit_id":"EU:unit:Article.357","reason":"Legacy simplified positions in commodities. Not present in BCBS FRTB MAR."}
+{"doc_id":"EU","unit_id":"EU:unit:Article.358","reason":"Legacy simplified treatment of particular commodity instruments. Not present in BCBS FRTB MAR."}
+{"doc_id":"EU","unit_id":"EU:unit:Article.359","reason":"Legacy simplified maturity ladder approach for commodities. Not present in BCBS FRTB MAR."}
+{"doc_id":"EU","unit_id":"EU:unit:Article.360","reason":"Legacy simplified approach for commodities risk. Not present in BCBS FRTB MAR."}
+{"doc_id":"EU","unit_id":"EU:unit:Article.361","reason":"Legacy simplified extended maturity ladder approach for commodities. Not present in BCBS FRTB MAR."}
+{"doc_id":"BCBS","unit_id":"BCBS:unit:MAR10#terminology-for-credit-valuation-adjustment-risk","reason":"CVA risk terminology. EU CRR addresses CVA in a separate title (Part Four, Title II), not in the market risk Title (Part Seven, Title IV). Outside scope of EU market risk Articles 325-325bp."}
+{"doc_id":"BCBS","unit_id":"BCBS:unit:MAR21#sensitivities-based-method-risk-factor-and-sensitivity-definitions","reason":"Section header only (n_nodes=1). Contains no substantive content beyond the heading; sub-units are aligned individually."}
+{"doc_id":"BCBS","unit_id":"BCBS:unit:MAR21#sensitivities-based-method-definition-of-delta-risk-buckets-risk-weights-and-correlations","reason":"Section header introducing delta risk bucket definitions. Sub-units (empty58, empty69, etc.) are aligned individually to corresponding EU Articles."}
+{"doc_id":"BCBS","unit_id":"BCBS:unit:MAR22#default-risk-capital-requirement-for-non-securitisations","reason":"Section header only (n_nodes=1). Substantive sub-units (empty13, empty24, empty28) are aligned individually."}
+{"doc_id":"BCBS","unit_id":"BCBS:unit:MAR22#default-risk-capital-requirement-for-securitisations-non-ctp","reason":"Section header only (n_nodes=1). Substantive sub-units (empty35, empty38, empty41) are aligned individually."}
+{"doc_id":"BCBS","unit_id":"BCBS:unit:MAR22#default-risk-capital-requirement-for-securitisations-ctp","reason":"Section header only (n_nodes=1). Substantive sub-units (empty48, empty52, empty54) are aligned individually."}

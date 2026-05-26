@@ -1,0 +1,2155 @@
+[
+  {
+    "alignment_id": "pa.us2026_us2023.001",
+    "topic_label": "Purpose, Applicability, and Reservations of Authority",
+    "relation": "equivalent_topic",
+    "section_a": {
+      "doc_id": "US_NPR_2026",
+      "unit_ids": [
+        "US_NPR_2026:unit:§__.201"
+      ],
+      "heading": "(a) Purpose . This subpart establishes risk-based capital requirements in a mann",
+      "subgroups": [
+        {
+          "label": "(a) P",
+          "n_nodes": 3,
+          "text_preview": "(a) Purpose . This subpart establishes risk-based capital requirements in a manner that: (1) For [BANKING ORGANIZATIONS] with significant exposure to market risk, provides methods for these [BANKING ORGANIZATIONS] to calculate their standardized measure for market risk and, if applicable, their models-based measure for market risk, and establishes public disclosure requirements; and (2) For [BANKI"
+        },
+        {
+          "label": "(b) A",
+          "n_nodes": 1,
+          "text_preview": "(b) Applicability —(1) Market risk . The market risk capital requirements and related reporting and public disclosure requirements specified in §§ __.203 through __.217 apply to a [BANKING ORGANIZATION] that meets one or more of the standards in this paragraph (b)(1):"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 5,
+          "text_preview": "(i) The [BANKING ORGANIZATION] is a depository institution holding company that is either a Category I [BANKING ORGANIZATION] or a Category II [BANKING ORGANIZATION]; or (ii) The [BANKING ORGANIZATION] has aggregate trading assets and trading liabilities, excluding customer and proprietary broker-dealer reserve bank accounts, equal to: (A) 10 percent or more of quarter-end total assets as reported"
+        },
+        {
+          "label": "(i) A",
+          "n_nodes": 9,
+          "text_preview": "(i) A depository institution holding company that is a Category I [BANKING ORGANIZATION] or a Category II [BANKING ORGANIZATION]; (ii) A depository institution subsidiary of an institution described in paragraph (b)(2)(i) of this section where such subsidiary is subject to the market risk framework pursuant to § __.201(b)(1); or (iii) A [BANKING ORGANIZATION] that is subject to the market risk fra"
+        },
+        {
+          "label": "(c) R",
+          "n_nodes": 5,
+          "text_preview": "(c) Reservations of authority . (1) The [AGENCY] may apply §§ __.203 through __.217 or §§ __.220 through __.225 to any [BANKING ORGANIZATION] if the [AGENCY] deems it necessary or appropriate because of the level of market risk or CVA risk, respectively, of the [BANKING ORGANIZATION] or to ensure safe and sound banking practices. (2) The [AGENCY] may require a [BANKING ORGANIZATION] to hold an amo"
+        },
+        {
+          "label": "(d) I",
+          "n_nodes": 1,
+          "text_preview": "(d) In making determinations under paragraphs (b)(6), (b)(7), and (c)(1) through (5) of this section, the [AGENCY] will apply notice and response procedures generally in the same manner as the notice and response procedures set forth in [12 CFR 3.404, 263.202, and 324.5(c)]. Nothing in this subpart F limits the authority of the [AGENCY] under any other provision of law or regulation to take superv"
+        }
+      ]
+    },
+    "section_b": {
+      "doc_id": "US_NPR_2023",
+      "unit_ids": [
+        "US_NPR_2023:unit:§__.201"
+      ],
+      "heading": "(a) Purpose. This subpart establishes risk-based capital requirements in a manne",
+      "subgroups": [
+        {
+          "label": "(a) P",
+          "n_nodes": 3,
+          "text_preview": "(a) Purpose. This subpart establishes risk-based capital requirements in a manner that: (1) For [BANKING ORGANIZATIONS] with significant exposure to market risk, provides methods for these [BANKING ORGANIZATIONS] to calculate their standardized measure for market risk and, if applicable, their models-based measure for market risk, and establishes public disclosure requirements; and (2) For [BANKIN"
+        },
+        {
+          "label": "(b) A",
+          "n_nodes": 1,
+          "text_preview": "(b) Applicability —(1) Market Risk. The market risk capital requirements and related public disclosure requirements specified in § __.203 through § __.217 apply to a [BANKING ORGANIZATION] that meets one or more of the standards in this paragraph (b)(1):"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 13,
+          "text_preview": "(i) The [BANKING ORGANIZATION] is: (A) A depository institution holding company that is a global systemically important BHC, Category II Board-regulated institution, Category III Board-regulated institution, or Category IV Board-regulated institution; (B) A subsidiary of a holding company that is listed under paragraph (b)(1)(i)(A) of this section, provided that the subsidiary has engaged in tradi"
+        },
+        {
+          "label": "(c) R",
+          "n_nodes": 7,
+          "text_preview": "(c) Reservations of authority. (1) The [AGENCY] may apply § __.203 through § __.217 or § __.220 through § __.225 to any [BANKING ORGANIZATION] if the [AGENCY] deems it necessary or appropriate because of the level of market risk or CVA risk, respectively, of the [BANKING ORGANIZATION] or to ensure safe and sound banking practices. (2) The [AGENCY] may require a [BANKING ORGANIZATION] to hold an am"
+        }
+      ]
+    }
+  },
+  {
+    "alignment_id": "pa.us2026_us2023.002",
+    "topic_label": "Definitions",
+    "relation": "equivalent_topic",
+    "section_a": {
+      "doc_id": "US_NPR_2026",
+      "unit_ids": [
+        "US_NPR_2026:unit:§__.202"
+      ],
+      "heading": "(a) Terms set forth in § __.2 and used in this subpart F have the definitions as",
+      "subgroups": [
+        {
+          "label": "(a) T",
+          "n_nodes": 1,
+          "text_preview": "(a) Terms set forth in § __.2 and used in this subpart F have the definitions assigned thereto in § __.2."
+        },
+        {
+          "label": "(b) F",
+          "n_nodes": 11,
+          "text_preview": "(b) For the purposes of this subpart F, the following terms are defined as follows: Actual profit and loss means the actual profit and loss derived from the daily trading activity for market risk covered positions. Intraday trading and net interest income must be included; valuation adjustments for which separate regulatory capital requirements have been otherwise specified, fees, reserves, and co"
+        },
+        {
+          "label": "(i) A",
+          "n_nodes": 3,
+          "text_preview": "(i) A securitization position for which all or substantially all of the value of the underlying exposures reference the credit exposures to single name companies for which a two-way market exists, or on commonly traded indices based on such exposures, for which a two-way market exists; or (ii) A position that is not a securitization position and that hedges a position described in paragraph (1)(i)"
+        },
+        {
+          "label": "(i) A",
+          "n_nodes": 7,
+          "text_preview": "(i) A resecuritization position; (ii) A derivative of a securitization position that does not provide a pro rata share in the proceeds of a securitization tranche; or (iii) A securitization position for which the underlying assets or reference exposures are retail exposures, residential mortgage exposures, or commercial mortgage exposures. Counterparty credit spread risk means the risk of loss res"
+        },
+        {
+          "label": "(i) C",
+          "n_nodes": 4,
+          "text_preview": "(i) Claims on, or guaranteed by, sovereigns, their central banks, PSEs, or MDBs; (ii) Claims secured by first lien residential mortgages that would qualify for a 55 percent or lower risk weight under subpart E of this part; or (iii) Claims secured by commercial real estate that would qualify for a 100 percent or lower risk weight under subpart E of this part and have a loan-to-value ratio of 60 pe"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 6,
+          "text_preview": "(i) The collateral is valued at or less than the current fair market value under which the property could be sold under private contract between a willing seller and an arm's-length buyer on the date of valuation; (ii) The issuing financial institution monitors the value of the collateral regularly and at least once per year; and (iii) A qualified professional evaluates the property when informati"
+        },
+        {
+          "label": "(i) A",
+          "n_nodes": 15,
+          "text_preview": "(i) Are capable of covering claims attached to the bond; and (ii) In the event of the failure of the issuer, would be used on a priority basis for the payment of principal and accrued interest. Credit spread risk means the risk of loss that could arise from changes in underlying credit spread risk factors. Credit valuation adjustment (CVA) means the fair value adjustment to reflect counterparty cr"
+        },
+        {
+          "label": "(i) F",
+          "n_nodes": 10,
+          "text_preview": "(i) For purposes of calculating the basic CVA approach capital requirement, is a CVA hedge of counterparty credit spread risk, specifically: (A) An index credit default swap (CDS); or (B) A single-name CDS or a single-name contingent CDS that: ( 1 ) References the counterparty directly; or ( 2 ) References an affiliate of the counterparty; or ( 3 ) References an entity that belongs to the same sec"
+        },
+        {
+          "label": "(i) A",
+          "n_nodes": 27,
+          "text_preview": "(i) A CVA hedge that is not a whole transaction; (ii) A securitization position; (iii) A correlation trading position; and (iv) A CVA hedge at a [BANKING ORGANIZATION] that is not required to apply the CVA risk-based capital requirements, pursuant to § __.201(b)(2). Emerging market economy means a country or territorial entity that is not a liquid market economy. Equity position means a market ris"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 4,
+          "text_preview": "(i) The country or territorial entity has at least $10,000 in gross domestic product per capita in current prices; (ii) The country or territorial entity has at least $95 billion in total market capitalization of all domestic stock markets; (iii) The country or territorial entity has export diversification such that no single sector or commodity comprises more than 50 percent of the country or ter"
+        },
+        {
+          "label": "(v) T",
+          "n_nodes": 7,
+          "text_preview": "(v) The country or territorial entity does not have sovereign entities, public sector entities, or sovereign-controlled enterprises subject to sanctions by the U.S. Office of Foreign Assets Control. (2) A country or territorial entity that is in a currency union with at least one country or territorial entity that meets the criteria in paragraph (1) of this definition. Liquidity horizon means the "
+        },
+        {
+          "label": "(i) A",
+          "n_nodes": 18,
+          "text_preview": "(i) A trading asset or trading liability (whether on- or off-balance sheet), 800 as reported on [REGULATORY REPORT], that is a trading position, a position that is held for the purpose of regular dealing or making a market in securities or in other instruments, or hedges another market risk covered position and that is free of any restrictive covenants on its tradability or where the [BANKING ORGA"
+        },
+        {
+          "label": "(i) A",
+          "n_nodes": 4,
+          "text_preview": "(i) An intangible asset, including a servicing asset; (ii) A hedge of a trading position that the [AGENCY] determines to be outside the scope of the [BANKING ORGANIZATION]'s trading and hedging strategy required in § __.203(a)(2); (iii) An instrument that, in form or substance, acts as a liquidity facility that provides support to asset-backed commercial paper; (iv) A publicly traded equity positi"
+        },
+        {
+          "label": "(v) A",
+          "n_nodes": 7,
+          "text_preview": "(v) A non-publicly traded equity position that is not an equity position in an investment fund; (vi) An equity position in an investment fund that does not meet at least one of the two following criteria: (A) The [BANKING ORGANIZATION] has access to the investment fund's prospectus, partnership agreement, or similar contract that defines the fund's permissible investments and investment limits and"
+        },
+        {
+          "label": "(x) A",
+          "n_nodes": 16,
+          "text_preview": "(x) An equity position arising from a deferred compensation plan, or bank owned life insurance or corporate owned life insurance owned by an affiliate of [BANKING ORGANIZATION] that is consistent with the requirements of [Volcker Rule § __.10(c)(7)]; (xi) A significant investment in the capital of unconsolidated financial institutions in the form of common stock that is not deducted from capital p"
+        },
+        {
+          "label": "(i) F",
+          "n_nodes": 21,
+          "text_preview": "(i) For a [BANKING ORGANIZATION] that hedges at the single name level, the notional amounts of the positions are compared at the name or obligor level; and (ii) For a [BANKING ORGANIZATION] that hedges at the portfolio level using indices, the notional amounts of the positions are compared at the portfolio level. Non-modellable risk factor means a type A non-modellable risk factor or a type B non-"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 33,
+          "text_preview": "(i) The transaction, bid, or offer has been processed through a third-party provider; or (ii) The third-party provider agrees to provide evidence of the transaction, bid, or offer to the [BANKING ORGANIZATION] upon request. Reference credit spread risk means the risk of loss that could arise from changes in the underlying credit spread risk factors that drive the exposure component of CVA risk. Re"
+        },
+        {
+          "label": "(i) E",
+          "n_nodes": 10,
+          "text_preview": "(i) Engages in coordinated trading activity with a unified approach to the key elements described in § __.203(b)(2) and (c); (ii) Operates subject to a common and calibrated set of risk metrics, risk levels, and joint trading limits; (iii) Submits compliance reports and other information as a unit for monitoring by management; and (iv) Books its trades together. Trading position means a position t"
+        }
+      ]
+    },
+    "section_b": {
+      "doc_id": "US_NPR_2023",
+      "unit_ids": [
+        "US_NPR_2023:unit:§__.202"
+      ],
+      "heading": "(a) Terms set forth in § __.2 and used in this subpart F have the definitions as",
+      "subgroups": [
+        {
+          "label": "(a) T",
+          "n_nodes": 1,
+          "text_preview": "(a) Terms set forth in § __.2 and used in this subpart F have the definitions assigned thereto in § __.2."
+        },
+        {
+          "label": "(b) F",
+          "n_nodes": 12,
+          "text_preview": "(b) For the purposes of this subpart F, the following terms are defined as follows: Actual profit and loss means the actual profit and loss derived from the daily trading activity for market risk covered positions. Intraday trading, net interest income, and time effects must be included; valuation adjustments for which separate regulatory capital requirements have been otherwise specified, fees, r"
+        },
+        {
+          "label": "(i) A",
+          "n_nodes": 3,
+          "text_preview": "(i) A securitization position for which all or substantially all of the value of the underlying exposures reference the credit exposures to single name companies for which a two-way market exists, or on commonly traded indices based on such exposures, for which a two-way market exists; or (ii) A position that is not a securitization position and that hedges a position described in paragraph (1)(i)"
+        },
+        {
+          "label": "(i) A",
+          "n_nodes": 7,
+          "text_preview": "(i) A resecuritization position; (ii) A derivative of a securitization position that does not provide a pro rata share in the proceeds of a securitization tranche; or (iii) A securitization position for which the underlying assets or reference exposures are retail exposures, residential mortgage exposures, or commercial mortgage exposures. Counterparty credit spread risk means the risk of loss res"
+        },
+        {
+          "label": "(i) C",
+          "n_nodes": 4,
+          "text_preview": "(i) Claims on, or guaranteed by, sovereigns, their central banks, PSEs, or MDBs; (ii) Claims secured by first lien residential mortgages that would qualify for a 55 percent or lower risk weight under subpart E of this part; or (iii) Claims secured by commercial real estate that would qualify for a 100 percent or lower risk weight under subpart E of this part and have a loan-to-value ratio of 60 pe"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 6,
+          "text_preview": "(i) The collateral is valued at or less than the current fair market value under which the property could be sold under private contract between a willing seller and an arm's-length buyer on the date of valuation; (ii) The issuing financial institution monitors the value of the collateral regularly and at least once per year; and (iii) A qualified professional evaluates the property when informati"
+        },
+        {
+          "label": "(i) A",
+          "n_nodes": 14,
+          "text_preview": "(i) Are capable of covering claims attached to the bond; and (ii) In the event of the failure of the issuer, would be used on a priority basis for the payment of principal and accrued interest. Credit spread risk means the risk of loss that could arise from changes in underlying credit spread risk factors. Credit valuation adjustment (CVA) means the fair value adjustment to reflect counterparty cr"
+        },
+        {
+          "label": "(i) F",
+          "n_nodes": 10,
+          "text_preview": "(i) For purposes of calculating the basic CVA approach capital requirement, a CVA hedge of counterparty credit spread risk, specifically: (A) An index credit default swap (CDS); or (B) A single-name CDS or a single-name contingent CDS that: ( 1 ) References the counterparty directly; or ( 2 ) References an affiliate of the counterparty; or ( 3 ) References an entity that belongs to the same sector"
+        },
+        {
+          "label": "(i) A",
+          "n_nodes": 26,
+          "text_preview": "(i) A CVA hedge that is not a whole transaction; (ii) A securitization position; or (iii) A correlation trading position. Emerging market economy means a country or territorial entity that is not a liquid market economy. Equity position means a market risk covered position that is not a securitization position or a correlation trading position and that has a value that reacts primarily to changes "
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 4,
+          "text_preview": "(i) The country or territorial entity has at least $10,000 in gross domestic product per capita in current prices; (ii) The country or territorial entity has at least $95 billion in total market capitalization of all domestic stock markets; (iii) The country or territorial entity has export diversification such that no single sector or commodity comprises more than 50 percent of the country or ter"
+        },
+        {
+          "label": "(v) T",
+          "n_nodes": 7,
+          "text_preview": "(v) The country or territorial entity does not have sovereign entities, public sector entities, or sovereign-controlled enterprises subject to sanctions by the U.S. Office of Foreign Assets Control. (2) A country or territorial entity that is in a currency union with at least one country or territorial entity that meets the criteria in paragraph (1) of this definition. Liquidity horizon means the "
+        },
+        {
+          "label": "(i) A",
+          "n_nodes": 18,
+          "text_preview": "(i) A trading asset or trading liability (whether on- or off-balance sheet), 509 as reported on [REGULATORY REPORT], that is a trading position, a position that is held for the purpose of regular dealing or making a market in securities or in other instruments, or hedges another market risk covered position and that is free of any restrictive covenants on its tradability or where the [BANKING ORGA"
+        },
+        {
+          "label": "(i) A",
+          "n_nodes": 4,
+          "text_preview": "(i) An intangible asset, including a servicing asset; (ii) A hedge of a trading position that the [AGENCY] determines to be outside the scope of the [BANKING ORGANIZATION]'s trading and hedging strategy required in § __.203(a)(2); (iii) An instrument that, in form or substance, acts as a liquidity facility that provides support to asset-backed commercial paper; (iv) A publicly traded equity positi"
+        },
+        {
+          "label": "(v) A",
+          "n_nodes": 7,
+          "text_preview": "(v) A non-publicly traded equity position that is not an equity position in an investment fund; (vi) An equity position in an investment fund that does not meet at least one of the two following criteria: (A) The [BANKING ORGANIZATION] has access to the investment fund's prospectus, partnership agreement, or similar contract that defines the fund's permissible investments and investment limits and"
+        },
+        {
+          "label": "(x) A",
+          "n_nodes": 15,
+          "text_preview": "(x) A debt security, for which the [BANKING ORGANIZATION] elects the fair value option for purposes of asset and liability management; (xi) A significant investment in the capital of unconsolidated financial institutions in the form of common stock that is not deducted from capital pursuant to § __.22(c)(6); (xii) An instrument held for the purpose of hedging a particular risk of a position in the"
+        },
+        {
+          "label": "(i) F",
+          "n_nodes": 17,
+          "text_preview": "(i) For a [BANKING ORGANIZATION] that hedges at the single name level, the notional amounts of the positions are compared at the name or obligor level; and (ii) For a [BANKING ORGANIZATION] that hedges at the portfolio level using indices, the notional amounts of the positions are compared at the portfolio level. Non-modellable risk factor means a risk factor that does not satisfy the risk factor "
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 28,
+          "text_preview": "(i) The transaction or committed quote has been processed through a third-party provider; or (ii) The third-party provider agrees to provide evidence of the transaction or committed quote to the [BANKING ORGANIZATION] upon request. Reference credit spread risk means the risk of loss that could arise from changes in the underlying credit spread risk factors that drive the exposure component of CVA "
+        },
+        {
+          "label": "(i) E",
+          "n_nodes": 8,
+          "text_preview": "(i) Engages in coordinated trading activity with a unified approach to the key elements described in § __.203(b)(2) and (c); (ii) Operates subject to a common and calibrated set of risk metrics, risk levels, and joint trading limits; (iii) Submits compliance reports and other information as a unit for monitoring by management; and (iv) Books its trades together. Trading position means a position t"
+        }
+      ]
+    }
+  },
+  {
+    "alignment_id": "pa.us2026_us2023.003",
+    "topic_label": "General Requirements for Market Risk",
+    "relation": "equivalent_topic",
+    "section_a": {
+      "doc_id": "US_NPR_2026",
+      "unit_ids": [
+        "US_NPR_2026:unit:§__.203"
+      ],
+      "heading": "(a) Market risk covered positions—(1) Identification of market risk covered posi",
+      "subgroups": [
+        {
+          "label": "(a) M",
+          "n_nodes": 1,
+          "text_preview": "(a) Market risk covered positions—(1) Identification of market risk covered positions. A [BANKING ORGANIZATION] must have clearly defined policies and procedures for determining its market risk covered positions, which the [BANKING ORGANIZATION] must update at least annually. These policies and procedures must include:"
+        },
+        {
+          "label": "(i) I",
+          "n_nodes": 4,
+          "text_preview": "(i) Identification of trading assets and trading liabilities that are trading positions and of trading positions that are correlation trading positions; (ii) Identification of trading assets and trading liabilities that are positions held for the purpose of regular dealing or making a market in securities or other instruments; (iii) Identification of equity positions in an investment fund that are"
+        },
+        {
+          "label": "(v) C",
+          "n_nodes": 5,
+          "text_preview": "(v) Consideration of the extent to which a position, or a hedge of its material risks, can be marked-to-market daily by reference to a two-way market; (vi) Consideration of possible impairments to the liquidity of a position or its hedge; (vii) Identification of positions that must be excluded from market risk covered positions; and (viii) A process for determining whether a position needs to be r"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 2,
+          "text_preview": "(i) The trading strategy must articulate the expected holding period of, and the market risk associated with, each portfolio of market risk covered positions. (ii) The hedging strategy must articulate for each portfolio of market risk covered positions the level of market risk that the [BANKING ORGANIZATION] is willing to accept and must detail the instruments, techniques, and strategies that the "
+        },
+        {
+          "label": "(b) T",
+          "n_nodes": 1,
+          "text_preview": "(b) Trading desks—(1) Trading desk structure . A [BANKING ORGANIZATION] must define its trading desk structure. That structure must include:"
+        },
+        {
+          "label": "(i) D",
+          "n_nodes": 4,
+          "text_preview": "(i) Definition of each trading desk; (ii) Identification of model-eligible trading desks, consistent with § __.212(b); (iii) Identification of model-ineligible trading desks used in both the standardized measure for market risk and the models-based measure for market risk (as applicable); (iv) Identification of trading desks that are used for internal risk transfers (as applicable); and"
+        },
+        {
+          "label": "(v) I",
+          "n_nodes": 2,
+          "text_preview": "(v) Identification of notional trading desks (as applicable). (2) Trading desk policies . For each trading desk that is not a notional trading desk, a [BANKING ORGANIZATION] must have a clearly defined policy that is approved by senior management of the [BANKING ORGANIZATION] and describes the general strategy of the trading desk, the risk and position limits established for the trading desk, and "
+        },
+        {
+          "label": "(i) A",
+          "n_nodes": 4,
+          "text_preview": "(i) A written description of the general strategy of the trading desk that addresses the economics of the business strategy, the primary activities, and the trading and hedging strategies of the trading desk; (ii) A clearly defined trading strategy for the trading desk's market risk covered positions, approved by senior management of the [BANKING ORGANIZATION], which details the types of market ri"
+        },
+        {
+          "label": "(c) A",
+          "n_nodes": 5,
+          "text_preview": "(c) Active management of market risk covered positions . A [BANKING ORGANIZATION] must have clearly defined policies and procedures describing the internal controls, ongoing monitoring, management, and authorization procedures, including escalation procedures, for actively managing all market risk covered positions. At a minimum, these policies and procedures must identify the key groups and perso"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 4,
+          "text_preview": "(i) Trading limits, usage, and remediation of breaches; (ii) Sensitivities to risk factors; (iii) VaR and expected shortfall (as applicable); (iv) Backtesting and p-values at the trading desk level and at the aggregate level for all model-eligible trading desks (as applicable);"
+        },
+        {
+          "label": "(v) C",
+          "n_nodes": 7,
+          "text_preview": "(v) Comprehensive profit and loss attribution (as applicable); and (vi) Market risk covered positions and transaction volumes; (5) Establishment and daily monitoring by a risk control unit independent of the trading business unit of the risk-management measurements listed in paragraph (c)(4) of this section; (6) Strategy to appropriately mitigate risks when stress tests reveal particular vulnerabi"
+        },
+        {
+          "label": "(d) S",
+          "n_nodes": 2,
+          "text_preview": "(d) Stress testing . (1) A [BANKING ORGANIZATION] must stress test its market risk covered positions at the aggregate level and on each trading desk at a frequency appropriate to manage risk, but in no case less frequently than quarterly. The stress tests must take into account concentration risk (including but not limited to concentrations in single issuers, industries, sectors, or markets), illi"
+        },
+        {
+          "label": "(e) C",
+          "n_nodes": 3,
+          "text_preview": "(e) Control and oversight . (1) A [BANKING ORGANIZATION] must have in place internal market risk management systems and processes for identifying, measuring, monitoring, and managing market risk that are conceptually sound. (2) A [BANKING ORGANIZATION] must have a risk control unit that is responsible for the design and implementation of the [BANKING ORGANIZATION]'s market risk management system a"
+        },
+        {
+          "label": "(f) V",
+          "n_nodes": 1,
+          "text_preview": "(f) Valuation of market risk covered positions . A [BANKING ORGANIZATION] must have a process for the prudent valuation of its market risk covered positions that includes policies and procedures on the valuation of its market risk covered positions, determining the fair value of its market risk covered positions, independent price verification, and independent validation of the valuation models an"
+        },
+        {
+          "label": "(g) I",
+          "n_nodes": 1,
+          "text_preview": "(g) Internal assessment of capital adequacy . A [BANKING ORGANIZATION] must have a rigorous process for assessing its overall capital adequacy in relation to its market risk. The assessment must take into account risks that may not be captured fully by the standardized measure for market risk or in the models-based measure for market risk, including concentration and liquidity risk under stressed "
+        },
+        {
+          "label": "(h) D",
+          "n_nodes": 2,
+          "text_preview": "(h) Due diligence requirements for securitization positions . (1) A [BANKING ORGANIZATION] must demonstrate to the satisfaction of the [AGENCY] a comprehensive understanding of the features of a securitization position that would materially affect the performance of the position. The [BANKING ORGANIZATION]'s analysis must be commensurate with the complexity of the securitization position and the m"
+        },
+        {
+          "label": "(i) C",
+          "n_nodes": 7,
+          "text_preview": "(i) Conducting an analysis of the risk characteristics of a securitization position prior to acquiring the exposure and documenting such analysis promptly after acquiring the exposure, considering: (A) Structural features of the securitization that would materially impact the performance of the exposure, which may include the contractual cash flow waterfall, waterfall-related triggers, credit enha"
+        },
+        {
+          "label": "(i) D",
+          "n_nodes": 4,
+          "text_preview": "(i) Documentation. (1) A [BANKING ORGANIZATION] must adequately document all material aspects of its identification, management, and valuation of market risk covered positions, including internal risk transfers and any re-designations of its positions, including market risk covered positions; its control, oversight and review processes; and its internal assessment of capital adequacy. (2) A [BANKI"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 3,
+          "text_preview": "(i) The risk factor qualitative and quantitative tests, including the description of the mapping of real price observations to risk factors, as described in §§ __.214(b)(2) and (3); (ii) Data alignment of hypothetical profit and loss and risk-theoretical profit and loss time series used in PLA testing as described in § __.213(c)(1); and (iii) The assignment of risk factors to liquidity horizons as"
+        }
+      ]
+    },
+    "section_b": {
+      "doc_id": "US_NPR_2023",
+      "unit_ids": [
+        "US_NPR_2023:unit:§__.203"
+      ],
+      "heading": "(a) Market risk covered positions —(1) Identification of market risk covered pos",
+      "subgroups": [
+        {
+          "label": "(a) M",
+          "n_nodes": 1,
+          "text_preview": "(a) Market risk covered positions —(1) Identification of market risk covered positions. A [BANKING ORGANIZATION] must have clearly defined policies and procedures for determining its market risk covered positions, which the [BANKING ORGANIZATION] must update at least annually. These policies and procedures must include:"
+        },
+        {
+          "label": "(i) I",
+          "n_nodes": 4,
+          "text_preview": "(i) Identification of trading assets and trading liabilities that are trading positions and of trading positions that are correlation trading positions; (ii) Identification of trading assets and trading liabilities that are positions held for the purpose of regular dealing or making a market in securities or other instruments; (iii) Identification of equity positions in an investment fund that are"
+        },
+        {
+          "label": "(v) C",
+          "n_nodes": 5,
+          "text_preview": "(v) Consideration of the extent to which a position, or a hedge of its material risks, can be marked-to-market daily by reference to a two-way market; (vi) Consideration of possible impairments to the liquidity of a position or its hedge; (vii) Identification of positions that must be excluded from market risk covered positions; and (viii) A process for determining whether a position needs to be r"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 2,
+          "text_preview": "(i) The trading strategy must articulate the expected holding period of, and the market risk associated with, each portfolio of market risk covered positions. (ii) The hedging strategy must articulate for each portfolio of market risk covered positions the level of market risk that the [BANKING ORGANIZATION] is willing to accept and must detail the instruments, techniques, and strategies that the "
+        },
+        {
+          "label": "(b) T",
+          "n_nodes": 1,
+          "text_preview": "(b) Trading Desks —(1) Trading desk structure. A [BANKING ORGANIZATION] must define its trading desk structure. That structure must include:"
+        },
+        {
+          "label": "(i) D",
+          "n_nodes": 4,
+          "text_preview": "(i) Definition of each trading desk; (ii) Identification of model-eligible trading desks, consistent with § __.212(b); (iii) Identification of model-ineligible trading desks used in both the standardized measure for market risk and the models-based measure for market risk (as applicable); (iv) Identification of trading desks that are used for internal risk transfers (as applicable); and"
+        },
+        {
+          "label": "(v) I",
+          "n_nodes": 2,
+          "text_preview": "(v) Identification of notional trading desks (as applicable). (2) Trading desk policies. For each trading desk that is not a notional trading desk, a [BANKING ORGANIZATION] must have a clearly defined policy that is approved by senior management of the [BANKING ORGANIZATION] and describes the general strategy of the trading desk, the risk and position limits established for the trading desk, and t"
+        },
+        {
+          "label": "(i) A",
+          "n_nodes": 4,
+          "text_preview": "(i) A written description of the general strategy of the trading desk that addresses the economics of the business strategy, the primary activities, and the trading and hedging strategies of the trading desk; (ii) A clearly defined trading strategy for the trading desk's market risk covered positions, approved by senior management of the [BANKING ORGANIZATION], which details the types of market ri"
+        },
+        {
+          "label": "(v) A",
+          "n_nodes": 1,
+          "text_preview": "(v) A clearly defined risk scope that is consistent with the trading desk's pre-established business strategy and objectives that specify the trading desk's overall risk classes and permitted risk factors."
+        },
+        {
+          "label": "(c) A",
+          "n_nodes": 5,
+          "text_preview": "(c) Active management of market risk covered positions. A [BANKING ORGANIZATION] must have clearly defined policies and procedures describing the internal controls, ongoing monitoring, management, and authorization procedures, including escalation procedures, for actively managing all market risk covered positions. At a minimum, these policies and procedures must identify the key groups and person"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 4,
+          "text_preview": "(i) Trading limits, including limits on intraday exposures; usage; and remediation of breaches; (ii) Sensitivities to risk factors; (iii) VaR and expected shortfall (as applicable); (iv) Backtesting and p-values at the trading desk level and at the aggregate level for all model-eligible trading desks (as applicable);"
+        },
+        {
+          "label": "(v) C",
+          "n_nodes": 7,
+          "text_preview": "(v) Comprehensive profit and loss attribution (as applicable); and (vi) Market risk covered positions and transaction volumes; (5) Establishment and daily monitoring by a risk control unit independent of the trading business unit of the risk-management measurements listed in paragraph (c)(4) of this section; (6) Strategy to appropriately mitigate risks when stress tests reveal particular vulnerabi"
+        },
+        {
+          "label": "(d) S",
+          "n_nodes": 2,
+          "text_preview": "(d) Stress testing. (1) A [BANKING ORGANIZATION] must stress test the market risk of its market risk covered positions at the aggregate level and on each trading desk at a frequency appropriate to manage risk, but in no case less frequently than quarterly. The stress tests must take into account concentration risk (including but not limited to concentrations in single issuers, industries, sectors,"
+        },
+        {
+          "label": "(e) C",
+          "n_nodes": 3,
+          "text_preview": "(e) Control and oversight. (1) A [BANKING ORGANIZATION] must have in place internal market risk management systems and processes for identifying, measuring, monitoring, and managing market risk that are conceptually sound. (2) A [BANKING ORGANIZATION] must have a risk control unit that is responsible for the design and implementation of the [BANKING ORGANIZATION]'s market risk management system an"
+        },
+        {
+          "label": "(f) V",
+          "n_nodes": 1,
+          "text_preview": "(f) Valuation of market risk covered positions. A [BANKING ORGANIZATION] must have a process for the prudent valuation of its market risk covered positions that includes policies and procedures on the valuation of its market risk covered positions, determining the fair value of its market risk covered positions, independent price verification, and independent validation of the valuation models and"
+        },
+        {
+          "label": "(g) I",
+          "n_nodes": 1,
+          "text_preview": "(g) Internal assessment of capital adequacy. A [BANKING ORGANIZATION] must have a rigorous process for assessing its overall capital adequacy in relation to its market risk. The assessment must take into account risks that may not be captured fully by the standardized measure for market risk or in the models-based measure for market risk, including concentration and liquidity risk under stressed m"
+        },
+        {
+          "label": "(h) D",
+          "n_nodes": 2,
+          "text_preview": "(h) Due diligence requirements for securitization positions. (1) A [BANKING ORGANIZATION] must demonstrate to the satisfaction of the [AGENCY] a comprehensive understanding of the features of a securitization position that would materially affect the performance of the position. The [BANKING ORGANIZATION]'s analysis must be commensurate with the complexity of the securitization position and the ma"
+        },
+        {
+          "label": "(i) C",
+          "n_nodes": 7,
+          "text_preview": "(i) Conducting an analysis of the risk characteristics of a securitization position prior to acquiring the exposure and documenting such analysis promptly after acquiring the exposure, considering: (A) Structural features of the securitization that would materially impact the performance of the exposure, which may include the contractual cash flow waterfall, waterfall-related triggers, credit enha"
+        },
+        {
+          "label": "(i) D",
+          "n_nodes": 4,
+          "text_preview": "(i) Documentation. (1) A [BANKING ORGANIZATION] must adequately document all material aspects of its identification, management, and valuation of market risk covered positions, including internal risk transfers and any re-designations of its positions, including market risk covered positions; its control, oversight and review processes; and its internal assessment of capital adequacy. (2) A [BANKI"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 3,
+          "text_preview": "(i) The risk factor eligibility test, including the description of the mapping of real price observations to risk factors as described in § __.214(b)(1) and (b)(3); (ii) Data alignment of hypothetical profit and loss and risk-theoretical profit and loss time series used in PLA testing as described in § __.213(c)(1); and (iii) The assignment of risk factors to liquidity horizons as described in § _"
+        }
+      ]
+    }
+  },
+  {
+    "alignment_id": "pa.us2026_us2023.004",
+    "topic_label": "Measure for Market Risk",
+    "relation": "partial_overlap",
+    "section_a": {
+      "doc_id": "US_NPR_2026",
+      "unit_ids": [
+        "US_NPR_2026:unit:§__.204"
+      ],
+      "heading": "(a) General requirements . (1) A [BANKING ORGANIZATION] must calculate its measu",
+      "subgroups": [
+        {
+          "label": "(a) G",
+          "n_nodes": 2,
+          "text_preview": "(a) General requirements . (1) A [BANKING ORGANIZATION] must calculate its measure for market risk as the standardized measure for market risk in accordance with paragraph (b) of this section, unless the [BANKING ORGANIZATION] has one or more model-eligible trading desks, in which case the [BANKING ORGANIZATION] must calculate its measure for market risk as the models-based measure for market risk"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 2,
+          "text_preview": "(i) The primary measure, calculated by applying the provisions of paragraph (a)(1) of this section to all market risk covered positions that are not included in a stand-alone measure for market risk in paragraph (a)(2)(ii) of this section; and (ii) The stand-alone measure for each trading desk that is required to calculate market risk capital on a stand-alone basis, calculated by applying the prov"
+        },
+        {
+          "label": "(b) S",
+          "n_nodes": 3,
+          "text_preview": "(b) Standardized measure for market risk . The standardized measure for market risk equals the sum of the standardized non-default capital requirement as defined in this paragraph (b), the default risk capital requirement as defined in paragraph (d) of this section, the fallback capital requirement as defined in paragraphs (e)(1) and (2) of this section, and the capital add-ons for re-designations"
+        },
+        {
+          "label": "(c) M",
+          "n_nodes": 4,
+          "text_preview": "(c) Models-based measure for market risk . The models-based measure for market risk equals: Models-based measure for market risk = NDCR + DRC + fallback capital requirement + capital add-on for redesignations NDCR = IMA G,A + ( SA all desks − SA G,A ) IMA G,A = max (( IMCC t−1 + SES t−1 ), (( m c × IMCC average ) + SES average )) + PLA add-on"
+        },
+        {
+          "label": "(d) D",
+          "n_nodes": 1,
+          "text_preview": "(d) Default risk capital requirement . A [BANKING ORGANIZATION]'s default risk capital requirement equals the sum of the default risk capital requirements for non-securitization debt or equity positions, correlation trading positions, and securitization positions non-CTP, as calculated in accordance with § __.210 for market risk covered positions."
+        },
+        {
+          "label": "(e) F",
+          "n_nodes": 1,
+          "text_preview": "(e) Fallback capital requirement —(1) Calculation of the fallback capital requirement . Unless the [BANKING ORGANIZATION] receives prior approval of the [AGENCY] to use alternative techniques that appropriately measure the market risk associated with those market risk covered positions, a [BANKING ORGANIZATION]'s fallback capital requirement equals the sum of:"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 9,
+          "text_preview": "(i) The standardized non-default capital requirement and the default risk capital requirement for any market risk covered positions described by paragraph (e)(3)(ii)(A) for which the [BANKING ORGANIZATION] is able to calculate all parts of those capital requirements; and (ii) The sum of the absolute value of the fair values of all other market risk covered positions that must be included in the fa"
+        },
+        {
+          "label": "(f) C",
+          "n_nodes": 1,
+          "text_preview": "(f) Capital add-ons for re-designations . (1) After the initial designation of an exposure to be capitalized under subpart D or subpart E of this part or a position to be capitalized as a market risk covered position under this subpart F, a [BANKING ORGANIZATION] may make a re-designation if:"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 3,
+          "text_preview": "(i) The [BANKING ORGANIZATION] receives prior approval of senior management and documents the re-designation; and (ii) The [BANKING ORGANIZATION] sends notification within 30 days of any material re-designation to the [AGENCY]. (2) For each re-designation, a [BANKING ORGANIZATION] must calculate its capital add-on for re-designation following the provisions below."
+        },
+        {
+          "label": "(i) F",
+          "n_nodes": 4,
+          "text_preview": "(i) For the calculation of Expanded Total Risk-Weighted Assets, the capital add-on for re-designation is the higher of zero and the total capital requirement under subpart E of this part and under this subpart F before the re-designation minus the total capital requirement under subpart E of this part and under this subpart after the re-designation. (ii) For the calculation of Standardized Total R"
+        },
+        {
+          "label": "(v) N",
+          "n_nodes": 2,
+          "text_preview": "(v) Notwithstanding paragraphs (f)(2)(i) through (iv) of this section, with prior notification to the [AGENCY], no capital add-on for re-designation is required if the re-designation is due to circumstances that are outside of the [BANKING ORGANIZATION]'s control, including any re-designation required for accounting purposes or a change in the characteristics of the exposure or position that would"
+        },
+        {
+          "label": "(g) A",
+          "n_nodes": 1,
+          "text_preview": "(g) Aggregate trading portfolio backtesting and capital multiplier . (1) Beginning on the business day a [BANKING ORGANIZATION] begins calculating the models-based measure for market risk, the [BANKING ORGANIZATION] must generate backtesting data by separately comparing each business day's aggregate actual profit and loss for transactions on model-eligible trading desks and aggregate hypothetical "
+        },
+        {
+          "label": "(i) A",
+          "n_nodes": 10,
+          "text_preview": "(i) An exception for actual profit and loss occurs when the aggregate actual loss exceeds the corresponding aggregate VaR-based measure. An exception for hypothetical profit and loss occurs when the aggregate hypothetical loss exceeds the corresponding VaR-based measure. (ii) If either the business day's actual or hypothetical profit and loss is not available or impossible to compute for a particu"
+        },
+        {
+          "label": "(h) M",
+          "n_nodes": 1,
+          "text_preview": "(h) Maximum loss. Notwithstanding any other paragraph of this section, a [BANKING ORGANIZATION] may cap the market risk capital requirements of a market risk covered position at the maximum loss of that market risk covered position."
+        }
+      ]
+    },
+    "section_b": {
+      "doc_id": "US_NPR_2023",
+      "unit_ids": [
+        "US_NPR_2023:unit:§__.204"
+      ],
+      "heading": "(a) General requirements. A [BANKING ORGANIZATION] must calculate its measure fo",
+      "subgroups": [
+        {
+          "label": "(a) G",
+          "n_nodes": 1,
+          "text_preview": "(a) General requirements. A [BANKING ORGANIZATION] must calculate its measure for market risk as the standardized measure for market risk in accordance with paragraph (b) of this section, unless the [BANKING ORGANIZATION] has one or more model-eligible trading desks, in which case the [BANKING ORGANIZATION] must calculate its measure for market risk as the models-based measure for market risk in a"
+        },
+        {
+          "label": "(b) S",
+          "n_nodes": 4,
+          "text_preview": "(b) Standardized Measure for Market Risk. The standardized measure for market risk equals the sum of the standardized approach capital requirement as defined in this paragraph (b), the fallback capital requirement as defined in paragraphs (d)(1) and (2) of this section, the capital add-ons for re-designations of market risk covered positions as defined in paragraph (e) of this section, and any add"
+        },
+        {
+          "label": "(c) M",
+          "n_nodes": 4,
+          "text_preview": "(c) Models-based Measure for Market Risk. The models-based measure for market risk, IMA Total , equals: IMA Total = min (( IMA G,A + PLA add-on + SA U ), SA all desks ) + max (( IMA G,A − SA G,A ), 0) + fallback capital requirement + capital add-ons Where, (1) IMA G,A is calculated for market risk covered positions and term repo-style transactions the [BANKING ORGANIZATION] elects to include in ma"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 13,
+          "text_preview": "(i) The non-default risk capital requirement. A [BANKING ORGANIZATION]'s non-default risk capital requirement, C A , is calculated as follows: C A = max (( IMCC t− 1 + SES t− 1 ), (( m c × IMCC average ) + SES average )) where, (A) IMCC is the internally modelled capital calculation, which is the aggregate capital measure for modellable risk factors based on the weighted average of the constrained"
+        },
+        {
+          "label": "(d) F",
+          "n_nodes": 1,
+          "text_preview": "(d) Fallback capital requirement —(1) Calculation of the fallback capital requirement. Unless the [BANKING ORGANIZATION] receives prior written approval of the [AGENCY] to use alternative techniques that appropriately measure the market risk associated with those market risk covered positions, a [BANKING ORGANIZATION]'s fallback capital requirement equals the sum of:"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 11,
+          "text_preview": "(i) The standardized approach capital requirement for any market risk covered positions described by paragraph (d)(3)(ii)(A) for which the [BANKING ORGANIZATION] is able to calculate all parts of the standardized approach capital requirement; and (ii) The sum of the absolute value of the fair values of all other market risk covered positions that must be included in the fallback capital requiremen"
+        },
+        {
+          "label": "(e) C",
+          "n_nodes": 1,
+          "text_preview": "(e) Capital add-ons for re-designations. (1) After the initial designation of an exposure to be capitalized under subpart D or subpart E of this part or a position to be capitalized as a market risk covered position under this subpart F, a [BANKING ORGANIZATION] may make a re-designation if:"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 3,
+          "text_preview": "(i) The [BANKING ORGANIZATION] receives prior approval of senior management and documents the re-designation; and (ii) The [BANKING ORGANIZATION] sends notification within 30 days of any material re-designation to the [AGENCY]. (2) For each re-designation, a [BANKING ORGANIZATION] must calculate its capital add-on for re-designation following the approach below:"
+        },
+        {
+          "label": "(i) F",
+          "n_nodes": 4,
+          "text_preview": "(i) For the calculation of Expanded Total Risk-Weighted Assets, the capital add-on for re-designation is the higher of zero and the total capital requirement under subpart E of this part and under this subpart before the re-designation minus the total capital requirement under subpart E of this part and under this subpart after the re-designation. (ii) For the calculation of Standardized Total Ris"
+        },
+        {
+          "label": "(v) N",
+          "n_nodes": 2,
+          "text_preview": "(v) Notwithstanding paragraphs (e)(2)(i) through (iv) of this section, with prior written approval from the [AGENCY], no capital add-on for re-designation is required if the re-designation is due to circumstances that are outside of the [BANKING ORGANIZATION]'s control, including any re-designation required for accounting purposes or a change in the characteristics of the exposure or position that"
+        },
+        {
+          "label": "(f) C",
+          "n_nodes": 1,
+          "text_preview": "(f) Capital add-on for ineligible positions on model-eligible trading desks. A [BANKING ORGANIZATION] must calculate its capital add-on for ineligible positions on model-eligible trading desks for (1) securitization positions or correlation trading positions on model-eligible trading desks or (2) equity positions in an investment fund on model-eligible trading desks, where a [BANKING ORGANIZATION]"
+        },
+        {
+          "label": "(g) A",
+          "n_nodes": 1,
+          "text_preview": "(g) Aggregate trading portfolio backtesting and capital multiplier. (1) Beginning on the business day a [BANKING ORGANIZATION] begins calculating the models-based measure for market risk, the [BANKING ORGANIZATION] must generate backtesting data by separately comparing each business day's aggregate actual profit and loss for transactions on model-eligible trading desks and aggregate hypothetical p"
+        },
+        {
+          "label": "(i) A",
+          "n_nodes": 9,
+          "text_preview": "(i) An exception for actual profit and loss occurs when the aggregate actual loss exceeds the corresponding aggregate VaR-based measure. An exception for hypothetical profit and loss occurs when the aggregate hypothetical loss exceeds the corresponding VaR-based measure. (ii) If either the business day's actual or hypothetical profit and loss is not available or impossible to compute for a particu"
+        }
+      ]
+    }
+  },
+  {
+    "alignment_id": "pa.us2026_us2023.005",
+    "topic_label": "Treatment of Certain Market Risk Covered Positions",
+    "relation": "equivalent_topic",
+    "section_a": {
+      "doc_id": "US_NPR_2026",
+      "unit_ids": [
+        "US_NPR_2026:unit:§__.205"
+      ],
+      "heading": "(a) Net short risk positions. A [BANKING ORGANIZATION] must calculate its net sh",
+      "subgroups": [
+        {
+          "label": "(a) N",
+          "n_nodes": 1,
+          "text_preview": "(a) Net short risk positions. A [BANKING ORGANIZATION] must calculate its net short risk positions on a quarterly basis."
+        },
+        {
+          "label": "(b) T",
+          "n_nodes": 3,
+          "text_preview": "(b) Treatment of defaulted and distressed market risk covered positions. (1) For purposes of calculating the default risk capital requirement, a [BANKING ORGANIZATION] must include defaulted market risk covered positions. Notwithstanding § __.204, a [BANKING ORGANIZATION] is not required to include defaulted and distressed market risk covered positions in the standardized non-default capital requi"
+        },
+        {
+          "label": "(c) T",
+          "n_nodes": 1,
+          "text_preview": "(c) Treatment of hybrid instruments that are market risk covered positions. For purposes of calculating the standardized non-default capital requirement, a [BANKING ORGANIZATION] must assign risk sensitivities of hybrid instruments into the applicable risk classes such as interest rate, credit spread, and equity risk for calculating the delta, vega, and curvature capital requirements. For the defa"
+        },
+        {
+          "label": "(d) I",
+          "n_nodes": 2,
+          "text_preview": "(d) Index instruments and multi-underlying options. For a market risk covered position that is an index instrument or a multi-underlying option, the [BANKING ORGANIZATION] must apply: (1) For purposes of calculating the standardized non-default capital requirement,"
+        },
+        {
+          "label": "(i) O",
+          "n_nodes": 14,
+          "text_preview": "(i) One of the following approaches to calculate the delta capital requirement and the curvature capital requirement: (A) The look-through approach; or (B) The single-sensitivity approach, whereby a single sensitivity is calculated to the index and assigned to the relevant bucket in § __.209, in accordance with: ( 1 ) For an equity or credit index where at least 75 percent of the market or notiona"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 4,
+          "text_preview": "(i) The look-through approach; (ii) The hypothetical portfolio approach, consistent with paragraph (e)(3)(ii) of this section; or (iii) After receiving prior approval of the [AGENCY], an alternative modelling approach; and (3) For purposes of calculating the default risk capital requirement, one of the following approaches:"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 3,
+          "text_preview": "(i) The look-through approach provided that a [BANKING ORGANIZATION] must set the gross default exposure assigned to a single name, referenced by the instrument, equal to the difference between the value of the instrument assuming only the single name defaults and assuming the LGD for the single name is the appropriate LGD specified in § __.210(b)(1)(iv) and the value of the instrument assuming no"
+        },
+        {
+          "label": "(e) T",
+          "n_nodes": 4,
+          "text_preview": "(e) Treatment of equity positions in an investment fund. For an equity position in an investment fund that is a market risk covered position, the [BANKING ORGANIZATION] must apply the following provisions. (1) A [BANKING ORGANIZATION] must determine whether it is able to use the look-through approach to calculate market risk capital requirements for its proportional ownership share of all or a por"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 8,
+          "text_preview": "(i) Tracked index method. For an investment fund that closely tracks an index benchmark, the [BANKING ORGANIZATION] treats the investment fund as the tracked index and calculates the standardized non-default capital requirement by applying the treatment specified in paragraphs (d)(1)(i)(B) and (d)(1)(ii)(B) of this section, and the default risk capital requirement by applying the treatment specifi"
+        },
+        {
+          "label": "(f) T",
+          "n_nodes": 4,
+          "text_preview": "(f) Term repo-style transactions that the [BANKING ORGANIZATION] elects to include in market risk. A [BANKING ORGANIZATION] may elect to include a term repo-style transaction in market risk, provided that the [BANKING ORGANIZATION]: (1) Includes all such term repo-style transactions consistently over time; (2) Marks the transaction to market; (3) Captures the market price risk and the issuer-defau"
+        },
+        {
+          "label": "(i) I",
+          "n_nodes": 5,
+          "text_preview": "(i) Including the risk factor sensitivity to each applicable risk factor pursuant to § __.208; and (ii) Calculating the default risk capital requirement under § __.210 using: (A) For the calculation of Expanded Total Risk-Weighted Assets, the exposure amount that would apply to the transaction under §§ __.113 through __.115 multiplied by 8 percent; or (B) For the calculation of Standardized Total "
+        },
+        {
+          "label": "(i) F",
+          "n_nodes": 3,
+          "text_preview": "(i) For the calculation of Expanded Total Risk-Weighted Assets, the credit risk mitigation benefits of collateral pursuant to § __.115; or (ii) For the calculation of Standardized Total Risk-Weighted Assets, the credit risk mitigation benefits of collateral pursuant to § __.37(c); and (5) Treats the term repo-style transactions the [BANKING ORGANIZATION] elects to include in market risk as market "
+        },
+        {
+          "label": "(g) I",
+          "n_nodes": 1,
+          "text_preview": "(g) Internal risk transfers. (1) A [BANKING ORGANIZATION] that is subject to the market risk capital requirements in this subpart F may recognize the risk mitigation benefits of an external hedge under subpart D or subpart E of this part if the internal risk transfer meets the applicable criteria in this paragraph (g)."
+        },
+        {
+          "label": "(i) C",
+          "n_nodes": 11,
+          "text_preview": "(i) Credit risk. A [BANKING ORGANIZATION] may capitalize under subpart D or subpart E of this part the leg of an eligible internal risk transfer to hedge credit risk transferred by the trading desk to another unit within the [BANKING ORGANIZATION]. (A) For credit risk, an eligible internal risk transfer means an internal risk transfer for which: ( 1 ) The documentation of the internal risk transfe"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 4,
+          "text_preview": "(i) The [BANKING ORGANIZATION] may consider the internal risk transfer of CVA risk to be an eligible internal risk transfer, if the following requirements are satisfied: (A) The CVA segment of the transaction is an eligible CVA hedge; and (B) The documentation of the internal risk transfer of CVA risk identifies the CVA risk being hedged and the source(s) of such risk. (ii) The [BANKING ORGANIZATI"
+        }
+      ]
+    },
+    "section_b": {
+      "doc_id": "US_NPR_2023",
+      "unit_ids": [
+        "US_NPR_2023:unit:§__.205"
+      ],
+      "heading": "(a) Net short risk positions. A [BANKING ORGANIZATION] must calculate its net sh",
+      "subgroups": [
+        {
+          "label": "(a) N",
+          "n_nodes": 1,
+          "text_preview": "(a) Net short risk positions. A [BANKING ORGANIZATION] must calculate its net short risk positions on a quarterly basis."
+        },
+        {
+          "label": "(b) T",
+          "n_nodes": 2,
+          "text_preview": "(b) Treatment of securitization positions and defaulted and distressed market risk covered positions. (1) A [BANKING ORGANIZATION] may cap the market risk capital requirement of securitization positions and defaulted or distressed market risk covered positions at the maximum loss of the market risk covered position. (2) For purposes of calculating the standardized default risk capital requirement,"
+        },
+        {
+          "label": "(c) T",
+          "n_nodes": 1,
+          "text_preview": "(c) Treatment of hybrid instruments in the standardized approach capital requirement. For purposes of calculating the standardized approach capital requirement, a [BANKING ORGANIZATION] must assign risk sensitivities of hybrid instruments into the applicable risk classes such as interest rate, credit spread, and equity risk for calculating the delta, vega, and curvature capital requirements. For t"
+        },
+        {
+          "label": "(d) T",
+          "n_nodes": 1,
+          "text_preview": "(d) Treatment of index instruments and multi-underlying options in the standardized approach capital requirement. (1) For purposes of calculating the delta capital requirement under § __.206(b) and the curvature capital requirement under § __.206(d):"
+        },
+        {
+          "label": "(i) A",
+          "n_nodes": 9,
+          "text_preview": "(i) A [BANKING ORGANIZATION] must apply the look-through approach for any market risk covered position that is an index instrument or a multi-underlying option. Where the look-through approach is adopted: (A) The curvature scenarios and delta sensitivities to constituent risk factors from those index instruments and multi-underlying options are allowed to net with the curvature scenarios and delta"
+        },
+        {
+          "label": "(i) A",
+          "n_nodes": 3,
+          "text_preview": "(i) A [BANKING ORGANIZATION] may, for a multi-underlying option (including an index option), calculate the vega capital requirement based either on the implied volatility of the option or the implied volatility of options on the underlying constituents; and (ii) For indices, a [BANKING ORGANIZATION] must calculate the vega capital requirement with respect to the implied volatility of the multi-und"
+        },
+        {
+          "label": "(e) T",
+          "n_nodes": 2,
+          "text_preview": "(e) Treatment of equity positions in an investment fund in the standardized approach capital requirement. (1) For an equity position in an investment fund that is a market risk covered position, and for which a [BANKING ORGANIZATION] is able to use the look-through approach to calculate a market risk capital requirement for its proportional ownership share of each exposure held by the investment f"
+        },
+        {
+          "label": "(i) A",
+          "n_nodes": 3,
+          "text_preview": "(i) An index that is listed and well-diversified held by an investment fund, in which the [BANKING ORGANIZATION] holds an equity position; and (ii) An investment fund, in which the [BANKING ORGANIZATION] holds an equity position, that closely tracks an index benchmark, provided that the [BANKING ORGANIZATION] must treat the investment fund as if it were the tracked index. (3) For any equity positi"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 10,
+          "text_preview": "(i) Tracked index method. If the investment fund closely tracks an index benchmark, the [BANKING ORGANIZATION] may treat the investment fund as the tracked index and calculate the standardized measure for market risk by applying the treatment in paragraphs (d)(1)(ii), (d)(2)(ii), and (d)(3) of this section; (ii) Hypothetical portfolio approach. The [BANKING ORGANIZATION] may treat the investment f"
+        },
+        {
+          "label": "(f) T",
+          "n_nodes": 1,
+          "text_preview": "(f) Treatment of equity positions in an investment fund in the models-based measure for market risk. (1) For equity positions in an investment fund, where a [BANKING ORGANIZATION] is able to identify the underlying positions held by an investment fund on a quarterly basis, the [BANKING ORGANIZATION] must calculate IMA G,A , using one of the following approaches:"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 3,
+          "text_preview": "(i) The look-through approach for that position or based on the hypothetical portfolio of the investment fund, consistent with paragraph (e)(3)(ii)(C)( 2 ) of this section; or (ii) After receiving prior approval of the [AGENCY], an alternative modelling approach. (2) For equity positions in an investment fund, where a [BANKING ORGANIZATION] is not able to identify the underlying positions held by "
+        },
+        {
+          "label": "(g) T",
+          "n_nodes": 1,
+          "text_preview": "(g) Term repo-style transactions the [BANKING ORGANIZATION] elects to include in market risk. (1) A [BANKING ORGANIZATION] may elect to include a term repo-style transaction in market risk provided that:"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 11,
+          "text_preview": "(i) The transaction is marked to market; (ii) The [BANKING ORGANIZATION] captures the market price risk and the issuer-default risk of the transaction by: (A) Including the risk factor sensitivity to each applicable risk factor pursuant to § __.208; and (B) Calculating the standardized default risk capital requirement under § __.210 using: ( 1 ) For the calculation of Expanded Total Risk-Weighted "
+        },
+        {
+          "label": "(h) I",
+          "n_nodes": 1,
+          "text_preview": "(h) Internal risk transfers. (1) A [BANKING ORGANIZATION] that is subject to the market risk capital requirements in this subpart F may recognize the risk mitigation benefits of an external hedge under subpart D or subpart E of this part if the internal risk transfer meets the applicable criteria in this paragraph (h)."
+        },
+        {
+          "label": "(i) C",
+          "n_nodes": 13,
+          "text_preview": "(i) Credit risk. A [BANKING ORGANIZATION] may capitalize under subpart D or subpart E of this part the leg of an eligible internal risk transfer to hedge credit risk transferred by the trading desk to another unit within the [BANKING ORGANIZATION]. (A) For credit risk, an eligible internal risk transfer means an internal risk transfer for which: ( 1 ) The documentation of the internal risk transfe"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 5,
+          "text_preview": "(i) The [BANKING ORGANIZATION] may consider the internal risk transfer of CVA risk to be an eligible internal risk transfer, if the following requirements are satisfied: (A) The CVA segment of the transaction is an eligible CVA hedge; (B) The documentation of the internal risk transfer of CVA risk identifies the CVA risk being hedged and the source(s) of such risk. (C) If the internal risk transfe"
+        }
+      ]
+    }
+  },
+  {
+    "alignment_id": "pa.us2026_us2023.006",
+    "topic_label": "Sensitivities-Based Capital Requirement — Overview",
+    "relation": "partial_overlap",
+    "section_a": {
+      "doc_id": "US_NPR_2026",
+      "unit_ids": [
+        "US_NPR_2026:unit:§__.206"
+      ],
+      "heading": "(a) Overview of the calculation. A [BANKING ORGANIZATION] must follow the steps ",
+      "subgroups": [
+        {
+          "label": "(a) O",
+          "n_nodes": 2,
+          "text_preview": "(a) Overview of the calculation. A [BANKING ORGANIZATION] must follow the steps below to calculate the sensitivities-based capital requirement: (1) The [BANKING ORGANIZATION] must identify the market risks in each of its portfolios of market risk covered positions and include the relevant risk classes in its calculation of the sensitivities-based capital requirement. The risk classes are:"
+        },
+        {
+          "label": "(i) I",
+          "n_nodes": 4,
+          "text_preview": "(i) Interest rate risk; (ii) Credit spread risk for non-securitization positions; (iii) Credit spread risk for correlation trading positions; (iv) Credit spread risk for securitization positions non-CTP;"
+        },
+        {
+          "label": "(v) E",
+          "n_nodes": 7,
+          "text_preview": "(v) Equity risk; (vi) Commodity risk; and (vii) Foreign exchange risk. (2) For each market risk covered position, a [BANKING ORGANIZATION] must identify all of the relevant risk factors as described in § __.208 for which it will calculate sensitivities for delta risk and vega risk as described in § __.207 and curvature scenarios for curvature risk as described in both paragraph (d) of this section"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 5,
+          "text_preview": "(i) The delta capital requirement is described in paragraph (b) of this section. (ii) The vega capital requirement is described in paragraph (c) of this section. (iii) The curvature capital requirement is described in paragraph (d) of this section. (iv) The correlation scenarios are provided in paragraph (e) of this section and § __.209. (6) To calculate the sensitivities-based capital requirement"
+        },
+        {
+          "label": "(b) D",
+          "n_nodes": 9,
+          "text_preview": "(b) Delta capital requirement. For each risk class, a [BANKING ORGANIZATION] must calculate the delta capital requirement for all of its market risk covered positions, except for market risk covered positions whose value at any point in time exclusively depends on an exotic exposure. To calculate the delta capital requirement, for each risk class, a [BANKING ORGANIZATION] must calculate its market"
+        },
+        {
+          "label": "(c) V",
+          "n_nodes": 6,
+          "text_preview": "(c) Vega capital requirement. For each risk class, a [BANKING ORGANIZATION] must calculate the vega capital requirement for market risk covered positions that are options or are positions with embedded optionality, including positions with material prepayment risk. Callable and puttable bonds that are priced based on yield to maturity are not required to estimate vega capital requirement. To calcu"
+        },
+        {
+          "label": "(d) C",
+          "n_nodes": 17,
+          "text_preview": "(d) Curvature capital requirement. For each risk class, a [BANKING ORGANIZATION] must calculate the curvature capital requirement by applying an upward shock and a downward shock to each risk factor and calculate the incremental loss in excess of that already captured by the delta capital requirement for all market risk covered positions that are options or positions with embedded optionality, inc"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 5,
+          "text_preview": "(i) The bucket-level capital requirement, K b , is calculated as the greater of the capital requirement under the upward scenario, K + b , or the capital requirement under the downward scenario, K − b ; (ii) In the specific case where K + b = K − b , if Σ k CVR + k > Σ k CVR − k , the upward scenario is selected, otherwise the downward scenario is selected; and (iii) C ( CVR k , CVR l ) = 0 if CVR"
+        },
+        {
+          "label": "(e) C",
+          "n_nodes": 5,
+          "text_preview": "(e) Correlation scenarios. A [BANKING ORGANIZATION] must repeat the aggregation of the bucket-level risk positions and risk class-level capital requirements for delta risk, vega risk, and curvature risk for three different values of the correlation parameters (correlation between risk factors within a bucket) and (correlation across buckets within a risk class) as specified below: (1) For the medi"
+        }
+      ]
+    },
+    "section_b": {
+      "doc_id": "US_NPR_2023",
+      "unit_ids": [
+        "US_NPR_2023:unit:§__.206"
+      ],
+      "heading": "(a) Overview of the calculation. A [BANKING ORGANIZATION] must follow the steps ",
+      "subgroups": [
+        {
+          "label": "(a) O",
+          "n_nodes": 2,
+          "text_preview": "(a) Overview of the calculation. A [BANKING ORGANIZATION] must follow the steps below to calculate the sensitivities-based capital requirement: (1) The [BANKING ORGANIZATION] must identify the market risks in each of its portfolios of market risk covered positions and include the relevant risk classes in its calculation of the sensitivities-based capital requirement. The risk classes are:"
+        },
+        {
+          "label": "(i) I",
+          "n_nodes": 4,
+          "text_preview": "(i) Interest rate risk; (ii) Credit spread risk for non-securitization positions; (iii) Credit spread risk for correlation trading positions; (iv) Credit spread risk for securitization positions non-CTP;"
+        },
+        {
+          "label": "(v) E",
+          "n_nodes": 7,
+          "text_preview": "(v) Equity risk; (vi) Commodity risk; and (vii) Foreign exchange risk. (2) For each market risk covered position, a [BANKING ORGANIZATION] must identify all of the relevant risk factors as described in § __.208 for which it will calculate sensitivities for delta risk and vega risk as described in § __.207 and curvature scenarios for curvature risk as described in both paragraph (d) of this section"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 5,
+          "text_preview": "(i) The delta capital requirement is described in paragraph (b) of this section. (ii) The vega capital requirement is described in paragraph (c) of this section. (iii) The curvature capital requirement is described in paragraph (d) of this section. (iv) The correlation scenarios are provided in paragraph (e) of this section and § __.209. (6) To calculate the sensitivities-based capital requirement"
+        },
+        {
+          "label": "(b) D",
+          "n_nodes": 7,
+          "text_preview": "(b) Delta capital requirement. For each risk class, a [BANKING ORGANIZATION] must calculate the delta capital requirement for all of its market risk covered positions, except for market risk covered positions whose value at any point in time exclusively depends on an exotic exposure. To calculate the delta capital requirement, for each risk class, a [BANKING ORGANIZATION] must calculate its market"
+        },
+        {
+          "label": "(i) S",
+          "n_nodes": 4,
+          "text_preview": "(i) S b = Σ k WS k for all risk factors in bucket b and S c = Σ k WS k for all risk factors in bucket c ; and (ii) If S b and S c produce a negative number for the overall sum of Σ b (K b 2 ) + Σ b (Σ c≠b γ bc S b S c ), the [BANKING ORGANIZATION] must calculate the delta capital requirement using an alternative specification, whereby: (A) S b = max ( min (Σ k WS k , K b ), − K b ) for all risk fa"
+        },
+        {
+          "label": "(c) V",
+          "n_nodes": 7,
+          "text_preview": "(c) Vega capital requirement. For each risk class, a [BANKING ORGANIZATION] must calculate the vega capital requirement for market risk covered positions that are options or are positions with embedded optionality, including positions with material prepayment risk. Callable and puttable bonds that are priced based on yield to maturity are not required to estimate vega capital requirement. To calcu"
+        },
+        {
+          "label": "(i) S",
+          "n_nodes": 4,
+          "text_preview": "(i) S b = Σ k WS k for all risk factors in bucket b and S c = Σ k WS k for all risk factors in bucket c ; and (ii) If S b and S c produce a negative number for the overall sum of Σ b ( K b 2 ) + Σ b (Σ c≠b γ bc S b S c ), the [BANKING ORGANIZATION] must calculate the vega capital requirement using an alternative specification, whereby: (A) S b = max ( min (Σ k WS k , K b ), − K b ) for all risk fa"
+        },
+        {
+          "label": "(d) C",
+          "n_nodes": 8,
+          "text_preview": "(d) Curvature capital requirement. For each risk class, a [BANKING ORGANIZATION] must calculate the curvature capital requirement by applying an upward shock and a downward shock to each risk factor and calculate the incremental loss in excess of that already captured by the delta capital requirement for all market risk covered positions that are options or positions with embedded optionality, inc"
+        },
+        {
+          "label": "(v) R",
+          "n_nodes": 15,
+          "text_preview": "(v) RW k ( curvature ) is the risk weight for curvature risk for factor k and market risk covered position i ; and (vi) s ik is the delta sensitivity of market risk covered position i with respect to curvature risk factor k , such that: (A) For the following risk classes, s ik is the delta sensitivity of market risk covered position i : ( 1 ) Foreign exchange risk; and ( 2 ) Equity risk; (B) For t"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 6,
+          "text_preview": "(i) The bucket-level capital requirement, K b , is calculated as the greater of the capital requirement under the upward scenario, K b + , or the capital requirement under the downward scenario, K b − ; (ii) In the specific case where K b + = K b − , if Σ k ( CVR k + ) > Σ k ( CVR k − ) the upward scenario is selected, otherwise the downward scenario is selected; and (iii) ψ( CVR k , CVR l ) = 0 i"
+        },
+        {
+          "label": "(i) S",
+          "n_nodes": 2,
+          "text_preview": "(i) S b = Σ k ( CVR k + ) for all risk factors in bucket b when the upward scenario has been selected for bucket b , and S b = Σ k ( CVR k − ) otherwise; and (ii) ψ( S b , S c ) = 0 if S b and S c both have negative signs, and ψ( S b , S c ) = 1 otherwise."
+        },
+        {
+          "label": "(e) C",
+          "n_nodes": 6,
+          "text_preview": "(e) Correlation scenarios. A [BANKING ORGANIZATION] must repeat the aggregation of the bucket-level risk positions and risk class-level capital requirements for delta risk, vega risk, and curvature risk for three different values of the correlation parameters ρ kl (correlation between risk factors within a bucket) and γ bc (correlation across buckets within a risk class) as specified below: (1) Fo"
+        }
+      ]
+    }
+  },
+  {
+    "alignment_id": "pa.us2026_us2023.007",
+    "topic_label": "Sensitivities-Based — Delta, Vega, and Curvature Calculation",
+    "relation": "partial_overlap",
+    "section_a": {
+      "doc_id": "US_NPR_2026",
+      "unit_ids": [
+        "US_NPR_2026:unit:§__.207"
+      ],
+      "heading": "(a) General requirements. For purposes of calculating the delta capital requirem",
+      "subgroups": [
+        {
+          "label": "(a) G",
+          "n_nodes": 6,
+          "text_preview": "(a) General requirements. For purposes of calculating the delta capital requirement, the vega capital requirement, and the curvature capital requirement, a [BANKING ORGANIZATION] must calculate the delta sensitivities, vega sensitivities, and curvature scenarios in accordance with the requirements set forth in this section. (1) To calculate delta sensitivities, a [BANKING ORGANIZATION] must use th"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 7,
+          "text_preview": "(i) The dynamics of the implied volatility are such that when the price of the underlying changes, the implied volatility of an option or a market risk covered position with an embedded option will remain unchanged for any given moneyness (sticky delta rule); or (ii) When the price of the underlying changes, the implied volatility of an option or a market risk covered position with an embedded opt"
+        },
+        {
+          "label": "(b) S",
+          "n_nodes": 5,
+          "text_preview": "(b) Sensitivity definitions for delta risk —(1) Interest rate risk. The delta sensitivity for interest rate risk is calculated by changing the interest rate at tenor of the relevant interest rate curve in a given currency by one basis point (0.0001 in absolute terms) and dividing the resulting change in the value of the market risk covered position, by 0.0001 as follows:  (2) Credit spread risk. T"
+        },
+        {
+          "label": "(i) A",
+          "n_nodes": 8,
+          "text_preview": "(i) A [BANKING ORGANIZATION] must calculate the delta sensitivity for equity spot price by changing the relevant equity spot price by one percentage point (0.01 in relative terms) and dividing the resulting change in the value of the market risk covered position, , by 0.01 as follows:  (ii) A [BANKING ORGANIZATION] must calculate the delta sensitivity for equity repo rate by applying a parallel sh"
+        },
+        {
+          "label": "(c) S",
+          "n_nodes": 6,
+          "text_preview": "(c) Sensitivity definitions for vega risk. (1) A [BANKING ORGANIZATION] must calculate the vega sensitivity to a given risk factor (provided in § __.208) by multiplying vega by the volatility of the option as follows: S k = vega × volatility  (2) For interest rate risk, a [BANKING ORGANIZATION] must map the implied volatility of the option to one or more tenors specified in the risk factors defini"
+        }
+      ]
+    },
+    "section_b": {
+      "doc_id": "US_NPR_2023",
+      "unit_ids": [
+        "US_NPR_2023:unit:§__.207"
+      ],
+      "heading": "(a) General requirements. For purposes of calculating the delta capital requirem",
+      "subgroups": [
+        {
+          "label": "(a) G",
+          "n_nodes": 6,
+          "text_preview": "(a) General requirements. For purposes of calculating the delta capital requirement, the vega capital requirement, and the curvature capital requirement, a [BANKING ORGANIZATION] must calculate the delta sensitivities, vega sensitivities, and curvature scenarios in accordance with the requirements set forth below. (1) To calculate delta sensitivities, a [BANKING ORGANIZATION] must use the sensitiv"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 7,
+          "text_preview": "(i) The dynamics of the implied volatility are such that when the price of the underlying changes, the implied volatility of an option or a market risk covered position with an embedded option will remain unchanged for any given moneyness (sticky delta rule); or (ii) When the price of the underlying changes, the implied volatility of an option or a market risk covered position with an embedded opt"
+        },
+        {
+          "label": "(b) S",
+          "n_nodes": 7,
+          "text_preview": "(b) Sensitivity definitions for delta risk— (1) Interest rate risk. The delta sensitivity for interest rate risk is calculated by changing the interest rate at tenor t of the relevant interest rate curve in a given currency by one basis point (0.0001 in absolute terms) and dividing the resulting change in the value of the market risk covered position, V i , by 0.0001 as follows:  where, (i) k is a"
+        },
+        {
+          "label": "(v) V",
+          "n_nodes": 8,
+          "text_preview": "(v) V i is the value of the market risk covered position i as a function of the interest rate curve and credit spread curve. (2) Credit spread risk. The delta sensitivity for credit spread risk for non-securitization positions, credit spread risk for securitization positions non-CTP, and credit spread risk for correlation trading positions is calculated by changing the relevant credit spread at te"
+        },
+        {
+          "label": "(v) V",
+          "n_nodes": 2,
+          "text_preview": "(v) V i is the value of the market risk covered position i as a function of the interest rate curve and credit spread curve. (3) Equity risk. A [BANKING ORGANIZATION] must calculate the delta sensitivity for equity risk using the equity spot price and the equity repo rate as follows:"
+        },
+        {
+          "label": "(i) A",
+          "n_nodes": 25,
+          "text_preview": "(i) A [BANKING ORGANIZATION] must calculate the delta sensitivity for equity spot price by changing the relevant equity spot price by one percentage point (0.01 in relative terms) and dividing the resulting change in the value of the market risk covered position, V i , by 0.01 as follows:  where, (A) k is a given equity; (B) i is a given market risk covered position; (C) EQ k is the value of equit"
+        },
+        {
+          "label": "(c) S",
+          "n_nodes": 8,
+          "text_preview": "(c) Sensitivity definitions for vega risk. (1) A [BANKING ORGANIZATION] must calculate the vega sensitivity to a given risk factor (provided in § __.208) by multiplying vega by the volatility of the option as follows: s k = vega × volatility where, (i) vega is defined as the change in the value of the option, V i , as a result of a small amount of change to the volatility, σ i , which can be repre"
+        }
+      ]
+    }
+  },
+  {
+    "alignment_id": "pa.us2026_us2023.008",
+    "topic_label": "Sensitivities-Based — Risk Factor Definitions",
+    "relation": "equivalent_topic",
+    "section_a": {
+      "doc_id": "US_NPR_2026",
+      "unit_ids": [
+        "US_NPR_2026:unit:§__.208"
+      ],
+      "heading": "(a) For purposes of calculating the sensitivities-based capital requirement, a [",
+      "subgroups": [
+        {
+          "label": "(a) F",
+          "n_nodes": 1,
+          "text_preview": "(a) For purposes of calculating the sensitivities-based capital requirement, a [BANKING ORGANIZATION] must identify all of the relevant risk factors in accordance with the requirements in this section for its market risk covered positions. Where specified, a [BANKING ORGANIZATION] must use the tenors or maturities specified in this section and assign risk factors and corresponding sensitivities to"
+        },
+        {
+          "label": "(b) R",
+          "n_nodes": 1,
+          "text_preview": "(b) Risk factors for interest rate risk —(1) Delta risk factors for interest rate risk. The delta risk factors for interest rate risk are defined for each currency and consist of interest rate risk factors as well as inflation rate risk factors and cross-currency basis risk factors, as applicable."
+        },
+        {
+          "label": "(i) F",
+          "n_nodes": 7,
+          "text_preview": "(i) For each currency, the delta risk factors for interest rate risk are defined along two dimensions: (A) An interest rate curve, for the currency, in which interest rate-sensitive market risk covered positions are denominated; and (B) Tenor: 0.25 years, 0.5 years, 1 year, 2 years, 3 years, 5 years, 10 years, 15 years, 20 years, and 30 years. (ii) For each currency (each interest rate risk bucket"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 6,
+          "text_preview": "(i) The implied volatilities of inflation rate risk-sensitive options as defined along paragraph (b)(2)(iii)(A) of this section; (ii) The implied volatilities of cross-currency basis risk-sensitive options as defined along paragraph (b)(2)(iii)(A) of this section; and (iii) The implied volatilities of interest rate risk-sensitive options as defined along paragraphs (b)(2)(iii)(A) and (B) of this s"
+        },
+        {
+          "label": "(c) R",
+          "n_nodes": 1,
+          "text_preview": "(c) Risk factors for credit spread risk for non-securitization positions —(1) Delta risk factors for credit spread risk for non-securitization positions. The delta risk factors for credit spread risk for non-securitization positions are defined along two dimensions:"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 4,
+          "text_preview": "(i) The issuer credit spread curve; and (ii) Tenor: 0.5 years, 1 year, 3 years, 5 years, and 10 years. (2) Vega risk factors for credit spread risk for non-securitization positions. For each credit spread curve, the vega risk factors for credit spread risk for non-securitization positions are the implied volatilities of options as defined along one dimension for the maturity of the option: 0.5 yea"
+        },
+        {
+          "label": "(d) R",
+          "n_nodes": 1,
+          "text_preview": "(d) Risk factors for credit spread risk for securitization positions non-CTP —(1) Delta risk factors for credit spread risk for securitization positions non-CTP. The delta risk factors for credit spread risk for securitization positions non-CTP are defined along two dimensions:"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 4,
+          "text_preview": "(i) The tranche credit spread curve; and (ii) Tenor of the tranche: 0.5 years, 1 year, 3 years, 5 years, and 10 years. (2) Vega risk factors for credit spread risk for securitization positions non-CTP. For each tranche credit spread curve, the vega risk factors for credit spread risk for securitization positions non-CTP are the implied volatilities of options as defined along one dimension for the"
+        },
+        {
+          "label": "(e) R",
+          "n_nodes": 1,
+          "text_preview": "(e) Risk factors for credit spread risk for correlation trading positions —(1) Delta risk factors for credit spread risk for correlation trading positions. The delta risk factors for credit spread risk for correlation trading positions are defined along two dimensions:"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 4,
+          "text_preview": "(i) The underlying credit spread curve; and (ii) Tenor of the underlying name: 0.5 years, 1 year, 3 years, 5 years, and 10 years. (2) Vega risk factors for credit spread risk for correlation trading positions. For each underlying credit spread curve, the vega risk factors for the credit spread risk for correlation trading positions are the implied volatilities of options as defined along one dimen"
+        },
+        {
+          "label": "(f) R",
+          "n_nodes": 3,
+          "text_preview": "(f) Risk factors for equity risk —(1) Delta risk factors for equity risk. The delta risk factors for equity risk are defined for each issuer and consist of equity spot prices and equity repo rates, as appropriate. (2) Vega risk factors for equity risk. The vega risk factors for equity risk are defined for each issuer and consist of the implied volatilities of the spot prices of equity risk-sensiti"
+        },
+        {
+          "label": "(g) R",
+          "n_nodes": 1,
+          "text_preview": "(g) Risk factors for commodity risk —(1) Delta risk factors for commodity risk. The delta risk factors for commodity risk are all commodity spot prices or forward prices and are defined along two dimensions for each commodity:"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 4,
+          "text_preview": "(i) The contracted delivery location of the commodity; and (ii) Remaining maturity of the contract: 0 years, 0.25 years, 0.5 years, 1 year, 2 years, 3 years, 5 years, 10 years, 15 years, 20 years, and 30 years. (2) Vega risk factors for commodity risk. The vega risk factors for commodity risk are the implied volatilities of commodity-sensitive options as defined along one dimension for each commod"
+        },
+        {
+          "label": "(h) R",
+          "n_nodes": 1,
+          "text_preview": "(h) Risk factors for foreign exchange risk —(1) Delta risk factors for foreign exchange risk. The delta risk factors for foreign exchange risk are all the exchange rates between the currency in which a market risk covered position is denominated and the reporting currency."
+        },
+        {
+          "label": "(i) F",
+          "n_nodes": 8,
+          "text_preview": "(i) For market risk covered positions that reference an exchange rate between a pair of non-reporting currencies, the delta risk factors for foreign exchange risk are all the exchange rates between: (A) The reporting currency; and (B) The currency in which a market risk covered position is denominated and any other currencies referenced by the market risk covered position. (ii) Alternatively, a [B"
+        },
+        {
+          "label": "(i) F",
+          "n_nodes": 4,
+          "text_preview": "(i) For market risk covered positions that reference an exchange rate between a pair of non-reporting currencies, the curvature risk factors for foreign exchange risk are all the exchange rates between: (A) The reporting currency; and (B) The currency in which a market risk covered position is denominated and any other currencies referenced by the market risk covered position. (ii) If the [BANKING"
+        }
+      ]
+    },
+    "section_b": {
+      "doc_id": "US_NPR_2023",
+      "unit_ids": [
+        "US_NPR_2023:unit:§__.208"
+      ],
+      "heading": "(a) For purposes of calculating the sensitivities-based capital requirement, a [",
+      "subgroups": [
+        {
+          "label": "(a) F",
+          "n_nodes": 1,
+          "text_preview": "(a) For purposes of calculating the sensitivities-based capital requirement, a [BANKING ORGANIZATION] must identify all of the relevant risk factors in accordance with the requirements in this section for its market risk covered positions. Where specified, a [BANKING ORGANIZATION] must use the tenors or maturities specified in this section and assign risk factors and corresponding sensitivities to"
+        },
+        {
+          "label": "(b) R",
+          "n_nodes": 1,
+          "text_preview": "(b) Risk factors for interest rate risk —(1) Delta risk factors for interest rate risk. The delta risk factors for interest rate risk are defined for each currency and consist of interest rate risk factors as well as inflation rate risk factors and cross-currency basis risk factors, as applicable."
+        },
+        {
+          "label": "(i) F",
+          "n_nodes": 7,
+          "text_preview": "(i) For each currency, the delta risk factors for interest rate risk are defined along two dimensions: (A) An interest rate curve, for the currency, in which interest rate-sensitive market risk covered positions are denominated; and (B) Tenor: 0.25 years, 0.5 years, 1 year, 2 years, 3 years, 5 years, 10 years, 15 years, 20 years and 30 years. (ii) For each currency (each interest rate risk bucket)"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 7,
+          "text_preview": "(i) The implied volatilities of inflation rate risk-sensitive options as defined along (b)(2)(iii)(A) of this section; (ii) The implied volatilities of cross-currency basis risk-sensitive options as defined along (b)(2)(iii)(A) of this section; and (iii) The implied volatilities of interest rate risk-sensitive options as defined along (b)(2)(iii)(A) and (B) of this section. (A) The maturity of the"
+        },
+        {
+          "label": "(c) R",
+          "n_nodes": 1,
+          "text_preview": "(c) Risk factors for credit spread risk for non-securitization positions —(1) Delta risk factors for credit spread risk for non-securitization positions. The delta risk factors for credit spread risk for non-securitization positions are defined along two dimensions:"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 4,
+          "text_preview": "(i) The issuer credit spread curve; and (ii) Tenor: 0.5 years, 1 year, 3 years, 5 years and 10 years. (2) Vega risk factors for credit spread risk for non-securitization positions. For each credit spread curve, the vega risk factors for credit spread risk for non-securitization positions are the implied volatilities of options as defined along one dimension for the maturity of the option: 0.5 year"
+        },
+        {
+          "label": "(d) R",
+          "n_nodes": 1,
+          "text_preview": "(d) Risk factors for credit spread risk for securitization positions non-CTP —(1) Delta risk factors for credit spread risk for securitization positions non-CTP. The delta risk factors for credit spread risk for securitization positions non-CTP are defined along two dimensions:"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 4,
+          "text_preview": "(i) The tranche credit spread curve; and (ii) Tenor of the tranche: 0.5 years, 1 year, 3 years, 5 years and 10 years. (2) Vega risk factors for credit spread risk for securitization positions non-CTP. For each tranche credit spread curve, the vega risk factors for credit spread risk for securitization positions non-CTP are the implied volatilities of options as defined along one dimension for the "
+        },
+        {
+          "label": "(e) R",
+          "n_nodes": 1,
+          "text_preview": "(e) Risk factors for credit spread risk for correlation trading positions —(1) Delta risk factors for credit spread risk for correlation trading positions. The delta risk factors for credit spread risk for correlation trading positions are defined along two dimensions:"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 4,
+          "text_preview": "(i) The underlying credit spread curve; and (ii) Tenor of the underlying name: 0.5 years, 1 year, 3 years, 5 years and 10 years. (2) Vega risk factors for credit spread risk for correlation trading positions. For each underlying credit spread curve, the vega risk factors for the credit spread risk for correlation trading positions are the implied volatilities of options as defined along one dimens"
+        },
+        {
+          "label": "(f) R",
+          "n_nodes": 3,
+          "text_preview": "(f) Risk factors for equity risk —(1) Delta risk factors for equity risk. The delta risk factors for equity risk are defined for each issuer and consist of equity spot prices and equity repo rates, as appropriate. (2) Vega risk factors for equity risk. The vega risk factors for equity risk are defined for each issuer and consist of the implied volatilities of the spot prices of equity risk-sensiti"
+        },
+        {
+          "label": "(g) R",
+          "n_nodes": 1,
+          "text_preview": "(g) Risk factors for commodity risk —(1) Delta risk factors for commodity risk. The delta risk factors for commodity risk are all commodity spot prices or forward prices and are defined along two dimensions for each commodity:"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 4,
+          "text_preview": "(i) The contracted delivery location of the commodity; and (ii) Remaining maturity of the contract: 0 years, 0.25 years, 0.5 years, 1 year, 2 years, 3 years, 5 years, 10 years, 15 years, 20 years and 30 years. (2) Vega risk factors for commodity risk. The vega risk factors for commodity risk are the implied volatilities of commodity-sensitive options as defined along one dimension for each commodi"
+        },
+        {
+          "label": "(h) R",
+          "n_nodes": 1,
+          "text_preview": "(h) Risk factors for foreign exchange risk —(1) Delta risk factors for foreign exchange risk. The delta risk factors for foreign exchange risk are all the exchange rates between the currency in which a market risk covered position is denominated and the reporting currency."
+        },
+        {
+          "label": "(i) F",
+          "n_nodes": 8,
+          "text_preview": "(i) For market risk covered positions that reference an exchange rate between a pair of non-reporting currencies, the delta risk factors for foreign exchange risk are all the exchange rates between: (A) The reporting currency; and (B) The currency in which a market risk covered position is denominated and any other currencies referenced by the market risk covered position. (ii) Alternatively, a [B"
+        },
+        {
+          "label": "(i) F",
+          "n_nodes": 5,
+          "text_preview": "(i) For market risk covered positions that reference an exchange rate between a pair of non-reporting currencies, the curvature risk factors for foreign exchange risk are all the exchange rates between: (A) The reporting currency; and (B) The currency in which a market risk covered position is denominated and any other currencies referenced by the market risk covered position. (ii) If the [BANKING"
+        }
+      ]
+    }
+  },
+  {
+    "alignment_id": "pa.us2026_us2023.009",
+    "topic_label": "Sensitivities-Based — Buckets, Risk Weights, and Correlation Parameters",
+    "relation": "equivalent_topic",
+    "section_a": {
+      "doc_id": "US_NPR_2026",
+      "unit_ids": [
+        "US_NPR_2026:unit:§__.209"
+      ],
+      "heading": "(a) For the purpose of calculating the sensitivities-based capital requirement, ",
+      "subgroups": [
+        {
+          "label": "(a) F",
+          "n_nodes": 1,
+          "text_preview": "(a) For the purpose of calculating the sensitivities-based capital requirement, a [BANKING ORGANIZATION] must identify all of the relevant buckets, corresponding risk weights and correlation parameters for each risk class as provided in paragraph (b) of this section (delta capital requirement), paragraph (c) of this section (vega capital requirement), and paragraph (d) of this section (curvature c"
+        },
+        {
+          "label": "(b) D",
+          "n_nodes": 5,
+          "text_preview": "(b) Delta capital requirement —(1) Delta buckets, risk weights, and correlations for interest rate risk. (i) A [BANKING ORGANIZATION] must establish a separate interest rate risk bucket for each currency. (ii) For calculating risk-weighted delta sensitivities, the risk weights for each tenor of an interest rate curve are set out in Table 1 to § __.209.  (iii) The risk weight for inflation rate ris"
+        },
+        {
+          "label": "(v) F",
+          "n_nodes": 72,
+          "text_preview": "(v) For purposes of aggregating risk-weighted delta sensitivities of interest rate risk within a bucket as specified in § __.206(b)(2), a [BANKING ORGANIZATION] must use the following correlation parameters: (A) The correlation parameter ρ kl between risk-weighted delta sensitivities WS k and WS l within the same bucket, with the same tenor but different interest rate curves equals 99.9 percent. ("
+        },
+        {
+          "label": "(i) F",
+          "n_nodes": 14,
+          "text_preview": "(i) For commodity risk, a [BANKING ORGANIZATION] must establish buckets for each commodity type as set out in Table 9 to § __.209. A [BANKING ORGANIZATION] must assign each contract to one of the commodity buckets and must assign all contracts with the same underlying commodity to the same bucket. Delta sensitivities of any contract that a [BANKING ORGANIZATION] cannot assign to a commodity type m"
+        },
+        {
+          "label": "(c) V",
+          "n_nodes": 2,
+          "text_preview": "(c) Vega capital requirement —(1) Vega buckets . For each risk class, a [BANKING ORGANIZATION] must use the same buckets as specified in paragraph (b) of this section for the calculation of the vega capital requirement. (2) Vega risk weights . For calculating risk weighted sensitivities for vega risk as described in § __.206(c)(1), a [BANKING ORGANIZATION] must use the corresponding risk weight fo"
+        },
+        {
+          "label": "(i) E",
+          "n_nodes": 4,
+          "text_preview": "(i) Equity risk (large market cap and indices) applies to vega risk factors that correspond to buckets 1 to 8, 12 and 13 of Table 8 to § __.209. (ii) Equity risk (small market cap and other sector) applies to vega risk factors that correspond to buckets 9 to 11 of Table 8 to § __.209.  (3) Vega correlation parameters . For purposes of aggregating risk weighted vega sensitivities within a bucket as"
+        },
+        {
+          "label": "(i) F",
+          "n_nodes": 11,
+          "text_preview": "(i) For interest rate risk, where tenor is a dimension of the risk factor, correlation parameter r kl equals:   (ii) Except as noted in paragraph (c)(3)(iii) of this section, for purposes of aggregating risk weighted vega sensitivities within a bucket of: (A) Interest rate risk, where term structure is not recognized (inflation rate risk factors and cross-currency basis risk factors); and (B) The "
+        },
+        {
+          "label": "(d) T",
+          "n_nodes": 12,
+          "text_preview": "(d) The curvature capital requirement —(1) Curvature buckets . For each risk class, a [BANKING ORGANIZATION] must use the same buckets as specified in paragraph (b) of this section for the calculation of the curvature capital requirement. (2) Curvature risk weights . (i) For calculating the net curvature risk position CVR k , as described in § __.206(d)(1), for the risk classes of foreign exchange"
+        },
+        {
+          "label": "(i) E",
+          "n_nodes": 10,
+          "text_preview": "(i) Except as noted in paragraph (d)(3)(vi) of this section, for the risk class of interest rate risk, the curvature risk correlation parameter, r kl , equals 99.8 percent where risk factors k and l relate to different interest rate curves and 100 percent otherwise; (ii) Except as noted in paragraph (d)(3)(vi) of this section, for the risk classes of credit spread risk for non-securitization posit"
+        },
+        {
+          "label": "(v) E",
+          "n_nodes": 5,
+          "text_preview": "(v) Except as noted in paragraph (d)(3)(vi) of this section, for the risk class of equity risk, the curvature risk correlation parameter equals the corresponding delta correlation parameters, r kl , as specified in paragraph (b)(5)(iii)(A)(2) of this section, squared; (vi) For purposes of aggregating the net curvature risk positions within the other sector buckets (for credit spread risk for non-s"
+        }
+      ]
+    },
+    "section_b": {
+      "doc_id": "US_NPR_2023",
+      "unit_ids": [
+        "US_NPR_2023:unit:§__.209"
+      ],
+      "heading": "(a) For the purpose of calculating the sensitivities-based capital requirement, ",
+      "subgroups": [
+        {
+          "label": "(a) F",
+          "n_nodes": 1,
+          "text_preview": "(a) For the purpose of calculating the sensitivities-based capital requirement, a [BANKING ORGANIZATION] must identify all of the relevant buckets, corresponding risk weights and correlation parameters for each risk class as provided in paragraph (b) of this section (delta capital requirement), paragraph (c) of this section (vega capital requirement), and paragraph (d) of this section (curvature c"
+        },
+        {
+          "label": "(b) D",
+          "n_nodes": 5,
+          "text_preview": "(b) Delta capital requirement —(1) Delta buckets, risk weights, and correlations for interest rate risk. (i) A [BANKING ORGANIZATION] must establish a separate interest rate risk bucket for each currency. (ii) For calculating risk-weighted delta sensitivities, the risk weights for each tenor of an interest rate curve are set out in Table 1 of this section.  (iii) The risk weight for inflation rate"
+        },
+        {
+          "label": "(v) F",
+          "n_nodes": 88,
+          "text_preview": "(v) For purposes of aggregating risk-weighted delta sensitivities of interest rate risk within a bucket as specified in § __.206(b)(2), a [BANKING ORGANIZATION] must use the following correlation parameters: (A) The correlation parameter r kl between risk-weighted delta sensitivities WS k and WS l within the same bucket, with the same tenor but different interest rate curves equals 99.9 percent. F"
+        },
+        {
+          "label": "(i) F",
+          "n_nodes": 17,
+          "text_preview": "(i) For commodity risk, a [BANKING ORGANIZATION] must establish buckets for each commodity type as set out in Table 9 of this section. A [BANKING ORGANIZATION] must assign each contract to one of the commodity buckets and must assign all contracts with the same underlying commodity to the same bucket. Delta sensitivities of any contract that a [BANKING ORGANIZATION] cannot assign to a commodity ty"
+        },
+        {
+          "label": "(c) V",
+          "n_nodes": 2,
+          "text_preview": "(c) Vega capital requirement —(1) Vega buckets. For each risk class, a [BANKING ORGANIZATION] must use the same buckets as specified in paragraph (b) of this section for the calculation of the vega capital requirement. (2) Vega risk weights. For calculating risk weighted sensitivities for vega risk as described in § __.206(c)(1), a [BANKING ORGANIZATION] must use the corresponding risk weight for "
+        },
+        {
+          "label": "(i) E",
+          "n_nodes": 4,
+          "text_preview": "(i) Equity risk (large market cap and indices) applies to vega risk factors that correspond to buckets 1 to 8, 12 and 13 of Table 8 of this section. (ii) Equity risk (small market cap and other sector) applies to vega risk factors that correspond to buckets 9 to 11 of Table 8 of this section.  (3) Vega correlation parameters. For purposes of aggregating risk weighted vega sensitivities within a bu"
+        },
+        {
+          "label": "(i) F",
+          "n_nodes": 23,
+          "text_preview": "(i) For interest rate risk, where tenor is a dimension of the risk factor, correlation parameter r kl equals: ρ kl = min ((ρ kl ( option maturity ) × ρ kl ( underlying maturity ) ), 1) where, (A) ρ kl (option maturity) equals  with α set at 1 percent and T k (respectively T l ) denoting the maturity of the option from which the vega sensitivity VR k ( VR l ) is derived, expressed as a number of ye"
+        },
+        {
+          "label": "(d) T",
+          "n_nodes": 12,
+          "text_preview": "(d) The curvature capital requirement —(1) Curvature buckets. For each risk class, a [BANKING ORGANIZATION] must use the same buckets as specified in paragraph (b) of this section for the calculation of the curvature capital requirement. (2) Curvature risk weights. (i) For calculating the net curvature risk position CVR k , as described in § __.206(d)(1), for the risk classes of foreign exchange r"
+        },
+        {
+          "label": "(i) E",
+          "n_nodes": 4,
+          "text_preview": "(i) Except as noted in paragraph (d)(3)(vi) of this section, for the risk class of interest rate risk, the curvature risk correlation parameter, ρ kl , equals 99.8 percent where risk factors k and l relate to different interest rate curves and 100 percent otherwise; (ii) Except as noted in paragraph (d)(3)(vi) of this section, for the risk classes of credit spread risk for non-securitization posit"
+        },
+        {
+          "label": "(v) E",
+          "n_nodes": 5,
+          "text_preview": "(v) Except as noted in paragraph (d)(3)(vi) of this section, for the risk class of equity risk, the curvature risk correlation parameter, ρ kl , equals the corresponding delta correlation parameters, ρ kl , as specified in paragraph (b)(5)(iii)(A)( 2 ) of this section, squared; (vi) For purposes of aggregating the net curvature risk positions within the other sector buckets (for credit spread risk"
+        }
+      ]
+    }
+  },
+  {
+    "alignment_id": "pa.us2026_us2023.010",
+    "topic_label": "Default Risk Capital Requirement",
+    "relation": "partial_overlap",
+    "section_a": {
+      "doc_id": "US_NPR_2026",
+      "unit_ids": [
+        "US_NPR_2026:unit:§__.210"
+      ],
+      "heading": "(a) Overview of the default risk capital requirements . (1) A [BANKING ORGANIZAT",
+      "subgroups": [
+        {
+          "label": "(a) O",
+          "n_nodes": 1,
+          "text_preview": "(a) Overview of the default risk capital requirements . (1) A [BANKING ORGANIZATION] must calculate default risk capital requirements for its default risk positions across the following default risk categories:"
+        },
+        {
+          "label": "(i) N",
+          "n_nodes": 4,
+          "text_preview": "(i) Non-securitization debt or equity positions, other than U.S. sovereign exposures, specified supranational entities, or MDBs; (ii) Securitization positions non-CTP; and (iii) Correlation trading positions. (2) For each default risk category, the default risk capital requirement must be calculated as follows:"
+        },
+        {
+          "label": "(i) A",
+          "n_nodes": 14,
+          "text_preview": "(i) Assign each default risk position to one of the prescribed buckets. (ii) Calculate the gross default exposure for each default risk position. (iii) Calculate obligor-level net default exposure by offsetting, where permissible, the gross default exposure amounts of long and short default risk positions. (A) To account for defaults within the one-year capital horizon, a [BANKING ORGANIZATION] mu"
+        },
+        {
+          "label": "(v) T",
+          "n_nodes": 3,
+          "text_preview": "(v) The default risk capital requirement for non-securitization debt and equity positions or securitization positions non-CTP equals the sum of the bucket-level default risk capital requirements. (3) The default risk capital requirement for correlation trading positions must be calculated in accordance with the aggregation formula in paragraph (d)(3)(v) of this section, provided that such position"
+        },
+        {
+          "label": "(b) D",
+          "n_nodes": 13,
+          "text_preview": "(b) Default risk capital requirement for non-securitization debt or equity positions —(1) Gross default exposure . (i) A [BANKING ORGANIZATION] must calculate the gross default exposure for each non-securitization debt or equity position. (ii) A [BANKING ORGANIZATION] must determine the long and short direction of a gross default exposure with respect to whether there would be a loss (long) or a g"
+        },
+        {
+          "label": "(v) F",
+          "n_nodes": 13,
+          "text_preview": "(v) For credit derivatives, a [BANKING ORGANIZATION] must use the LGD rate of the reference exposure. (vi) A [BANKING ORGANIZATION] must reflect the notional amount of a non-securitization debt or equity position that gives rise to a long (short) gross default exposure as a positive (negative) value and the loss (gain) as a negative (positive) value. If the contractual or legal terms of the deriva"
+        },
+        {
+          "label": "(c) D",
+          "n_nodes": 15,
+          "text_preview": "(c) Default risk capital requirement for securitization positions non-CTP —(1) Gross default exposure . A [BANKING ORGANIZATION] must determine the gross default exposure for each securitization position non-CTP using the approach for non-securitization debt or equity positions in paragraphs (b)(1)(i) and (ii) of this section, treating each securitization position non-CTP as a non-securitization d"
+        },
+        {
+          "label": "(d) D",
+          "n_nodes": 12,
+          "text_preview": "(d) Default risk capital requirement for correlation trading positions —(1) Gross default exposure . (i) A [BANKING ORGANIZATION] must determine the gross default exposure for each correlation trading position using the approach for non-securitization debt or equity positions in paragraphs (b)(1)(i) and (ii) of this section, including the determination of the direction (long or short) of the corre"
+        },
+        {
+          "label": "(v) A",
+          "n_nodes": 2,
+          "text_preview": "(v) A [BANKING ORGANIZATION] must calculate the default risk capital requirement for correlation trading positions by aggregating the bucket-level capital requirements as follows: "
+        }
+      ]
+    },
+    "section_b": {
+      "doc_id": "US_NPR_2023",
+      "unit_ids": [
+        "US_NPR_2023:unit:§__.210"
+      ],
+      "heading": "(a) Overview of the standardized default risk capital requirements. (1) A [BANKI",
+      "subgroups": [
+        {
+          "label": "(a) O",
+          "n_nodes": 1,
+          "text_preview": "(a) Overview of the standardized default risk capital requirements. (1) A [BANKING ORGANIZATION] must calculate default risk capital requirements for its market risk covered positions, including defaulted market risk covered positions, that are subject to default risk (default risk positions) across the following default risk categories:"
+        },
+        {
+          "label": "(i) N",
+          "n_nodes": 4,
+          "text_preview": "(i) Non-securitization debt or equity positions, other than U.S. sovereign positions or MDBs; (ii) Securitization positions non-CTP; and (iii) Correlation trading positions. (2) For each default risk category, the standardized default risk capital requirement must be calculated as follows:"
+        },
+        {
+          "label": "(i) A",
+          "n_nodes": 17,
+          "text_preview": "(i) Assign each default risk position to one of the prescribed buckets. (ii) Calculate the gross default exposure for each default risk position. (iii) Calculate obligor-level net default exposure by offsetting, where permissible, the gross default exposure amounts of long and short default risk positions. (A) To account for defaults within the one-year capital horizon, a [BANKING ORGANIZATION] mu"
+        },
+        {
+          "label": "(v) T",
+          "n_nodes": 3,
+          "text_preview": "(v) The standardized default risk capital requirement for non-securitization debt and equity positions or securitization positions non-CTP equals the sum of the bucket-level default risk capital requirements. The standardized default risk capital requirement for correlation trading positions must be calculated in accordance with the aggregation formula in paragraph (d)(3)(v) of this section. (3) A"
+        },
+        {
+          "label": "(b) S",
+          "n_nodes": 6,
+          "text_preview": "(b) Standardized default risk capital requirement for non-securitization debt or equity positions —(1) Gross default exposure. (i) A [BANKING ORGANIZATION] must calculate the gross default exposure for each non-securitization debt or equity position. (ii) A [BANKING ORGANIZATION] must determine the long and short direction of a gross default exposure with respect to whether there would be a loss ("
+        },
+        {
+          "label": "(v) A",
+          "n_nodes": 21,
+          "text_preview": "(v) A [BANKING ORGANIZATION] must assign LGD rates to non-securitization debt or equity positions as follows: (A) 100 percent for equity and non-senior debt and defaulted positions; (B) 75 percent for senior debt; (C) 75 percent for GSE debt issued, but not guaranteed, by GSEs; (D) 25 percent for GSE debt guaranteed by GSEs; (E) 25 percent for covered bonds; and (F) Zero percent if the value of th"
+        },
+        {
+          "label": "(c) S",
+          "n_nodes": 22,
+          "text_preview": "(c) Standardized default risk capital requirement for securitization positions non-CTP— (1) Gross default exposure. (i) A [BANKING ORGANIZATION] must determine the gross default exposure for each securitization position non-CTP using the approach for non-securitization debt or equity positions in paragraphs (b)(1)(i), (ii), and (vi) of this section, treating each securitization position non-CTP as"
+        },
+        {
+          "label": "(d) S",
+          "n_nodes": 22,
+          "text_preview": "(d) Standardized default risk capital requirement for correlation trading positions —(1) Gross default exposure. (i) A [BANKING ORGANIZATION] must determine the gross default exposure for each correlation trading position using the approach for non-securitization debt or equity positions in paragraphs (b)(1)(i), (ii), and (vi) of this section, including the determination of the direction (long or "
+        },
+        {
+          "label": "(v) A",
+          "n_nodes": 2,
+          "text_preview": "(v) A [BANKING ORGANIZATION] must calculate the standardized default risk capital requirement for correlation trading positions by aggregating the bucket-level capital requirements as follows: "
+        }
+      ]
+    }
+  },
+  {
+    "alignment_id": "pa.us2026_us2023.011",
+    "topic_label": "Residual Risk Add-On",
+    "relation": "equivalent_topic",
+    "section_a": {
+      "doc_id": "US_NPR_2026",
+      "unit_ids": [
+        "US_NPR_2026:unit:§__.211"
+      ],
+      "heading": "(a) Included positions . A [BANKING ORGANIZATION] must calculate the residual ri",
+      "subgroups": [
+        {
+          "label": "(a) I",
+          "n_nodes": 3,
+          "text_preview": "(a) Included positions . A [BANKING ORGANIZATION] must calculate the residual risk add-on for all market risk covered positions identified as follows: (1) Market risk covered positions that have an exotic exposure. (2) Market risk covered positions that are:"
+        },
+        {
+          "label": "(i) C",
+          "n_nodes": 6,
+          "text_preview": "(i) Correlation trading positions with three or more underlying exposures, except for market risk covered positions that are hedges of correlation trading positions; (ii) Subject to the curvature capital requirement, but are not market risk covered positions without optionality that a [BANKING ORGANIZATION] chooses to include in the calculation of its curvature capital requirement as described und"
+        },
+        {
+          "label": "(b) E",
+          "n_nodes": 1,
+          "text_preview": "(b) Excluded positions . (1) Notwithstanding paragraph (a)(2) of this section, a [BANKING ORGANIZATION] may exclude the following market risk covered positions from the residual risk add-on:"
+        },
+        {
+          "label": "(i) M",
+          "n_nodes": 4,
+          "text_preview": "(i) Market risk covered position that are listed; (ii) Market risk covered position that are eligible to be cleared by a CCP or QCCP; and (iii) Market risk covered position that are options without path dependent pay-offs or with two or fewer underlyings. (2) Notwithstanding paragraphs (a)(1) and (2) of this section, a [BANKING ORGANIZATION] may exclude the following market risk covered positions "
+        },
+        {
+          "label": "(i) I",
+          "n_nodes": 4,
+          "text_preview": "(i) In the case where a market risk covered position is a transaction that exactly matches that with a third-party transaction (back-to-back transactions), both transactions; (ii) In the case where a market risk covered position can be delivered into a derivative contract that it hedges in fulfillment of the contract, both the market risk covered position and the derivative contract; (iii) Securit"
+        },
+        {
+          "label": "(v) I",
+          "n_nodes": 2,
+          "text_preview": "(v) Internal transactions between two trading desks, if only one trading desk is a model-eligible trading desk; and (vi) Any other market risk covered positions that the [AGENCY] determines are not required to be subject to the residual risk add-on because the material risks are sufficiently capitalized under this subpart F."
+        },
+        {
+          "label": "(c) C",
+          "n_nodes": 1,
+          "text_preview": "(c) Calculation of the residual risk add-on . (1) The residual risk add-on equals the sum of the gross effective notional amounts of market risk covered positions identified in paragraph (a) of this section, multiplied by the prescribed risk weight as set out as follows:"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 3,
+          "text_preview": "(i) The risk weight for market risk covered positions identified in paragraph (a)(1) of this section is 1.0 percent. (ii) The risk weight for market risk covered positions identified in paragraph (a)(2) of this section is 0.1 percent. (2) For purposes of calculating the residual risk add-on, the gross effective notional amount means the notional amount as a [BANKING ORGANIZATION] reports in the mo"
+        }
+      ]
+    },
+    "section_b": {
+      "doc_id": "US_NPR_2023",
+      "unit_ids": [
+        "US_NPR_2023:unit:§__.211"
+      ],
+      "heading": "(a) A [BANKING ORGANIZATION] must calculate the residual risk add-on for all mar",
+      "subgroups": [
+        {
+          "label": "(a) A",
+          "n_nodes": 3,
+          "text_preview": "(a) A [BANKING ORGANIZATION] must calculate the residual risk add-on for all market risk covered positions identified as follows: (1) Market risk covered positions that have an exotic exposure. (2) Market risk covered positions that are:"
+        },
+        {
+          "label": "(i) C",
+          "n_nodes": 6,
+          "text_preview": "(i) Correlation trading positions with three or more underlying exposures, except for market risk covered positions that are hedges of correlation trading positions; (ii) Subject to the curvature capital requirement (excluding any market risk covered positions without optionality that a [BANKING ORGANIZATION] chooses to include in the calculation of its curvature capital requirement as described u"
+        },
+        {
+          "label": "(i) M",
+          "n_nodes": 4,
+          "text_preview": "(i) Market risk covered position that are listed; (ii) Market risk covered position that are eligible to be cleared by a CCP or QCCP; and (iii) Market risk covered position that are options without path dependent pay-offs or with two or fewer underlyings. (5) Notwithstanding paragraphs (a)(1) and (2) of this section, a [BANKING ORGANIZATION] may exclude the following market risk covered positions "
+        },
+        {
+          "label": "(i) I",
+          "n_nodes": 4,
+          "text_preview": "(i) In the case where a market risk covered position is a transaction that exactly matches that with a third-party transaction (back-to-back transactions), both transactions; (ii) In the case where a market risk covered position can be delivered into a derivative contract that it hedges in fulfillment of the contract, both the market risk covered position and the derivative contract; (iii) Securit"
+        },
+        {
+          "label": "(v) I",
+          "n_nodes": 2,
+          "text_preview": "(v) Internal transactions between two trading desks, if only one trading desk is a model-eligible trading desk; and (vi) Any other market risk covered positions that the [AGENCY] determines are not required to be subject to the residual risk add-on because the material risks are sufficiently capitalized under this subpart F."
+        },
+        {
+          "label": "(b) C",
+          "n_nodes": 1,
+          "text_preview": "(b) Calculation of the residual risk add-on. (1) The residual risk add-on equals the sum of the gross effective notional amounts of market risk covered positions identified in paragraph (a) of this section, multiplied by the prescribed risk weight as set out as follows:"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 3,
+          "text_preview": "(i) The risk weight for market risk covered positions identified in paragraph (a)(1) of this section is 1.0 percent. (ii) The risk weight for market risk covered positions identified in paragraph (a)(2) of this section is 0.1 percent. (2) For purposes of calculating the residual risk add-on, the gross effective notional amount means the notional amount as a [BANKING ORGANIZATION] reports in the mo"
+        }
+      ]
+    }
+  },
+  {
+    "alignment_id": "pa.us2026_us2023.012",
+    "topic_label": "Operational Requirements for Models-Based Measure",
+    "relation": "equivalent_topic",
+    "section_a": {
+      "doc_id": "US_NPR_2026",
+      "unit_ids": [
+        "US_NPR_2026:unit:§__.212"
+      ],
+      "heading": "(a) General requirements . In order to calculate the models-based measure for ma",
+      "subgroups": [
+        {
+          "label": "(a) G",
+          "n_nodes": 3,
+          "text_preview": "(a) General requirements . In order to calculate the models-based measure for market risk, a [BANKING ORGANIZATION] must: (1) Have at least one model-eligible trading desk; and (2) Receive prior approval from the [AGENCY] of the [BANKING ORGANIZATION]'s trading desk structure."
+        },
+        {
+          "label": "(b) T",
+          "n_nodes": 1,
+          "text_preview": "(b) Trading desk identification and approval process —(1) Identification of trading desks . A [BANKING ORGANIZATION] must identify a trading desk for which the [BANKING ORGANIZATION] will seek approval to be a model-eligible trading desk and in making this identification must:"
+        },
+        {
+          "label": "(i) C",
+          "n_nodes": 6,
+          "text_preview": "(i) Consider whether having the trading desk be a model-eligible trading desk would better reflect the market risk of the market risk covered positions on the trading desk; (ii) Exclude any trading desk that includes more than de minimis amounts of model-ineligible positions; and (iii) For any trading desk that includes de minimis amounts of model-ineligible positions: (A) Not consider model-ineli"
+        },
+        {
+          "label": "(i) R",
+          "n_nodes": 9,
+          "text_preview": "(i) Receive approval by [AGENCY] of the internal models to be used by the trading desk pursuant to § __.212(c); and (ii) Comply with one of the following: (A) Provide at least 250 business days of trading desk level backtesting and, beginning [THREE YEARS AFTER EFFECTIVE DATE], PLA test results for the trading desk to the [AGENCY]; (B) Provide at least 125 business days of trading desk level backt"
+        },
+        {
+          "label": "(c) A",
+          "n_nodes": 1,
+          "text_preview": "(c) Approval of internal models and stressed expected shortfall methodologies —(1) Initial approval . A [BANKING ORGANIZATION] must receive prior approval of the [AGENCY] to use an internal model for the ES-based measure in § __.215(b), and the stressed expected shortfall methodologies in § __.215(d). To receive [AGENCY] approval of an internal model or methodology, a [BANKING ORGANIZATION] must d"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 7,
+          "text_preview": "(i) The internal model properly measures all the material risks of the market risk covered positions to which it is applied; (ii) The internal model has been properly validated, consistent with paragraph (d)(3) of this section; (iii) The level of sophistication of the internal model or methodology is commensurate with the complexity and amount of its market risk covered positions; and (iv) The int"
+        },
+        {
+          "label": "(d) R",
+          "n_nodes": 3,
+          "text_preview": "(d) Review, risk management, and validation . (1) A [BANKING ORGANIZATION] must, no less frequently than annually, review its internal models in light of developments in financial markets and modeling technologies, and enhance those internal models as appropriate to ensure that they continue to meet the [AGENCY]'s standards for model approval and employ risk measurement methodologies that are the "
+        },
+        {
+          "label": "(i) A",
+          "n_nodes": 4,
+          "text_preview": "(i) An evaluation of the conceptual soundness of the internal models; (ii) An evaluation that the internal models adequately reflect all material risks and that assumptions are appropriate and do not underestimate risk; (iii) An ongoing monitoring process that includes verification of processes and the comparison of the [BANKING ORGANIZATION]'s model outputs with relevant internal and external dat"
+        },
+        {
+          "label": "(v) B",
+          "n_nodes": 1,
+          "text_preview": "(v) Backtesting conducted at the aggregate level for all model-eligible trading desks."
+        },
+        {
+          "label": "(e) S",
+          "n_nodes": 1,
+          "text_preview": "(e) Supervisory action for model-eligible trading desks . If required by the [AGENCY], a [BANKING ORGANIZATION] that has one or more model-eligible trading desks must calculate the standardized measure for market risk for one or more specified model-eligible trading desks as if that trading desk were a stand-alone regulatory portfolio, as directed by the [AGENCY]."
+        }
+      ]
+    },
+    "section_b": {
+      "doc_id": "US_NPR_2023",
+      "unit_ids": [
+        "US_NPR_2023:unit:§__.212"
+      ],
+      "heading": "(a) General requirements. In order to calculate the models-based measure for mar",
+      "subgroups": [
+        {
+          "label": "(a) G",
+          "n_nodes": 3,
+          "text_preview": "(a) General requirements. In order to calculate the models-based measure for market risk, a [BANKING ORGANIZATION] must: (1) Have at least one model-eligible trading desk; and (2) Receive prior written approval from the [AGENCY] of the [BANKING ORGANIZATION]'s trading desk structure."
+        },
+        {
+          "label": "(b) T",
+          "n_nodes": 1,
+          "text_preview": "(b) Trading desk identification and approval process —(1) Identification of trading desks. A [BANKING ORGANIZATION] must identify a trading desk for which the [BANKING ORGANIZATION] will seek approval to be a model-eligible trading desk and in making this identification must:"
+        },
+        {
+          "label": "(i) C",
+          "n_nodes": 7,
+          "text_preview": "(i) Consider whether having the trading desk be a model-eligible trading desk would better reflect the market risk of the market risk covered positions on the trading desk; (ii) Exclude any trading desk that includes more than de minimis amounts of securitization positions or correlation trading positions; and (iii) For any trading desk that includes de minimis amounts of securitization positions "
+        },
+        {
+          "label": "(i) R",
+          "n_nodes": 9,
+          "text_preview": "(i) Receive approval by [AGENCY] of the internal models to be used by the trading desk pursuant to § __.212(c); and (ii) Comply with one of the following: (A) Provide at least 250 business days of trading desk level backtesting and PLA test results for the trading desk to the [AGENCY]; (B) Provide at least 125 business days of trading desk level backtesting and PLA test results for the trading des"
+        },
+        {
+          "label": "(c) A",
+          "n_nodes": 1,
+          "text_preview": "(c) Approval of internal models and stressed expected shortfall methodologies —(1) Initial approval. A [BANKING ORGANIZATION] must receive prior written approval of the [AGENCY] to use an internal model for the ES-based measure in § __.215(b), and the stressed expected shortfall methodologies. To receive [AGENCY] approval of an internal model or methodology, a [BANKING ORGANIZATION] must demonstra"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 7,
+          "text_preview": "(i) The internal model properly measures all the material risks of the market risk covered positions to which it is applied; (ii) The internal model has been properly validated, consistent with paragraph (d)(3) of this section; (iii) The level of sophistication of the internal model or methodology is commensurate with the complexity and amount of its market risk covered positions; and (iv) The int"
+        },
+        {
+          "label": "(d) R",
+          "n_nodes": 3,
+          "text_preview": "(d) Review, risk management, and validation. (1) A [BANKING ORGANIZATION] must, no less frequently than annually, review its internal models in light of developments in financial markets and modeling technologies, and enhance those internal models as appropriate to ensure that they continue to meet the [AGENCY]'s standards for model approval and employ risk measurement methodologies that are the m"
+        },
+        {
+          "label": "(i) A",
+          "n_nodes": 4,
+          "text_preview": "(i) An evaluation of the conceptual soundness of the internal models; (ii) An evaluation that the internal models adequately reflect all material risks and that assumptions are appropriate and do not underestimate risk; (iii) An ongoing monitoring process that includes verification of processes and the comparison of the [BANKING ORGANIZATION]'s model outputs with relevant internal and external dat"
+        },
+        {
+          "label": "(v) B",
+          "n_nodes": 1,
+          "text_preview": "(v) Backtesting conducted at the aggregate level for all model-eligible trading desks."
+        },
+        {
+          "label": "(e) S",
+          "n_nodes": 1,
+          "text_preview": "(e) Supervisory action for model-eligible trading desks. If required by the [AGENCY], a [BANKING ORGANIZATION] that has one or more model-eligible trading desks must calculate the standardized measure for market risk for each model-eligible trading desk as if that trading desk were a standalone regulatory portfolio. For each such model-eligible trading desk, the [BANKING ORGANIZATION] must sum the"
+        }
+      ]
+    }
+  },
+  {
+    "alignment_id": "pa.us2026_us2023.013",
+    "topic_label": "Trading Desk-Level Backtesting and PLA Testing",
+    "relation": "partial_overlap",
+    "section_a": {
+      "doc_id": "US_NPR_2026",
+      "unit_ids": [
+        "US_NPR_2026:unit:§__.213"
+      ],
+      "heading": "(a) A model-eligible trading desk must conduct backtesting as described in parag",
+      "subgroups": [
+        {
+          "label": "(a) A",
+          "n_nodes": 1,
+          "text_preview": "(a) A model-eligible trading desk must conduct backtesting as described in paragraph (b) of this section and PLA testing as described in paragraph (c) of this section at the trading desk level on a quarterly basis."
+        },
+        {
+          "label": "(b) T",
+          "n_nodes": 1,
+          "text_preview": "(b) Trading desk-level backtesting requirements . (1) Beginning on the business day a trading desk becomes a model-eligible trading desk, the [BANKING ORGANIZATION] must generate backtesting data by separately comparing each business day's actual profit and loss and hypothetical profit and loss with the corresponding VaR-based measure calculated by the [BANKING ORGANIZATION]'s internal models for "
+        },
+        {
+          "label": "(i) A",
+          "n_nodes": 8,
+          "text_preview": "(i) An exception for actual profit and loss at either percentile occurs when the actual loss of the model-eligible trading desk exceeds the corresponding VaR-based measure calculated at that percentile. An exception for hypothetical profit and loss at either percentile occurs when the hypothetical loss of the model-eligible trading desk exceeds the corresponding VaR-based measure calculated at tha"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 3,
+          "text_preview": "(i) The model-eligible trading desk that has fewer than 250 business days of backtesting data available must use all available backtesting data; and (ii) The [BANKING ORGANIZATION] must prorate the number of allowable exceptions under paragraph (b)(3) of this section by the number of business days for which backtesting data are available for the model-eligible trading desk. (5) A trading desk that"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 2,
+          "text_preview": "(i) The trading desk experiences less than or equal to 12 exceptions for actual profit and loss and 12 exceptions for hypothetical profit and loss at the 99.0th percentile, and 30 exceptions for actual profit and loss and 30 exceptions for hypothetical profit and loss at the 97.5th percentile in the most recent 250 business day period and, beginning [THREE YEARS AFTER EFFECTIVE DATE], the trading "
+        },
+        {
+          "label": "(c) T",
+          "n_nodes": 1,
+          "text_preview": "(c) Trading desk level PLA test requirements —(1) General requirements . At the trading desk level, the [BANKING ORGANIZATION] must compare each of its most recent 250 business days' hypothetical profit and loss with the corresponding daily risk-theoretical profit and loss. Time effects must be treated in a consistent manner in the hypothetical profit and loss and the risk-theoretical profit and l"
+        },
+        {
+          "label": "(i) F",
+          "n_nodes": 12,
+          "text_preview": "(i) For the purpose of PLA testing, the [BANKING ORGANIZATION] may align risk-theoretical profit and loss input data for its risk factors with the data used in hypothetical profit and loss, where the [BANKING ORGANIZATION] is able to demonstrate that hypothetical profit and loss input data can be used appropriately for risk-theoretical profit and loss purposes. (ii) The [BANKING ORGANIZATION] may "
+        },
+        {
+          "label": "(v) A",
+          "n_nodes": 5,
+          "text_preview": "(v) A trading desk that becomes a model-ineligible trading desk under paragraph (c)(3)(iv) of this section will become a model-eligible trading desk when: (A) The trading desk produces results in the PLA test green zone or PLA test amber zone; and in the most recent 250 business day period, the trading desk experiences less than or equal to 12 backtesting exceptions for actual profit and loss and "
+        }
+      ]
+    },
+    "section_b": {
+      "doc_id": "US_NPR_2023",
+      "unit_ids": [
+        "US_NPR_2023:unit:§__.213"
+      ],
+      "heading": "(a) A model-eligible trading desk must conduct backtesting as described in parag",
+      "subgroups": [
+        {
+          "label": "(a) A",
+          "n_nodes": 1,
+          "text_preview": "(a) A model-eligible trading desk must conduct backtesting as described in paragraph (b) of this section and PLA testing as described in paragraph (c) of this section at the trading desk level on a quarterly basis."
+        },
+        {
+          "label": "(b) T",
+          "n_nodes": 1,
+          "text_preview": "(b) Trading desk level backtesting requirements. (1) Beginning on the business day a trading desk becomes a model-eligible trading desk, the [BANKING ORGANIZATION] must generate backtesting data by separately comparing each business day's actual profit and loss and hypothetical profit and loss with the corresponding VaR-based measure calculated by the [BANKING ORGANIZATION]'s internal models for t"
+        },
+        {
+          "label": "(i) A",
+          "n_nodes": 8,
+          "text_preview": "(i) An exception for actual profit and loss at either percentile occurs when the actual loss of the model-eligible trading desk exceeds the corresponding VaR-based measure calculated at that percentile. An exception for hypothetical profit and loss at either percentile occurs when the hypothetical loss of the model-eligible trading desk exceeds the corresponding VaR-based measure calculated at tha"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 3,
+          "text_preview": "(i) The model-eligible trading desk that has fewer than 250 business days of backtesting data available must use all available backtesting data; and (ii) The [BANKING ORGANIZATION] must prorate the number of allowable exceptions under paragraph (b)(3) of this section by the number of business days for which backtesting data are available for the model-eligible trading desk. (5) A trading desk that"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 2,
+          "text_preview": "(i) The trading desk produces results in the PLA test green zone or PLA test amber zone and the trading desk experiences less than or equal to 12 exceptions for actual profit and loss and 12 exceptions for hypothetical profit and loss at the 99.0th percentile and 30 exceptions for actual profit and loss and 30 exceptions for hypothetical profit and loss at the 97.5th percentile in the most recent "
+        },
+        {
+          "label": "(c) T",
+          "n_nodes": 1,
+          "text_preview": "(c) Trading desk level PLA test requirements —(1) General requirements. At the trading desk level, the [BANKING ORGANIZATION] must compare each of its most recent 250 business days' hypothetical profit and loss with the corresponding daily risk-theoretical profit and loss. Time effects must be treated in a consistent manner in the hypothetical profit and loss and the risk-theoretical profit and lo"
+        },
+        {
+          "label": "(i) F",
+          "n_nodes": 19,
+          "text_preview": "(i) For the purpose of PLA testing, the [BANKING ORGANIZATION] may align risk-theoretical profit and loss input data for its risk factors with the data used in hypothetical profit and loss, where the [BANKING ORGANIZATION] is able to demonstrate that hypothetical profit and loss input data can be used appropriately for risk-theoretical profit and loss purposes. (ii) The [BANKING ORGANIZATION] may "
+        },
+        {
+          "label": "(v) A",
+          "n_nodes": 10,
+          "text_preview": "(v) A trading desk that becomes a model-ineligible trading desk under paragraph (c)(3)(iv) of this section will become a model-eligible trading desk when: (A) The trading desk produces results in the PLA test green zone or PLA test amber zone; and in the most recent 250 business day period, the trading desk experiences less than or equal to 12 backtesting exceptions for actual profit and loss and "
+        }
+      ]
+    }
+  },
+  {
+    "alignment_id": "pa.us2026_us2023.014",
+    "topic_label": "Risk Factor Identification",
+    "relation": "equivalent_topic",
+    "section_a": {
+      "doc_id": "US_NPR_2026",
+      "unit_ids": [
+        "US_NPR_2026:unit:§__.214"
+      ],
+      "heading": "(a) Identification of risk factors. A [BANKING ORGANIZATION] must identify an ap",
+      "subgroups": [
+        {
+          "label": "(a) I",
+          "n_nodes": 4,
+          "text_preview": "(a) Identification of risk factors. A [BANKING ORGANIZATION] must identify an appropriate set of risk factors to be used for purposes of calculating the internally modelled capital calculation, IMCC , and the stressed expected shortfall, SES , subject to the requirements below: (1) The set of risk factors must be sufficient to represent the risks inherent in the market risk covered positions held "
+        },
+        {
+          "label": "(b) R",
+          "n_nodes": 1,
+          "text_preview": "(b) Risk factor eligibility tests. (1) Conduct of tests and classification of risk factors. A [BANKING ORGANIZATION] must classify each risk factor according to the risk factor qualitative test specified in paragraph (b)(2) of this section and the risk factor quantitative test specified in paragraph (b)(3) of this section as follows:"
+        },
+        {
+          "label": "(i) A",
+          "n_nodes": 4,
+          "text_preview": "(i) A risk factor that passes both the risk factor quantitative test and the risk factor qualitative test is a modellable risk factor; (ii) A risk factor that passes the risk factor qualitative test but fails the risk factor quantitative test is a type A non-modellable risk factor; and (iii) A risk factor that is not a modellable risk factor or a type A non-modellable risk factor is a type B non-m"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 4,
+          "text_preview": "(i) The data must allow the internal models used to calculate the ES-based measure to capture both idiosyncratic risk and systematic risk, if applicable. (ii) The data must allow the internal models used to calculate the ES-based measure to reflect volatility and correlation of risk factors of market risk covered positions. (iii) The data must be reflective of prices observed or quoted in the mark"
+        },
+        {
+          "label": "(v) T",
+          "n_nodes": 7,
+          "text_preview": "(v) The data to determine the liquidity horizon-adjusted ES-based measure must be reflective of market prices observed or quoted in the period of stress specified in § __.215(b)(5). The data should be sourced directly from the historical period whenever possible. The [BANKING ORGANIZATION] must empirically justify any instances where the market prices used in the period of stress are different fro"
+        },
+        {
+          "label": "(i) R",
+          "n_nodes": 25,
+          "text_preview": "(i) Requirements for real price observations. (A) A real price is representative of a risk factor provided it can be used by the [BANKING ORGANIZATION] to inform the value of the risk factor. (B) The [BANKING ORGANIZATION] must not count more than one real price observation in a single day. (C) When a [BANKING ORGANIZATION] uses real prices from a third-party provider: (1) The third-party provider"
+        },
+        {
+          "label": "(c) C",
+          "n_nodes": 1,
+          "text_preview": "(c) Calibration . The [BANKING ORGANIZATION] must choose the most appropriate data for modellable risk factors and type A non-modellable risk factors to calibrate the ES-based measure. For the calibration of the ES-based measure, the [BANKING ORGANIZATION] may use different data than the data used to pass the risk factor quantitative test."
+        }
+      ]
+    },
+    "section_b": {
+      "doc_id": "US_NPR_2023",
+      "unit_ids": [
+        "US_NPR_2023:unit:§__.214"
+      ],
+      "heading": "(a) Identification of risk factors. A [BANKING ORGANIZATION] must identify an ap",
+      "subgroups": [
+        {
+          "label": "(a) I",
+          "n_nodes": 4,
+          "text_preview": "(a) Identification of risk factors. A [BANKING ORGANIZATION] must identify an appropriate set of risk factors to be used for purposes of calculating the aggregate capital measure for modellable risk factors, IMCC, and the aggregate capital measure for non-modellable risk factors, SES, subject to the requirements below: (1) The set of risk factors must be sufficient to represent the risks inherent "
+        },
+        {
+          "label": "(b) M",
+          "n_nodes": 2,
+          "text_preview": "(b) Model eligibility of risk factors. A [BANKING ORGANIZATION] that calculates the models-based measure for market risk must determine which risk factors are modellable using the risk factor eligibility test described in paragraph (b)(1) of this section. If the [AGENCY] determines that a risk factor is non-modellable, then a [BANKING ORGANIZATION] must not consider that risk factor as modellable."
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 4,
+          "text_preview": "(i) The [BANKING ORGANIZATION] must identify at least 24 real price observations in the previous 12-month period for the risk factor, and there must be no 90-day period in the previous 12-month period in which fewer than four real price observations are identified for the risk factor; or (ii) The [BANKING ORGANIZATION] must identify at least 100 real price observations for the risk factor over the"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 5,
+          "text_preview": "(i) The third-party provider must provide a minimum necessary set of identifier information to enable the [BANKING ORGANIZATION] to map real prices observed to risk factors; (ii) The third-party provider must be subject to an audit regarding the validity of its pricing information and the results and reports of this audit must be made public or available on request to the [BANKING ORGANIZATION], p"
+        },
+        {
+          "label": "(i) O",
+          "n_nodes": 14,
+          "text_preview": "(i) Own bucketing approach. Under this approach, each bucket must include only one risk factor. Each risk factor must correspond to a risk factor included in the risk-theoretical profit and loss of the [BANKING ORGANIZATION]. Real price observations may be mapped to more than one risk factor. (ii) Standard bucketing approach. Under this approach, the [BANKING ORGANIZATION] must use the standard bu"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 4,
+          "text_preview": "(i) The data used may include combinations of modellable risk factors. (ii) The data must allow the internal models used to calculate the ES-based measure to capture both idiosyncratic risk and systematic risk, if applicable. (iii) The data must allow the internal models used to calculate the ES-based measure to reflect volatility and correlation of risk factors of market risk covered positions. ("
+        },
+        {
+          "label": "(v) T",
+          "n_nodes": 8,
+          "text_preview": "(v) The data must be updated at a sufficient frequency, and at a minimum on a weekly basis. Where the [BANKING ORGANIZATION] uses regressions to estimate risk factor parameters, these must be re-estimated on a regular basis. The [BANKING ORGANIZATION] must have clear policies and procedures for backfilling and gap-filling missing data. (vi) The data to determine the liquidity horizon-adjusted ES-b"
+        }
+      ]
+    }
+  },
+  {
+    "alignment_id": "pa.us2026_us2023.015",
+    "topic_label": "Models-Based Non-Default Capital Requirement",
+    "relation": "partial_overlap",
+    "section_a": {
+      "doc_id": "US_NPR_2026",
+      "unit_ids": [
+        "US_NPR_2026:unit:§__.215"
+      ],
+      "heading": "(a) A [BANKING ORGANIZATION] that calculates the models-based non-default capita",
+      "subgroups": [
+        {
+          "label": "(a) A",
+          "n_nodes": 1,
+          "text_preview": "(a) A [BANKING ORGANIZATION] that calculates the models-based non-default capital requirement must calculate the ES-based measure, the internally modelled capital calculation, IMCC , and the stressed expected shortfall, SES , in accordance with this section."
+        },
+        {
+          "label": "(b) E",
+          "n_nodes": 8,
+          "text_preview": "(b) ES-based measure . Any internal model used by a [BANKING ORGANIZATION] to calculate the ES-based measure must meet the following minimum requirements. (1) The ES-based measure must be computed for each business day at the trading desk level, at the aggregate level, and on the aggregate for each risk class for all model-eligible trading desks. (2) The ES-based measure must be calculated using a"
+        },
+        {
+          "label": "(i) B",
+          "n_nodes": 11,
+          "text_preview": "(i) Base the identification of the period of stress using either the full set of risk factors or a reduced set of risk factors; (ii) Provide that when using a reduced set of risk factors to identify the period of stress the [BANKING ORGANIZATION] must: (A) Specify a reduced set of risk factors for which there is a sufficiently long history of observations that meet requirements of the risk factor "
+        },
+        {
+          "label": "(v) P",
+          "n_nodes": 2,
+          "text_preview": "(v) Provide for updating, as appropriate, the 12-month stressed period at least quarterly, or whenever there are material changes in the risk factors in the portfolio. (6) Liquidity horizon-adjusted ES-based measure . A [BANKING ORGANIZATION] must calibrate the liquidity horizon-adjusted ES-based measure to a period of stress for its entire portfolio of model-eligible positions using one of the tw"
+        },
+        {
+          "label": "(i) D",
+          "n_nodes": 9,
+          "text_preview": "(i) Direct approach . A [BANKING ORGANIZATION] using the direct approach must use the full set of risk factors to calculate the liquidity horizon-adjusted ES-based measure, provided a [BANKING ORGANIZATION] may use proxies to fill in data on missing risk factors in accordance with § __.214(b)(2)(vi). (ii) Indirect approach . A [BANKING ORGANIZATION] using the indirect approach must follow the step"
+        },
+        {
+          "label": "(i) C",
+          "n_nodes": 4,
+          "text_preview": "(i) Capture the risks associated with options, including non-linear price characteristics, within each of the risk classes; (ii) Have a set of risk factors that captures the volatilities of the underlying rates and prices of options; and (iii) Model the volatility surface across both strike price and maturity. (11) Assignment of liquidity horizons . At a minimum on a quarterly basis, a [BANKING OR"
+        },
+        {
+          "label": "(i) A",
+          "n_nodes": 4,
+          "text_preview": "(i) A [BANKING ORGANIZATION] must assign a liquidity horizon to a risk factor on a particular trading desk, which must be greater than or equal to the minimum liquidity horizon corresponding to the value, n , for the risk factor category in Table 2 to § __.215, unless otherwise specified in paragraphs (b)(11)(ii) and (iii) of this section. (ii) If the maturity of a market risk covered position is "
+        },
+        {
+          "label": "(c) I",
+          "n_nodes": 6,
+          "text_preview": "(c) Internally modelled capital calculation . A [BANKING ORGANIZATION] must calculate an internally modelled capital calculation, IMCC , on each business day in accordance with the below: (1) For all model-eligible trading desks, a [BANKING ORGANIZATION] must include in its internal models used to calculate the aggregate liquidity horizon-adjusted ES-based measure all modellable risk factors and t"
+        },
+        {
+          "label": "(d) S",
+          "n_nodes": 1,
+          "text_preview": "(d) Stressed expected shortfall . (1) General . A [BANKING ORGANIZATION] must calculate a stressed expected shortfall, SES , that meets the following requirements:"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 9,
+          "text_preview": "(i) The [BANKING ORGANIZATION] must calculate a capital measure for each non-modellable risk factor using a stress scenario that is calibrated to be at least as conservative as the ES-based measure, as described in paragraph (b), used for the internally modelled capital calculation, as described in paragraph (c), provided that: (A) To determine the applicable stress scenario, the [BANKING ORGANIZA"
+        }
+      ]
+    },
+    "section_b": {
+      "doc_id": "US_NPR_2023",
+      "unit_ids": [
+        "US_NPR_2023:unit:§__.215"
+      ],
+      "heading": "(a) A [BANKING ORGANIZATION] that calculates the non-default risk capital measur",
+      "subgroups": [
+        {
+          "label": "(a) A",
+          "n_nodes": 1,
+          "text_preview": "(a) A [BANKING ORGANIZATION] that calculates the non-default risk capital measure must calculate the ES-based measure, the aggregate capital measure for modellable risk factors, IMCC, and the aggregate capital measure for non-modellable risk factors, SES, in accordance with this section."
+        },
+        {
+          "label": "(b) E",
+          "n_nodes": 6,
+          "text_preview": "(b) ES-based measure. Any internal model used by a [BANKING ORGANIZATION] to calculate the ES-based measure must meet the following minimum requirements: (1) The ES-based measure must be computed for each business day at the trading desk level, at the aggregate level, and on the aggregate for each risk class for all model-eligible trading desks; (2) The ES-based measure must be calculated using a "
+        },
+        {
+          "label": "(i) E",
+          "n_nodes": 4,
+          "text_preview": "(i) ES is the regulatory liquidity horizon-adjusted ES; (ii) T is the length of the base liquidity horizon, 10 days; (iii) ES T ( P ) is the ES at base liquidity horizon T of a portfolio with market risk covered positions P; (iv) ES T ( P,j ) is the ES at base liquidity horizon T of a portfolio with market risk covered positions P for all risk factors whose liquidity horizon LH j is at least as lo"
+        },
+        {
+          "label": "(v) L",
+          "n_nodes": 4,
+          "text_preview": "(v) LH j is the liquidity horizon corresponding to the index value, j, specified in Table 1 of this section: (4) The time series of changes in risk factors over the base liquidity horizon T may be calculated using observations of price differentials from overlapping 10-day periods, provided, a [BANKING ORGANIZATION] must not scale up from a shorter horizon; and  (5) Stress period. A [BANKING ORGAN"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 12,
+          "text_preview": "(i) To identify the period of stress, a [BANKING ORGANIZATION] must use either the full set of risk factors or a reduced set of risk factors; (ii) Any [BANKING ORGANIZATION] using a reduced set of risk factors to identify the period of stress must: (A) Specify a reduced set of risk factors for which there is a sufficiently long history of observations; (B) Update the reduced set of risk factors wh"
+        },
+        {
+          "label": "(v) A",
+          "n_nodes": 2,
+          "text_preview": "(v) A [BANKING ORGANIZATION] must update, as appropriate, its 12-month stressed period at least quarterly, or whenever there are material changes in the risk factors in the portfolio. (6) Liquidity horizon-adjusted ES-based measure. A [BANKING ORGANIZATION] must calibrate the liquidity horizon-adjusted ES-based measure to a period of stress for its entire portfolio of market risk covered positions"
+        },
+        {
+          "label": "(i) D",
+          "n_nodes": 15,
+          "text_preview": "(i) Direct approach. A [BANKING ORGANIZATION] using the direct approach must use the full set of risk factors to calculate the liquidity horizon-adjusted ES-based measure, provided a [BANKING ORGANIZATION] may use proxies to fill in data on missing risk factors in accordance with § __.214(b)(7)(vii). (ii) Indirect approach. A [BANKING ORGANIZATION] using the indirect approach must follow the steps"
+        },
+        {
+          "label": "(i) C",
+          "n_nodes": 4,
+          "text_preview": "(i) Capture the risks associated with options, including non-linear price characteristics, within each of the risk factor classes; (ii) Have a set of risk factors that captures the volatilities of the underlying rates and prices of options; and (iii) Model the volatility surface across both strike price and maturity. (11) Assignment of liquidity horizons. At a minimum on a quarterly basis, a [BANK"
+        },
+        {
+          "label": "(i) O",
+          "n_nodes": 5,
+          "text_preview": "(i) On a trading desk level basis, the minimum liquidity horizon is the corresponding value, n, for the risk factor category in tTable 2 of this section, unless otherwise specified in paragraphs (b)(11)(ii) and (iii) of this section. (ii) If the maturity of a market risk covered position is shorter than the respective liquidity horizon, n, of the risk factor category as set forth in Table 2 of thi"
+        },
+        {
+          "label": "(c) M",
+          "n_nodes": 12,
+          "text_preview": "(c) Modellable risk factors. A [BANKING ORGANIZATION] must calculate an aggregate capital measure for modellable risk factors, IMCC, on each business day in accordance with the below: 1 Any currency pair formed by the following list of currencies: United States Dollar, Australian Dollar, Brazilian Real, Canadian Dollar, Chinese Yuan, Euro, Hong Kong Dollar, Indian Rupee, Japanese Yen, Mexican Peso"
+        },
+        {
+          "label": "(d) N",
+          "n_nodes": 1,
+          "text_preview": "(d) Non-modellable risk factors. (1) General. A [BANKING ORGANIZATION] must calculate an aggregate capital measure for non-modellable risk factors, SES, using stressed expected shortfall methodologies that meet the following requirements:"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 8,
+          "text_preview": "(i) The [BANKING ORGANIZATION] must calculate a capital measure for each non-modellable risk factor using a stress scenario that is calibrated to be at least as prudent as the ES-based measure used for modellable risk factors as described in paragraph (b) of this section, provided that to determine the applicable stress scenario, the [BANKING ORGANIZATION] must select a common 12-month period of s"
+        },
+        {
+          "label": "(i) I",
+          "n_nodes": 4,
+          "text_preview": "(i) ISES NM,i is the stress scenario capital measure for non-modellable idiosyncratic credit spread risk, i , aggregated with zero correlation; (ii) I is a non-modellable idiosyncratic credit spread risk factor; (iii) ISES NM,j is the stress scenario capital measure for non-modellable idiosyncratic equity risk, j , aggregated with zero correlation; (iv) J is a non-modellable idiosyncratic equity r"
+        },
+        {
+          "label": "(v) S",
+          "n_nodes": 3,
+          "text_preview": "(v) SES NM,k is the stress scenario capital measure for the remaining non-modellable risk factors, k ; (vi) K is the remaining non-modellable risk factors in a model-eligible trading desk; and (vii) ρ equals 0.6."
+        }
+      ]
+    }
+  },
+  {
+    "alignment_id": "pa.us2026_us2023.017",
+    "topic_label": "Market Risk Reporting and Disclosures",
+    "relation": "equivalent_topic",
+    "section_a": {
+      "doc_id": "US_NPR_2026",
+      "unit_ids": [
+        "US_NPR_2026:unit:§__.217"
+      ],
+      "heading": "(a) Scope. Paragraphs (b) through (f) of this section apply to [BANKING ORGANIZA",
+      "subgroups": [
+        {
+          "label": "(a) S",
+          "n_nodes": 1,
+          "text_preview": "(a) Scope. Paragraphs (b) through (f) of this section apply to [BANKING ORGANIZATIONS] subject to the market risk capital requirements as described in § __.201(b)(1) and paragraphs (b) through (e) and (g) of this section apply to [BANKING ORGANIZATIONS] subject to the CVA risk-based capital requirements as described in § __.201(b)(2), provided that a [BANKING ORGANIZATION] that is a consolidated s"
+        },
+        {
+          "label": "(b) T",
+          "n_nodes": 1,
+          "text_preview": "(b) Timing. A [BANKING ORGANIZATION] must make the reports and disclosures described herein beginning on [THE FIRST DATE OF THE QUARTER THE RULE TAKES EFFECT]. A [BANKING ORGANIZATION] must make timely public reports and disclosures each calendar quarter. If a significant change occurs, such that the most recent reporting amounts are no longer reflective of the [BANKING ORGANIZATION]'s capital ade"
+        },
+        {
+          "label": "(c) R",
+          "n_nodes": 1,
+          "text_preview": "(c) Reporting and disclosure policy. The [BANKING ORGANIZATION] must have a formal reporting and disclosure policy approved by the board of directors that addresses the [BANKING ORGANIZATION]'s approach for determining its market risk and CVA risk reports and disclosures. The policy must address the associated internal controls and reporting and disclosure controls and procedures. The board of dir"
+        },
+        {
+          "label": "(d) P",
+          "n_nodes": 1,
+          "text_preview": "(d) Proprietary and confidential information. If a [BANKING ORGANIZATION] reasonably believes that reporting or disclosure of specific commercial or financial information would materially prejudice its position by making public certain information that is either proprietary or confidential in nature, the [BANKING ORGANIZATION] is not required to publicly report or disclose these specific items, bu"
+        },
+        {
+          "label": "(e) L",
+          "n_nodes": 1,
+          "text_preview": "(e) Location. The [BANKING ORGANIZATION] must either provide all of the public reports and disclosures required by this section in one place on the [BANKING ORGANIZATION]'s public website or provide the reporting and disclosures in more than one public financial report or other public regulatory reports, provided that the [BANKING ORGANIZATION] publicly provides a summary table specifically indica"
+        },
+        {
+          "label": "(f) M",
+          "n_nodes": 1,
+          "text_preview": "(f) Market risk disclosures and reports —(1) Quarterly public disclosures. A [BANKING ORGANIZATION] must disclose publicly the following information at least quarterly:"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 5,
+          "text_preview": "(i) The aggregate amount of on-balance sheet and off-balance sheet securitization positions by exposure type; (ii) The soundness criteria on which the [BANKING ORGANIZATION]'s internal capital adequacy assessment is based and a description of each methodology used to achieve a capital adequacy assessment that is consistent with the required soundness criteria, including, for a [BANKING ORGANIZATIO"
+        },
+        {
+          "label": "(i) A",
+          "n_nodes": 4,
+          "text_preview": "(i) A description of the structure and organization of the market risk management system, including a description of the market risk governance structure established to implement the strategies and processes of the [BANKING ORGANIZATION] described in this paragraph (f); (ii) A description of the policies and processes for determining whether a position is designated as a market risk covered positi"
+        },
+        {
+          "label": "(v) A",
+          "n_nodes": 7,
+          "text_preview": "(v) A description of the trading desk structure and the types of market risk covered positions included on the trading desks or in trading desk categories, which must include: (A) A description of the model-eligible trading desks for which a [BANKING ORGANIZATION] calculates the models-based non-default capital requirement; and (B) Any changes in the scope of model-ineligible trading desks and the"
+        },
+        {
+          "label": "(x) T",
+          "n_nodes": 18,
+          "text_preview": "(x) The results of the comparison of the [BANKING ORGANIZATION]'s internal estimates for purposes of this subpart F with actual outcomes during a sample period not used in model development; (xi) A description of the [BANKING ORGANIZATION]'s processes for monitoring changes in the credit and market risk of securitization positions, including how those processes differ for resecuritization position"
+        },
+        {
+          "label": "(g) C",
+          "n_nodes": 3,
+          "text_preview": "(g) CVA risk disclosures and reports —(1) Risk management-related disclosure requirements. Except as provided in paragraphs (a) and (d) of this section, a [BANKING ORGANIZATION] subject to the CVA risk-based capital requirements as described in § __.201(b)(2) must make the disclosures described in Tables 1 and 2 to § __.217. The [BANKING ORGANIZATION] must make these disclosures publicly available"
+        }
+      ]
+    },
+    "section_b": {
+      "doc_id": "US_NPR_2023",
+      "unit_ids": [
+        "US_NPR_2023:unit:§__.217"
+      ],
+      "heading": "(a) Scope. This section applies to [BANKING ORGANIZATIONS] subject to the market",
+      "subgroups": [
+        {
+          "label": "(a) S",
+          "n_nodes": 1,
+          "text_preview": "(a) Scope. This section applies to [BANKING ORGANIZATIONS] subject to the market risk capital requirements as described in § __.201(b)(1), provided that a [BANKING ORGANIZATION] that is a consolidated subsidiary of a bank holding company, covered savings and loan holding company that is a banking organization as defined in 12 CFR 238.2, or a depository institution that is subject to these requirem"
+        },
+        {
+          "label": "(b) T",
+          "n_nodes": 1,
+          "text_preview": "(b) Timing. A [BANKING ORGANIZATION] must make the reports and disclosures described herein beginning on [THE FIRST DATE OF THE QUARTER THE RULE TAKES EFFECT]. A [BANKING ORGANIZATION] must make timely public reports and disclosures each calendar quarter. If a significant change occurs, such that the most recent reporting amounts are no longer reflective of the [BANKING ORGANIZATION]'s capital ade"
+        },
+        {
+          "label": "(c) R",
+          "n_nodes": 1,
+          "text_preview": "(c) Reporting and disclosure policy. The [BANKING ORGANIZATION] must have a formal reporting and disclosure policy approved by the board of directors that addresses the [BANKING ORGANIZATION]'s approach for determining its market risk reports and disclosures. The policy must address the associated internal controls and reporting and disclosure controls and procedures. The board of directors and se"
+        },
+        {
+          "label": "(d) P",
+          "n_nodes": 1,
+          "text_preview": "(d) Proprietary and confidential information. If a [BANKING ORGANIZATION] reasonably believes that reporting or disclosure of specific commercial or financial information would materially prejudice its position by making public certain information that is either proprietary or confidential in nature, the [BANKING ORGANIZATION] is not required to publicly report or disclose these specific items, bu"
+        },
+        {
+          "label": "(e) L",
+          "n_nodes": 1,
+          "text_preview": "(e) Location. The [BANKING ORGANIZATION] must either provide all of the public reports and disclosures required by this section in one place on the [BANKING ORGANIZATION]'s public website or provide the reporting and disclosures in more than one public financial report or other public regulatory reports, provided that the [BANKING ORGANIZATION] publicly provides a summary table specifically indica"
+        },
+        {
+          "label": "(f) D",
+          "n_nodes": 1,
+          "text_preview": "(f) Disclosures and reports —(1) Quarterly public disclosures. A [BANKING ORGANIZATION] must disclose publicly the following information at least quarterly:"
+        },
+        {
+          "label": "(i) T",
+          "n_nodes": 5,
+          "text_preview": "(i) The aggregate amount of on-balance sheet and off-balance sheet securitization positions by exposure type; (ii) The soundness criteria on which the [BANKING ORGANIZATION]'s internal capital adequacy assessment is based and a description of each methodology used to achieve a capital adequacy assessment that is consistent with the required soundness criteria, including, for a [BANKING ORGANIZATIO"
+        },
+        {
+          "label": "(i) A",
+          "n_nodes": 4,
+          "text_preview": "(i) A description of the structure and organization of the market risk management system, including a description of the market risk governance structure established to implement the strategies and processes of the [BANKING ORGANIZATION] described in this paragraph (f); (ii) A description of the policies and processes for determining whether a position is designated as a market risk covered positi"
+        },
+        {
+          "label": "(v) A",
+          "n_nodes": 7,
+          "text_preview": "(v) A description of the trading desk structure and the types of market risk covered positions included on the trading desks or in trading desk categories, which must include: (A) A description of the model-eligible trading desks for which a [BANKING ORGANIZATION] calculates the non-default risk capital requirement; and (B) Any changes in the scope of model-ineligible trading desks and the market "
+        },
+        {
+          "label": "(x) T",
+          "n_nodes": 18,
+          "text_preview": "(x) The results of the comparison of the [BANKING ORGANIZATION]'s internal estimates for purposes of this subpart F with actual outcomes during a sample period not used in model development; (xi) A description of the [BANKING ORGANIZATION]'s processes for monitoring changes in the credit and market risk of securitization positions, including how those processes differ for resecuritization position"
+        }
+      ]
+    }
+  }
+]

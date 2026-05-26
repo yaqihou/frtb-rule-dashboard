@@ -1,0 +1,236 @@
+[
+  {
+    "unit_id": "US_NPR_2023:unit:§__.201",
+    "heading_label": "§__.201",
+    "heading": "Purpose, applicability, and reservations of authority.",
+    "n_nodes": 25,
+    "text_excerpt": "§__.201 Purpose, applicability, and reservations of authority. (a) Purpose. This subpart establishes risk-based capital requirements in a manner that: (1) For [BANKING ORGANIZATIONS] with significant exposure to market risk, provides methods for these [BANKING ORGANIZATIONS] to calculate their stand",
+    "node_ids": [
+      "US_NPR_2023:§__.201",
+      "US_NPR_2023:§__.201:p1",
+      "US_NPR_2023:§__.201:p2",
+      "US_NPR_2023:§__.201:p3",
+      "US_NPR_2023:§__.201:p4"
+    ]
+  },
+  {
+    "unit_id": "US_NPR_2023:unit:§__.202",
+    "heading_label": "§__.202",
+    "heading": "Definitions",
+    "n_nodes": 192,
+    "text_excerpt": "§__.202 Definitions (a) Terms set forth in § __.2 and used in this subpart F have the definitions assigned thereto in § __.2. (b) For the purposes of this subpart F, the following terms are defined as follows: Actual profit and loss means the actual profit and loss derived from the daily trading act",
+    "node_ids": [
+      "US_NPR_2023:§__.202",
+      "US_NPR_2023:§__.202:p1",
+      "US_NPR_2023:§__.202:p2",
+      "US_NPR_2023:§__.202:p3",
+      "US_NPR_2023:§__.202:p4"
+    ]
+  },
+  {
+    "unit_id": "US_NPR_2023:unit:§__.203",
+    "heading_label": "§__.203",
+    "heading": "General requirements for market risk.",
+    "n_nodes": 64,
+    "text_excerpt": "§__.203 General requirements for market risk. (a) Market risk covered positions —(1) Identification of market risk covered positions. A [BANKING ORGANIZATION] must have clearly defined policies and procedures for determining its market risk covered positions, which the [BANKING ORGANIZATION] must up",
+    "node_ids": [
+      "US_NPR_2023:§__.203",
+      "US_NPR_2023:§__.203:p1",
+      "US_NPR_2023:§__.203:p2",
+      "US_NPR_2023:§__.203:p3",
+      "US_NPR_2023:§__.203:p4"
+    ]
+  },
+  {
+    "unit_id": "US_NPR_2023:unit:§__.204",
+    "heading_label": "§__.204",
+    "heading": "Measure for market risk.",
+    "n_nodes": 56,
+    "text_excerpt": "§__.204 Measure for market risk. (a) General requirements. A [BANKING ORGANIZATION] must calculate its measure for market risk as the standardized measure for market risk in accordance with paragraph (b) of this section, unless the [BANKING ORGANIZATION] has one or more model-eligible trading desks,",
+    "node_ids": [
+      "US_NPR_2023:§__.204",
+      "US_NPR_2023:§__.204:p1",
+      "US_NPR_2023:§__.204:p2",
+      "US_NPR_2023:§__.204:p3",
+      "US_NPR_2023:§__.204:p4"
+    ]
+  },
+  {
+    "unit_id": "US_NPR_2023:unit:§__.205",
+    "heading_label": "§__.205",
+    "heading": "The treatment of certain market risk covered positions and term repo-style transactions the [BANKING ORGANIZATION] elects to include in market risk: net short risk positions; securitization positions and defaulted and distressed positions; hybrid instruments; index instruments and multi-underlying options; and equity positions in an investment fund.",
+    "n_nodes": 68,
+    "text_excerpt": "§__.205 The treatment of certain market risk covered positions and term repo-style transactions the [BANKING ORGANIZATION] elects to include in market risk: net short risk positions; securitization positions and defaulted and distressed positions; hybrid instruments; index instruments and multi-unde",
+    "node_ids": [
+      "US_NPR_2023:§__.205",
+      "US_NPR_2023:§__.205:p1",
+      "US_NPR_2023:§__.205:p2",
+      "US_NPR_2023:§__.205:p3",
+      "US_NPR_2023:§__.205:p4"
+    ]
+  },
+  {
+    "unit_id": "US_NPR_2023:unit:§__.206",
+    "heading_label": "§__.206",
+    "heading": "Sensitivities-based capital requirement.",
+    "n_nodes": 78,
+    "text_excerpt": "§__.206 Sensitivities-based capital requirement. (a) Overview of the calculation. A [BANKING ORGANIZATION] must follow the steps below to calculate the sensitivities-based capital requirement: (1) The [BANKING ORGANIZATION] must identify the market risks in each of its portfolios of market risk cove",
+    "node_ids": [
+      "US_NPR_2023:§__.206",
+      "US_NPR_2023:§__.206:p1",
+      "US_NPR_2023:§__.206:p2",
+      "US_NPR_2023:§__.206:p3",
+      "US_NPR_2023:§__.206:p4"
+    ]
+  },
+  {
+    "unit_id": "US_NPR_2023:unit:§__.207",
+    "heading_label": "§__.207",
+    "heading": "Sensitivities-based capital requirement: calculation of delta sensitivities, vega sensitivities and curvature scenarios.",
+    "n_nodes": 64,
+    "text_excerpt": "§__.207 Sensitivities-based capital requirement: calculation of delta sensitivities, vega sensitivities and curvature scenarios. (a) General requirements. For purposes of calculating the delta capital requirement, the vega capital requirement, and the curvature capital requirement, a [BANKING ORGANI",
+    "node_ids": [
+      "US_NPR_2023:§__.207",
+      "US_NPR_2023:§__.207:p1",
+      "US_NPR_2023:§__.207:p2",
+      "US_NPR_2023:§__.207:p3",
+      "US_NPR_2023:§__.207:p4"
+    ]
+  },
+  {
+    "unit_id": "US_NPR_2023:unit:§__.208",
+    "heading_label": "§__.208",
+    "heading": "Sensitivities-based capital requirement: risk factor definitions.",
+    "n_nodes": 54,
+    "text_excerpt": "§__.208 Sensitivities-based capital requirement: risk factor definitions. (a) For purposes of calculating the sensitivities-based capital requirement, a [BANKING ORGANIZATION] must identify all of the relevant risk factors in accordance with the requirements in this section for its market risk cover",
+    "node_ids": [
+      "US_NPR_2023:§__.208",
+      "US_NPR_2023:§__.208:p1",
+      "US_NPR_2023:§__.208:p2",
+      "US_NPR_2023:§__.208:p3",
+      "US_NPR_2023:§__.208:p4"
+    ]
+  },
+  {
+    "unit_id": "US_NPR_2023:unit:§__.209",
+    "heading_label": "§__.209",
+    "heading": "Sensitivities-based method: definitions of buckets, risk weights and correlation parameters.",
+    "n_nodes": 162,
+    "text_excerpt": "§__.209 Sensitivities-based method: definitions of buckets, risk weights and correlation parameters. (a) For the purpose of calculating the sensitivities-based capital requirement, a [BANKING ORGANIZATION] must identify all of the relevant buckets, corresponding risk weights and correlation paramete",
+    "node_ids": [
+      "US_NPR_2023:§__.209",
+      "US_NPR_2023:§__.209:p1",
+      "US_NPR_2023:§__.209:p2",
+      "US_NPR_2023:§__.209:p3",
+      "US_NPR_2023:§__.209:formula1"
+    ]
+  },
+  {
+    "unit_id": "US_NPR_2023:unit:§__.210",
+    "heading_label": "§__.210",
+    "heading": "Standardized default risk capital requirement.",
+    "n_nodes": 99,
+    "text_excerpt": "§__.210 Standardized default risk capital requirement. (a) Overview of the standardized default risk capital requirements. (1) A [BANKING ORGANIZATION] must calculate default risk capital requirements for its market risk covered positions, including defaulted market risk covered positions, that are ",
+    "node_ids": [
+      "US_NPR_2023:§__.210",
+      "US_NPR_2023:§__.210:p1",
+      "US_NPR_2023:§__.210:p2",
+      "US_NPR_2023:§__.210:p3",
+      "US_NPR_2023:§__.210:p4"
+    ]
+  },
+  {
+    "unit_id": "US_NPR_2023:unit:§__.211",
+    "heading_label": "§__.211",
+    "heading": "Residual risk add-on.",
+    "n_nodes": 24,
+    "text_excerpt": "§__.211 Residual risk add-on. (a) A [BANKING ORGANIZATION] must calculate the residual risk add-on for all market risk covered positions identified as follows: (1) Market risk covered positions that have an exotic exposure. (2) Market risk covered positions that are: (i) Correlation trading position",
+    "node_ids": [
+      "US_NPR_2023:§__.211",
+      "US_NPR_2023:§__.211:p1",
+      "US_NPR_2023:§__.211:p2",
+      "US_NPR_2023:§__.211:p3",
+      "US_NPR_2023:§__.211:p4"
+    ]
+  },
+  {
+    "unit_id": "US_NPR_2023:unit:§__.212",
+    "heading_label": "§__.212",
+    "heading": "Operational requirements for the models-based measure for market risk.",
+    "n_nodes": 38,
+    "text_excerpt": "§__.212 Operational requirements for the models-based measure for market risk. (a) General requirements. In order to calculate the models-based measure for market risk, a [BANKING ORGANIZATION] must: (1) Have at least one model-eligible trading desk; and (2) Receive prior written approval from the [",
+    "node_ids": [
+      "US_NPR_2023:§__.212",
+      "US_NPR_2023:§__.212:p1",
+      "US_NPR_2023:§__.212:p2",
+      "US_NPR_2023:§__.212:p3",
+      "US_NPR_2023:§__.212:p4"
+    ]
+  },
+  {
+    "unit_id": "US_NPR_2023:unit:§__.213",
+    "heading_label": "§__.213",
+    "heading": "Trading desk level backtesting and PLA testing.",
+    "n_nodes": 46,
+    "text_excerpt": "§__.213 Trading desk level backtesting and PLA testing. (a) A model-eligible trading desk must conduct backtesting as described in paragraph (b) of this section and PLA testing as described in paragraph (c) of this section at the trading desk level on a quarterly basis. (b) Trading desk level backte",
+    "node_ids": [
+      "US_NPR_2023:§__.213",
+      "US_NPR_2023:§__.213:p1",
+      "US_NPR_2023:§__.213:p2",
+      "US_NPR_2023:§__.213:p3",
+      "US_NPR_2023:§__.213:p4"
+    ]
+  },
+  {
+    "unit_id": "US_NPR_2023:unit:§__.214",
+    "heading_label": "§__.214",
+    "heading": "Risk factor identification and model eligibility.",
+    "n_nodes": 42,
+    "text_excerpt": "§__.214 Risk factor identification and model eligibility. (a) Identification of risk factors. A [BANKING ORGANIZATION] must identify an appropriate set of risk factors to be used for purposes of calculating the aggregate capital measure for modellable risk factors, IMCC, and the aggregate capital me",
+    "node_ids": [
+      "US_NPR_2023:§__.214",
+      "US_NPR_2023:§__.214:p1",
+      "US_NPR_2023:§__.214:p2",
+      "US_NPR_2023:§__.214:p3",
+      "US_NPR_2023:§__.214:p4"
+    ]
+  },
+  {
+    "unit_id": "US_NPR_2023:unit:§__.215",
+    "heading_label": "§__.215",
+    "heading": "The non-default risk capital measure.",
+    "n_nodes": 82,
+    "text_excerpt": "§__.215 The non-default risk capital measure. (a) A [BANKING ORGANIZATION] that calculates the non-default risk capital measure must calculate the ES-based measure, the aggregate capital measure for modellable risk factors, IMCC, and the aggregate capital measure for non-modellable risk factors, SES",
+    "node_ids": [
+      "US_NPR_2023:§__.215",
+      "US_NPR_2023:§__.215:p1",
+      "US_NPR_2023:§__.215:p2",
+      "US_NPR_2023:§__.215:p3",
+      "US_NPR_2023:§__.215:p4"
+    ]
+  },
+  {
+    "unit_id": "US_NPR_2023:unit:§__.216",
+    "heading_label": "§__.216",
+    "heading": "[RESERVED]",
+    "n_nodes": 1,
+    "text_excerpt": "§__.216 [RESERVED]",
+    "node_ids": [
+      "US_NPR_2023:§__.216"
+    ]
+  },
+  {
+    "unit_id": "US_NPR_2023:unit:§__.217",
+    "heading_label": "§__.217",
+    "heading": "Market risk reporting and disclosures.",
+    "n_nodes": 41,
+    "text_excerpt": "§__.217 Market risk reporting and disclosures. (a) Scope. This section applies to [BANKING ORGANIZATIONS] subject to the market risk capital requirements as described in § __.201(b)(1), provided that a [BANKING ORGANIZATION] that is a consolidated subsidiary of a bank holding company, covered saving",
+    "node_ids": [
+      "US_NPR_2023:§__.217",
+      "US_NPR_2023:§__.217:p1",
+      "US_NPR_2023:§__.217:p2",
+      "US_NPR_2023:§__.217:p3",
+      "US_NPR_2023:§__.217:p4"
+    ]
+  }
+]

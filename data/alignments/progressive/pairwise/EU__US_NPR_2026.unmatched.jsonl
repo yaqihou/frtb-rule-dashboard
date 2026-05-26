@@ -1,0 +1,39 @@
+{"doc_id": "EU", "unit_id": "EU:unit:Article.325b", "reason": "Consolidated basis calculation permission; US addresses consolidation in general capital rules outside the market risk subpart"}
+{"doc_id": "EU", "unit_id": "EU:unit:Article.326", "reason": "Position risk own funds requirements under legacy standardised approach; US NPR 2026 uses only FRTB SBM/IMA"}
+{"doc_id": "EU", "unit_id": "EU:unit:Article.327", "reason": "Netting rules for legacy SA; no US NPR 2026 counterpart"}
+{"doc_id": "EU", "unit_id": "EU:unit:Article.328", "reason": "Interest rate futures/forwards treatment under legacy SA; no US NPR 2026 counterpart"}
+{"doc_id": "EU", "unit_id": "EU:unit:Article.329", "reason": "Options and warrants under legacy SA; no US NPR 2026 counterpart"}
+{"doc_id": "EU", "unit_id": "EU:unit:Article.330", "reason": "Swaps treatment under legacy SA; no US NPR 2026 counterpart"}
+{"doc_id": "EU", "unit_id": "EU:unit:Article.331", "reason": "Interest rate risk on derivatives under legacy SA; no US NPR 2026 counterpart"}
+{"doc_id": "EU", "unit_id": "EU:unit:Article.332", "reason": "Credit derivatives under legacy SA; no US NPR 2026 counterpart"}
+{"doc_id": "EU", "unit_id": "EU:unit:Article.333", "reason": "Securities sold under repo/lending under legacy SA; no US NPR 2026 counterpart"}
+{"doc_id": "EU", "unit_id": "EU:unit:Article.334", "reason": "Net positions in debt instruments under legacy SA; no US NPR 2026 counterpart"}
+{"doc_id": "EU", "unit_id": "EU:unit:Article.335", "reason": "Cap on own funds requirement for net position under legacy SA; no US NPR 2026 counterpart"}
+{"doc_id": "EU", "unit_id": "EU:unit:Article.336", "reason": "Non-securitisation debt instruments under legacy SA; no US NPR 2026 counterpart"}
+{"doc_id": "EU", "unit_id": "EU:unit:Article.337", "reason": "Securitisation instruments under legacy SA; no US NPR 2026 counterpart"}
+{"doc_id": "EU", "unit_id": "EU:unit:Article.338", "reason": "Correlation trading portfolio under legacy SA; no US NPR 2026 counterpart"}
+{"doc_id": "EU", "unit_id": "EU:unit:Article.339", "reason": "Maturity-based general risk calculation under legacy SA; no US NPR 2026 counterpart"}
+{"doc_id": "EU", "unit_id": "EU:unit:Article.340", "reason": "Duration-based general risk calculation under legacy SA; no US NPR 2026 counterpart"}
+{"doc_id": "EU", "unit_id": "EU:unit:Article.341", "reason": "Net positions in equity instruments under legacy SA; no US NPR 2026 counterpart"}
+{"doc_id": "EU", "unit_id": "EU:unit:Article.342", "reason": "Specific risk of equity instruments under legacy SA; no US NPR 2026 counterpart"}
+{"doc_id": "EU", "unit_id": "EU:unit:Article.343", "reason": "General risk of equity instruments under legacy SA; no US NPR 2026 counterpart"}
+{"doc_id": "EU", "unit_id": "EU:unit:Article.344", "reason": "Stock indices treatment under legacy SA; no US NPR 2026 counterpart"}
+{"doc_id": "EU", "unit_id": "EU:unit:Article.345", "reason": "Underwriting position reduction under legacy SA; no US NPR 2026 counterpart"}
+{"doc_id": "EU", "unit_id": "EU:unit:Article.346", "reason": "Credit derivative hedges under legacy SA; no US NPR 2026 counterpart"}
+{"doc_id": "EU", "unit_id": "EU:unit:Article.347", "reason": "First/nth-to-default credit derivatives under legacy SA; no US NPR 2026 counterpart"}
+{"doc_id": "EU", "unit_id": "EU:unit:Article.348", "reason": "CIU own funds requirements under legacy SA; no US NPR 2026 counterpart"}
+{"doc_id": "EU", "unit_id": "EU:unit:Article.349", "reason": "General CIU criteria under legacy SA; no US NPR 2026 counterpart"}
+{"doc_id": "EU", "unit_id": "EU:unit:Article.350", "reason": "Specific CIU methods under legacy SA; no US NPR 2026 counterpart"}
+{"doc_id": "EU", "unit_id": "EU:unit:Article.351", "reason": "FX risk de minimis and weighting under legacy SA; no US NPR 2026 counterpart"}
+{"doc_id": "EU", "unit_id": "EU:unit:Article.352", "reason": "Overall net FX position calculation under legacy SA; no US NPR 2026 counterpart"}
+{"doc_id": "EU", "unit_id": "EU:unit:Article.353", "reason": "FX risk of CIUs under legacy SA; no US NPR 2026 counterpart"}
+{"doc_id": "EU", "unit_id": "EU:unit:Article.354", "reason": "Closely correlated currencies under legacy SA; no US NPR 2026 counterpart"}
+{"doc_id": "EU", "unit_id": "EU:unit:Article.355", "reason": "Choice of method for commodity risk under legacy SA; no US NPR 2026 counterpart"}
+{"doc_id": "EU", "unit_id": "EU:unit:Article.356", "reason": "Ancillary commodities business under legacy SA; no US NPR 2026 counterpart"}
+{"doc_id": "EU", "unit_id": "EU:unit:Article.357", "reason": "Positions in commodities under legacy SA; no US NPR 2026 counterpart"}
+{"doc_id": "EU", "unit_id": "EU:unit:Article.358", "reason": "Particular commodity instruments under legacy SA; no US NPR 2026 counterpart"}
+{"doc_id": "EU", "unit_id": "EU:unit:Article.359", "reason": "Maturity ladder approach for commodities under legacy SA; no US NPR 2026 counterpart"}
+{"doc_id": "EU", "unit_id": "EU:unit:Article.360", "reason": "Simplified commodity approach under legacy SA; no US NPR 2026 counterpart"}
+{"doc_id": "EU", "unit_id": "EU:unit:Article.361", "reason": "Extended maturity ladder approach for commodities under legacy SA; no US NPR 2026 counterpart"}
+{"doc_id": "US_NPR_2026", "unit_id": "US_NPR_2026:unit:§__.216", "reason": "Section [RESERVED] with no substantive content; no EU counterpart"}
+{"doc_id": "US_NPR_2026", "unit_id": "US_NPR_2026:unit:§__.217", "reason": "Market risk reporting and disclosures; EU CRR addresses reporting in separate Part Eight provisions outside the 325* article scope"}

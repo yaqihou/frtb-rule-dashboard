@@ -140,6 +140,100 @@ class AlignmentRecord(BaseModel):
     hash: str
 
 
+class ProgressiveRelation(StrEnum):
+    EQUIVALENT_TOPIC = "equivalent_topic"
+    PARTIAL_OVERLAP = "partial_overlap"
+    RELATED_TOPIC = "related_topic"
+    DOC_SPECIFIC = "doc_specific"
+    NO_MATCH = "no_match"
+    NEEDS_REVIEW = "needs_review"
+
+
+class AlignmentUnit(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    unit_id: str
+    doc_id: str
+    scope: Scope
+    granularity: Literal["section"] = "section"
+    heading_label: str | None = None
+    heading: str | None = None
+    node_ids: list[str]
+    source_hashes: list[str]
+    source_urls: list[str]
+    text_excerpt: str
+    hash: str
+
+
+class AlignmentMember(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    doc_id: str
+    unit_ids: list[str]
+    node_ids: list[str]
+    source_hashes: list[str]
+
+
+class AlignmentQuote(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    doc_id: str
+    node_id: str
+    quote: str
+
+
+class PairwiseAlignment(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    alignment_id: str
+    pair_key: str
+    topic_label: str
+    relation: ProgressiveRelation
+    members: list[AlignmentMember]
+    source_quotes: list[AlignmentQuote] = Field(default_factory=list)
+    rationale: str
+    confidence: float = Field(ge=0.0, le=1.0)
+    needs_human_review: bool = False
+    method: str
+    hash: str
+
+
+class PairwiseAlignmentIndex(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    pair_key: str
+    doc_a: str
+    doc_b: str
+    stage_version: str
+    units_file_a: str
+    units_file_b: str
+    alignment_records: int
+    relation_counts: dict[str, int]
+    unmatched_a: int
+    unmatched_b: int
+    coverage_a: float
+    coverage_b: float
+    generated_at: str
+
+
+class CoverageReport(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    pair_key: str
+    doc_a: str
+    doc_b: str
+    total_nodes_a: int
+    total_nodes_b: int
+    covered_nodes_a: int
+    covered_nodes_b: int
+    unmatched_nodes_a: list[str]
+    unmatched_nodes_b: list[str]
+    coverage_a: float
+    coverage_b: float
+    valid: bool
+    errors: list[str] = Field(default_factory=list)
+
+
 # DictionaryTerm model removed in sprint 2026-05-24-llm-dictionary-extraction.
 # Phase 2 introduces triage candidates below; Phase 3 reintroduces a new
 # DictionaryTerm produced by the LLM-extraction agent (Stage B).

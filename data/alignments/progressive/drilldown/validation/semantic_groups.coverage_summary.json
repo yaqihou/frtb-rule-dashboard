@@ -1,0 +1,56 @@
+{
+  "EU__BCBS": {
+    "errors": [],
+    "grouped_nodes": 965,
+    "groups": 503,
+    "input_nodes": 1137,
+    "omitted_nodes": 172,
+    "pair_key": "EU__BCBS",
+    "valid": true
+  },
+  "EU__US_NPR_2023": {
+    "errors": [],
+    "grouped_nodes": 4205,
+    "groups": 333,
+    "input_nodes": 4206,
+    "omitted_nodes": 1,
+    "pair_key": "EU__US_NPR_2023",
+    "valid": true
+  },
+  "EU__US_NPR_2026": {
+    "errors": [],
+    "grouped_nodes": 2717,
+    "groups": 274,
+    "input_nodes": 2717,
+    "omitted_nodes": 0,
+    "pair_key": "EU__US_NPR_2026",
+    "valid": true
+  },
+  "US_NPR_2023__BCBS": {
+    "errors": [],
+    "grouped_nodes": 1556,
+    "groups": 264,
+    "input_nodes": 1657,
+    "omitted_nodes": 101,
+    "pair_key": "US_NPR_2023__BCBS",
+    "valid": true
+  },
+  "US_NPR_2026__BCBS": {
+    "errors": [],
+    "grouped_nodes": 1349,
+    "groups": 259,
+    "input_nodes": 1451,
+    "omitted_nodes": 102,
+    "pair_key": "US_NPR_2026__BCBS",
+    "valid": true
+  },
+  "US_NPR_2026__US_NPR_2023": {
+    "errors": [],
+    "grouped_nodes": 2148,
+    "groups": 346,
+    "input_nodes": 2148,
+    "omitted_nodes": 0,
+    "pair_key": "US_NPR_2026__US_NPR_2023",
+    "valid": true
+  }
+}

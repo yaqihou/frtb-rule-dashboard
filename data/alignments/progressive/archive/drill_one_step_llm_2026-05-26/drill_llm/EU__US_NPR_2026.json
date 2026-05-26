@@ -1,0 +1,4744 @@
+[
+  {
+    "alignment_id": "pa.eu_us2026.001",
+    "pair_key": "EU__US_NPR_2026",
+    "topic_label": "Scope, approaches, and applicability of market risk capital requirements",
+    "method": "alignment.progressive.llm_drill.v1",
+    "group_alignments": [
+      {
+        "group_id": "pa.eu_us2026.001.g01",
+        "group_label": "Framework scope and measure choice",
+        "relation": "partial_overlap",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325:p1"
+            ],
+            "summary": "Market risk own funds scope and choice among ASA, IMA, and simplified SA."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.201:p1",
+              "US_NPR_2026:§__.201:p2",
+              "US_NPR_2026:§__.201:p4",
+              "US_NPR_2026:§__.201:p5",
+              "US_NPR_2026:§__.201:p6",
+              "US_NPR_2026:§__.201:p7",
+              "US_NPR_2026:§__.201:p8",
+              "US_NPR_2026:§__.204:p1",
+              "US_NPR_2026:§__.204:p5",
+              "US_NPR_2026:§__.204:p8",
+              "US_NPR_2026:§__.204:p12"
+            ],
+            "summary": "Purpose, applicability, and standardized or models-based measure components."
+          }
+        ],
+        "rationale": "Both set market-risk capital scope and measurement choices, but EU includes simplified SA while US includes institution applicability thresholds.",
+        "confidence": 0.78
+      },
+      {
+        "group_id": "pa.eu_us2026.001.g02",
+        "group_label": "Standardised approach governance and covered-position controls",
+        "relation": "partial_overlap",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325c:p1",
+              "EU:Article.325c:p4",
+              "EU:Article.325c:p5",
+              "EU:Article.325c:p6",
+              "EU:Article.325c:p7"
+            ],
+            "summary": "Policies, independent risk control, and independent review for the alternative standardised approach."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.203:p1",
+              "US_NPR_2026:§__.203:p10",
+              "US_NPR_2026:§__.203:p24",
+              "US_NPR_2026:§__.203:p40",
+              "US_NPR_2026:§__.203:p42",
+              "US_NPR_2026:§__.203:p45",
+              "US_NPR_2026:§__.203:p46",
+              "US_NPR_2026:§__.203:p56"
+            ],
+            "summary": "Covered-position identification, strategy, active management, stress testing, control, valuation, capital adequacy, and documentation requirements."
+          }
+        ],
+        "rationale": "The EU group focuses on ASA controls while the US group is a broader market-risk control environment.",
+        "confidence": 0.7
+      },
+      {
+        "group_id": "pa.eu_us2026.001.g03",
+        "group_label": "Supervisory powers and fallback treatment",
+        "relation": "partial_overlap",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325:p3",
+              "EU:Article.325:p4",
+              "EU:Article.325:p5",
+              "EU:Article.325c:p8"
+            ],
+            "summary": "IMA reporting, approach combinations, IMA exclusions, and competent-authority verification."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.201:p17",
+              "US_NPR_2026:§__.201:p19",
+              "US_NPR_2026:§__.201:p20",
+              "US_NPR_2026:§__.201:p21",
+              "US_NPR_2026:§__.201:p22",
+              "US_NPR_2026:§__.201:p23",
+              "US_NPR_2026:§__.204:p13",
+              "US_NPR_2026:§__.204:p23",
+              "US_NPR_2026:§__.204:p40"
+            ],
+            "summary": "Agency exclusions, reservations of authority, fallback capital, re-designation add-ons, and model desk scope."
+          }
+        ],
+        "rationale": "Both regulate supervisory control over model or approach use, with the US providing more explicit agency powers.",
+        "confidence": 0.66
+      },
+      {
+        "group_id": "pa.eu_us2026.001.g04",
+        "group_label": "Correlation trading eligibility and securitization controls",
+        "relation": "partial_overlap",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325:p6",
+              "EU:Article.325:p7",
+              "EU:Article.325:p8",
+              "EU:Article.325:p9"
+            ],
+            "summary": "ACTP eligibility, exclusions, hedges, and liquid two-way market condition."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.203:p5",
+              "US_NPR_2026:§__.203:p6",
+              "US_NPR_2026:§__.203:p47"
+            ],
+            "summary": "Covered-position identification and securitization due diligence touch related control issues but do not define ACTP eligibility."
+          }
+        ],
+        "rationale": "EU directly defines ACTP, while the US nodes only partially overlap through position identification and securitization controls.",
+        "confidence": 0.49
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "EU",
+        "node_ids": [
+          "EU:Article.325",
+          "EU:Article.325:p2",
+          "EU:Article.325:p10",
+          "EU:Article.325:p11",
+          "EU:Article.325:p12",
+          "EU:Article.325a",
+          "EU:Article.325a:p1",
+          "EU:Article.325a:p2",
+          "EU:Article.325a:p3",
+          "EU:Article.325a:p4",
+          "EU:Article.325a:p5",
+          "EU:Article.325a:p6",
+          "EU:Article.325a:p7",
+          "EU:Article.325a:p8",
+          "EU:Article.325a:p9",
+          "EU:Article.325c",
+          "EU:Article.325c:p2",
+          "EU:Article.325c:p3",
+          "EU:Article.325c:p9",
+          "EU:Article.325c:p10",
+          "EU:Article.325c:p11"
+        ],
+        "group_label": "Remaining section-specific detail",
+        "reason": "These nodes contain detail that is either jurisdiction-specific or aligns more naturally with another section-pair than with the selected reviewable groups for this bundle."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "node_ids": [
+          "US_NPR_2026:§__.201",
+          "US_NPR_2026:§__.201:p3",
+          "US_NPR_2026:§__.201:p9",
+          "US_NPR_2026:§__.201:p10",
+          "US_NPR_2026:§__.201:p11",
+          "US_NPR_2026:§__.201:p12",
+          "US_NPR_2026:§__.201:p13",
+          "US_NPR_2026:§__.201:p14",
+          "US_NPR_2026:§__.201:p15",
+          "US_NPR_2026:§__.201:p16",
+          "US_NPR_2026:§__.201:p18",
+          "US_NPR_2026:§__.201:p24",
+          "US_NPR_2026:§__.203",
+          "US_NPR_2026:§__.203:p2",
+          "US_NPR_2026:§__.203:p3",
+          "US_NPR_2026:§__.203:p4",
+          "US_NPR_2026:§__.203:p7",
+          "US_NPR_2026:§__.203:p8",
+          "US_NPR_2026:§__.203:p9",
+          "US_NPR_2026:§__.203:p11",
+          "US_NPR_2026:§__.203:p12",
+          "US_NPR_2026:§__.203:p13",
+          "US_NPR_2026:§__.203:p14",
+          "US_NPR_2026:§__.203:p15",
+          "US_NPR_2026:§__.203:p16",
+          "US_NPR_2026:§__.203:p17",
+          "US_NPR_2026:§__.203:p18",
+          "US_NPR_2026:§__.203:p19",
+          "US_NPR_2026:§__.203:p20",
+          "US_NPR_2026:§__.203:p21",
+          "US_NPR_2026:§__.203:p22",
+          "US_NPR_2026:§__.203:p23",
+          "US_NPR_2026:§__.203:p25",
+          "US_NPR_2026:§__.203:p26",
+          "US_NPR_2026:§__.203:p27",
+          "US_NPR_2026:§__.203:p28",
+          "US_NPR_2026:§__.203:p29",
+          "US_NPR_2026:§__.203:p30",
+          "US_NPR_2026:§__.203:p31",
+          "US_NPR_2026:§__.203:p32",
+          "US_NPR_2026:§__.203:p33",
+          "US_NPR_2026:§__.203:p34",
+          "US_NPR_2026:§__.203:p35",
+          "US_NPR_2026:§__.203:p36",
+          "US_NPR_2026:§__.203:p37",
+          "US_NPR_2026:§__.203:p38",
+          "US_NPR_2026:§__.203:p39",
+          "US_NPR_2026:§__.203:p41",
+          "US_NPR_2026:§__.203:p43",
+          "US_NPR_2026:§__.203:p44",
+          "US_NPR_2026:§__.203:p48",
+          "US_NPR_2026:§__.203:p49",
+          "US_NPR_2026:§__.203:p50",
+          "US_NPR_2026:§__.203:p51",
+          "US_NPR_2026:§__.203:p52",
+          "US_NPR_2026:§__.203:p53",
+          "US_NPR_2026:§__.203:p54",
+          "US_NPR_2026:§__.203:p55",
+          "US_NPR_2026:§__.203:p57",
+          "US_NPR_2026:§__.203:p58",
+          "US_NPR_2026:§__.203:p59",
+          "US_NPR_2026:§__.203:p60",
+          "US_NPR_2026:§__.203:p61",
+          "US_NPR_2026:§__.203:p62",
+          "US_NPR_2026:§__.204",
+          "US_NPR_2026:§__.204:p2",
+          "US_NPR_2026:§__.204:p3",
+          "US_NPR_2026:§__.204:p4",
+          "US_NPR_2026:§__.204:p6",
+          "US_NPR_2026:§__.204:p7",
+          "US_NPR_2026:§__.204:p9",
+          "US_NPR_2026:§__.204:p10",
+          "US_NPR_2026:§__.204:p11",
+          "US_NPR_2026:§__.204:p14",
+          "US_NPR_2026:§__.204:p15",
+          "US_NPR_2026:§__.204:p16",
+          "US_NPR_2026:§__.204:p17",
+          "US_NPR_2026:§__.204:p18",
+          "US_NPR_2026:§__.204:p19",
+          "US_NPR_2026:§__.204:p20",
+          "US_NPR_2026:§__.204:p21",
+          "US_NPR_2026:§__.204:p22",
+          "US_NPR_2026:§__.204:p24",
+          "US_NPR_2026:§__.204:p25",
+          "US_NPR_2026:§__.204:p26",
+          "US_NPR_2026:§__.204:p27",
+          "US_NPR_2026:§__.204:p28",
+          "US_NPR_2026:§__.204:p29",
+          "US_NPR_2026:§__.204:p30",
+          "US_NPR_2026:§__.204:p31",
+          "US_NPR_2026:§__.204:p32",
+          "US_NPR_2026:§__.204:p33",
+          "US_NPR_2026:§__.204:p34",
+          "US_NPR_2026:§__.204:p35",
+          "US_NPR_2026:§__.204:p36",
+          "US_NPR_2026:§__.204:p37",
+          "US_NPR_2026:§__.204:p38",
+          "US_NPR_2026:§__.204:p39",
+          "US_NPR_2026:§__.204:p41",
+          "US_NPR_2026:§__.204:p42",
+          "US_NPR_2026:§__.204:formula1",
+          "US_NPR_2026:§__.204:p43"
+        ],
+        "group_label": "Remaining section-specific detail",
+        "reason": "These nodes contain detail that is either jurisdiction-specific or aligns more naturally with another section-pair than with the selected reviewable groups for this bundle."
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2026.002",
+    "pair_key": "EU__US_NPR_2026",
+    "topic_label": "Definitions for market risk framework",
+    "method": "alignment.progressive.llm_drill.v1",
+    "group_alignments": [
+      {
+        "group_id": "pa.eu_us2026.002.g01",
+        "group_label": "Market risk framework definitions",
+        "relation": "partial_overlap",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325d:p1"
+            ],
+            "summary": "Compact EU definitions for the alternative standardised approach."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.202",
+              "US_NPR_2026:§__.202:p1",
+              "US_NPR_2026:§__.202:p2",
+              "US_NPR_2026:§__.202:p3",
+              "US_NPR_2026:§__.202:p4",
+              "US_NPR_2026:§__.202:p5",
+              "US_NPR_2026:§__.202:p6",
+              "US_NPR_2026:§__.202:p7",
+              "US_NPR_2026:§__.202:p8",
+              "US_NPR_2026:§__.202:p9",
+              "US_NPR_2026:§__.202:p10",
+              "US_NPR_2026:§__.202:p11",
+              "US_NPR_2026:§__.202:p12",
+              "US_NPR_2026:§__.202:p13",
+              "US_NPR_2026:§__.202:p14",
+              "US_NPR_2026:§__.202:p15",
+              "US_NPR_2026:§__.202:p16",
+              "US_NPR_2026:§__.202:p17",
+              "US_NPR_2026:§__.202:p18",
+              "US_NPR_2026:§__.202:p19",
+              "US_NPR_2026:§__.202:p20",
+              "US_NPR_2026:§__.202:p21",
+              "US_NPR_2026:§__.202:p22",
+              "US_NPR_2026:§__.202:p23",
+              "US_NPR_2026:§__.202:p24",
+              "US_NPR_2026:§__.202:p25",
+              "US_NPR_2026:§__.202:p26",
+              "US_NPR_2026:§__.202:p27",
+              "US_NPR_2026:§__.202:p28",
+              "US_NPR_2026:§__.202:p29",
+              "US_NPR_2026:§__.202:p30",
+              "US_NPR_2026:§__.202:p31",
+              "US_NPR_2026:§__.202:p32",
+              "US_NPR_2026:§__.202:p33",
+              "US_NPR_2026:§__.202:p34",
+              "US_NPR_2026:§__.202:p35",
+              "US_NPR_2026:§__.202:p36",
+              "US_NPR_2026:§__.202:p37",
+              "US_NPR_2026:§__.202:p38",
+              "US_NPR_2026:§__.202:p39",
+              "US_NPR_2026:§__.202:p40",
+              "US_NPR_2026:§__.202:p41",
+              "US_NPR_2026:§__.202:p42",
+              "US_NPR_2026:§__.202:p43",
+              "US_NPR_2026:§__.202:p44",
+              "US_NPR_2026:§__.202:p45",
+              "US_NPR_2026:§__.202:p46",
+              "US_NPR_2026:§__.202:p47",
+              "US_NPR_2026:§__.202:p48",
+              "US_NPR_2026:§__.202:p49",
+              "US_NPR_2026:§__.202:p50",
+              "US_NPR_2026:§__.202:p51",
+              "US_NPR_2026:§__.202:p52",
+              "US_NPR_2026:§__.202:p53",
+              "US_NPR_2026:§__.202:p54",
+              "US_NPR_2026:§__.202:p55",
+              "US_NPR_2026:§__.202:p56",
+              "US_NPR_2026:§__.202:p57",
+              "US_NPR_2026:§__.202:p58",
+              "US_NPR_2026:§__.202:p59",
+              "US_NPR_2026:§__.202:p60",
+              "US_NPR_2026:§__.202:p61",
+              "US_NPR_2026:§__.202:p62",
+              "US_NPR_2026:§__.202:p63",
+              "US_NPR_2026:§__.202:p64",
+              "US_NPR_2026:§__.202:p65",
+              "US_NPR_2026:§__.202:p66",
+              "US_NPR_2026:§__.202:p67",
+              "US_NPR_2026:§__.202:p68",
+              "US_NPR_2026:§__.202:p69",
+              "US_NPR_2026:§__.202:p70",
+              "US_NPR_2026:§__.202:p71",
+              "US_NPR_2026:§__.202:p72",
+              "US_NPR_2026:§__.202:p73",
+              "US_NPR_2026:§__.202:p74",
+              "US_NPR_2026:§__.202:p75",
+              "US_NPR_2026:§__.202:p76",
+              "US_NPR_2026:§__.202:p77",
+              "US_NPR_2026:§__.202:p78",
+              "US_NPR_2026:§__.202:p79",
+              "US_NPR_2026:§__.202:p80",
+              "US_NPR_2026:§__.202:p81",
+              "US_NPR_2026:§__.202:p82",
+              "US_NPR_2026:§__.202:p83",
+              "US_NPR_2026:§__.202:p84",
+              "US_NPR_2026:§__.202:p85",
+              "US_NPR_2026:§__.202:p86",
+              "US_NPR_2026:§__.202:p87",
+              "US_NPR_2026:§__.202:p88",
+              "US_NPR_2026:§__.202:p89",
+              "US_NPR_2026:§__.202:p90",
+              "US_NPR_2026:§__.202:p91",
+              "US_NPR_2026:§__.202:p92",
+              "US_NPR_2026:§__.202:p93",
+              "US_NPR_2026:§__.202:p94",
+              "US_NPR_2026:§__.202:p95",
+              "US_NPR_2026:§__.202:p96",
+              "US_NPR_2026:§__.202:p97",
+              "US_NPR_2026:§__.202:p98",
+              "US_NPR_2026:§__.202:p99",
+              "US_NPR_2026:§__.202:p100",
+              "US_NPR_2026:§__.202:p101",
+              "US_NPR_2026:§__.202:p102",
+              "US_NPR_2026:§__.202:p103",
+              "US_NPR_2026:§__.202:p104",
+              "US_NPR_2026:§__.202:p105",
+              "US_NPR_2026:§__.202:p106",
+              "US_NPR_2026:§__.202:p107",
+              "US_NPR_2026:§__.202:p108",
+              "US_NPR_2026:§__.202:p109",
+              "US_NPR_2026:§__.202:p110",
+              "US_NPR_2026:§__.202:p111",
+              "US_NPR_2026:§__.202:p112",
+              "US_NPR_2026:§__.202:p113",
+              "US_NPR_2026:§__.202:p114",
+              "US_NPR_2026:§__.202:p115",
+              "US_NPR_2026:§__.202:p116",
+              "US_NPR_2026:§__.202:p117",
+              "US_NPR_2026:§__.202:p118",
+              "US_NPR_2026:§__.202:p119",
+              "US_NPR_2026:§__.202:p120",
+              "US_NPR_2026:§__.202:p121",
+              "US_NPR_2026:§__.202:p122",
+              "US_NPR_2026:§__.202:p123",
+              "US_NPR_2026:§__.202:p124",
+              "US_NPR_2026:§__.202:p125",
+              "US_NPR_2026:§__.202:p126",
+              "US_NPR_2026:§__.202:p127",
+              "US_NPR_2026:§__.202:p128",
+              "US_NPR_2026:§__.202:p129",
+              "US_NPR_2026:§__.202:p130",
+              "US_NPR_2026:§__.202:p131",
+              "US_NPR_2026:§__.202:p132",
+              "US_NPR_2026:§__.202:p133",
+              "US_NPR_2026:§__.202:p134",
+              "US_NPR_2026:§__.202:p135",
+              "US_NPR_2026:§__.202:p136",
+              "US_NPR_2026:§__.202:p137",
+              "US_NPR_2026:§__.202:p138",
+              "US_NPR_2026:§__.202:p139",
+              "US_NPR_2026:§__.202:p140",
+              "US_NPR_2026:§__.202:p141",
+              "US_NPR_2026:§__.202:p142",
+              "US_NPR_2026:§__.202:p143",
+              "US_NPR_2026:§__.202:p144",
+              "US_NPR_2026:§__.202:p145",
+              "US_NPR_2026:§__.202:p146",
+              "US_NPR_2026:§__.202:p147",
+              "US_NPR_2026:§__.202:p148",
+              "US_NPR_2026:§__.202:p149",
+              "US_NPR_2026:§__.202:p150",
+              "US_NPR_2026:§__.202:p151",
+              "US_NPR_2026:§__.202:p152",
+              "US_NPR_2026:§__.202:p153",
+              "US_NPR_2026:§__.202:p154",
+              "US_NPR_2026:§__.202:p155",
+              "US_NPR_2026:§__.202:p156",
+              "US_NPR_2026:§__.202:p157",
+              "US_NPR_2026:§__.202:p158",
+              "US_NPR_2026:§__.202:p159",
+              "US_NPR_2026:§__.202:p160",
+              "US_NPR_2026:§__.202:p161",
+              "US_NPR_2026:§__.202:p162",
+              "US_NPR_2026:§__.202:p163",
+              "US_NPR_2026:§__.202:p164",
+              "US_NPR_2026:§__.202:p165",
+              "US_NPR_2026:§__.202:p166",
+              "US_NPR_2026:§__.202:p167",
+              "US_NPR_2026:§__.202:p168",
+              "US_NPR_2026:§__.202:p169",
+              "US_NPR_2026:§__.202:p170",
+              "US_NPR_2026:§__.202:p171",
+              "US_NPR_2026:§__.202:p172",
+              "US_NPR_2026:§__.202:p173",
+              "US_NPR_2026:§__.202:p174",
+              "US_NPR_2026:§__.202:p175",
+              "US_NPR_2026:§__.202:p176",
+              "US_NPR_2026:§__.202:p177",
+              "US_NPR_2026:§__.202:p178",
+              "US_NPR_2026:§__.202:p179",
+              "US_NPR_2026:§__.202:p180",
+              "US_NPR_2026:§__.202:p181",
+              "US_NPR_2026:§__.202:p182",
+              "US_NPR_2026:§__.202:p183",
+              "US_NPR_2026:§__.202:p184",
+              "US_NPR_2026:§__.202:p185",
+              "US_NPR_2026:§__.202:p186",
+              "US_NPR_2026:§__.202:p187",
+              "US_NPR_2026:§__.202:p188",
+              "US_NPR_2026:§__.202:p189",
+              "US_NPR_2026:§__.202:p190",
+              "US_NPR_2026:§__.202:p191",
+              "US_NPR_2026:§__.202:p192",
+              "US_NPR_2026:§__.202:p193",
+              "US_NPR_2026:§__.202:p194",
+              "US_NPR_2026:§__.202:p195",
+              "US_NPR_2026:§__.202:p196",
+              "US_NPR_2026:§__.202:p197",
+              "US_NPR_2026:§__.202:p198",
+              "US_NPR_2026:§__.202:p199",
+              "US_NPR_2026:§__.202:p200",
+              "US_NPR_2026:§__.202:p201",
+              "US_NPR_2026:§__.202:p202",
+              "US_NPR_2026:§__.202:p203",
+              "US_NPR_2026:§__.202:p204"
+            ],
+            "summary": "Broad US definitions for market risk, models-based, standardized, covered-position, CVA, and securitization concepts."
+          }
+        ],
+        "rationale": "Both provide definitions, but the US section is much broader than EU Article 325d.",
+        "confidence": 0.62
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "EU",
+        "node_ids": [
+          "EU:Article.325d"
+        ],
+        "group_label": "Remaining section-specific detail",
+        "reason": "These nodes contain detail that is either jurisdiction-specific or aligns more naturally with another section-pair than with the selected reviewable groups for this bundle."
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2026.003",
+    "pair_key": "EU__US_NPR_2026",
+    "topic_label": "Sensitivities-based method overview and components",
+    "method": "alignment.progressive.llm_drill.v1",
+    "group_alignments": [
+      {
+        "group_id": "pa.eu_us2026.003.g01",
+        "group_label": "SBM non-default components",
+        "relation": "equivalent_topic",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325e:p1",
+              "EU:Article.325e:p2"
+            ],
+            "summary": "Delta, vega, and curvature components and covered risk classes."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.206:p1",
+              "US_NPR_2026:§__.206:p2",
+              "US_NPR_2026:§__.206:p3",
+              "US_NPR_2026:§__.206:p4",
+              "US_NPR_2026:§__.206:p5"
+            ],
+            "summary": "Standardized non-default capital requirement as sum of delta, vega, and curvature capital requirements."
+          }
+        ],
+        "rationale": "Both define the same SBM non-default capital architecture.",
+        "confidence": 0.86
+      },
+      {
+        "group_id": "pa.eu_us2026.003.g02",
+        "group_label": "Correlation scenario selection",
+        "relation": "equivalent_topic",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325e:p3",
+              "EU:Article.325e:p4",
+              "EU:Article.325e:p5",
+              "EU:Article.325e:p6",
+              "EU:Article.325e:p7"
+            ],
+            "summary": "Low, medium, and high correlation scenario calculations and maximum selection."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.206:p43",
+              "US_NPR_2026:§__.206:p44",
+              "US_NPR_2026:§__.206:p45",
+              "US_NPR_2026:§__.206:p46",
+              "US_NPR_2026:§__.206:p47",
+              "US_NPR_2026:§__.206:p48",
+              "US_NPR_2026:§__.206:p49",
+              "US_NPR_2026:§__.206:p50",
+              "US_NPR_2026:§__.206:p51",
+              "US_NPR_2026:§__.206:formula9"
+            ],
+            "summary": "High, medium, and low correlation scenario calculations and maximum selection."
+          }
+        ],
+        "rationale": "Both select the final standardized non-default result from alternative correlation scenarios.",
+        "confidence": 0.88
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "EU",
+        "node_ids": [
+          "EU:Article.325e"
+        ],
+        "group_label": "Remaining section-specific detail",
+        "reason": "These nodes contain detail that is either jurisdiction-specific or aligns more naturally with another section-pair than with the selected reviewable groups for this bundle."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "node_ids": [
+          "US_NPR_2026:§__.206",
+          "US_NPR_2026:§__.206:p6",
+          "US_NPR_2026:§__.206:p7",
+          "US_NPR_2026:§__.206:p8",
+          "US_NPR_2026:§__.206:p9",
+          "US_NPR_2026:§__.206:p10",
+          "US_NPR_2026:§__.206:p11",
+          "US_NPR_2026:§__.206:p12",
+          "US_NPR_2026:§__.206:p13",
+          "US_NPR_2026:§__.206:p14",
+          "US_NPR_2026:§__.206:p15",
+          "US_NPR_2026:§__.206:p16",
+          "US_NPR_2026:§__.206:p17",
+          "US_NPR_2026:§__.206:p18",
+          "US_NPR_2026:§__.206:p19",
+          "US_NPR_2026:§__.206:p20",
+          "US_NPR_2026:§__.206:p21",
+          "US_NPR_2026:§__.206:formula1",
+          "US_NPR_2026:§__.206:p22",
+          "US_NPR_2026:§__.206:formula2",
+          "US_NPR_2026:§__.206:p23",
+          "US_NPR_2026:§__.206:p24",
+          "US_NPR_2026:§__.206:formula3",
+          "US_NPR_2026:§__.206:p25",
+          "US_NPR_2026:§__.206:p26",
+          "US_NPR_2026:§__.206:p27",
+          "US_NPR_2026:§__.206:formula4",
+          "US_NPR_2026:§__.206:p28",
+          "US_NPR_2026:§__.206:formula5",
+          "US_NPR_2026:§__.206:p29",
+          "US_NPR_2026:§__.206:p30",
+          "US_NPR_2026:§__.206:formula6",
+          "US_NPR_2026:§__.206:p31",
+          "US_NPR_2026:§__.206:p32",
+          "US_NPR_2026:§__.206:p33",
+          "US_NPR_2026:§__.206:p34",
+          "US_NPR_2026:§__.206:p35",
+          "US_NPR_2026:§__.206:p36",
+          "US_NPR_2026:§__.206:p37",
+          "US_NPR_2026:§__.206:p38",
+          "US_NPR_2026:§__.206:p39",
+          "US_NPR_2026:§__.206:p40",
+          "US_NPR_2026:§__.206:p41",
+          "US_NPR_2026:§__.206:p42",
+          "US_NPR_2026:§__.206:formula7",
+          "US_NPR_2026:§__.206:formula8"
+        ],
+        "group_label": "Remaining section-specific detail",
+        "reason": "These nodes contain detail that is either jurisdiction-specific or aligns more naturally with another section-pair than with the selected reviewable groups for this bundle."
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2026.004",
+    "pair_key": "EU__US_NPR_2026",
+    "topic_label": "Delta, vega, and curvature risk calculation and aggregation",
+    "method": "alignment.progressive.llm_drill.v1",
+    "group_alignments": [
+      {
+        "group_id": "pa.eu_us2026.004.g01",
+        "group_label": "Delta and vega bucket aggregation",
+        "relation": "equivalent_topic",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325f",
+              "EU:Article.325f:p1",
+              "EU:Article.325f:p2",
+              "EU:Article.325f:p3",
+              "EU:Article.325f:p4",
+              "EU:Article.325f:p5",
+              "EU:Article.325f:p6",
+              "EU:Article.325f:p7",
+              "EU:Article.325f:p8",
+              "EU:Article.325f:p9"
+            ],
+            "summary": "Sensitivity assignment, netting, weighting, bucket aggregation, and cross-bucket aggregation for delta and vega."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.206:p6",
+              "US_NPR_2026:§__.206:p7",
+              "US_NPR_2026:§__.206:p8",
+              "US_NPR_2026:§__.206:p9",
+              "US_NPR_2026:§__.206:p10",
+              "US_NPR_2026:§__.206:p11",
+              "US_NPR_2026:§__.206:p12",
+              "US_NPR_2026:§__.206:p13",
+              "US_NPR_2026:§__.206:p14",
+              "US_NPR_2026:§__.206:p15",
+              "US_NPR_2026:§__.206:p16",
+              "US_NPR_2026:§__.206:p17",
+              "US_NPR_2026:§__.206:p18"
+            ],
+            "summary": "Delta and vega weighted sensitivity, bucket, and cross-bucket aggregation mechanics."
+          }
+        ],
+        "rationale": "Both prescribe substantially equivalent delta and vega aggregation mechanics.",
+        "confidence": 0.87
+      },
+      {
+        "group_id": "pa.eu_us2026.004.g02",
+        "group_label": "Curvature scenario and aggregation mechanics",
+        "relation": "equivalent_topic",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325g",
+              "EU:Article.325g:p1",
+              "EU:Article.325g:p2",
+              "EU:Article.325g:p3",
+              "EU:Article.325g:p4",
+              "EU:Article.325g:p5",
+              "EU:Article.325g:p6",
+              "EU:Article.325g:p7",
+              "EU:Article.325g:p8",
+              "EU:Article.325g:p9",
+              "EU:Article.325g:p10",
+              "EU:Article.325g:p11",
+              "EU:Article.325g:p12",
+              "EU:Article.325g:p13",
+              "EU:Article.325g:p14",
+              "EU:Article.325g:p15",
+              "EU:Article.325g:p16",
+              "EU:Article.325g:p17"
+            ],
+            "summary": "Upward and downward curvature positions, bucket-level curvature, special buckets, and risk-class aggregation."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.206:p19",
+              "US_NPR_2026:§__.206:p20",
+              "US_NPR_2026:§__.206:p21",
+              "US_NPR_2026:§__.206:p22",
+              "US_NPR_2026:§__.206:p23",
+              "US_NPR_2026:§__.206:p24",
+              "US_NPR_2026:§__.206:p25",
+              "US_NPR_2026:§__.206:p26",
+              "US_NPR_2026:§__.206:p27",
+              "US_NPR_2026:§__.206:p28",
+              "US_NPR_2026:§__.206:p29",
+              "US_NPR_2026:§__.206:p30",
+              "US_NPR_2026:§__.206:p31",
+              "US_NPR_2026:§__.206:p32",
+              "US_NPR_2026:§__.206:p33",
+              "US_NPR_2026:§__.206:p34",
+              "US_NPR_2026:§__.206:p35",
+              "US_NPR_2026:§__.206:p36",
+              "US_NPR_2026:§__.206:p37",
+              "US_NPR_2026:§__.206:p38",
+              "US_NPR_2026:§__.206:p39",
+              "US_NPR_2026:§__.206:p40",
+              "US_NPR_2026:§__.206:p41",
+              "US_NPR_2026:§__.206:p42"
+            ],
+            "summary": "Curvature scenarios, net curvature positions, bucket aggregation, and risk-class aggregation."
+          }
+        ],
+        "rationale": "Both use comparable curvature calculation and aggregation logic.",
+        "confidence": 0.86
+      },
+      {
+        "group_id": "pa.eu_us2026.004.g03",
+        "group_label": "Final SBM scenario aggregation",
+        "relation": "equivalent_topic",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325h",
+              "EU:Article.325h:p1",
+              "EU:Article.325h:p2",
+              "EU:Article.325h:p3",
+              "EU:Article.325h:p4"
+            ],
+            "summary": "Three correlation scenarios and highest scenario-specific own funds requirement."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.206:p43",
+              "US_NPR_2026:§__.206:p44",
+              "US_NPR_2026:§__.206:p45",
+              "US_NPR_2026:§__.206:p46",
+              "US_NPR_2026:§__.206:p47",
+              "US_NPR_2026:§__.206:p48",
+              "US_NPR_2026:§__.206:p49",
+              "US_NPR_2026:§__.206:p50",
+              "US_NPR_2026:§__.206:p51"
+            ],
+            "summary": "High, medium, and low scenario calculations and largest result."
+          }
+        ],
+        "rationale": "Both select the highest scenario-specific SBM requirement.",
+        "confidence": 0.89
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2026",
+        "node_ids": [
+          "US_NPR_2026:§__.206",
+          "US_NPR_2026:§__.206:p1",
+          "US_NPR_2026:§__.206:p2",
+          "US_NPR_2026:§__.206:p3",
+          "US_NPR_2026:§__.206:p4",
+          "US_NPR_2026:§__.206:p5",
+          "US_NPR_2026:§__.206:formula1",
+          "US_NPR_2026:§__.206:formula2",
+          "US_NPR_2026:§__.206:formula3",
+          "US_NPR_2026:§__.206:formula4",
+          "US_NPR_2026:§__.206:formula5",
+          "US_NPR_2026:§__.206:formula6",
+          "US_NPR_2026:§__.206:formula7",
+          "US_NPR_2026:§__.206:formula8",
+          "US_NPR_2026:§__.206:formula9",
+          "US_NPR_2026:§__.207",
+          "US_NPR_2026:§__.207:p1",
+          "US_NPR_2026:§__.207:p2",
+          "US_NPR_2026:§__.207:p3",
+          "US_NPR_2026:§__.207:p4",
+          "US_NPR_2026:§__.207:p5",
+          "US_NPR_2026:§__.207:p6",
+          "US_NPR_2026:§__.207:p7",
+          "US_NPR_2026:§__.207:p8",
+          "US_NPR_2026:§__.207:p9",
+          "US_NPR_2026:§__.207:p10",
+          "US_NPR_2026:§__.207:p11",
+          "US_NPR_2026:§__.207:p12",
+          "US_NPR_2026:§__.207:p13",
+          "US_NPR_2026:§__.207:p14",
+          "US_NPR_2026:§__.207:formula1",
+          "US_NPR_2026:§__.207:p15",
+          "US_NPR_2026:§__.207:formula2",
+          "US_NPR_2026:§__.207:p16",
+          "US_NPR_2026:§__.207:p17",
+          "US_NPR_2026:§__.207:formula3",
+          "US_NPR_2026:§__.207:p18",
+          "US_NPR_2026:§__.207:formula4",
+          "US_NPR_2026:§__.207:p19",
+          "US_NPR_2026:§__.207:formula5",
+          "US_NPR_2026:§__.207:p20",
+          "US_NPR_2026:§__.207:formula6",
+          "US_NPR_2026:§__.207:p21",
+          "US_NPR_2026:§__.207:p22",
+          "US_NPR_2026:§__.207:formula7",
+          "US_NPR_2026:§__.207:p23",
+          "US_NPR_2026:§__.207:p24",
+          "US_NPR_2026:§__.207:p25"
+        ],
+        "group_label": "Remaining section-specific detail",
+        "reason": "These nodes contain detail that is either jurisdiction-specific or aligns more naturally with another section-pair than with the selected reviewable groups for this bundle."
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2026.005",
+    "pair_key": "EU__US_NPR_2026",
+    "topic_label": "Treatment of index instruments, CIUs, underwriting, and special positions",
+    "method": "alignment.progressive.llm_drill.v1",
+    "group_alignments": [
+      {
+        "group_id": "pa.eu_us2026.005.g01",
+        "group_label": "Index instruments and multi-underlying options",
+        "relation": "partial_overlap",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325i",
+              "EU:Article.325i:p1",
+              "EU:Article.325i:p2",
+              "EU:Article.325i:p3",
+              "EU:Article.325i:p4",
+              "EU:Article.325i:p5",
+              "EU:Article.325i:p6"
+            ],
+            "summary": "EU source nodes for index instruments and multi-underlying options."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.205:p6"
+            ],
+            "summary": "US source nodes for index instruments and multi-underlying options."
+          }
+        ],
+        "rationale": "The grouped nodes address index instruments and multi-underlying options with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.75
+      },
+      {
+        "group_id": "pa.eu_us2026.005.g02",
+        "group_label": "CIUs and investment funds",
+        "relation": "partial_overlap",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325j",
+              "EU:Article.325j:p1",
+              "EU:Article.325j:p2",
+              "EU:Article.325j:p3",
+              "EU:Article.325j:p4",
+              "EU:Article.325j:p5",
+              "EU:Article.325j:p6",
+              "EU:Article.325j:p7",
+              "EU:Article.325j:p8",
+              "EU:Article.325j:p9",
+              "EU:Article.325j:p10",
+              "EU:Article.325j:p11",
+              "EU:Article.325j:p12",
+              "EU:Article.325j:p13"
+            ],
+            "summary": "EU source nodes for cius and investment funds."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.205:p29"
+            ],
+            "summary": "US source nodes for cius and investment funds."
+          }
+        ],
+        "rationale": "The grouped nodes address cius and investment funds with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.78
+      },
+      {
+        "group_id": "pa.eu_us2026.005.g03",
+        "group_label": "Underwriting positions",
+        "relation": "doc_specific",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325k",
+              "EU:Article.325k:p1",
+              "EU:Article.325k:p2",
+              "EU:Article.325k:p3",
+              "EU:Article.325k:p4"
+            ],
+            "summary": "EU source nodes for underwriting positions."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [],
+            "summary": "US source nodes for underwriting positions."
+          }
+        ],
+        "rationale": "The grouped nodes address underwriting positions with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.72
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2026",
+        "node_ids": [
+          "US_NPR_2026:§__.205",
+          "US_NPR_2026:§__.205:p1",
+          "US_NPR_2026:§__.205:p2",
+          "US_NPR_2026:§__.205:p3",
+          "US_NPR_2026:§__.205:p4",
+          "US_NPR_2026:§__.205:p5",
+          "US_NPR_2026:§__.205:p7",
+          "US_NPR_2026:§__.205:p8",
+          "US_NPR_2026:§__.205:p9",
+          "US_NPR_2026:§__.205:p10",
+          "US_NPR_2026:§__.205:p11",
+          "US_NPR_2026:§__.205:p12",
+          "US_NPR_2026:§__.205:p13",
+          "US_NPR_2026:§__.205:p14",
+          "US_NPR_2026:§__.205:p15",
+          "US_NPR_2026:§__.205:p16",
+          "US_NPR_2026:§__.205:p17",
+          "US_NPR_2026:§__.205:p18",
+          "US_NPR_2026:§__.205:p19",
+          "US_NPR_2026:§__.205:p20",
+          "US_NPR_2026:§__.205:p21",
+          "US_NPR_2026:§__.205:p22",
+          "US_NPR_2026:§__.205:p23",
+          "US_NPR_2026:§__.205:p24",
+          "US_NPR_2026:§__.205:p25",
+          "US_NPR_2026:§__.205:p26",
+          "US_NPR_2026:§__.205:p27",
+          "US_NPR_2026:§__.205:p28",
+          "US_NPR_2026:§__.205:p30",
+          "US_NPR_2026:§__.205:p31",
+          "US_NPR_2026:§__.205:p32",
+          "US_NPR_2026:§__.205:p33",
+          "US_NPR_2026:§__.205:p34",
+          "US_NPR_2026:§__.205:p35",
+          "US_NPR_2026:§__.205:p36",
+          "US_NPR_2026:§__.205:p37",
+          "US_NPR_2026:§__.205:p38",
+          "US_NPR_2026:§__.205:p39",
+          "US_NPR_2026:§__.205:p40",
+          "US_NPR_2026:§__.205:p41",
+          "US_NPR_2026:§__.205:p42",
+          "US_NPR_2026:§__.205:p43",
+          "US_NPR_2026:§__.205:p44",
+          "US_NPR_2026:§__.205:p45",
+          "US_NPR_2026:§__.205:p46",
+          "US_NPR_2026:§__.205:p47",
+          "US_NPR_2026:§__.205:p48",
+          "US_NPR_2026:§__.205:p49",
+          "US_NPR_2026:§__.205:p50",
+          "US_NPR_2026:§__.205:p51",
+          "US_NPR_2026:§__.205:p52",
+          "US_NPR_2026:§__.205:p53",
+          "US_NPR_2026:§__.205:p54",
+          "US_NPR_2026:§__.205:p55",
+          "US_NPR_2026:§__.205:p56",
+          "US_NPR_2026:§__.205:p57",
+          "US_NPR_2026:§__.205:p58",
+          "US_NPR_2026:§__.205:p59",
+          "US_NPR_2026:§__.205:p60",
+          "US_NPR_2026:§__.205:p61",
+          "US_NPR_2026:§__.205:p62",
+          "US_NPR_2026:§__.205:p63",
+          "US_NPR_2026:§__.205:p64",
+          "US_NPR_2026:§__.205:p65",
+          "US_NPR_2026:§__.205:p66",
+          "US_NPR_2026:§__.205:p67",
+          "US_NPR_2026:§__.205:p68"
+        ],
+        "group_label": "Remaining section-specific detail",
+        "reason": "These nodes contain detail that is either jurisdiction-specific or aligns more naturally with another section-pair than with the selected reviewable groups for this bundle."
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2026.006",
+    "pair_key": "EU__US_NPR_2026",
+    "topic_label": "Risk factor definitions for all risk classes",
+    "method": "alignment.progressive.llm_drill.v1",
+    "group_alignments": [
+      {
+        "group_id": "pa.eu_us2026.006.g01",
+        "group_label": "GIRR risk factors",
+        "relation": "equivalent_topic",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325l",
+              "EU:Article.325l:p1",
+              "EU:Article.325l:p2",
+              "EU:Article.325l:p3",
+              "EU:Article.325l:p4",
+              "EU:Article.325l:p5",
+              "EU:Article.325l:p6",
+              "EU:Article.325l:p7",
+              "EU:Article.325l:p8",
+              "EU:Article.325l:p9",
+              "EU:Article.325l:p10",
+              "EU:Article.325l:p11",
+              "EU:Article.325l:p12",
+              "EU:Article.325l:p13",
+              "EU:Article.325l:p14",
+              "EU:Article.325l:p15",
+              "EU:Article.325l:p16",
+              "EU:Article.325l:p17",
+              "EU:Article.325l:p18"
+            ],
+            "summary": "EU source nodes for girr risk factors."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.208:p2"
+            ],
+            "summary": "US source nodes for girr risk factors."
+          }
+        ],
+        "rationale": "The grouped nodes address girr risk factors with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.88
+      },
+      {
+        "group_id": "pa.eu_us2026.006.g02",
+        "group_label": "Credit spread risk factors",
+        "relation": "equivalent_topic",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325m",
+              "EU:Article.325m:p1",
+              "EU:Article.325m:p2",
+              "EU:Article.325m:p3",
+              "EU:Article.325m:p4",
+              "EU:Article.325n",
+              "EU:Article.325n:p1",
+              "EU:Article.325n:p2",
+              "EU:Article.325n:p3",
+              "EU:Article.325n:p4",
+              "EU:Article.325n:p5",
+              "EU:Article.325n:p6",
+              "EU:Article.325n:p7"
+            ],
+            "summary": "EU source nodes for credit spread risk factors."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.208:p16",
+              "US_NPR_2026:§__.208:p21",
+              "US_NPR_2026:§__.208:p26"
+            ],
+            "summary": "US source nodes for credit spread risk factors."
+          }
+        ],
+        "rationale": "The grouped nodes address credit spread risk factors with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.82
+      },
+      {
+        "group_id": "pa.eu_us2026.006.g03",
+        "group_label": "Equity risk factors",
+        "relation": "equivalent_topic",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325o",
+              "EU:Article.325o:p1",
+              "EU:Article.325o:p2",
+              "EU:Article.325o:p3",
+              "EU:Article.325o:p4",
+              "EU:Article.325o:p5",
+              "EU:Article.325o:p6"
+            ],
+            "summary": "EU source nodes for equity risk factors."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.208:p31"
+            ],
+            "summary": "US source nodes for equity risk factors."
+          }
+        ],
+        "rationale": "The grouped nodes address equity risk factors with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.86
+      },
+      {
+        "group_id": "pa.eu_us2026.006.g04",
+        "group_label": "Commodity risk factors",
+        "relation": "equivalent_topic",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325p",
+              "EU:Article.325p:p1",
+              "EU:Article.325p:p2",
+              "EU:Article.325p:p3",
+              "EU:Article.325p:p4",
+              "EU:Article.325p:p5"
+            ],
+            "summary": "EU source nodes for commodity risk factors."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.208:p34"
+            ],
+            "summary": "US source nodes for commodity risk factors."
+          }
+        ],
+        "rationale": "The grouped nodes address commodity risk factors with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.86
+      },
+      {
+        "group_id": "pa.eu_us2026.006.g05",
+        "group_label": "FX risk factors",
+        "relation": "partial_overlap",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325q",
+              "EU:Article.325q:p1",
+              "EU:Article.325q:p2",
+              "EU:Article.325q:p3",
+              "EU:Article.325q:p4",
+              "EU:Article.325q:p5",
+              "EU:Article.325q:p6",
+              "EU:Article.325q:p7"
+            ],
+            "summary": "EU source nodes for fx risk factors."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.208:p39",
+              "US_NPR_2026:§__.208:p46",
+              "US_NPR_2026:§__.208:p47"
+            ],
+            "summary": "US source nodes for fx risk factors."
+          }
+        ],
+        "rationale": "The grouped nodes address fx risk factors with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.84
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2026",
+        "node_ids": [
+          "US_NPR_2026:§__.208",
+          "US_NPR_2026:§__.208:p1",
+          "US_NPR_2026:§__.208:p3",
+          "US_NPR_2026:§__.208:p4",
+          "US_NPR_2026:§__.208:p5",
+          "US_NPR_2026:§__.208:p6",
+          "US_NPR_2026:§__.208:p7",
+          "US_NPR_2026:§__.208:p8",
+          "US_NPR_2026:§__.208:p9",
+          "US_NPR_2026:§__.208:p10",
+          "US_NPR_2026:§__.208:p11",
+          "US_NPR_2026:§__.208:p12",
+          "US_NPR_2026:§__.208:p13",
+          "US_NPR_2026:§__.208:p14",
+          "US_NPR_2026:§__.208:p15",
+          "US_NPR_2026:§__.208:p17",
+          "US_NPR_2026:§__.208:p18",
+          "US_NPR_2026:§__.208:p19",
+          "US_NPR_2026:§__.208:p20",
+          "US_NPR_2026:§__.208:p22",
+          "US_NPR_2026:§__.208:p23",
+          "US_NPR_2026:§__.208:p24",
+          "US_NPR_2026:§__.208:p25",
+          "US_NPR_2026:§__.208:p27",
+          "US_NPR_2026:§__.208:p28",
+          "US_NPR_2026:§__.208:p29",
+          "US_NPR_2026:§__.208:p30",
+          "US_NPR_2026:§__.208:p32",
+          "US_NPR_2026:§__.208:p33",
+          "US_NPR_2026:§__.208:p35",
+          "US_NPR_2026:§__.208:p36",
+          "US_NPR_2026:§__.208:p37",
+          "US_NPR_2026:§__.208:p38",
+          "US_NPR_2026:§__.208:p40",
+          "US_NPR_2026:§__.208:p41",
+          "US_NPR_2026:§__.208:p42",
+          "US_NPR_2026:§__.208:p43",
+          "US_NPR_2026:§__.208:p44",
+          "US_NPR_2026:§__.208:p45",
+          "US_NPR_2026:§__.208:p48",
+          "US_NPR_2026:§__.208:p49",
+          "US_NPR_2026:§__.208:p50",
+          "US_NPR_2026:§__.208:p51"
+        ],
+        "group_label": "Remaining section-specific detail",
+        "reason": "These nodes contain detail that is either jurisdiction-specific or aligns more naturally with another section-pair than with the selected reviewable groups for this bundle."
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2026.007",
+    "pair_key": "EU__US_NPR_2026",
+    "topic_label": "Delta, vega sensitivity computation requirements",
+    "method": "alignment.progressive.llm_drill.v1",
+    "group_alignments": [
+      {
+        "group_id": "pa.eu_us2026.007.g01",
+        "group_label": "Delta sensitivity computations",
+        "relation": "equivalent_topic",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325r",
+              "EU:Article.325r:p1",
+              "EU:Article.325r:p2",
+              "EU:Article.325r:p3",
+              "EU:Article.325r:p4",
+              "EU:Article.325r:p5"
+            ],
+            "summary": "EU source nodes for delta sensitivity computations."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.207:p14",
+              "US_NPR_2026:§__.207:p15",
+              "US_NPR_2026:§__.207:p16",
+              "US_NPR_2026:§__.207:p19",
+              "US_NPR_2026:§__.207:p20"
+            ],
+            "summary": "US source nodes for delta sensitivity computations."
+          }
+        ],
+        "rationale": "The grouped nodes address delta sensitivity computations with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.88
+      },
+      {
+        "group_id": "pa.eu_us2026.007.g02",
+        "group_label": "Vega sensitivity computations",
+        "relation": "partial_overlap",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325s",
+              "EU:Article.325s:p1",
+              "EU:Article.325s:p2",
+              "EU:Article.325s:p3",
+              "EU:Article.325s:p4"
+            ],
+            "summary": "EU source nodes for vega sensitivity computations."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.207:p21",
+              "US_NPR_2026:§__.207:p22",
+              "US_NPR_2026:§__.207:p23",
+              "US_NPR_2026:§__.207:p24",
+              "US_NPR_2026:§__.207:p25"
+            ],
+            "summary": "US source nodes for vega sensitivity computations."
+          }
+        ],
+        "rationale": "The grouped nodes address vega sensitivity computations with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.8
+      },
+      {
+        "group_id": "pa.eu_us2026.007.g03",
+        "group_label": "Pricing model and sensitivity computation requirements",
+        "relation": "partial_overlap",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325t",
+              "EU:Article.325t:p1",
+              "EU:Article.325t:p2",
+              "EU:Article.325t:p3",
+              "EU:Article.325t:p4",
+              "EU:Article.325t:p5",
+              "EU:Article.325t:p6",
+              "EU:Article.325t:p7"
+            ],
+            "summary": "EU source nodes for pricing model and sensitivity computation requirements."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.207:p1"
+            ],
+            "summary": "US source nodes for pricing model and sensitivity computation requirements."
+          }
+        ],
+        "rationale": "The grouped nodes address pricing model and sensitivity computation requirements with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.78
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2026",
+        "node_ids": [
+          "US_NPR_2026:§__.207",
+          "US_NPR_2026:§__.207:p2",
+          "US_NPR_2026:§__.207:p3",
+          "US_NPR_2026:§__.207:p4",
+          "US_NPR_2026:§__.207:p5",
+          "US_NPR_2026:§__.207:p6",
+          "US_NPR_2026:§__.207:p7",
+          "US_NPR_2026:§__.207:p8",
+          "US_NPR_2026:§__.207:p9",
+          "US_NPR_2026:§__.207:p10",
+          "US_NPR_2026:§__.207:p11",
+          "US_NPR_2026:§__.207:p12",
+          "US_NPR_2026:§__.207:p13",
+          "US_NPR_2026:§__.207:formula1",
+          "US_NPR_2026:§__.207:formula2",
+          "US_NPR_2026:§__.207:p17",
+          "US_NPR_2026:§__.207:formula3",
+          "US_NPR_2026:§__.207:p18",
+          "US_NPR_2026:§__.207:formula4",
+          "US_NPR_2026:§__.207:formula5",
+          "US_NPR_2026:§__.207:formula6",
+          "US_NPR_2026:§__.207:formula7"
+        ],
+        "group_label": "Remaining section-specific detail",
+        "reason": "These nodes contain detail that is either jurisdiction-specific or aligns more naturally with another section-pair than with the selected reviewable groups for this bundle."
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2026.008",
+    "pair_key": "EU__US_NPR_2026",
+    "topic_label": "Residual risk add-on",
+    "method": "alignment.progressive.llm_drill.v1",
+    "group_alignments": [
+      {
+        "group_id": "pa.eu_us2026.008.g01",
+        "group_label": "Included residual-risk positions",
+        "relation": "equivalent_topic",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325u:p1",
+              "EU:Article.325u:p2"
+            ],
+            "summary": "EU source nodes for included residual-risk positions."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.211:p1"
+            ],
+            "summary": "US source nodes for included residual-risk positions."
+          }
+        ],
+        "rationale": "The grouped nodes address included residual-risk positions with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.82
+      },
+      {
+        "group_id": "pa.eu_us2026.008.g02",
+        "group_label": "Residual-risk exclusions and derogations",
+        "relation": "partial_overlap",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325u:p4",
+              "EU:Article.325u:p5"
+            ],
+            "summary": "EU source nodes for residual-risk exclusions and derogations."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.211:p10",
+              "US_NPR_2026:§__.211:p14"
+            ],
+            "summary": "US source nodes for residual-risk exclusions and derogations."
+          }
+        ],
+        "rationale": "The grouped nodes address residual-risk exclusions and derogations with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.72
+      },
+      {
+        "group_id": "pa.eu_us2026.008.g03",
+        "group_label": "Residual-risk add-on calculation",
+        "relation": "equivalent_topic",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325u:p3"
+            ],
+            "summary": "EU source nodes for residual-risk add-on calculation."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.211:p21"
+            ],
+            "summary": "US source nodes for residual-risk add-on calculation."
+          }
+        ],
+        "rationale": "The grouped nodes address residual-risk add-on calculation with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.85
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "EU",
+        "node_ids": [
+          "EU:Article.325u",
+          "EU:Article.325u:p6",
+          "EU:Article.325u:p7",
+          "EU:Article.325u:p8",
+          "EU:Article.325u:p9",
+          "EU:Article.325u:p10",
+          "EU:Article.325u:p11",
+          "EU:Article.325u:p12",
+          "EU:Article.325u:p13",
+          "EU:Article.325u:p14",
+          "EU:Article.325u:p15"
+        ],
+        "group_label": "Remaining section-specific detail",
+        "reason": "These nodes contain detail that is either jurisdiction-specific or aligns more naturally with another section-pair than with the selected reviewable groups for this bundle."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "node_ids": [
+          "US_NPR_2026:§__.211",
+          "US_NPR_2026:§__.211:p2",
+          "US_NPR_2026:§__.211:p3",
+          "US_NPR_2026:§__.211:p4",
+          "US_NPR_2026:§__.211:p5",
+          "US_NPR_2026:§__.211:p6",
+          "US_NPR_2026:§__.211:p7",
+          "US_NPR_2026:§__.211:p8",
+          "US_NPR_2026:§__.211:p9",
+          "US_NPR_2026:§__.211:p11",
+          "US_NPR_2026:§__.211:p12",
+          "US_NPR_2026:§__.211:p13",
+          "US_NPR_2026:§__.211:p15",
+          "US_NPR_2026:§__.211:p16",
+          "US_NPR_2026:§__.211:p17",
+          "US_NPR_2026:§__.211:p18",
+          "US_NPR_2026:§__.211:p19",
+          "US_NPR_2026:§__.211:p20",
+          "US_NPR_2026:§__.211:p22",
+          "US_NPR_2026:§__.211:p23",
+          "US_NPR_2026:§__.211:p24"
+        ],
+        "group_label": "Remaining section-specific detail",
+        "reason": "These nodes contain detail that is either jurisdiction-specific or aligns more naturally with another section-pair than with the selected reviewable groups for this bundle."
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2026.009",
+    "pair_key": "EU__US_NPR_2026",
+    "topic_label": "Default risk capital requirement for non-securitisation positions",
+    "method": "alignment.progressive.llm_drill.v1",
+    "group_alignments": [
+      {
+        "group_id": "pa.eu_us2026.009.g01",
+        "group_label": "Default-risk scope and long-short concepts",
+        "relation": "equivalent_topic",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325v",
+              "EU:Article.325v:p1",
+              "EU:Article.325v:p2",
+              "EU:Article.325v:p3"
+            ],
+            "summary": "EU source nodes for default-risk scope and long-short concepts."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.210:p1",
+              "US_NPR_2026:§__.210:p22"
+            ],
+            "summary": "US source nodes for default-risk scope and long-short concepts."
+          }
+        ],
+        "rationale": "The grouped nodes address default-risk scope and long-short concepts with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.82
+      },
+      {
+        "group_id": "pa.eu_us2026.009.g02",
+        "group_label": "Gross default exposure and LGD",
+        "relation": "equivalent_topic",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325w",
+              "EU:Article.325w:p1",
+              "EU:Article.325w:p2",
+              "EU:Article.325w:p3",
+              "EU:Article.325w:p4",
+              "EU:Article.325w:p5",
+              "EU:Article.325w:p6",
+              "EU:Article.325w:p7",
+              "EU:Article.325w:p8",
+              "EU:Article.325w:p9",
+              "EU:Article.325w:p10"
+            ],
+            "summary": "EU source nodes for gross default exposure and lgd."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.210:p24"
+            ],
+            "summary": "US source nodes for gross default exposure and lgd."
+          }
+        ],
+        "rationale": "The grouped nodes address gross default exposure and lgd with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.86
+      },
+      {
+        "group_id": "pa.eu_us2026.009.g03",
+        "group_label": "Net default exposure and offsetting",
+        "relation": "equivalent_topic",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325x",
+              "EU:Article.325x:p1",
+              "EU:Article.325x:p2",
+              "EU:Article.325x:p3",
+              "EU:Article.325x:p4",
+              "EU:Article.325x:p5"
+            ],
+            "summary": "EU source nodes for net default exposure and offsetting."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.210:p8",
+              "US_NPR_2026:§__.210:p38"
+            ],
+            "summary": "US source nodes for net default exposure and offsetting."
+          }
+        ],
+        "rationale": "The grouped nodes address net default exposure and offsetting with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.86
+      },
+      {
+        "group_id": "pa.eu_us2026.009.g04",
+        "group_label": "Default-risk buckets and aggregation",
+        "relation": "partial_overlap",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325y",
+              "EU:Article.325y:p1",
+              "EU:Article.325y:p2",
+              "EU:Article.325y:p3",
+              "EU:Article.325y:p4",
+              "EU:Article.325y:p5",
+              "EU:Article.325y:p6",
+              "EU:Article.325y:p7"
+            ],
+            "summary": "EU source nodes for default-risk buckets and aggregation."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.210:p39",
+              "US_NPR_2026:§__.210:p44"
+            ],
+            "summary": "US source nodes for default-risk buckets and aggregation."
+          }
+        ],
+        "rationale": "The grouped nodes address default-risk buckets and aggregation with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.78
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2026",
+        "node_ids": [
+          "US_NPR_2026:§__.210",
+          "US_NPR_2026:§__.210:p2",
+          "US_NPR_2026:§__.210:p3",
+          "US_NPR_2026:§__.210:p4",
+          "US_NPR_2026:§__.210:p5",
+          "US_NPR_2026:§__.210:p6",
+          "US_NPR_2026:§__.210:p7",
+          "US_NPR_2026:§__.210:p9",
+          "US_NPR_2026:§__.210:p10",
+          "US_NPR_2026:§__.210:p11",
+          "US_NPR_2026:§__.210:p12",
+          "US_NPR_2026:§__.210:p13",
+          "US_NPR_2026:§__.210:p14",
+          "US_NPR_2026:§__.210:p15",
+          "US_NPR_2026:§__.210:p16",
+          "US_NPR_2026:§__.210:formula1",
+          "US_NPR_2026:§__.210:p17",
+          "US_NPR_2026:§__.210:p18",
+          "US_NPR_2026:§__.210:p19",
+          "US_NPR_2026:§__.210:p20",
+          "US_NPR_2026:§__.210:p21",
+          "US_NPR_2026:§__.210:p23",
+          "US_NPR_2026:§__.210:p25",
+          "US_NPR_2026:§__.210:p26",
+          "US_NPR_2026:§__.210:p27",
+          "US_NPR_2026:§__.210:p28",
+          "US_NPR_2026:§__.210:p29",
+          "US_NPR_2026:§__.210:p30",
+          "US_NPR_2026:§__.210:p31",
+          "US_NPR_2026:§__.210:p32",
+          "US_NPR_2026:§__.210:p33",
+          "US_NPR_2026:§__.210:p34",
+          "US_NPR_2026:§__.210:p35",
+          "US_NPR_2026:§__.210:p36",
+          "US_NPR_2026:§__.210:p37",
+          "US_NPR_2026:§__.210:p40",
+          "US_NPR_2026:§__.210:p41",
+          "US_NPR_2026:§__.210:p42",
+          "US_NPR_2026:§__.210:p43",
+          "US_NPR_2026:§__.210:formula2",
+          "US_NPR_2026:§__.210:formula3",
+          "US_NPR_2026:§__.210:p45",
+          "US_NPR_2026:§__.210:p46",
+          "US_NPR_2026:§__.210:p47",
+          "US_NPR_2026:§__.210:p48",
+          "US_NPR_2026:§__.210:p49",
+          "US_NPR_2026:§__.210:p50",
+          "US_NPR_2026:§__.210:p51",
+          "US_NPR_2026:§__.210:p52",
+          "US_NPR_2026:§__.210:p53",
+          "US_NPR_2026:§__.210:p54",
+          "US_NPR_2026:§__.210:p55",
+          "US_NPR_2026:§__.210:p56",
+          "US_NPR_2026:§__.210:p57",
+          "US_NPR_2026:§__.210:p58",
+          "US_NPR_2026:§__.210:formula4",
+          "US_NPR_2026:§__.210:p59",
+          "US_NPR_2026:§__.210:p60",
+          "US_NPR_2026:§__.210:p61",
+          "US_NPR_2026:§__.210:formula5",
+          "US_NPR_2026:§__.210:p62",
+          "US_NPR_2026:§__.210:p63",
+          "US_NPR_2026:§__.210:p64",
+          "US_NPR_2026:§__.210:p65",
+          "US_NPR_2026:§__.210:p66",
+          "US_NPR_2026:§__.210:p67",
+          "US_NPR_2026:§__.210:p68",
+          "US_NPR_2026:§__.210:p69",
+          "US_NPR_2026:§__.210:formula6",
+          "US_NPR_2026:§__.210:p70",
+          "US_NPR_2026:§__.210:formula7"
+        ],
+        "group_label": "Remaining section-specific detail",
+        "reason": "These nodes contain detail that is either jurisdiction-specific or aligns more naturally with another section-pair than with the selected reviewable groups for this bundle."
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2026.010",
+    "pair_key": "EU__US_NPR_2026",
+    "topic_label": "Default risk capital requirement for securitisation and ACTP",
+    "method": "alignment.progressive.llm_drill.v1",
+    "group_alignments": [
+      {
+        "group_id": "pa.eu_us2026.010.g01",
+        "group_label": "Securitization gross and net default exposure",
+        "relation": "equivalent_topic",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325z",
+              "EU:Article.325z:p1",
+              "EU:Article.325z:p2",
+              "EU:Article.325z:p3",
+              "EU:Article.325z:p4",
+              "EU:Article.325z:p5"
+            ],
+            "summary": "EU source nodes for securitization gross and net default exposure."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.210:p46",
+              "US_NPR_2026:§__.210:p47"
+            ],
+            "summary": "US source nodes for securitization gross and net default exposure."
+          }
+        ],
+        "rationale": "The grouped nodes address securitization gross and net default exposure with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.84
+      },
+      {
+        "group_id": "pa.eu_us2026.010.g02",
+        "group_label": "Securitization buckets and aggregation",
+        "relation": "partial_overlap",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325aa",
+              "EU:Article.325aa:p1",
+              "EU:Article.325aa:p2",
+              "EU:Article.325aa:p3",
+              "EU:Article.325aa:p4",
+              "EU:Article.325aa:p5",
+              "EU:Article.325aa:p6",
+              "EU:Article.325aa:p7",
+              "EU:Article.325aa:p8"
+            ],
+            "summary": "EU source nodes for securitization buckets and aggregation."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.210:p50"
+            ],
+            "summary": "US source nodes for securitization buckets and aggregation."
+          }
+        ],
+        "rationale": "The grouped nodes address securitization buckets and aggregation with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.82
+      },
+      {
+        "group_id": "pa.eu_us2026.010.g03",
+        "group_label": "ACTP or correlation trading default exposure",
+        "relation": "partial_overlap",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325ab",
+              "EU:Article.325ab:p1",
+              "EU:Article.325ac",
+              "EU:Article.325ac:p1",
+              "EU:Article.325ac:p2",
+              "EU:Article.325ac:p3",
+              "EU:Article.325ac:p4"
+            ],
+            "summary": "EU source nodes for actp or correlation trading default exposure."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.210:p60"
+            ],
+            "summary": "US source nodes for actp or correlation trading default exposure."
+          }
+        ],
+        "rationale": "The grouped nodes address actp or correlation trading default exposure with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.8
+      },
+      {
+        "group_id": "pa.eu_us2026.010.g04",
+        "group_label": "ACTP or correlation trading aggregation",
+        "relation": "equivalent_topic",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325ad",
+              "EU:Article.325ad:p1",
+              "EU:Article.325ad:p2",
+              "EU:Article.325ad:p3",
+              "EU:Article.325ad:p4"
+            ],
+            "summary": "EU source nodes for actp or correlation trading aggregation."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.210:p66"
+            ],
+            "summary": "US source nodes for actp or correlation trading aggregation."
+          }
+        ],
+        "rationale": "The grouped nodes address actp or correlation trading aggregation with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.84
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2026",
+        "node_ids": [
+          "US_NPR_2026:§__.210",
+          "US_NPR_2026:§__.210:p1",
+          "US_NPR_2026:§__.210:p2",
+          "US_NPR_2026:§__.210:p3",
+          "US_NPR_2026:§__.210:p4",
+          "US_NPR_2026:§__.210:p5",
+          "US_NPR_2026:§__.210:p6",
+          "US_NPR_2026:§__.210:p7",
+          "US_NPR_2026:§__.210:p8",
+          "US_NPR_2026:§__.210:p9",
+          "US_NPR_2026:§__.210:p10",
+          "US_NPR_2026:§__.210:p11",
+          "US_NPR_2026:§__.210:p12",
+          "US_NPR_2026:§__.210:p13",
+          "US_NPR_2026:§__.210:p14",
+          "US_NPR_2026:§__.210:p15",
+          "US_NPR_2026:§__.210:p16",
+          "US_NPR_2026:§__.210:formula1",
+          "US_NPR_2026:§__.210:p17",
+          "US_NPR_2026:§__.210:p18",
+          "US_NPR_2026:§__.210:p19",
+          "US_NPR_2026:§__.210:p20",
+          "US_NPR_2026:§__.210:p21",
+          "US_NPR_2026:§__.210:p22",
+          "US_NPR_2026:§__.210:p23",
+          "US_NPR_2026:§__.210:p24",
+          "US_NPR_2026:§__.210:p25",
+          "US_NPR_2026:§__.210:p26",
+          "US_NPR_2026:§__.210:p27",
+          "US_NPR_2026:§__.210:p28",
+          "US_NPR_2026:§__.210:p29",
+          "US_NPR_2026:§__.210:p30",
+          "US_NPR_2026:§__.210:p31",
+          "US_NPR_2026:§__.210:p32",
+          "US_NPR_2026:§__.210:p33",
+          "US_NPR_2026:§__.210:p34",
+          "US_NPR_2026:§__.210:p35",
+          "US_NPR_2026:§__.210:p36",
+          "US_NPR_2026:§__.210:p37",
+          "US_NPR_2026:§__.210:p38",
+          "US_NPR_2026:§__.210:p39",
+          "US_NPR_2026:§__.210:p40",
+          "US_NPR_2026:§__.210:p41",
+          "US_NPR_2026:§__.210:p42",
+          "US_NPR_2026:§__.210:p43",
+          "US_NPR_2026:§__.210:p44",
+          "US_NPR_2026:§__.210:formula2",
+          "US_NPR_2026:§__.210:formula3",
+          "US_NPR_2026:§__.210:p45",
+          "US_NPR_2026:§__.210:p48",
+          "US_NPR_2026:§__.210:p49",
+          "US_NPR_2026:§__.210:p51",
+          "US_NPR_2026:§__.210:p52",
+          "US_NPR_2026:§__.210:p53",
+          "US_NPR_2026:§__.210:p54",
+          "US_NPR_2026:§__.210:p55",
+          "US_NPR_2026:§__.210:p56",
+          "US_NPR_2026:§__.210:p57",
+          "US_NPR_2026:§__.210:p58",
+          "US_NPR_2026:§__.210:formula4",
+          "US_NPR_2026:§__.210:p59",
+          "US_NPR_2026:§__.210:p61",
+          "US_NPR_2026:§__.210:formula5",
+          "US_NPR_2026:§__.210:p62",
+          "US_NPR_2026:§__.210:p63",
+          "US_NPR_2026:§__.210:p64",
+          "US_NPR_2026:§__.210:p65",
+          "US_NPR_2026:§__.210:p67",
+          "US_NPR_2026:§__.210:p68",
+          "US_NPR_2026:§__.210:p69",
+          "US_NPR_2026:§__.210:formula6",
+          "US_NPR_2026:§__.210:p70",
+          "US_NPR_2026:§__.210:formula7"
+        ],
+        "group_label": "Remaining section-specific detail",
+        "reason": "These nodes contain detail that is either jurisdiction-specific or aligns more naturally with another section-pair than with the selected reviewable groups for this bundle."
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2026.011",
+    "pair_key": "EU__US_NPR_2026",
+    "topic_label": "GIRR risk weights and correlation parameters",
+    "method": "alignment.progressive.llm_drill.v1",
+    "group_alignments": [
+      {
+        "group_id": "pa.eu_us2026.011.g01",
+        "group_label": "GIRR delta risk weights",
+        "relation": "partial_overlap",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325ae",
+              "EU:Article.325ae:p1",
+              "EU:Article.325ae:p2",
+              "EU:Article.325ae:p3"
+            ],
+            "summary": "EU source nodes for girr delta risk weights."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.209:p2"
+            ],
+            "summary": "US source nodes for girr delta risk weights."
+          }
+        ],
+        "rationale": "The grouped nodes address girr delta risk weights with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.8
+      },
+      {
+        "group_id": "pa.eu_us2026.011.g02",
+        "group_label": "GIRR within-bucket correlations",
+        "relation": "equivalent_topic",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325af",
+              "EU:Article.325af:p1",
+              "EU:Article.325af:p2",
+              "EU:Article.325af:p3",
+              "EU:Article.325af:p4",
+              "EU:Article.325af:p5"
+            ],
+            "summary": "EU source nodes for girr within-bucket correlations."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.209:p6"
+            ],
+            "summary": "US source nodes for girr within-bucket correlations."
+          }
+        ],
+        "rationale": "The grouped nodes address girr within-bucket correlations with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.86
+      },
+      {
+        "group_id": "pa.eu_us2026.011.g03",
+        "group_label": "GIRR cross-bucket correlations",
+        "relation": "equivalent_topic",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325ag",
+              "EU:Article.325ag:p1",
+              "EU:Article.325ag:p2"
+            ],
+            "summary": "EU source nodes for girr cross-bucket correlations."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.209:p16"
+            ],
+            "summary": "US source nodes for girr cross-bucket correlations."
+          }
+        ],
+        "rationale": "The grouped nodes address girr cross-bucket correlations with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.84
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2026",
+        "node_ids": [
+          "US_NPR_2026:§__.209",
+          "US_NPR_2026:§__.209:p1",
+          "US_NPR_2026:§__.209:p3",
+          "US_NPR_2026:§__.209:formula1",
+          "US_NPR_2026:§__.209:p4",
+          "US_NPR_2026:§__.209:p5",
+          "US_NPR_2026:§__.209:p7",
+          "US_NPR_2026:§__.209:p8",
+          "US_NPR_2026:§__.209:formula2",
+          "US_NPR_2026:§__.209:p9",
+          "US_NPR_2026:§__.209:p10",
+          "US_NPR_2026:§__.209:p11",
+          "US_NPR_2026:§__.209:p12",
+          "US_NPR_2026:§__.209:p13",
+          "US_NPR_2026:§__.209:p14",
+          "US_NPR_2026:§__.209:p15",
+          "US_NPR_2026:§__.209:p17",
+          "US_NPR_2026:§__.209:p18",
+          "US_NPR_2026:§__.209:formula3",
+          "US_NPR_2026:§__.209:formula4",
+          "US_NPR_2026:§__.209:p19",
+          "US_NPR_2026:§__.209:p20",
+          "US_NPR_2026:§__.209:formula5",
+          "US_NPR_2026:§__.209:p21",
+          "US_NPR_2026:§__.209:formula6",
+          "US_NPR_2026:§__.209:p22",
+          "US_NPR_2026:§__.209:formula7",
+          "US_NPR_2026:§__.209:p23",
+          "US_NPR_2026:§__.209:formula8",
+          "US_NPR_2026:§__.209:formula9",
+          "US_NPR_2026:§__.209:formula10",
+          "US_NPR_2026:§__.209:formula11",
+          "US_NPR_2026:§__.209:p24",
+          "US_NPR_2026:§__.209:p25",
+          "US_NPR_2026:§__.209:formula12",
+          "US_NPR_2026:§__.209:p26",
+          "US_NPR_2026:§__.209:p27",
+          "US_NPR_2026:§__.209:formula13",
+          "US_NPR_2026:§__.209:formula14",
+          "US_NPR_2026:§__.209:p28",
+          "US_NPR_2026:§__.209:formula15",
+          "US_NPR_2026:§__.209:p29",
+          "US_NPR_2026:§__.209:formula16",
+          "US_NPR_2026:§__.209:formula17",
+          "US_NPR_2026:§__.209:formula18",
+          "US_NPR_2026:§__.209:p30",
+          "US_NPR_2026:§__.209:p31",
+          "US_NPR_2026:§__.209:formula19",
+          "US_NPR_2026:§__.209:p32",
+          "US_NPR_2026:§__.209:p33",
+          "US_NPR_2026:§__.209:formula20",
+          "US_NPR_2026:§__.209:formula21",
+          "US_NPR_2026:§__.209:p34",
+          "US_NPR_2026:§__.209:formula22",
+          "US_NPR_2026:§__.209:p35",
+          "US_NPR_2026:§__.209:p36",
+          "US_NPR_2026:§__.209:p37",
+          "US_NPR_2026:§__.209:formula23",
+          "US_NPR_2026:§__.209:p38",
+          "US_NPR_2026:§__.209:p39",
+          "US_NPR_2026:§__.209:p40",
+          "US_NPR_2026:§__.209:p41",
+          "US_NPR_2026:§__.209:p42",
+          "US_NPR_2026:§__.209:p43",
+          "US_NPR_2026:§__.209:p44",
+          "US_NPR_2026:§__.209:p45",
+          "US_NPR_2026:§__.209:p46",
+          "US_NPR_2026:§__.209:p47",
+          "US_NPR_2026:§__.209:p48",
+          "US_NPR_2026:§__.209:formula24",
+          "US_NPR_2026:§__.209:p49",
+          "US_NPR_2026:§__.209:p50",
+          "US_NPR_2026:§__.209:p51",
+          "US_NPR_2026:§__.209:p52",
+          "US_NPR_2026:§__.209:p53",
+          "US_NPR_2026:§__.209:p54",
+          "US_NPR_2026:§__.209:p55",
+          "US_NPR_2026:§__.209:p56",
+          "US_NPR_2026:§__.209:formula25",
+          "US_NPR_2026:§__.209:p57",
+          "US_NPR_2026:§__.209:p58",
+          "US_NPR_2026:§__.209:formula26",
+          "US_NPR_2026:§__.209:formula27",
+          "US_NPR_2026:§__.209:formula28",
+          "US_NPR_2026:§__.209:p59",
+          "US_NPR_2026:§__.209:p60",
+          "US_NPR_2026:§__.209:p61",
+          "US_NPR_2026:§__.209:p62",
+          "US_NPR_2026:§__.209:p63",
+          "US_NPR_2026:§__.209:p64",
+          "US_NPR_2026:§__.209:p65",
+          "US_NPR_2026:§__.209:p66",
+          "US_NPR_2026:§__.209:p67",
+          "US_NPR_2026:§__.209:p68",
+          "US_NPR_2026:§__.209:formula29",
+          "US_NPR_2026:§__.209:p69",
+          "US_NPR_2026:§__.209:p70",
+          "US_NPR_2026:§__.209:formula30",
+          "US_NPR_2026:§__.209:formula31",
+          "US_NPR_2026:§__.209:p71",
+          "US_NPR_2026:§__.209:p72",
+          "US_NPR_2026:§__.209:p73",
+          "US_NPR_2026:§__.209:formula32",
+          "US_NPR_2026:§__.209:formula33",
+          "US_NPR_2026:§__.209:formula34",
+          "US_NPR_2026:§__.209:p74",
+          "US_NPR_2026:§__.209:p75",
+          "US_NPR_2026:§__.209:p76",
+          "US_NPR_2026:§__.209:p77",
+          "US_NPR_2026:§__.209:p78",
+          "US_NPR_2026:§__.209:p79",
+          "US_NPR_2026:§__.209:p80",
+          "US_NPR_2026:§__.209:p81",
+          "US_NPR_2026:§__.209:p82",
+          "US_NPR_2026:§__.209:p83",
+          "US_NPR_2026:§__.209:p84",
+          "US_NPR_2026:§__.209:p85",
+          "US_NPR_2026:§__.209:p86",
+          "US_NPR_2026:§__.209:p87",
+          "US_NPR_2026:§__.209:p88",
+          "US_NPR_2026:§__.209:p89",
+          "US_NPR_2026:§__.209:formula35",
+          "US_NPR_2026:§__.209:p90",
+          "US_NPR_2026:§__.209:p91",
+          "US_NPR_2026:§__.209:formula36",
+          "US_NPR_2026:§__.209:p92",
+          "US_NPR_2026:§__.209:p93",
+          "US_NPR_2026:§__.209:formula37",
+          "US_NPR_2026:§__.209:p94",
+          "US_NPR_2026:§__.209:p95",
+          "US_NPR_2026:§__.209:p96",
+          "US_NPR_2026:§__.209:formula38",
+          "US_NPR_2026:§__.209:p97",
+          "US_NPR_2026:§__.209:p98"
+        ],
+        "group_label": "Remaining section-specific detail",
+        "reason": "These nodes contain detail that is either jurisdiction-specific or aligns more naturally with another section-pair than with the selected reviewable groups for this bundle."
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2026.012",
+    "pair_key": "EU__US_NPR_2026",
+    "topic_label": "CSR non-securitisation risk weights and correlations",
+    "method": "alignment.progressive.llm_drill.v1",
+    "group_alignments": [
+      {
+        "group_id": "pa.eu_us2026.012.g01",
+        "group_label": "CSR non-securitization buckets and weights",
+        "relation": "equivalent_topic",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325ah",
+              "EU:Article.325ah:p1",
+              "EU:Article.325ah:p2",
+              "EU:Article.325ah:p3",
+              "EU:Article.325ah:p4"
+            ],
+            "summary": "EU source nodes for csr non-securitization buckets and weights."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.209:p17"
+            ],
+            "summary": "US source nodes for csr non-securitization buckets and weights."
+          }
+        ],
+        "rationale": "The grouped nodes address csr non-securitization buckets and weights with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.84
+      },
+      {
+        "group_id": "pa.eu_us2026.012.g02",
+        "group_label": "CSR non-securitization within-bucket correlations",
+        "relation": "equivalent_topic",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325ai",
+              "EU:Article.325ai:p1",
+              "EU:Article.325ai:p2"
+            ],
+            "summary": "EU source nodes for csr non-securitization within-bucket correlations."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.209:p19"
+            ],
+            "summary": "US source nodes for csr non-securitization within-bucket correlations."
+          }
+        ],
+        "rationale": "The grouped nodes address csr non-securitization within-bucket correlations with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.84
+      },
+      {
+        "group_id": "pa.eu_us2026.012.g03",
+        "group_label": "CSR non-securitization cross-bucket correlations",
+        "relation": "equivalent_topic",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325aj",
+              "EU:Article.325aj:p1"
+            ],
+            "summary": "EU source nodes for csr non-securitization cross-bucket correlations."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.209:p23"
+            ],
+            "summary": "US source nodes for csr non-securitization cross-bucket correlations."
+          }
+        ],
+        "rationale": "The grouped nodes address csr non-securitization cross-bucket correlations with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.83
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2026",
+        "node_ids": [
+          "US_NPR_2026:§__.209",
+          "US_NPR_2026:§__.209:p1",
+          "US_NPR_2026:§__.209:p2",
+          "US_NPR_2026:§__.209:p3",
+          "US_NPR_2026:§__.209:formula1",
+          "US_NPR_2026:§__.209:p4",
+          "US_NPR_2026:§__.209:p5",
+          "US_NPR_2026:§__.209:p6",
+          "US_NPR_2026:§__.209:p7",
+          "US_NPR_2026:§__.209:p8",
+          "US_NPR_2026:§__.209:formula2",
+          "US_NPR_2026:§__.209:p9",
+          "US_NPR_2026:§__.209:p10",
+          "US_NPR_2026:§__.209:p11",
+          "US_NPR_2026:§__.209:p12",
+          "US_NPR_2026:§__.209:p13",
+          "US_NPR_2026:§__.209:p14",
+          "US_NPR_2026:§__.209:p15",
+          "US_NPR_2026:§__.209:p16",
+          "US_NPR_2026:§__.209:p18",
+          "US_NPR_2026:§__.209:formula3",
+          "US_NPR_2026:§__.209:formula4",
+          "US_NPR_2026:§__.209:p20",
+          "US_NPR_2026:§__.209:formula5",
+          "US_NPR_2026:§__.209:p21",
+          "US_NPR_2026:§__.209:formula6",
+          "US_NPR_2026:§__.209:p22",
+          "US_NPR_2026:§__.209:formula7",
+          "US_NPR_2026:§__.209:formula8",
+          "US_NPR_2026:§__.209:formula9",
+          "US_NPR_2026:§__.209:formula10",
+          "US_NPR_2026:§__.209:formula11",
+          "US_NPR_2026:§__.209:p24",
+          "US_NPR_2026:§__.209:p25",
+          "US_NPR_2026:§__.209:formula12",
+          "US_NPR_2026:§__.209:p26",
+          "US_NPR_2026:§__.209:p27",
+          "US_NPR_2026:§__.209:formula13",
+          "US_NPR_2026:§__.209:formula14",
+          "US_NPR_2026:§__.209:p28",
+          "US_NPR_2026:§__.209:formula15",
+          "US_NPR_2026:§__.209:p29",
+          "US_NPR_2026:§__.209:formula16",
+          "US_NPR_2026:§__.209:formula17",
+          "US_NPR_2026:§__.209:formula18",
+          "US_NPR_2026:§__.209:p30",
+          "US_NPR_2026:§__.209:p31",
+          "US_NPR_2026:§__.209:formula19",
+          "US_NPR_2026:§__.209:p32",
+          "US_NPR_2026:§__.209:p33",
+          "US_NPR_2026:§__.209:formula20",
+          "US_NPR_2026:§__.209:formula21",
+          "US_NPR_2026:§__.209:p34",
+          "US_NPR_2026:§__.209:formula22",
+          "US_NPR_2026:§__.209:p35",
+          "US_NPR_2026:§__.209:p36",
+          "US_NPR_2026:§__.209:p37",
+          "US_NPR_2026:§__.209:formula23",
+          "US_NPR_2026:§__.209:p38",
+          "US_NPR_2026:§__.209:p39",
+          "US_NPR_2026:§__.209:p40",
+          "US_NPR_2026:§__.209:p41",
+          "US_NPR_2026:§__.209:p42",
+          "US_NPR_2026:§__.209:p43",
+          "US_NPR_2026:§__.209:p44",
+          "US_NPR_2026:§__.209:p45",
+          "US_NPR_2026:§__.209:p46",
+          "US_NPR_2026:§__.209:p47",
+          "US_NPR_2026:§__.209:p48",
+          "US_NPR_2026:§__.209:formula24",
+          "US_NPR_2026:§__.209:p49",
+          "US_NPR_2026:§__.209:p50",
+          "US_NPR_2026:§__.209:p51",
+          "US_NPR_2026:§__.209:p52",
+          "US_NPR_2026:§__.209:p53",
+          "US_NPR_2026:§__.209:p54",
+          "US_NPR_2026:§__.209:p55",
+          "US_NPR_2026:§__.209:p56",
+          "US_NPR_2026:§__.209:formula25",
+          "US_NPR_2026:§__.209:p57",
+          "US_NPR_2026:§__.209:p58",
+          "US_NPR_2026:§__.209:formula26",
+          "US_NPR_2026:§__.209:formula27",
+          "US_NPR_2026:§__.209:formula28",
+          "US_NPR_2026:§__.209:p59",
+          "US_NPR_2026:§__.209:p60",
+          "US_NPR_2026:§__.209:p61",
+          "US_NPR_2026:§__.209:p62",
+          "US_NPR_2026:§__.209:p63",
+          "US_NPR_2026:§__.209:p64",
+          "US_NPR_2026:§__.209:p65",
+          "US_NPR_2026:§__.209:p66",
+          "US_NPR_2026:§__.209:p67",
+          "US_NPR_2026:§__.209:p68",
+          "US_NPR_2026:§__.209:formula29",
+          "US_NPR_2026:§__.209:p69",
+          "US_NPR_2026:§__.209:p70",
+          "US_NPR_2026:§__.209:formula30",
+          "US_NPR_2026:§__.209:formula31",
+          "US_NPR_2026:§__.209:p71",
+          "US_NPR_2026:§__.209:p72",
+          "US_NPR_2026:§__.209:p73",
+          "US_NPR_2026:§__.209:formula32",
+          "US_NPR_2026:§__.209:formula33",
+          "US_NPR_2026:§__.209:formula34",
+          "US_NPR_2026:§__.209:p74",
+          "US_NPR_2026:§__.209:p75",
+          "US_NPR_2026:§__.209:p76",
+          "US_NPR_2026:§__.209:p77",
+          "US_NPR_2026:§__.209:p78",
+          "US_NPR_2026:§__.209:p79",
+          "US_NPR_2026:§__.209:p80",
+          "US_NPR_2026:§__.209:p81",
+          "US_NPR_2026:§__.209:p82",
+          "US_NPR_2026:§__.209:p83",
+          "US_NPR_2026:§__.209:p84",
+          "US_NPR_2026:§__.209:p85",
+          "US_NPR_2026:§__.209:p86",
+          "US_NPR_2026:§__.209:p87",
+          "US_NPR_2026:§__.209:p88",
+          "US_NPR_2026:§__.209:p89",
+          "US_NPR_2026:§__.209:formula35",
+          "US_NPR_2026:§__.209:p90",
+          "US_NPR_2026:§__.209:p91",
+          "US_NPR_2026:§__.209:formula36",
+          "US_NPR_2026:§__.209:p92",
+          "US_NPR_2026:§__.209:p93",
+          "US_NPR_2026:§__.209:formula37",
+          "US_NPR_2026:§__.209:p94",
+          "US_NPR_2026:§__.209:p95",
+          "US_NPR_2026:§__.209:p96",
+          "US_NPR_2026:§__.209:formula38",
+          "US_NPR_2026:§__.209:p97",
+          "US_NPR_2026:§__.209:p98"
+        ],
+        "group_label": "Remaining section-specific detail",
+        "reason": "These nodes contain detail that is either jurisdiction-specific or aligns more naturally with another section-pair than with the selected reviewable groups for this bundle."
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2026.013",
+    "pair_key": "EU__US_NPR_2026",
+    "topic_label": "CSR securitisation (ACTP) risk weights and correlations",
+    "method": "alignment.progressive.llm_drill.v1",
+    "group_alignments": [
+      {
+        "group_id": "pa.eu_us2026.013.g01",
+        "group_label": "CSR ACTP or correlation trading buckets and weights",
+        "relation": "partial_overlap",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325ak",
+              "EU:Article.325ak:p1",
+              "EU:Article.325ak:p2",
+              "EU:Article.325ak:p3"
+            ],
+            "summary": "EU source nodes for csr actp or correlation trading buckets and weights."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.209:p24"
+            ],
+            "summary": "US source nodes for csr actp or correlation trading buckets and weights."
+          }
+        ],
+        "rationale": "The grouped nodes address csr actp or correlation trading buckets and weights with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.78
+      },
+      {
+        "group_id": "pa.eu_us2026.013.g02",
+        "group_label": "CSR ACTP or correlation trading correlations",
+        "relation": "partial_overlap",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325al",
+              "EU:Article.325al:p1",
+              "EU:Article.325al:p2"
+            ],
+            "summary": "EU source nodes for csr actp or correlation trading correlations."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.209:p26"
+            ],
+            "summary": "US source nodes for csr actp or correlation trading correlations."
+          }
+        ],
+        "rationale": "The grouped nodes address csr actp or correlation trading correlations with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.8
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2026",
+        "node_ids": [
+          "US_NPR_2026:§__.209",
+          "US_NPR_2026:§__.209:p1",
+          "US_NPR_2026:§__.209:p2",
+          "US_NPR_2026:§__.209:p3",
+          "US_NPR_2026:§__.209:formula1",
+          "US_NPR_2026:§__.209:p4",
+          "US_NPR_2026:§__.209:p5",
+          "US_NPR_2026:§__.209:p6",
+          "US_NPR_2026:§__.209:p7",
+          "US_NPR_2026:§__.209:p8",
+          "US_NPR_2026:§__.209:formula2",
+          "US_NPR_2026:§__.209:p9",
+          "US_NPR_2026:§__.209:p10",
+          "US_NPR_2026:§__.209:p11",
+          "US_NPR_2026:§__.209:p12",
+          "US_NPR_2026:§__.209:p13",
+          "US_NPR_2026:§__.209:p14",
+          "US_NPR_2026:§__.209:p15",
+          "US_NPR_2026:§__.209:p16",
+          "US_NPR_2026:§__.209:p17",
+          "US_NPR_2026:§__.209:p18",
+          "US_NPR_2026:§__.209:formula3",
+          "US_NPR_2026:§__.209:formula4",
+          "US_NPR_2026:§__.209:p19",
+          "US_NPR_2026:§__.209:p20",
+          "US_NPR_2026:§__.209:formula5",
+          "US_NPR_2026:§__.209:p21",
+          "US_NPR_2026:§__.209:formula6",
+          "US_NPR_2026:§__.209:p22",
+          "US_NPR_2026:§__.209:formula7",
+          "US_NPR_2026:§__.209:p23",
+          "US_NPR_2026:§__.209:formula8",
+          "US_NPR_2026:§__.209:formula9",
+          "US_NPR_2026:§__.209:formula10",
+          "US_NPR_2026:§__.209:formula11",
+          "US_NPR_2026:§__.209:p25",
+          "US_NPR_2026:§__.209:formula12",
+          "US_NPR_2026:§__.209:p27",
+          "US_NPR_2026:§__.209:formula13",
+          "US_NPR_2026:§__.209:formula14",
+          "US_NPR_2026:§__.209:p28",
+          "US_NPR_2026:§__.209:formula15",
+          "US_NPR_2026:§__.209:p29",
+          "US_NPR_2026:§__.209:formula16",
+          "US_NPR_2026:§__.209:formula17",
+          "US_NPR_2026:§__.209:formula18",
+          "US_NPR_2026:§__.209:p30",
+          "US_NPR_2026:§__.209:p31",
+          "US_NPR_2026:§__.209:formula19",
+          "US_NPR_2026:§__.209:p32",
+          "US_NPR_2026:§__.209:p33",
+          "US_NPR_2026:§__.209:formula20",
+          "US_NPR_2026:§__.209:formula21",
+          "US_NPR_2026:§__.209:p34",
+          "US_NPR_2026:§__.209:formula22",
+          "US_NPR_2026:§__.209:p35",
+          "US_NPR_2026:§__.209:p36",
+          "US_NPR_2026:§__.209:p37",
+          "US_NPR_2026:§__.209:formula23",
+          "US_NPR_2026:§__.209:p38",
+          "US_NPR_2026:§__.209:p39",
+          "US_NPR_2026:§__.209:p40",
+          "US_NPR_2026:§__.209:p41",
+          "US_NPR_2026:§__.209:p42",
+          "US_NPR_2026:§__.209:p43",
+          "US_NPR_2026:§__.209:p44",
+          "US_NPR_2026:§__.209:p45",
+          "US_NPR_2026:§__.209:p46",
+          "US_NPR_2026:§__.209:p47",
+          "US_NPR_2026:§__.209:p48",
+          "US_NPR_2026:§__.209:formula24",
+          "US_NPR_2026:§__.209:p49",
+          "US_NPR_2026:§__.209:p50",
+          "US_NPR_2026:§__.209:p51",
+          "US_NPR_2026:§__.209:p52",
+          "US_NPR_2026:§__.209:p53",
+          "US_NPR_2026:§__.209:p54",
+          "US_NPR_2026:§__.209:p55",
+          "US_NPR_2026:§__.209:p56",
+          "US_NPR_2026:§__.209:formula25",
+          "US_NPR_2026:§__.209:p57",
+          "US_NPR_2026:§__.209:p58",
+          "US_NPR_2026:§__.209:formula26",
+          "US_NPR_2026:§__.209:formula27",
+          "US_NPR_2026:§__.209:formula28",
+          "US_NPR_2026:§__.209:p59",
+          "US_NPR_2026:§__.209:p60",
+          "US_NPR_2026:§__.209:p61",
+          "US_NPR_2026:§__.209:p62",
+          "US_NPR_2026:§__.209:p63",
+          "US_NPR_2026:§__.209:p64",
+          "US_NPR_2026:§__.209:p65",
+          "US_NPR_2026:§__.209:p66",
+          "US_NPR_2026:§__.209:p67",
+          "US_NPR_2026:§__.209:p68",
+          "US_NPR_2026:§__.209:formula29",
+          "US_NPR_2026:§__.209:p69",
+          "US_NPR_2026:§__.209:p70",
+          "US_NPR_2026:§__.209:formula30",
+          "US_NPR_2026:§__.209:formula31",
+          "US_NPR_2026:§__.209:p71",
+          "US_NPR_2026:§__.209:p72",
+          "US_NPR_2026:§__.209:p73",
+          "US_NPR_2026:§__.209:formula32",
+          "US_NPR_2026:§__.209:formula33",
+          "US_NPR_2026:§__.209:formula34",
+          "US_NPR_2026:§__.209:p74",
+          "US_NPR_2026:§__.209:p75",
+          "US_NPR_2026:§__.209:p76",
+          "US_NPR_2026:§__.209:p77",
+          "US_NPR_2026:§__.209:p78",
+          "US_NPR_2026:§__.209:p79",
+          "US_NPR_2026:§__.209:p80",
+          "US_NPR_2026:§__.209:p81",
+          "US_NPR_2026:§__.209:p82",
+          "US_NPR_2026:§__.209:p83",
+          "US_NPR_2026:§__.209:p84",
+          "US_NPR_2026:§__.209:p85",
+          "US_NPR_2026:§__.209:p86",
+          "US_NPR_2026:§__.209:p87",
+          "US_NPR_2026:§__.209:p88",
+          "US_NPR_2026:§__.209:p89",
+          "US_NPR_2026:§__.209:formula35",
+          "US_NPR_2026:§__.209:p90",
+          "US_NPR_2026:§__.209:p91",
+          "US_NPR_2026:§__.209:formula36",
+          "US_NPR_2026:§__.209:p92",
+          "US_NPR_2026:§__.209:p93",
+          "US_NPR_2026:§__.209:formula37",
+          "US_NPR_2026:§__.209:p94",
+          "US_NPR_2026:§__.209:p95",
+          "US_NPR_2026:§__.209:p96",
+          "US_NPR_2026:§__.209:formula38",
+          "US_NPR_2026:§__.209:p97",
+          "US_NPR_2026:§__.209:p98"
+        ],
+        "group_label": "Remaining section-specific detail",
+        "reason": "These nodes contain detail that is either jurisdiction-specific or aligns more naturally with another section-pair than with the selected reviewable groups for this bundle."
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2026.014",
+    "pair_key": "EU__US_NPR_2026",
+    "topic_label": "CSR securitisation (non-ACTP) risk weights and correlations",
+    "method": "alignment.progressive.llm_drill.v1",
+    "group_alignments": [
+      {
+        "group_id": "pa.eu_us2026.014.g01",
+        "group_label": "CSR securitization outside ACTP buckets and weights",
+        "relation": "partial_overlap",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325am",
+              "EU:Article.325am:p1",
+              "EU:Article.325am:p2",
+              "EU:Article.325am:p3"
+            ],
+            "summary": "EU source nodes for csr securitization outside actp buckets and weights."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.209:p30"
+            ],
+            "summary": "US source nodes for csr securitization outside actp buckets and weights."
+          }
+        ],
+        "rationale": "The grouped nodes address csr securitization outside actp buckets and weights with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.84
+      },
+      {
+        "group_id": "pa.eu_us2026.014.g02",
+        "group_label": "CSR securitization outside ACTP correlations",
+        "relation": "equivalent_topic",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325an",
+              "EU:Article.325an:p1",
+              "EU:Article.325an:p2",
+              "EU:Article.325ao",
+              "EU:Article.325ao:p1",
+              "EU:Article.325ao:p2"
+            ],
+            "summary": "EU source nodes for csr securitization outside actp correlations."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.209:p32",
+              "US_NPR_2026:§__.209:p35"
+            ],
+            "summary": "US source nodes for csr securitization outside actp correlations."
+          }
+        ],
+        "rationale": "The grouped nodes address csr securitization outside actp correlations with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.84
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2026",
+        "node_ids": [
+          "US_NPR_2026:§__.209",
+          "US_NPR_2026:§__.209:p1",
+          "US_NPR_2026:§__.209:p2",
+          "US_NPR_2026:§__.209:p3",
+          "US_NPR_2026:§__.209:formula1",
+          "US_NPR_2026:§__.209:p4",
+          "US_NPR_2026:§__.209:p5",
+          "US_NPR_2026:§__.209:p6",
+          "US_NPR_2026:§__.209:p7",
+          "US_NPR_2026:§__.209:p8",
+          "US_NPR_2026:§__.209:formula2",
+          "US_NPR_2026:§__.209:p9",
+          "US_NPR_2026:§__.209:p10",
+          "US_NPR_2026:§__.209:p11",
+          "US_NPR_2026:§__.209:p12",
+          "US_NPR_2026:§__.209:p13",
+          "US_NPR_2026:§__.209:p14",
+          "US_NPR_2026:§__.209:p15",
+          "US_NPR_2026:§__.209:p16",
+          "US_NPR_2026:§__.209:p17",
+          "US_NPR_2026:§__.209:p18",
+          "US_NPR_2026:§__.209:formula3",
+          "US_NPR_2026:§__.209:formula4",
+          "US_NPR_2026:§__.209:p19",
+          "US_NPR_2026:§__.209:p20",
+          "US_NPR_2026:§__.209:formula5",
+          "US_NPR_2026:§__.209:p21",
+          "US_NPR_2026:§__.209:formula6",
+          "US_NPR_2026:§__.209:p22",
+          "US_NPR_2026:§__.209:formula7",
+          "US_NPR_2026:§__.209:p23",
+          "US_NPR_2026:§__.209:formula8",
+          "US_NPR_2026:§__.209:formula9",
+          "US_NPR_2026:§__.209:formula10",
+          "US_NPR_2026:§__.209:formula11",
+          "US_NPR_2026:§__.209:p24",
+          "US_NPR_2026:§__.209:p25",
+          "US_NPR_2026:§__.209:formula12",
+          "US_NPR_2026:§__.209:p26",
+          "US_NPR_2026:§__.209:p27",
+          "US_NPR_2026:§__.209:formula13",
+          "US_NPR_2026:§__.209:formula14",
+          "US_NPR_2026:§__.209:p28",
+          "US_NPR_2026:§__.209:formula15",
+          "US_NPR_2026:§__.209:p29",
+          "US_NPR_2026:§__.209:formula16",
+          "US_NPR_2026:§__.209:formula17",
+          "US_NPR_2026:§__.209:formula18",
+          "US_NPR_2026:§__.209:p31",
+          "US_NPR_2026:§__.209:formula19",
+          "US_NPR_2026:§__.209:p33",
+          "US_NPR_2026:§__.209:formula20",
+          "US_NPR_2026:§__.209:formula21",
+          "US_NPR_2026:§__.209:p34",
+          "US_NPR_2026:§__.209:formula22",
+          "US_NPR_2026:§__.209:p36",
+          "US_NPR_2026:§__.209:p37",
+          "US_NPR_2026:§__.209:formula23",
+          "US_NPR_2026:§__.209:p38",
+          "US_NPR_2026:§__.209:p39",
+          "US_NPR_2026:§__.209:p40",
+          "US_NPR_2026:§__.209:p41",
+          "US_NPR_2026:§__.209:p42",
+          "US_NPR_2026:§__.209:p43",
+          "US_NPR_2026:§__.209:p44",
+          "US_NPR_2026:§__.209:p45",
+          "US_NPR_2026:§__.209:p46",
+          "US_NPR_2026:§__.209:p47",
+          "US_NPR_2026:§__.209:p48",
+          "US_NPR_2026:§__.209:formula24",
+          "US_NPR_2026:§__.209:p49",
+          "US_NPR_2026:§__.209:p50",
+          "US_NPR_2026:§__.209:p51",
+          "US_NPR_2026:§__.209:p52",
+          "US_NPR_2026:§__.209:p53",
+          "US_NPR_2026:§__.209:p54",
+          "US_NPR_2026:§__.209:p55",
+          "US_NPR_2026:§__.209:p56",
+          "US_NPR_2026:§__.209:formula25",
+          "US_NPR_2026:§__.209:p57",
+          "US_NPR_2026:§__.209:p58",
+          "US_NPR_2026:§__.209:formula26",
+          "US_NPR_2026:§__.209:formula27",
+          "US_NPR_2026:§__.209:formula28",
+          "US_NPR_2026:§__.209:p59",
+          "US_NPR_2026:§__.209:p60",
+          "US_NPR_2026:§__.209:p61",
+          "US_NPR_2026:§__.209:p62",
+          "US_NPR_2026:§__.209:p63",
+          "US_NPR_2026:§__.209:p64",
+          "US_NPR_2026:§__.209:p65",
+          "US_NPR_2026:§__.209:p66",
+          "US_NPR_2026:§__.209:p67",
+          "US_NPR_2026:§__.209:p68",
+          "US_NPR_2026:§__.209:formula29",
+          "US_NPR_2026:§__.209:p69",
+          "US_NPR_2026:§__.209:p70",
+          "US_NPR_2026:§__.209:formula30",
+          "US_NPR_2026:§__.209:formula31",
+          "US_NPR_2026:§__.209:p71",
+          "US_NPR_2026:§__.209:p72",
+          "US_NPR_2026:§__.209:p73",
+          "US_NPR_2026:§__.209:formula32",
+          "US_NPR_2026:§__.209:formula33",
+          "US_NPR_2026:§__.209:formula34",
+          "US_NPR_2026:§__.209:p74",
+          "US_NPR_2026:§__.209:p75",
+          "US_NPR_2026:§__.209:p76",
+          "US_NPR_2026:§__.209:p77",
+          "US_NPR_2026:§__.209:p78",
+          "US_NPR_2026:§__.209:p79",
+          "US_NPR_2026:§__.209:p80",
+          "US_NPR_2026:§__.209:p81",
+          "US_NPR_2026:§__.209:p82",
+          "US_NPR_2026:§__.209:p83",
+          "US_NPR_2026:§__.209:p84",
+          "US_NPR_2026:§__.209:p85",
+          "US_NPR_2026:§__.209:p86",
+          "US_NPR_2026:§__.209:p87",
+          "US_NPR_2026:§__.209:p88",
+          "US_NPR_2026:§__.209:p89",
+          "US_NPR_2026:§__.209:formula35",
+          "US_NPR_2026:§__.209:p90",
+          "US_NPR_2026:§__.209:p91",
+          "US_NPR_2026:§__.209:formula36",
+          "US_NPR_2026:§__.209:p92",
+          "US_NPR_2026:§__.209:p93",
+          "US_NPR_2026:§__.209:formula37",
+          "US_NPR_2026:§__.209:p94",
+          "US_NPR_2026:§__.209:p95",
+          "US_NPR_2026:§__.209:p96",
+          "US_NPR_2026:§__.209:formula38",
+          "US_NPR_2026:§__.209:p97",
+          "US_NPR_2026:§__.209:p98"
+        ],
+        "group_label": "Remaining section-specific detail",
+        "reason": "These nodes contain detail that is either jurisdiction-specific or aligns more naturally with another section-pair than with the selected reviewable groups for this bundle."
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2026.015",
+    "pair_key": "EU__US_NPR_2026",
+    "topic_label": "Equity risk weights and correlation parameters",
+    "method": "alignment.progressive.llm_drill.v1",
+    "group_alignments": [
+      {
+        "group_id": "pa.eu_us2026.015.g01",
+        "group_label": "Equity buckets and risk weights",
+        "relation": "partial_overlap",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325ap",
+              "EU:Article.325ap:p1",
+              "EU:Article.325ap:p2",
+              "EU:Article.325ap:p3",
+              "EU:Article.325ap:p4",
+              "EU:Article.325ap:p5",
+              "EU:Article.325ap:p6"
+            ],
+            "summary": "EU source nodes for equity buckets and risk weights."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.209:p36"
+            ],
+            "summary": "US source nodes for equity buckets and risk weights."
+          }
+        ],
+        "rationale": "The grouped nodes address equity buckets and risk weights with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.84
+      },
+      {
+        "group_id": "pa.eu_us2026.015.g02",
+        "group_label": "Equity within-bucket correlations",
+        "relation": "equivalent_topic",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325aq",
+              "EU:Article.325aq:p1",
+              "EU:Article.325aq:p2",
+              "EU:Article.325aq:p3",
+              "EU:Article.325aq:p4",
+              "EU:Article.325aq:p5"
+            ],
+            "summary": "EU source nodes for equity within-bucket correlations."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.209:p38"
+            ],
+            "summary": "US source nodes for equity within-bucket correlations."
+          }
+        ],
+        "rationale": "The grouped nodes address equity within-bucket correlations with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.85
+      },
+      {
+        "group_id": "pa.eu_us2026.015.g03",
+        "group_label": "Equity cross-bucket correlations",
+        "relation": "equivalent_topic",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325ar",
+              "EU:Article.325ar:p1",
+              "EU:Article.325ar:p2"
+            ],
+            "summary": "EU source nodes for equity cross-bucket correlations."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.209:p49"
+            ],
+            "summary": "US source nodes for equity cross-bucket correlations."
+          }
+        ],
+        "rationale": "The grouped nodes address equity cross-bucket correlations with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.86
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2026",
+        "node_ids": [
+          "US_NPR_2026:§__.209",
+          "US_NPR_2026:§__.209:p1",
+          "US_NPR_2026:§__.209:p2",
+          "US_NPR_2026:§__.209:p3",
+          "US_NPR_2026:§__.209:formula1",
+          "US_NPR_2026:§__.209:p4",
+          "US_NPR_2026:§__.209:p5",
+          "US_NPR_2026:§__.209:p6",
+          "US_NPR_2026:§__.209:p7",
+          "US_NPR_2026:§__.209:p8",
+          "US_NPR_2026:§__.209:formula2",
+          "US_NPR_2026:§__.209:p9",
+          "US_NPR_2026:§__.209:p10",
+          "US_NPR_2026:§__.209:p11",
+          "US_NPR_2026:§__.209:p12",
+          "US_NPR_2026:§__.209:p13",
+          "US_NPR_2026:§__.209:p14",
+          "US_NPR_2026:§__.209:p15",
+          "US_NPR_2026:§__.209:p16",
+          "US_NPR_2026:§__.209:p17",
+          "US_NPR_2026:§__.209:p18",
+          "US_NPR_2026:§__.209:formula3",
+          "US_NPR_2026:§__.209:formula4",
+          "US_NPR_2026:§__.209:p19",
+          "US_NPR_2026:§__.209:p20",
+          "US_NPR_2026:§__.209:formula5",
+          "US_NPR_2026:§__.209:p21",
+          "US_NPR_2026:§__.209:formula6",
+          "US_NPR_2026:§__.209:p22",
+          "US_NPR_2026:§__.209:formula7",
+          "US_NPR_2026:§__.209:p23",
+          "US_NPR_2026:§__.209:formula8",
+          "US_NPR_2026:§__.209:formula9",
+          "US_NPR_2026:§__.209:formula10",
+          "US_NPR_2026:§__.209:formula11",
+          "US_NPR_2026:§__.209:p24",
+          "US_NPR_2026:§__.209:p25",
+          "US_NPR_2026:§__.209:formula12",
+          "US_NPR_2026:§__.209:p26",
+          "US_NPR_2026:§__.209:p27",
+          "US_NPR_2026:§__.209:formula13",
+          "US_NPR_2026:§__.209:formula14",
+          "US_NPR_2026:§__.209:p28",
+          "US_NPR_2026:§__.209:formula15",
+          "US_NPR_2026:§__.209:p29",
+          "US_NPR_2026:§__.209:formula16",
+          "US_NPR_2026:§__.209:formula17",
+          "US_NPR_2026:§__.209:formula18",
+          "US_NPR_2026:§__.209:p30",
+          "US_NPR_2026:§__.209:p31",
+          "US_NPR_2026:§__.209:formula19",
+          "US_NPR_2026:§__.209:p32",
+          "US_NPR_2026:§__.209:p33",
+          "US_NPR_2026:§__.209:formula20",
+          "US_NPR_2026:§__.209:formula21",
+          "US_NPR_2026:§__.209:p34",
+          "US_NPR_2026:§__.209:formula22",
+          "US_NPR_2026:§__.209:p35",
+          "US_NPR_2026:§__.209:p37",
+          "US_NPR_2026:§__.209:formula23",
+          "US_NPR_2026:§__.209:p39",
+          "US_NPR_2026:§__.209:p40",
+          "US_NPR_2026:§__.209:p41",
+          "US_NPR_2026:§__.209:p42",
+          "US_NPR_2026:§__.209:p43",
+          "US_NPR_2026:§__.209:p44",
+          "US_NPR_2026:§__.209:p45",
+          "US_NPR_2026:§__.209:p46",
+          "US_NPR_2026:§__.209:p47",
+          "US_NPR_2026:§__.209:p48",
+          "US_NPR_2026:§__.209:formula24",
+          "US_NPR_2026:§__.209:p50",
+          "US_NPR_2026:§__.209:p51",
+          "US_NPR_2026:§__.209:p52",
+          "US_NPR_2026:§__.209:p53",
+          "US_NPR_2026:§__.209:p54",
+          "US_NPR_2026:§__.209:p55",
+          "US_NPR_2026:§__.209:p56",
+          "US_NPR_2026:§__.209:formula25",
+          "US_NPR_2026:§__.209:p57",
+          "US_NPR_2026:§__.209:p58",
+          "US_NPR_2026:§__.209:formula26",
+          "US_NPR_2026:§__.209:formula27",
+          "US_NPR_2026:§__.209:formula28",
+          "US_NPR_2026:§__.209:p59",
+          "US_NPR_2026:§__.209:p60",
+          "US_NPR_2026:§__.209:p61",
+          "US_NPR_2026:§__.209:p62",
+          "US_NPR_2026:§__.209:p63",
+          "US_NPR_2026:§__.209:p64",
+          "US_NPR_2026:§__.209:p65",
+          "US_NPR_2026:§__.209:p66",
+          "US_NPR_2026:§__.209:p67",
+          "US_NPR_2026:§__.209:p68",
+          "US_NPR_2026:§__.209:formula29",
+          "US_NPR_2026:§__.209:p69",
+          "US_NPR_2026:§__.209:p70",
+          "US_NPR_2026:§__.209:formula30",
+          "US_NPR_2026:§__.209:formula31",
+          "US_NPR_2026:§__.209:p71",
+          "US_NPR_2026:§__.209:p72",
+          "US_NPR_2026:§__.209:p73",
+          "US_NPR_2026:§__.209:formula32",
+          "US_NPR_2026:§__.209:formula33",
+          "US_NPR_2026:§__.209:formula34",
+          "US_NPR_2026:§__.209:p74",
+          "US_NPR_2026:§__.209:p75",
+          "US_NPR_2026:§__.209:p76",
+          "US_NPR_2026:§__.209:p77",
+          "US_NPR_2026:§__.209:p78",
+          "US_NPR_2026:§__.209:p79",
+          "US_NPR_2026:§__.209:p80",
+          "US_NPR_2026:§__.209:p81",
+          "US_NPR_2026:§__.209:p82",
+          "US_NPR_2026:§__.209:p83",
+          "US_NPR_2026:§__.209:p84",
+          "US_NPR_2026:§__.209:p85",
+          "US_NPR_2026:§__.209:p86",
+          "US_NPR_2026:§__.209:p87",
+          "US_NPR_2026:§__.209:p88",
+          "US_NPR_2026:§__.209:p89",
+          "US_NPR_2026:§__.209:formula35",
+          "US_NPR_2026:§__.209:p90",
+          "US_NPR_2026:§__.209:p91",
+          "US_NPR_2026:§__.209:formula36",
+          "US_NPR_2026:§__.209:p92",
+          "US_NPR_2026:§__.209:p93",
+          "US_NPR_2026:§__.209:formula37",
+          "US_NPR_2026:§__.209:p94",
+          "US_NPR_2026:§__.209:p95",
+          "US_NPR_2026:§__.209:p96",
+          "US_NPR_2026:§__.209:formula38",
+          "US_NPR_2026:§__.209:p97",
+          "US_NPR_2026:§__.209:p98"
+        ],
+        "group_label": "Remaining section-specific detail",
+        "reason": "These nodes contain detail that is either jurisdiction-specific or aligns more naturally with another section-pair than with the selected reviewable groups for this bundle."
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2026.016",
+    "pair_key": "EU__US_NPR_2026",
+    "topic_label": "Commodity risk weights and correlation parameters",
+    "method": "alignment.progressive.llm_drill.v1",
+    "group_alignments": [
+      {
+        "group_id": "pa.eu_us2026.016.g01",
+        "group_label": "Commodity buckets and risk weights",
+        "relation": "equivalent_topic",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325as",
+              "EU:Article.325as:p1"
+            ],
+            "summary": "EU source nodes for commodity buckets and risk weights."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.209:p54"
+            ],
+            "summary": "US source nodes for commodity buckets and risk weights."
+          }
+        ],
+        "rationale": "The grouped nodes address commodity buckets and risk weights with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.84
+      },
+      {
+        "group_id": "pa.eu_us2026.016.g02",
+        "group_label": "Commodity within-bucket correlations",
+        "relation": "equivalent_topic",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325at",
+              "EU:Article.325at:p1",
+              "EU:Article.325at:p2",
+              "EU:Article.325at:p3",
+              "EU:Article.325at:p4"
+            ],
+            "summary": "EU source nodes for commodity within-bucket correlations."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.209:p57"
+            ],
+            "summary": "US source nodes for commodity within-bucket correlations."
+          }
+        ],
+        "rationale": "The grouped nodes address commodity within-bucket correlations with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.84
+      },
+      {
+        "group_id": "pa.eu_us2026.016.g03",
+        "group_label": "Commodity cross-bucket correlations",
+        "relation": "equivalent_topic",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325au",
+              "EU:Article.325au:p1"
+            ],
+            "summary": "EU source nodes for commodity cross-bucket correlations."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.209:p59"
+            ],
+            "summary": "US source nodes for commodity cross-bucket correlations."
+          }
+        ],
+        "rationale": "The grouped nodes address commodity cross-bucket correlations with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.84
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2026",
+        "node_ids": [
+          "US_NPR_2026:§__.209",
+          "US_NPR_2026:§__.209:p1",
+          "US_NPR_2026:§__.209:p2",
+          "US_NPR_2026:§__.209:p3",
+          "US_NPR_2026:§__.209:formula1",
+          "US_NPR_2026:§__.209:p4",
+          "US_NPR_2026:§__.209:p5",
+          "US_NPR_2026:§__.209:p6",
+          "US_NPR_2026:§__.209:p7",
+          "US_NPR_2026:§__.209:p8",
+          "US_NPR_2026:§__.209:formula2",
+          "US_NPR_2026:§__.209:p9",
+          "US_NPR_2026:§__.209:p10",
+          "US_NPR_2026:§__.209:p11",
+          "US_NPR_2026:§__.209:p12",
+          "US_NPR_2026:§__.209:p13",
+          "US_NPR_2026:§__.209:p14",
+          "US_NPR_2026:§__.209:p15",
+          "US_NPR_2026:§__.209:p16",
+          "US_NPR_2026:§__.209:p17",
+          "US_NPR_2026:§__.209:p18",
+          "US_NPR_2026:§__.209:formula3",
+          "US_NPR_2026:§__.209:formula4",
+          "US_NPR_2026:§__.209:p19",
+          "US_NPR_2026:§__.209:p20",
+          "US_NPR_2026:§__.209:formula5",
+          "US_NPR_2026:§__.209:p21",
+          "US_NPR_2026:§__.209:formula6",
+          "US_NPR_2026:§__.209:p22",
+          "US_NPR_2026:§__.209:formula7",
+          "US_NPR_2026:§__.209:p23",
+          "US_NPR_2026:§__.209:formula8",
+          "US_NPR_2026:§__.209:formula9",
+          "US_NPR_2026:§__.209:formula10",
+          "US_NPR_2026:§__.209:formula11",
+          "US_NPR_2026:§__.209:p24",
+          "US_NPR_2026:§__.209:p25",
+          "US_NPR_2026:§__.209:formula12",
+          "US_NPR_2026:§__.209:p26",
+          "US_NPR_2026:§__.209:p27",
+          "US_NPR_2026:§__.209:formula13",
+          "US_NPR_2026:§__.209:formula14",
+          "US_NPR_2026:§__.209:p28",
+          "US_NPR_2026:§__.209:formula15",
+          "US_NPR_2026:§__.209:p29",
+          "US_NPR_2026:§__.209:formula16",
+          "US_NPR_2026:§__.209:formula17",
+          "US_NPR_2026:§__.209:formula18",
+          "US_NPR_2026:§__.209:p30",
+          "US_NPR_2026:§__.209:p31",
+          "US_NPR_2026:§__.209:formula19",
+          "US_NPR_2026:§__.209:p32",
+          "US_NPR_2026:§__.209:p33",
+          "US_NPR_2026:§__.209:formula20",
+          "US_NPR_2026:§__.209:formula21",
+          "US_NPR_2026:§__.209:p34",
+          "US_NPR_2026:§__.209:formula22",
+          "US_NPR_2026:§__.209:p35",
+          "US_NPR_2026:§__.209:p36",
+          "US_NPR_2026:§__.209:p37",
+          "US_NPR_2026:§__.209:formula23",
+          "US_NPR_2026:§__.209:p38",
+          "US_NPR_2026:§__.209:p39",
+          "US_NPR_2026:§__.209:p40",
+          "US_NPR_2026:§__.209:p41",
+          "US_NPR_2026:§__.209:p42",
+          "US_NPR_2026:§__.209:p43",
+          "US_NPR_2026:§__.209:p44",
+          "US_NPR_2026:§__.209:p45",
+          "US_NPR_2026:§__.209:p46",
+          "US_NPR_2026:§__.209:p47",
+          "US_NPR_2026:§__.209:p48",
+          "US_NPR_2026:§__.209:formula24",
+          "US_NPR_2026:§__.209:p49",
+          "US_NPR_2026:§__.209:p50",
+          "US_NPR_2026:§__.209:p51",
+          "US_NPR_2026:§__.209:p52",
+          "US_NPR_2026:§__.209:p53",
+          "US_NPR_2026:§__.209:p55",
+          "US_NPR_2026:§__.209:p56",
+          "US_NPR_2026:§__.209:formula25",
+          "US_NPR_2026:§__.209:p58",
+          "US_NPR_2026:§__.209:formula26",
+          "US_NPR_2026:§__.209:formula27",
+          "US_NPR_2026:§__.209:formula28",
+          "US_NPR_2026:§__.209:p60",
+          "US_NPR_2026:§__.209:p61",
+          "US_NPR_2026:§__.209:p62",
+          "US_NPR_2026:§__.209:p63",
+          "US_NPR_2026:§__.209:p64",
+          "US_NPR_2026:§__.209:p65",
+          "US_NPR_2026:§__.209:p66",
+          "US_NPR_2026:§__.209:p67",
+          "US_NPR_2026:§__.209:p68",
+          "US_NPR_2026:§__.209:formula29",
+          "US_NPR_2026:§__.209:p69",
+          "US_NPR_2026:§__.209:p70",
+          "US_NPR_2026:§__.209:formula30",
+          "US_NPR_2026:§__.209:formula31",
+          "US_NPR_2026:§__.209:p71",
+          "US_NPR_2026:§__.209:p72",
+          "US_NPR_2026:§__.209:p73",
+          "US_NPR_2026:§__.209:formula32",
+          "US_NPR_2026:§__.209:formula33",
+          "US_NPR_2026:§__.209:formula34",
+          "US_NPR_2026:§__.209:p74",
+          "US_NPR_2026:§__.209:p75",
+          "US_NPR_2026:§__.209:p76",
+          "US_NPR_2026:§__.209:p77",
+          "US_NPR_2026:§__.209:p78",
+          "US_NPR_2026:§__.209:p79",
+          "US_NPR_2026:§__.209:p80",
+          "US_NPR_2026:§__.209:p81",
+          "US_NPR_2026:§__.209:p82",
+          "US_NPR_2026:§__.209:p83",
+          "US_NPR_2026:§__.209:p84",
+          "US_NPR_2026:§__.209:p85",
+          "US_NPR_2026:§__.209:p86",
+          "US_NPR_2026:§__.209:p87",
+          "US_NPR_2026:§__.209:p88",
+          "US_NPR_2026:§__.209:p89",
+          "US_NPR_2026:§__.209:formula35",
+          "US_NPR_2026:§__.209:p90",
+          "US_NPR_2026:§__.209:p91",
+          "US_NPR_2026:§__.209:formula36",
+          "US_NPR_2026:§__.209:p92",
+          "US_NPR_2026:§__.209:p93",
+          "US_NPR_2026:§__.209:formula37",
+          "US_NPR_2026:§__.209:p94",
+          "US_NPR_2026:§__.209:p95",
+          "US_NPR_2026:§__.209:p96",
+          "US_NPR_2026:§__.209:formula38",
+          "US_NPR_2026:§__.209:p97",
+          "US_NPR_2026:§__.209:p98"
+        ],
+        "group_label": "Remaining section-specific detail",
+        "reason": "These nodes contain detail that is either jurisdiction-specific or aligns more naturally with another section-pair than with the selected reviewable groups for this bundle."
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2026.017",
+    "pair_key": "EU__US_NPR_2026",
+    "topic_label": "Foreign exchange risk weights and correlations",
+    "method": "alignment.progressive.llm_drill.v1",
+    "group_alignments": [
+      {
+        "group_id": "pa.eu_us2026.017.g01",
+        "group_label": "FX risk weights and currency treatment",
+        "relation": "partial_overlap",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325av",
+              "EU:Article.325av:p1",
+              "EU:Article.325av:p2",
+              "EU:Article.325av:p3",
+              "EU:Article.325av:p4",
+              "EU:Article.325av:p5"
+            ],
+            "summary": "EU source nodes for fx risk weights and currency treatment."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.209:p62"
+            ],
+            "summary": "US source nodes for fx risk weights and currency treatment."
+          }
+        ],
+        "rationale": "The grouped nodes address fx risk weights and currency treatment with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.79
+      },
+      {
+        "group_id": "pa.eu_us2026.017.g02",
+        "group_label": "FX cross-bucket correlations",
+        "relation": "equivalent_topic",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325aw",
+              "EU:Article.325aw:p1"
+            ],
+            "summary": "EU source nodes for fx cross-bucket correlations."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.209:p64"
+            ],
+            "summary": "US source nodes for fx cross-bucket correlations."
+          }
+        ],
+        "rationale": "The grouped nodes address fx cross-bucket correlations with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.84
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2026",
+        "node_ids": [
+          "US_NPR_2026:§__.209",
+          "US_NPR_2026:§__.209:p1",
+          "US_NPR_2026:§__.209:p2",
+          "US_NPR_2026:§__.209:p3",
+          "US_NPR_2026:§__.209:formula1",
+          "US_NPR_2026:§__.209:p4",
+          "US_NPR_2026:§__.209:p5",
+          "US_NPR_2026:§__.209:p6",
+          "US_NPR_2026:§__.209:p7",
+          "US_NPR_2026:§__.209:p8",
+          "US_NPR_2026:§__.209:formula2",
+          "US_NPR_2026:§__.209:p9",
+          "US_NPR_2026:§__.209:p10",
+          "US_NPR_2026:§__.209:p11",
+          "US_NPR_2026:§__.209:p12",
+          "US_NPR_2026:§__.209:p13",
+          "US_NPR_2026:§__.209:p14",
+          "US_NPR_2026:§__.209:p15",
+          "US_NPR_2026:§__.209:p16",
+          "US_NPR_2026:§__.209:p17",
+          "US_NPR_2026:§__.209:p18",
+          "US_NPR_2026:§__.209:formula3",
+          "US_NPR_2026:§__.209:formula4",
+          "US_NPR_2026:§__.209:p19",
+          "US_NPR_2026:§__.209:p20",
+          "US_NPR_2026:§__.209:formula5",
+          "US_NPR_2026:§__.209:p21",
+          "US_NPR_2026:§__.209:formula6",
+          "US_NPR_2026:§__.209:p22",
+          "US_NPR_2026:§__.209:formula7",
+          "US_NPR_2026:§__.209:p23",
+          "US_NPR_2026:§__.209:formula8",
+          "US_NPR_2026:§__.209:formula9",
+          "US_NPR_2026:§__.209:formula10",
+          "US_NPR_2026:§__.209:formula11",
+          "US_NPR_2026:§__.209:p24",
+          "US_NPR_2026:§__.209:p25",
+          "US_NPR_2026:§__.209:formula12",
+          "US_NPR_2026:§__.209:p26",
+          "US_NPR_2026:§__.209:p27",
+          "US_NPR_2026:§__.209:formula13",
+          "US_NPR_2026:§__.209:formula14",
+          "US_NPR_2026:§__.209:p28",
+          "US_NPR_2026:§__.209:formula15",
+          "US_NPR_2026:§__.209:p29",
+          "US_NPR_2026:§__.209:formula16",
+          "US_NPR_2026:§__.209:formula17",
+          "US_NPR_2026:§__.209:formula18",
+          "US_NPR_2026:§__.209:p30",
+          "US_NPR_2026:§__.209:p31",
+          "US_NPR_2026:§__.209:formula19",
+          "US_NPR_2026:§__.209:p32",
+          "US_NPR_2026:§__.209:p33",
+          "US_NPR_2026:§__.209:formula20",
+          "US_NPR_2026:§__.209:formula21",
+          "US_NPR_2026:§__.209:p34",
+          "US_NPR_2026:§__.209:formula22",
+          "US_NPR_2026:§__.209:p35",
+          "US_NPR_2026:§__.209:p36",
+          "US_NPR_2026:§__.209:p37",
+          "US_NPR_2026:§__.209:formula23",
+          "US_NPR_2026:§__.209:p38",
+          "US_NPR_2026:§__.209:p39",
+          "US_NPR_2026:§__.209:p40",
+          "US_NPR_2026:§__.209:p41",
+          "US_NPR_2026:§__.209:p42",
+          "US_NPR_2026:§__.209:p43",
+          "US_NPR_2026:§__.209:p44",
+          "US_NPR_2026:§__.209:p45",
+          "US_NPR_2026:§__.209:p46",
+          "US_NPR_2026:§__.209:p47",
+          "US_NPR_2026:§__.209:p48",
+          "US_NPR_2026:§__.209:formula24",
+          "US_NPR_2026:§__.209:p49",
+          "US_NPR_2026:§__.209:p50",
+          "US_NPR_2026:§__.209:p51",
+          "US_NPR_2026:§__.209:p52",
+          "US_NPR_2026:§__.209:p53",
+          "US_NPR_2026:§__.209:p54",
+          "US_NPR_2026:§__.209:p55",
+          "US_NPR_2026:§__.209:p56",
+          "US_NPR_2026:§__.209:formula25",
+          "US_NPR_2026:§__.209:p57",
+          "US_NPR_2026:§__.209:p58",
+          "US_NPR_2026:§__.209:formula26",
+          "US_NPR_2026:§__.209:formula27",
+          "US_NPR_2026:§__.209:formula28",
+          "US_NPR_2026:§__.209:p59",
+          "US_NPR_2026:§__.209:p60",
+          "US_NPR_2026:§__.209:p61",
+          "US_NPR_2026:§__.209:p63",
+          "US_NPR_2026:§__.209:p65",
+          "US_NPR_2026:§__.209:p66",
+          "US_NPR_2026:§__.209:p67",
+          "US_NPR_2026:§__.209:p68",
+          "US_NPR_2026:§__.209:formula29",
+          "US_NPR_2026:§__.209:p69",
+          "US_NPR_2026:§__.209:p70",
+          "US_NPR_2026:§__.209:formula30",
+          "US_NPR_2026:§__.209:formula31",
+          "US_NPR_2026:§__.209:p71",
+          "US_NPR_2026:§__.209:p72",
+          "US_NPR_2026:§__.209:p73",
+          "US_NPR_2026:§__.209:formula32",
+          "US_NPR_2026:§__.209:formula33",
+          "US_NPR_2026:§__.209:formula34",
+          "US_NPR_2026:§__.209:p74",
+          "US_NPR_2026:§__.209:p75",
+          "US_NPR_2026:§__.209:p76",
+          "US_NPR_2026:§__.209:p77",
+          "US_NPR_2026:§__.209:p78",
+          "US_NPR_2026:§__.209:p79",
+          "US_NPR_2026:§__.209:p80",
+          "US_NPR_2026:§__.209:p81",
+          "US_NPR_2026:§__.209:p82",
+          "US_NPR_2026:§__.209:p83",
+          "US_NPR_2026:§__.209:p84",
+          "US_NPR_2026:§__.209:p85",
+          "US_NPR_2026:§__.209:p86",
+          "US_NPR_2026:§__.209:p87",
+          "US_NPR_2026:§__.209:p88",
+          "US_NPR_2026:§__.209:p89",
+          "US_NPR_2026:§__.209:formula35",
+          "US_NPR_2026:§__.209:p90",
+          "US_NPR_2026:§__.209:p91",
+          "US_NPR_2026:§__.209:formula36",
+          "US_NPR_2026:§__.209:p92",
+          "US_NPR_2026:§__.209:p93",
+          "US_NPR_2026:§__.209:formula37",
+          "US_NPR_2026:§__.209:p94",
+          "US_NPR_2026:§__.209:p95",
+          "US_NPR_2026:§__.209:p96",
+          "US_NPR_2026:§__.209:formula38",
+          "US_NPR_2026:§__.209:p97",
+          "US_NPR_2026:§__.209:p98"
+        ],
+        "group_label": "Remaining section-specific detail",
+        "reason": "These nodes contain detail that is either jurisdiction-specific or aligns more naturally with another section-pair than with the selected reviewable groups for this bundle."
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2026.018",
+    "pair_key": "EU__US_NPR_2026",
+    "topic_label": "Vega and curvature risk weights and correlations",
+    "method": "alignment.progressive.llm_drill.v1",
+    "group_alignments": [
+      {
+        "group_id": "pa.eu_us2026.018.g01",
+        "group_label": "Vega risk weights",
+        "relation": "partial_overlap",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325ax",
+              "EU:Article.325ax:p1",
+              "EU:Article.325ax:p2",
+              "EU:Article.325ax:p3",
+              "EU:Article.325ax:p4",
+              "EU:Article.325ax:p5"
+            ],
+            "summary": "EU source nodes for vega risk weights."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.209:p65"
+            ],
+            "summary": "US source nodes for vega risk weights."
+          }
+        ],
+        "rationale": "The grouped nodes address vega risk weights with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.78
+      },
+      {
+        "group_id": "pa.eu_us2026.018.g02",
+        "group_label": "Vega correlation parameters",
+        "relation": "partial_overlap",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325ay",
+              "EU:Article.325ay:p1",
+              "EU:Article.325ay:p2",
+              "EU:Article.325ay:p3",
+              "EU:Article.325ay:p4",
+              "EU:Article.325ay:p5"
+            ],
+            "summary": "EU source nodes for vega correlation parameters."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.209:p69"
+            ],
+            "summary": "US source nodes for vega correlation parameters."
+          }
+        ],
+        "rationale": "The grouped nodes address vega correlation parameters with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.82
+      },
+      {
+        "group_id": "pa.eu_us2026.018.g03",
+        "group_label": "US curvature parameters in same section",
+        "relation": "related_topic",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [],
+            "summary": "EU source nodes for us curvature parameters in same section."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.209:p76"
+            ],
+            "summary": "US source nodes for us curvature parameters in same section."
+          }
+        ],
+        "rationale": "The grouped nodes address us curvature parameters in same section with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.55
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2026",
+        "node_ids": [
+          "US_NPR_2026:§__.209",
+          "US_NPR_2026:§__.209:p1",
+          "US_NPR_2026:§__.209:p2",
+          "US_NPR_2026:§__.209:p3",
+          "US_NPR_2026:§__.209:formula1",
+          "US_NPR_2026:§__.209:p4",
+          "US_NPR_2026:§__.209:p5",
+          "US_NPR_2026:§__.209:p6",
+          "US_NPR_2026:§__.209:p7",
+          "US_NPR_2026:§__.209:p8",
+          "US_NPR_2026:§__.209:formula2",
+          "US_NPR_2026:§__.209:p9",
+          "US_NPR_2026:§__.209:p10",
+          "US_NPR_2026:§__.209:p11",
+          "US_NPR_2026:§__.209:p12",
+          "US_NPR_2026:§__.209:p13",
+          "US_NPR_2026:§__.209:p14",
+          "US_NPR_2026:§__.209:p15",
+          "US_NPR_2026:§__.209:p16",
+          "US_NPR_2026:§__.209:p17",
+          "US_NPR_2026:§__.209:p18",
+          "US_NPR_2026:§__.209:formula3",
+          "US_NPR_2026:§__.209:formula4",
+          "US_NPR_2026:§__.209:p19",
+          "US_NPR_2026:§__.209:p20",
+          "US_NPR_2026:§__.209:formula5",
+          "US_NPR_2026:§__.209:p21",
+          "US_NPR_2026:§__.209:formula6",
+          "US_NPR_2026:§__.209:p22",
+          "US_NPR_2026:§__.209:formula7",
+          "US_NPR_2026:§__.209:p23",
+          "US_NPR_2026:§__.209:formula8",
+          "US_NPR_2026:§__.209:formula9",
+          "US_NPR_2026:§__.209:formula10",
+          "US_NPR_2026:§__.209:formula11",
+          "US_NPR_2026:§__.209:p24",
+          "US_NPR_2026:§__.209:p25",
+          "US_NPR_2026:§__.209:formula12",
+          "US_NPR_2026:§__.209:p26",
+          "US_NPR_2026:§__.209:p27",
+          "US_NPR_2026:§__.209:formula13",
+          "US_NPR_2026:§__.209:formula14",
+          "US_NPR_2026:§__.209:p28",
+          "US_NPR_2026:§__.209:formula15",
+          "US_NPR_2026:§__.209:p29",
+          "US_NPR_2026:§__.209:formula16",
+          "US_NPR_2026:§__.209:formula17",
+          "US_NPR_2026:§__.209:formula18",
+          "US_NPR_2026:§__.209:p30",
+          "US_NPR_2026:§__.209:p31",
+          "US_NPR_2026:§__.209:formula19",
+          "US_NPR_2026:§__.209:p32",
+          "US_NPR_2026:§__.209:p33",
+          "US_NPR_2026:§__.209:formula20",
+          "US_NPR_2026:§__.209:formula21",
+          "US_NPR_2026:§__.209:p34",
+          "US_NPR_2026:§__.209:formula22",
+          "US_NPR_2026:§__.209:p35",
+          "US_NPR_2026:§__.209:p36",
+          "US_NPR_2026:§__.209:p37",
+          "US_NPR_2026:§__.209:formula23",
+          "US_NPR_2026:§__.209:p38",
+          "US_NPR_2026:§__.209:p39",
+          "US_NPR_2026:§__.209:p40",
+          "US_NPR_2026:§__.209:p41",
+          "US_NPR_2026:§__.209:p42",
+          "US_NPR_2026:§__.209:p43",
+          "US_NPR_2026:§__.209:p44",
+          "US_NPR_2026:§__.209:p45",
+          "US_NPR_2026:§__.209:p46",
+          "US_NPR_2026:§__.209:p47",
+          "US_NPR_2026:§__.209:p48",
+          "US_NPR_2026:§__.209:formula24",
+          "US_NPR_2026:§__.209:p49",
+          "US_NPR_2026:§__.209:p50",
+          "US_NPR_2026:§__.209:p51",
+          "US_NPR_2026:§__.209:p52",
+          "US_NPR_2026:§__.209:p53",
+          "US_NPR_2026:§__.209:p54",
+          "US_NPR_2026:§__.209:p55",
+          "US_NPR_2026:§__.209:p56",
+          "US_NPR_2026:§__.209:formula25",
+          "US_NPR_2026:§__.209:p57",
+          "US_NPR_2026:§__.209:p58",
+          "US_NPR_2026:§__.209:formula26",
+          "US_NPR_2026:§__.209:formula27",
+          "US_NPR_2026:§__.209:formula28",
+          "US_NPR_2026:§__.209:p59",
+          "US_NPR_2026:§__.209:p60",
+          "US_NPR_2026:§__.209:p61",
+          "US_NPR_2026:§__.209:p62",
+          "US_NPR_2026:§__.209:p63",
+          "US_NPR_2026:§__.209:p64",
+          "US_NPR_2026:§__.209:p66",
+          "US_NPR_2026:§__.209:p67",
+          "US_NPR_2026:§__.209:p68",
+          "US_NPR_2026:§__.209:formula29",
+          "US_NPR_2026:§__.209:p70",
+          "US_NPR_2026:§__.209:formula30",
+          "US_NPR_2026:§__.209:formula31",
+          "US_NPR_2026:§__.209:p71",
+          "US_NPR_2026:§__.209:p72",
+          "US_NPR_2026:§__.209:p73",
+          "US_NPR_2026:§__.209:formula32",
+          "US_NPR_2026:§__.209:formula33",
+          "US_NPR_2026:§__.209:formula34",
+          "US_NPR_2026:§__.209:p74",
+          "US_NPR_2026:§__.209:p75",
+          "US_NPR_2026:§__.209:p77",
+          "US_NPR_2026:§__.209:p78",
+          "US_NPR_2026:§__.209:p79",
+          "US_NPR_2026:§__.209:p80",
+          "US_NPR_2026:§__.209:p81",
+          "US_NPR_2026:§__.209:p82",
+          "US_NPR_2026:§__.209:p83",
+          "US_NPR_2026:§__.209:p84",
+          "US_NPR_2026:§__.209:p85",
+          "US_NPR_2026:§__.209:p86",
+          "US_NPR_2026:§__.209:p87",
+          "US_NPR_2026:§__.209:p88",
+          "US_NPR_2026:§__.209:p89",
+          "US_NPR_2026:§__.209:formula35",
+          "US_NPR_2026:§__.209:p90",
+          "US_NPR_2026:§__.209:p91",
+          "US_NPR_2026:§__.209:formula36",
+          "US_NPR_2026:§__.209:p92",
+          "US_NPR_2026:§__.209:p93",
+          "US_NPR_2026:§__.209:formula37",
+          "US_NPR_2026:§__.209:p94",
+          "US_NPR_2026:§__.209:p95",
+          "US_NPR_2026:§__.209:p96",
+          "US_NPR_2026:§__.209:formula38",
+          "US_NPR_2026:§__.209:p97",
+          "US_NPR_2026:§__.209:p98"
+        ],
+        "group_label": "Remaining section-specific detail",
+        "reason": "These nodes contain detail that is either jurisdiction-specific or aligns more naturally with another section-pair than with the selected reviewable groups for this bundle."
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2026.019",
+    "pair_key": "EU__US_NPR_2026",
+    "topic_label": "IMA permission and operational requirements",
+    "method": "alignment.progressive.llm_drill.v1",
+    "group_alignments": [
+      {
+        "group_id": "pa.eu_us2026.019.g01",
+        "group_label": "IMA permission and desk eligibility",
+        "relation": "partial_overlap",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325az:p1",
+              "EU:Article.325az:p2"
+            ],
+            "summary": "EU source nodes for ima permission and desk eligibility."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.212:p1",
+              "US_NPR_2026:§__.212:p4",
+              "US_NPR_2026:§__.212:p20"
+            ],
+            "summary": "US source nodes for ima permission and desk eligibility."
+          }
+        ],
+        "rationale": "The grouped nodes address ima permission and desk eligibility with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.78
+      },
+      {
+        "group_id": "pa.eu_us2026.019.g02",
+        "group_label": "Loss of eligibility and fallback treatment",
+        "relation": "partial_overlap",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325az:p5",
+              "EU:Article.325az:p7"
+            ],
+            "summary": "EU source nodes for loss of eligibility and fallback treatment."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.212:p17",
+              "US_NPR_2026:§__.212:p19",
+              "US_NPR_2026:§__.212:p36"
+            ],
+            "summary": "US source nodes for loss of eligibility and fallback treatment."
+          }
+        ],
+        "rationale": "The grouped nodes address loss of eligibility and fallback treatment with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.77
+      },
+      {
+        "group_id": "pa.eu_us2026.019.g03",
+        "group_label": "Model changes and supervisory approval",
+        "relation": "partial_overlap",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325az:p8"
+            ],
+            "summary": "EU source nodes for model changes and supervisory approval."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.212:p25"
+            ],
+            "summary": "US source nodes for model changes and supervisory approval."
+          }
+        ],
+        "rationale": "The grouped nodes address model changes and supervisory approval with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.68
+      },
+      {
+        "group_id": "pa.eu_us2026.019.g04",
+        "group_label": "Model-based capital formula components",
+        "relation": "partial_overlap",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325ba",
+              "EU:Article.325ba:p1",
+              "EU:Article.325ba:p2",
+              "EU:Article.325ba:p3",
+              "EU:Article.325ba:p4",
+              "EU:Article.325ba:p5"
+            ],
+            "summary": "EU source nodes for model-based capital formula components."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.212:p20"
+            ],
+            "summary": "US source nodes for model-based capital formula components."
+          }
+        ],
+        "rationale": "The grouped nodes address model-based capital formula components with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.7
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "EU",
+        "node_ids": [
+          "EU:Article.325az",
+          "EU:Article.325az:p3",
+          "EU:Article.325az:p4",
+          "EU:Article.325az:p6",
+          "EU:Article.325az:p9",
+          "EU:Article.325az:p10",
+          "EU:Article.325az:p11",
+          "EU:Article.325az:p12",
+          "EU:Article.325az:p13",
+          "EU:Article.325az:p14",
+          "EU:Article.325az:p15",
+          "EU:Article.325az:p16",
+          "EU:Article.325az:p17"
+        ],
+        "group_label": "Remaining section-specific detail",
+        "reason": "These nodes contain detail that is either jurisdiction-specific or aligns more naturally with another section-pair than with the selected reviewable groups for this bundle."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "node_ids": [
+          "US_NPR_2026:§__.212",
+          "US_NPR_2026:§__.212:p2",
+          "US_NPR_2026:§__.212:p3",
+          "US_NPR_2026:§__.212:p5",
+          "US_NPR_2026:§__.212:p6",
+          "US_NPR_2026:§__.212:p7",
+          "US_NPR_2026:§__.212:p8",
+          "US_NPR_2026:§__.212:p9",
+          "US_NPR_2026:§__.212:p10",
+          "US_NPR_2026:§__.212:p11",
+          "US_NPR_2026:§__.212:p12",
+          "US_NPR_2026:§__.212:p13",
+          "US_NPR_2026:§__.212:p14",
+          "US_NPR_2026:§__.212:p15",
+          "US_NPR_2026:§__.212:p16",
+          "US_NPR_2026:§__.212:p18",
+          "US_NPR_2026:§__.212:p21",
+          "US_NPR_2026:§__.212:p22",
+          "US_NPR_2026:§__.212:p23",
+          "US_NPR_2026:§__.212:p24",
+          "US_NPR_2026:§__.212:p26",
+          "US_NPR_2026:§__.212:p27",
+          "US_NPR_2026:§__.212:p28",
+          "US_NPR_2026:§__.212:p29",
+          "US_NPR_2026:§__.212:p30",
+          "US_NPR_2026:§__.212:p31",
+          "US_NPR_2026:§__.212:p32",
+          "US_NPR_2026:§__.212:p33",
+          "US_NPR_2026:§__.212:p34",
+          "US_NPR_2026:§__.212:p35"
+        ],
+        "group_label": "Remaining section-specific detail",
+        "reason": "These nodes contain detail that is either jurisdiction-specific or aligns more naturally with another section-pair than with the selected reviewable groups for this bundle."
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2026.020",
+    "pair_key": "EU__US_NPR_2026",
+    "topic_label": "Expected shortfall risk measure and calculation",
+    "method": "alignment.progressive.llm_drill.v1",
+    "group_alignments": [
+      {
+        "group_id": "pa.eu_us2026.020.g01",
+        "group_label": "Expected shortfall measure",
+        "relation": "equivalent_topic",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325bb",
+              "EU:Article.325bb:p1",
+              "EU:Article.325bb:p2",
+              "EU:Article.325bb:p3",
+              "EU:Article.325bb:p4"
+            ],
+            "summary": "EU source nodes for expected shortfall measure."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.215:p1",
+              "US_NPR_2026:§__.215:p2",
+              "US_NPR_2026:§__.215:p3",
+              "US_NPR_2026:§__.215:p4",
+              "US_NPR_2026:§__.215:p5"
+            ],
+            "summary": "US source nodes for expected shortfall measure."
+          }
+        ],
+        "rationale": "The grouped nodes address expected shortfall measure with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.82
+      },
+      {
+        "group_id": "pa.eu_us2026.020.g02",
+        "group_label": "Partial expected shortfall and calibration",
+        "relation": "partial_overlap",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325bc:p1",
+              "EU:Article.325bc:p2",
+              "EU:Article.325bc:p3",
+              "EU:Article.325bc:p4",
+              "EU:Article.325bc:p5"
+            ],
+            "summary": "EU source nodes for partial expected shortfall and calibration."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.215:p7",
+              "US_NPR_2026:§__.215:p19",
+              "US_NPR_2026:§__.215:p24"
+            ],
+            "summary": "US source nodes for partial expected shortfall and calibration."
+          }
+        ],
+        "rationale": "The grouped nodes address partial expected shortfall and calibration with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.76
+      },
+      {
+        "group_id": "pa.eu_us2026.020.g03",
+        "group_label": "IMCC aggregation",
+        "relation": "partial_overlap",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325bb:p3"
+            ],
+            "summary": "EU source nodes for imcc aggregation."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.215:p35"
+            ],
+            "summary": "US source nodes for imcc aggregation."
+          }
+        ],
+        "rationale": "The grouped nodes address imcc aggregation with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.72
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "EU",
+        "node_ids": [
+          "EU:Article.325bc",
+          "EU:Article.325bc:p6",
+          "EU:Article.325bc:p7",
+          "EU:Article.325bc:p8"
+        ],
+        "group_label": "Remaining section-specific detail",
+        "reason": "These nodes contain detail that is either jurisdiction-specific or aligns more naturally with another section-pair than with the selected reviewable groups for this bundle."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "node_ids": [
+          "US_NPR_2026:§__.215",
+          "US_NPR_2026:§__.215:formula1",
+          "US_NPR_2026:§__.215:formula2",
+          "US_NPR_2026:§__.215:p6",
+          "US_NPR_2026:§__.215:p8",
+          "US_NPR_2026:§__.215:p9",
+          "US_NPR_2026:§__.215:p10",
+          "US_NPR_2026:§__.215:p11",
+          "US_NPR_2026:§__.215:p12",
+          "US_NPR_2026:§__.215:p13",
+          "US_NPR_2026:§__.215:p14",
+          "US_NPR_2026:§__.215:p15",
+          "US_NPR_2026:§__.215:formula3",
+          "US_NPR_2026:§__.215:p16",
+          "US_NPR_2026:§__.215:p17",
+          "US_NPR_2026:§__.215:p18",
+          "US_NPR_2026:§__.215:p20",
+          "US_NPR_2026:§__.215:p21",
+          "US_NPR_2026:§__.215:p22",
+          "US_NPR_2026:§__.215:p23",
+          "US_NPR_2026:§__.215:formula4",
+          "US_NPR_2026:§__.215:p25",
+          "US_NPR_2026:§__.215:p26",
+          "US_NPR_2026:§__.215:p27",
+          "US_NPR_2026:§__.215:p28",
+          "US_NPR_2026:§__.215:p29",
+          "US_NPR_2026:§__.215:p30",
+          "US_NPR_2026:§__.215:p31",
+          "US_NPR_2026:§__.215:p32",
+          "US_NPR_2026:§__.215:p33",
+          "US_NPR_2026:§__.215:p34",
+          "US_NPR_2026:§__.215:formula5",
+          "US_NPR_2026:§__.215:p36",
+          "US_NPR_2026:§__.215:p37",
+          "US_NPR_2026:§__.215:p38",
+          "US_NPR_2026:§__.215:p39",
+          "US_NPR_2026:§__.215:formula6",
+          "US_NPR_2026:§__.215:p40",
+          "US_NPR_2026:§__.215:p41",
+          "US_NPR_2026:§__.215:p42",
+          "US_NPR_2026:§__.215:p43",
+          "US_NPR_2026:§__.215:p44",
+          "US_NPR_2026:§__.215:p45",
+          "US_NPR_2026:§__.215:p46",
+          "US_NPR_2026:§__.215:p47",
+          "US_NPR_2026:§__.215:p48",
+          "US_NPR_2026:§__.215:formula7"
+        ],
+        "group_label": "Remaining section-specific detail",
+        "reason": "These nodes contain detail that is either jurisdiction-specific or aligns more naturally with another section-pair than with the selected reviewable groups for this bundle."
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2026.021",
+    "pair_key": "EU__US_NPR_2026",
+    "topic_label": "Liquidity horizons and modellability assessment",
+    "method": "alignment.progressive.llm_drill.v1",
+    "group_alignments": [
+      {
+        "group_id": "pa.eu_us2026.021.g01",
+        "group_label": "Risk factor identification",
+        "relation": "partial_overlap",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325be:p1"
+            ],
+            "summary": "EU source nodes for risk factor identification."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.214:p1"
+            ],
+            "summary": "US source nodes for risk factor identification."
+          }
+        ],
+        "rationale": "The grouped nodes address risk factor identification with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.66
+      },
+      {
+        "group_id": "pa.eu_us2026.021.g02",
+        "group_label": "Liquidity horizon mapping",
+        "relation": "partial_overlap",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325bd",
+              "EU:Article.325bd:p1",
+              "EU:Article.325bd:p2",
+              "EU:Article.325bd:p3",
+              "EU:Article.325bd:p4",
+              "EU:Article.325bd:p5",
+              "EU:Article.325bd:p6",
+              "EU:Article.325bd:p7",
+              "EU:Article.325bd:p8",
+              "EU:Article.325bd:p9",
+              "EU:Article.325bd:p10",
+              "EU:Article.325bd:p11"
+            ],
+            "summary": "EU source nodes for liquidity horizon mapping."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [],
+            "summary": "US source nodes for liquidity horizon mapping."
+          }
+        ],
+        "rationale": "The grouped nodes address liquidity horizon mapping with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.78
+      },
+      {
+        "group_id": "pa.eu_us2026.021.g03",
+        "group_label": "Modellability classification",
+        "relation": "partial_overlap",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325be:p1",
+              "EU:Article.325be:p4"
+            ],
+            "summary": "EU source nodes for modellability classification."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.214:p5"
+            ],
+            "summary": "US source nodes for modellability classification."
+          }
+        ],
+        "rationale": "The grouped nodes address modellability classification with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.72
+      },
+      {
+        "group_id": "pa.eu_us2026.021.g04",
+        "group_label": "Data quality and real price observations",
+        "relation": "partial_overlap",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325be:p2",
+              "EU:Article.325be:p3"
+            ],
+            "summary": "EU source nodes for data quality and real price observations."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.214:p9",
+              "US_NPR_2026:§__.214:p20"
+            ],
+            "summary": "US source nodes for data quality and real price observations."
+          }
+        ],
+        "rationale": "The grouped nodes address data quality and real price observations with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.68
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "EU",
+        "node_ids": [
+          "EU:Article.325be",
+          "EU:Article.325be:p5",
+          "EU:Article.325be:p6",
+          "EU:Article.325be:p7",
+          "EU:Article.325be:p8"
+        ],
+        "group_label": "Remaining section-specific detail",
+        "reason": "These nodes contain detail that is either jurisdiction-specific or aligns more naturally with another section-pair than with the selected reviewable groups for this bundle."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "node_ids": [
+          "US_NPR_2026:§__.214",
+          "US_NPR_2026:§__.214:p2",
+          "US_NPR_2026:§__.214:p3",
+          "US_NPR_2026:§__.214:p4",
+          "US_NPR_2026:§__.214:p6",
+          "US_NPR_2026:§__.214:p7",
+          "US_NPR_2026:§__.214:p8",
+          "US_NPR_2026:§__.214:p10",
+          "US_NPR_2026:§__.214:p11",
+          "US_NPR_2026:§__.214:p12",
+          "US_NPR_2026:§__.214:p13",
+          "US_NPR_2026:§__.214:p14",
+          "US_NPR_2026:§__.214:p15",
+          "US_NPR_2026:§__.214:p16",
+          "US_NPR_2026:§__.214:p17",
+          "US_NPR_2026:§__.214:p18",
+          "US_NPR_2026:§__.214:p19",
+          "US_NPR_2026:§__.214:p21",
+          "US_NPR_2026:§__.214:p22",
+          "US_NPR_2026:§__.214:p23",
+          "US_NPR_2026:§__.214:p24",
+          "US_NPR_2026:§__.214:p25",
+          "US_NPR_2026:§__.214:p26",
+          "US_NPR_2026:§__.214:p27",
+          "US_NPR_2026:§__.214:p28",
+          "US_NPR_2026:§__.214:p29",
+          "US_NPR_2026:§__.214:p30",
+          "US_NPR_2026:§__.214:p31",
+          "US_NPR_2026:§__.214:p32",
+          "US_NPR_2026:§__.214:p33",
+          "US_NPR_2026:§__.214:p34",
+          "US_NPR_2026:§__.214:p35",
+          "US_NPR_2026:§__.214:p36",
+          "US_NPR_2026:§__.214:p37",
+          "US_NPR_2026:§__.214:formula1",
+          "US_NPR_2026:§__.214:p38",
+          "US_NPR_2026:§__.214:p39",
+          "US_NPR_2026:§__.214:p40",
+          "US_NPR_2026:§__.214:p41",
+          "US_NPR_2026:§__.214:p42",
+          "US_NPR_2026:§__.214:p43",
+          "US_NPR_2026:§__.214:p44",
+          "US_NPR_2026:§__.214:p45"
+        ],
+        "group_label": "Remaining section-specific detail",
+        "reason": "These nodes contain detail that is either jurisdiction-specific or aligns more naturally with another section-pair than with the selected reviewable groups for this bundle."
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2026.022",
+    "pair_key": "EU__US_NPR_2026",
+    "topic_label": "Backtesting and profit-and-loss attribution requirements",
+    "method": "alignment.progressive.llm_drill.v1",
+    "group_alignments": [
+      {
+        "group_id": "pa.eu_us2026.022.g01",
+        "group_label": "Backtesting exceptions and data",
+        "relation": "partial_overlap",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325bf:p1",
+              "EU:Article.325bf:p2",
+              "EU:Article.325bf:p3",
+              "EU:Article.325bf:p4"
+            ],
+            "summary": "EU source nodes for backtesting exceptions and data."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.213:p1",
+              "US_NPR_2026:§__.213:p2",
+              "US_NPR_2026:§__.213:p8"
+            ],
+            "summary": "US source nodes for backtesting exceptions and data."
+          }
+        ],
+        "rationale": "The grouped nodes address backtesting exceptions and data with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.82
+      },
+      {
+        "group_id": "pa.eu_us2026.022.g02",
+        "group_label": "Backtesting consequences",
+        "relation": "partial_overlap",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325bf:p5",
+              "EU:Article.325bf:p6",
+              "EU:Article.325bf:p9",
+              "EU:Article.325bf:p10"
+            ],
+            "summary": "EU source nodes for backtesting consequences."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.213:p9",
+              "US_NPR_2026:§__.213:p13"
+            ],
+            "summary": "US source nodes for backtesting consequences."
+          }
+        ],
+        "rationale": "The grouped nodes address backtesting consequences with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.72
+      },
+      {
+        "group_id": "pa.eu_us2026.022.g03",
+        "group_label": "PLA testing",
+        "relation": "partial_overlap",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325bg",
+              "EU:Article.325bg:p1",
+              "EU:Article.325bg:p2",
+              "EU:Article.325bg:p3",
+              "EU:Article.325bg:p4",
+              "EU:Article.325bg:p5",
+              "EU:Article.325bg:p6"
+            ],
+            "summary": "EU source nodes for pla testing."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.213:p16",
+              "US_NPR_2026:§__.213:p20",
+              "US_NPR_2026:§__.213:p24",
+              "US_NPR_2026:§__.213:p31"
+            ],
+            "summary": "US source nodes for pla testing."
+          }
+        ],
+        "rationale": "The grouped nodes address pla testing with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.8
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "EU",
+        "node_ids": [
+          "EU:Article.325bf",
+          "EU:Article.325bf:p7",
+          "EU:Article.325bf:p8",
+          "EU:Article.325bf:p11",
+          "EU:Article.325bf:p12",
+          "EU:Article.325bf:p13",
+          "EU:Article.325bf:p14",
+          "EU:Article.325bf:p15",
+          "EU:Article.325bf:p16"
+        ],
+        "group_label": "Remaining section-specific detail",
+        "reason": "These nodes contain detail that is either jurisdiction-specific or aligns more naturally with another section-pair than with the selected reviewable groups for this bundle."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "node_ids": [
+          "US_NPR_2026:§__.213",
+          "US_NPR_2026:§__.213:p3",
+          "US_NPR_2026:§__.213:p4",
+          "US_NPR_2026:§__.213:p5",
+          "US_NPR_2026:§__.213:p6",
+          "US_NPR_2026:§__.213:p7",
+          "US_NPR_2026:§__.213:p10",
+          "US_NPR_2026:§__.213:p11",
+          "US_NPR_2026:§__.213:p12",
+          "US_NPR_2026:§__.213:p14",
+          "US_NPR_2026:§__.213:p15",
+          "US_NPR_2026:§__.213:p17",
+          "US_NPR_2026:§__.213:p18",
+          "US_NPR_2026:§__.213:p19",
+          "US_NPR_2026:§__.213:p21",
+          "US_NPR_2026:§__.213:p22",
+          "US_NPR_2026:§__.213:p23",
+          "US_NPR_2026:§__.213:formula1",
+          "US_NPR_2026:§__.213:p25",
+          "US_NPR_2026:§__.213:p26",
+          "US_NPR_2026:§__.213:p27",
+          "US_NPR_2026:§__.213:p28",
+          "US_NPR_2026:§__.213:p29",
+          "US_NPR_2026:§__.213:p30",
+          "US_NPR_2026:§__.213:formula2"
+        ],
+        "group_label": "Remaining section-specific detail",
+        "reason": "These nodes contain detail that is either jurisdiction-specific or aligns more naturally with another section-pair than with the selected reviewable groups for this bundle."
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2026.023",
+    "pair_key": "EU__US_NPR_2026",
+    "topic_label": "Qualitative requirements and internal validation for IMA",
+    "method": "alignment.progressive.llm_drill.v1",
+    "group_alignments": [
+      {
+        "group_id": "pa.eu_us2026.023.g01",
+        "group_label": "Internal model risk measurement standards",
+        "relation": "partial_overlap",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325bh",
+              "EU:Article.325bh:p1",
+              "EU:Article.325bh:p2"
+            ],
+            "summary": "EU source nodes for internal model risk measurement standards."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.212:p20",
+              "US_NPR_2026:§__.212:p21"
+            ],
+            "summary": "US source nodes for internal model risk measurement standards."
+          }
+        ],
+        "rationale": "The grouped nodes address internal model risk measurement standards with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.72
+      },
+      {
+        "group_id": "pa.eu_us2026.023.g02",
+        "group_label": "Qualitative governance and review",
+        "relation": "partial_overlap",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325bi",
+              "EU:Article.325bi:p1",
+              "EU:Article.325bi:p2",
+              "EU:Article.325bi:p3",
+              "EU:Article.325bi:p4",
+              "EU:Article.325bi:p5"
+            ],
+            "summary": "EU source nodes for qualitative governance and review."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.212:p28",
+              "US_NPR_2026:§__.212:p29"
+            ],
+            "summary": "US source nodes for qualitative governance and review."
+          }
+        ],
+        "rationale": "The grouped nodes address qualitative governance and review with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.68
+      },
+      {
+        "group_id": "pa.eu_us2026.023.g03",
+        "group_label": "Internal validation",
+        "relation": "partial_overlap",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325bj",
+              "EU:Article.325bj:p1",
+              "EU:Article.325bj:p2",
+              "EU:Article.325bj:p3"
+            ],
+            "summary": "EU source nodes for internal validation."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.212:p30"
+            ],
+            "summary": "US source nodes for internal validation."
+          }
+        ],
+        "rationale": "The grouped nodes address internal validation with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.82
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2026",
+        "node_ids": [
+          "US_NPR_2026:§__.212",
+          "US_NPR_2026:§__.212:p1",
+          "US_NPR_2026:§__.212:p2",
+          "US_NPR_2026:§__.212:p3",
+          "US_NPR_2026:§__.212:p4",
+          "US_NPR_2026:§__.212:p5",
+          "US_NPR_2026:§__.212:p6",
+          "US_NPR_2026:§__.212:p7",
+          "US_NPR_2026:§__.212:p8",
+          "US_NPR_2026:§__.212:p9",
+          "US_NPR_2026:§__.212:p10",
+          "US_NPR_2026:§__.212:p11",
+          "US_NPR_2026:§__.212:p12",
+          "US_NPR_2026:§__.212:p13",
+          "US_NPR_2026:§__.212:p14",
+          "US_NPR_2026:§__.212:p15",
+          "US_NPR_2026:§__.212:p16",
+          "US_NPR_2026:§__.212:p17",
+          "US_NPR_2026:§__.212:p18",
+          "US_NPR_2026:§__.212:p19",
+          "US_NPR_2026:§__.212:p22",
+          "US_NPR_2026:§__.212:p23",
+          "US_NPR_2026:§__.212:p24",
+          "US_NPR_2026:§__.212:p25",
+          "US_NPR_2026:§__.212:p26",
+          "US_NPR_2026:§__.212:p27",
+          "US_NPR_2026:§__.212:p31",
+          "US_NPR_2026:§__.212:p32",
+          "US_NPR_2026:§__.212:p33",
+          "US_NPR_2026:§__.212:p34",
+          "US_NPR_2026:§__.212:p35",
+          "US_NPR_2026:§__.212:p36"
+        ],
+        "group_label": "Remaining section-specific detail",
+        "reason": "These nodes contain detail that is either jurisdiction-specific or aligns more naturally with another section-pair than with the selected reviewable groups for this bundle."
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2026.024",
+    "pair_key": "EU__US_NPR_2026",
+    "topic_label": "Stress scenario risk measure for non-modellable risk factors",
+    "method": "alignment.progressive.llm_drill.v1",
+    "group_alignments": [
+      {
+        "group_id": "pa.eu_us2026.024.g01",
+        "group_label": "Stress scenario risk measure for NMRFs",
+        "relation": "equivalent_topic",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325bk:p1",
+              "EU:Article.325bk:p2"
+            ],
+            "summary": "EU source nodes for stress scenario risk measure for nmrfs."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.215:p40",
+              "US_NPR_2026:§__.215:p41",
+              "US_NPR_2026:§__.215:p48"
+            ],
+            "summary": "US source nodes for stress scenario risk measure for nmrfs."
+          }
+        ],
+        "rationale": "The grouped nodes address stress scenario risk measure for nmrfs with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.84
+      },
+      {
+        "group_id": "pa.eu_us2026.024.g02",
+        "group_label": "Scenario calibration and supervisory standards",
+        "relation": "partial_overlap",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325bk:p3",
+              "EU:Article.325bk:p4"
+            ],
+            "summary": "EU source nodes for scenario calibration and supervisory standards."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.215:p42",
+              "US_NPR_2026:§__.215:p43",
+              "US_NPR_2026:§__.215:p44",
+              "US_NPR_2026:§__.215:p45",
+              "US_NPR_2026:§__.215:p46",
+              "US_NPR_2026:§__.215:p47"
+            ],
+            "summary": "US source nodes for scenario calibration and supervisory standards."
+          }
+        ],
+        "rationale": "The grouped nodes address scenario calibration and supervisory standards with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.7
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "EU",
+        "node_ids": [
+          "EU:Article.325bk",
+          "EU:Article.325bk:p5",
+          "EU:Article.325bk:p6"
+        ],
+        "group_label": "Remaining section-specific detail",
+        "reason": "These nodes contain detail that is either jurisdiction-specific or aligns more naturally with another section-pair than with the selected reviewable groups for this bundle."
+      },
+      {
+        "doc_id": "US_NPR_2026",
+        "node_ids": [
+          "US_NPR_2026:§__.215",
+          "US_NPR_2026:§__.215:p1",
+          "US_NPR_2026:§__.215:p2",
+          "US_NPR_2026:§__.215:p3",
+          "US_NPR_2026:§__.215:p4",
+          "US_NPR_2026:§__.215:p5",
+          "US_NPR_2026:§__.215:formula1",
+          "US_NPR_2026:§__.215:formula2",
+          "US_NPR_2026:§__.215:p6",
+          "US_NPR_2026:§__.215:p7",
+          "US_NPR_2026:§__.215:p8",
+          "US_NPR_2026:§__.215:p9",
+          "US_NPR_2026:§__.215:p10",
+          "US_NPR_2026:§__.215:p11",
+          "US_NPR_2026:§__.215:p12",
+          "US_NPR_2026:§__.215:p13",
+          "US_NPR_2026:§__.215:p14",
+          "US_NPR_2026:§__.215:p15",
+          "US_NPR_2026:§__.215:formula3",
+          "US_NPR_2026:§__.215:p16",
+          "US_NPR_2026:§__.215:p17",
+          "US_NPR_2026:§__.215:p18",
+          "US_NPR_2026:§__.215:p19",
+          "US_NPR_2026:§__.215:p20",
+          "US_NPR_2026:§__.215:p21",
+          "US_NPR_2026:§__.215:p22",
+          "US_NPR_2026:§__.215:p23",
+          "US_NPR_2026:§__.215:formula4",
+          "US_NPR_2026:§__.215:p24",
+          "US_NPR_2026:§__.215:p25",
+          "US_NPR_2026:§__.215:p26",
+          "US_NPR_2026:§__.215:p27",
+          "US_NPR_2026:§__.215:p28",
+          "US_NPR_2026:§__.215:p29",
+          "US_NPR_2026:§__.215:p30",
+          "US_NPR_2026:§__.215:p31",
+          "US_NPR_2026:§__.215:p32",
+          "US_NPR_2026:§__.215:p33",
+          "US_NPR_2026:§__.215:p34",
+          "US_NPR_2026:§__.215:formula5",
+          "US_NPR_2026:§__.215:p35",
+          "US_NPR_2026:§__.215:p36",
+          "US_NPR_2026:§__.215:p37",
+          "US_NPR_2026:§__.215:p38",
+          "US_NPR_2026:§__.215:p39",
+          "US_NPR_2026:§__.215:formula6",
+          "US_NPR_2026:§__.215:formula7"
+        ],
+        "group_label": "Remaining section-specific detail",
+        "reason": "These nodes contain detail that is either jurisdiction-specific or aligns more naturally with another section-pair than with the selected reviewable groups for this bundle."
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2026.025",
+    "pair_key": "EU__US_NPR_2026",
+    "topic_label": "Internal default risk model for IMA",
+    "method": "alignment.progressive.llm_drill.v1",
+    "group_alignments": [
+      {
+        "group_id": "pa.eu_us2026.025.g01",
+        "group_label": "Internal default risk model regime",
+        "relation": "doc_specific",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [
+              "EU:Article.325bl",
+              "EU:Article.325bl:p1",
+              "EU:Article.325bl:p2",
+              "EU:Article.325bm",
+              "EU:Article.325bm:p1",
+              "EU:Article.325bm:p2",
+              "EU:Article.325bn",
+              "EU:Article.325bn:p1",
+              "EU:Article.325bn:p2",
+              "EU:Article.325bn:p3",
+              "EU:Article.325bo",
+              "EU:Article.325bo:p1",
+              "EU:Article.325bo:p2",
+              "EU:Article.325bo:p3",
+              "EU:Article.325bo:p4",
+              "EU:Article.325bo:p5",
+              "EU:Article.325bp",
+              "EU:Article.325bp:p1",
+              "EU:Article.325bp:p2",
+              "EU:Article.325bp:p3",
+              "EU:Article.325bp:p4",
+              "EU:Article.325bp:p5",
+              "EU:Article.325bp:p6",
+              "EU:Article.325bp:p7",
+              "EU:Article.325bp:p8",
+              "EU:Article.325bp:p9",
+              "EU:Article.325bp:p10",
+              "EU:Article.325bp:p11",
+              "EU:Article.325bp:p12",
+              "EU:Article.325bp:p13",
+              "EU:Article.325bp:p14",
+              "EU:Article.325bp:p15",
+              "EU:Article.325bp:p16",
+              "EU:Article.325bp:p17"
+            ],
+            "summary": "EU source nodes for internal default risk model regime."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [],
+            "summary": "US source nodes for internal default risk model regime."
+          }
+        ],
+        "rationale": "The grouped nodes address internal default risk model regime with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.78
+      },
+      {
+        "group_id": "pa.eu_us2026.025.g02",
+        "group_label": "US models-based non-default capital",
+        "relation": "doc_specific",
+        "members": [
+          {
+            "doc_id": "EU",
+            "node_ids": [],
+            "summary": "EU source nodes for us models-based non-default capital."
+          },
+          {
+            "doc_id": "US_NPR_2026",
+            "node_ids": [
+              "US_NPR_2026:§__.215",
+              "US_NPR_2026:§__.215:p1",
+              "US_NPR_2026:§__.215:p2",
+              "US_NPR_2026:§__.215:p3",
+              "US_NPR_2026:§__.215:p4",
+              "US_NPR_2026:§__.215:p5",
+              "US_NPR_2026:§__.215:formula1",
+              "US_NPR_2026:§__.215:formula2",
+              "US_NPR_2026:§__.215:p6",
+              "US_NPR_2026:§__.215:p7",
+              "US_NPR_2026:§__.215:p8",
+              "US_NPR_2026:§__.215:p9",
+              "US_NPR_2026:§__.215:p10",
+              "US_NPR_2026:§__.215:p11",
+              "US_NPR_2026:§__.215:p12",
+              "US_NPR_2026:§__.215:p13",
+              "US_NPR_2026:§__.215:p14",
+              "US_NPR_2026:§__.215:p15",
+              "US_NPR_2026:§__.215:formula3",
+              "US_NPR_2026:§__.215:p16",
+              "US_NPR_2026:§__.215:p17",
+              "US_NPR_2026:§__.215:p18",
+              "US_NPR_2026:§__.215:p19",
+              "US_NPR_2026:§__.215:p20",
+              "US_NPR_2026:§__.215:p21",
+              "US_NPR_2026:§__.215:p22",
+              "US_NPR_2026:§__.215:p23",
+              "US_NPR_2026:§__.215:formula4",
+              "US_NPR_2026:§__.215:p24",
+              "US_NPR_2026:§__.215:p25",
+              "US_NPR_2026:§__.215:p26",
+              "US_NPR_2026:§__.215:p27",
+              "US_NPR_2026:§__.215:p28",
+              "US_NPR_2026:§__.215:p29",
+              "US_NPR_2026:§__.215:p30",
+              "US_NPR_2026:§__.215:p31",
+              "US_NPR_2026:§__.215:p32",
+              "US_NPR_2026:§__.215:p33",
+              "US_NPR_2026:§__.215:p34",
+              "US_NPR_2026:§__.215:formula5",
+              "US_NPR_2026:§__.215:p35",
+              "US_NPR_2026:§__.215:p36",
+              "US_NPR_2026:§__.215:p37",
+              "US_NPR_2026:§__.215:p38",
+              "US_NPR_2026:§__.215:p39",
+              "US_NPR_2026:§__.215:formula6",
+              "US_NPR_2026:§__.215:p40",
+              "US_NPR_2026:§__.215:p41",
+              "US_NPR_2026:§__.215:p42",
+              "US_NPR_2026:§__.215:p43",
+              "US_NPR_2026:§__.215:p44",
+              "US_NPR_2026:§__.215:p45",
+              "US_NPR_2026:§__.215:p46",
+              "US_NPR_2026:§__.215:p47",
+              "US_NPR_2026:§__.215:p48",
+              "US_NPR_2026:§__.215:formula7"
+            ],
+            "summary": "US source nodes for us models-based non-default capital."
+          }
+        ],
+        "rationale": "The grouped nodes address us models-based non-default capital with the stated relation between EU and US_NPR_2026.",
+        "confidence": 0.78
+      }
+    ],
+    "unmatched_groups": []
+  }
+]

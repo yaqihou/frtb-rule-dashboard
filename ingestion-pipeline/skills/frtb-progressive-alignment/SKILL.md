@@ -19,8 +19,11 @@ that rules differ in order, drafting style, and level of detail, so direct
 clause-to-clause matching is fragile.
 
 Progressive alignment starts at a coarser level: subsection, section group, or
-topic group. Runtime/detail extraction can then be performed from the aligned
-source units, but only with exact references back to original parsed text.
+topic group. Runtime/detail extraction then drills down in two LLM stages: first
+semantic group generation within each already-bounded source section, then
+alignment between validated groups. Never create drill-down groups by code from
+paragraph markers such as `1.` or `(a)`; code may package raw nodes and validate
+coverage, but semantic boundaries must be authored by the LLM from the text.
 
 ## Scope
 
@@ -29,6 +32,8 @@ In scope:
 - Archive legacy lexical alignment outputs.
 - Define coarse alignment units from parsed nodes.
 - Use LLM judgment to align units across documents.
+- Use LLM judgment to define semantic meaningful groups (SMGs) within each
+  already-aligned source section/member before aligning those groups.
 - Require parsed node IDs, source hashes, and verbatim quotes for every claim.
 - Produce alignment outputs that deterministic validators can audit.
 
@@ -59,6 +64,15 @@ data/alignments/progressive/
       topic_alignments.jsonl
       unmatched_units.jsonl
       validation_report.json
+  drilldown/
+    raw_input/
+      <PAIR>.json
+    semantic_groups/
+      <PAIR>.json
+      <PAIR>.coverage.json
+    group_alignments/
+      <PAIR>.json
+      <PAIR>.coverage.json
 ```
 
 ## Alignment Unit Contract
@@ -154,12 +168,113 @@ It checks auditability and grounding only:
   `unmatched_units.jsonl`.
 - Manifest source hashes match the input unit files.
 - There are no rationale/summary fields without at least one source reference.
+- For drill-down SMGs, every input node is either assigned to exactly one SMG or
+  explicitly listed as omitted with a reason; no node may silently disappear.
+- For group alignment, every SMG is either represented in a group alignment or
+  listed as unmatched; no SMG may silently disappear.
 
 It cannot verify:
 
 - legal equivalence;
 - semantic correctness of the relation;
 - whether the chosen granularity is optimal.
+
+## Drill-Down Contracts
+
+After section-level/pairwise alignment has been accepted, drill down in two
+separate stages.
+
+### Semantic Meaningful Group (SMG) Contract
+
+An SMG is authored by the LLM from raw parsed nodes inside one already-bounded
+member of a section alignment.
+
+```json
+{
+  "alignment_id": "pa.eu_us2026.004",
+  "pair_key": "EU__US_NPR_2026",
+  "doc_id": "US_NPR_2026",
+  "unit_ids": ["US_NPR_2026:unit:§__.206"],
+  "method": "alignment.progressive.semantic_groups.llm.v1",
+  "groups": [
+    {
+      "group_id": "pa.eu_us2026.004.US_NPR_2026.smg01",
+      "group_label": "Delta capital requirement",
+      "node_ids": ["US_NPR_2026:§__.206:p19", "US_NPR_2026:§__.206:p20"],
+      "summary": "Delta risk weighting, within-bucket aggregation, and across-bucket aggregation.",
+      "rationale": "These nodes all describe delta capital requirement mechanics.",
+      "confidence": 0.88
+    }
+  ],
+  "omitted_nodes": [
+    {
+      "node_id": "US_NPR_2026:§__.206:formula1",
+      "reason": "Formula node omitted from semantic grouping but remains available for source review."
+    }
+  ]
+}
+```
+
+Rules:
+
+- Input to the LLM must be raw parsed nodes (`node_id`, kind, heading, text,
+  hash/source), not code-derived subgroups.
+- The LLM chooses group boundaries based on semantics and must list exact
+  `node_ids` in each group.
+- Code may validate that all input node IDs are either in exactly one group or
+  in `omitted_nodes`; code must not choose group boundaries.
+- Do not use marker labels like `2. I` or `(a) P` as group labels. Group labels
+  should be semantic, e.g. `Curvature capital requirement`, `Correlation
+  scenarios`, `Competent authority permission`.
+
+### Group Alignment Contract
+
+Only after SMGs pass deterministic coverage validation, align groups across
+documents.
+
+```json
+{
+  "alignment_id": "pa.eu_us2026.004",
+  "pair_key": "EU__US_NPR_2026",
+  "method": "alignment.progressive.group_alignment.llm.v1",
+  "group_alignments": [
+    {
+      "group_alignment_id": "pa.eu_us2026.004.ga01",
+      "group_label": "Curvature capital requirement",
+      "relation": "equivalent_topic",
+      "member_groups": [
+        {
+          "doc_id": "EU",
+          "group_ids": ["pa.eu_us2026.004.EU.smg02"],
+          "node_ids": ["EU:Article.325g:p1"]
+        },
+        {
+          "doc_id": "US_NPR_2026",
+          "group_ids": ["pa.eu_us2026.004.US_NPR_2026.smg03"],
+          "node_ids": ["US_NPR_2026:§__.206:p29"]
+        }
+      ],
+      "rationale": "Both groups define the curvature capital calculation for option-like positions.",
+      "confidence": 0.84
+    }
+  ],
+  "unmatched_groups": [
+    {
+      "doc_id": "EU",
+      "group_ids": ["pa.eu_us2026.004.EU.smg05"],
+      "reason": "EU-specific supervisory process with no counterpart in this US section pair."
+    }
+  ]
+}
+```
+
+Rules:
+
+- Group alignment input must be validated SMGs, not raw nodes and not
+  code-derived marker groups.
+- Every SMG must be represented in `group_alignments` or `unmatched_groups`.
+- If group labels or summaries conflict with node text, mark `needs_review`
+  instead of forcing a match.
 
 ## Procedure
 
@@ -189,13 +304,26 @@ For every proposed alignment:
 - explain whether the alignment is equivalent, partial, related, or doc-specific;
 - mark uncertainty as `needs_review` rather than forcing a match.
 
-### 4. Validate Deterministically
+### 4. Drill Down With Two LLM Passes
+
+For each accepted section/pairwise alignment:
+
+1. Package raw parsed nodes for each member. Do not pre-group them by code.
+2. Ask the LLM to generate SMGs separately for each member.
+3. Run deterministic SMG coverage validation.
+4. Ask the LLM to align validated SMGs across the two documents.
+5. Run deterministic group-alignment coverage validation.
+
+If manual review finds bad group membership, archive the drill-down run and redo
+from raw nodes. Do not patch by marker heuristics.
+
+### 5. Validate Deterministically
 
 Run the provenance validator once implemented. Until code exists, manually
 check node existence, hashes, and quotes for any pilot output and document the
 manual checks.
 
-### 5. Report
+### 6. Report
 
 Summarize:
 

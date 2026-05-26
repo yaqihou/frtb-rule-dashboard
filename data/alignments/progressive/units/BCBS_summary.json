@@ -1,0 +1,1101 @@
+[
+  {
+    "unit_id": "BCBS:unit:MAR10#general-terminology",
+    "heading_label": null,
+    "heading": "General terminology",
+    "n_nodes": 5,
+    "text_excerpt": "General terminology Market risk: the risk of losses in on- and off-balance sheet risk positions arising from movements in market prices. Notional value: the notional value of a derivative instrument is equal to the number of units underlying the instrument multiplied by the current market value of e",
+    "node_ids": [
+      "MAR10#general-terminology",
+      "MAR10.1",
+      "MAR10.2",
+      "MAR10.3",
+      "MAR10.4"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR10#terminology-for-financial-instruments",
+    "heading_label": null,
+    "heading": "Terminology for financial instruments",
+    "n_nodes": 5,
+    "text_excerpt": "Terminology for financial instruments Financial instrument: any contract that gives rise to both a financial asset of one entity and a financial liability or equity instrument of another entity. Financial instruments include both primary financial instruments (or cash instruments) and derivative fin",
+    "node_ids": [
+      "MAR10#terminology-for-financial-instruments",
+      "MAR10.5",
+      "MAR10.6",
+      "MAR10.7",
+      "MAR10.8"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR10#terminology-for-market-risk-capital-requirement-calculations",
+    "heading_label": null,
+    "heading": "Terminology for market risk capital requirement calculations",
+    "n_nodes": 5,
+    "text_excerpt": "Terminology for market risk capital requirement calculations Risk factor: a principal determinant of the change in value of an instrument (eg an exchange rate or interest rate). Risk position: the portion of the current value of an instrument that may be subject to losses due to movements in a risk ",
+    "node_ids": [
+      "MAR10#terminology-for-market-risk-capital-requirement-calculations",
+      "MAR10.9",
+      "MAR10.10",
+      "MAR10.11",
+      "MAR10.12"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR10#terminology-for-risk-metrics",
+    "heading_label": null,
+    "heading": "Terminology for risk metrics",
+    "n_nodes": 9,
+    "text_excerpt": "Terminology for risk metrics Sensitivity: a bank’s estimate of the change in value of an instrument due to a small change in one of its underlying risk factors. Delta and vega risks are sensitivities. Delta risk: the linear estimate of the change in value of a financial instrument due to a movement ",
+    "node_ids": [
+      "MAR10#terminology-for-risk-metrics",
+      "MAR10.13",
+      "MAR10.14",
+      "MAR10.15",
+      "MAR10.16"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR10#terminology-for-hedging-and-diversification",
+    "heading_label": null,
+    "heading": "Terminology for hedging and diversification",
+    "n_nodes": 6,
+    "text_excerpt": "Terminology for hedging and diversification Basis risk: the risk that prices of financial instruments in a hedging strategy are imperfectly correlated, reducing the effectiveness of the hedging strategy. Diversification: the reduction in risk at a portfolio level due to holding risk positions in dif",
+    "node_ids": [
+      "MAR10#terminology-for-hedging-and-diversification",
+      "MAR10.21",
+      "MAR10.22",
+      "MAR10.23",
+      "MAR10.24"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR10#terminology-for-risk-factor-eligibility-and-modellability",
+    "heading_label": null,
+    "heading": "Terminology for risk factor eligibility and modellability",
+    "n_nodes": 3,
+    "text_excerpt": "Terminology for risk factor eligibility and modellability Real prices: a term used for assessing whether risk factors pass the risk factor eligibility test. A price will be considered real if it is (i) a price from an actual transaction conducted by the bank, (ii) a price from an actual transaction ",
+    "node_ids": [
+      "MAR10#terminology-for-risk-factor-eligibility-and-modellability",
+      "MAR10.26",
+      "MAR10.27"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR10#terminology-for-internal-model-validation",
+    "heading_label": null,
+    "heading": "Terminology for internal model validation",
+    "n_nodes": 7,
+    "text_excerpt": "Terminology for internal model validation Backtesting: the process of comparing daily actual and hypothetical profits and losses with model-generated VaR measures to assess the conservatism of risk measurement systems. Profit and loss (P&L) attribution (PLA): a method for assessing the robustness of",
+    "node_ids": [
+      "MAR10#terminology-for-internal-model-validation",
+      "MAR10.28",
+      "MAR10.29",
+      "MAR10.30",
+      "MAR10.31"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR10#terminology-for-credit-valuation-adjustment-risk",
+    "heading_label": null,
+    "heading": "Terminology for credit valuation adjustment risk",
+    "n_nodes": 3,
+    "text_excerpt": "Terminology for credit valuation adjustment risk Credit valuation adjustment (CVA): an adjustment to the valuation of a derivative transaction to account for the credit risk of contracting parties. CVA risk: the risk of changes to CVA arising from changes in credit spreads of the contracting parties",
+    "node_ids": [
+      "MAR10#terminology-for-credit-valuation-adjustment-risk",
+      "MAR10.34",
+      "MAR10.35"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR11#definition-and-scope-of-application",
+    "heading_label": null,
+    "heading": "Definition and scope of application",
+    "n_nodes": 7,
+    "text_excerpt": "Definition and scope of application Market risk is defined as the risk of losses arising from movements in market prices. The risks subject to market risk capital requirements include but are not limited to: (1) default risk, interest rate risk, credit spread risk, equity risk, foreign exchange (FX)",
+    "node_ids": [
+      "MAR11#definition-and-scope-of-application",
+      "MAR11.1",
+      "MAR11.2",
+      "MAR11.3",
+      "MAR11.4"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR11#methods-of-measuring-market-risk",
+    "heading_label": null,
+    "heading": "Methods of measuring market risk",
+    "n_nodes": 10,
+    "text_excerpt": "Methods of measuring market risk In determining its market risk for regulatory capital requirements, a bank may choose between two broad methodologies: the standardised approach and internal models approach (IMA) for market risk, described in MAR20 to MAR23 and MAR30 to MAR33 , respectively, subject",
+    "node_ids": [
+      "MAR11#methods-of-measuring-market-risk",
+      "MAR11.7",
+      "MAR11.8",
+      "MAR11.9",
+      "MAR12.1"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR20#general-provisions",
+    "heading_label": null,
+    "heading": "General provisions",
+    "n_nodes": 4,
+    "text_excerpt": "General provisions The risk-weighted assets for market risk under the standardised approach are determined by multiplying the capital requirements calculated as set out in MAR20 to MAR23 by 12.5. The standardised approach must be calculated and reported to the relevant supervisor on a monthly basis.",
+    "node_ids": [
+      "MAR20#general-provisions",
+      "MAR20.1",
+      "MAR20.2",
+      "MAR20.3"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR20#structure-of-the-standardised-approach",
+    "heading_label": null,
+    "heading": "Structure of the standardised approach",
+    "n_nodes": 2,
+    "text_excerpt": "Structure of the standardised approach The standardised approach capital requirement is the simple sum of three components: the capital requirement under the sensitivities-based method, the default risk capital (DRC) requirement and the residual risk add-on (RRAO). (1) The capital requirement under ",
+    "node_ids": [
+      "MAR20#structure-of-the-standardised-approach",
+      "MAR20.4"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR20#definition-of-correlation-trading-portfolio",
+    "heading_label": null,
+    "heading": "Definition of correlation trading portfolio",
+    "n_nodes": 2,
+    "text_excerpt": "Definition of correlation trading portfolio For the purpose of calculating the credit spread risk capital requirement under the sensitivities based method and the DRC requirement, the correlation trading portfolio is defined as the set of instruments that meet the requirements of (1) or (2) below. (",
+    "node_ids": [
+      "MAR20#definition-of-correlation-trading-portfolio",
+      "MAR20.5"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR21#main-concepts-of-the-sensitivities-based-method",
+    "heading_label": null,
+    "heading": "Main concepts of the sensitivities-based method",
+    "n_nodes": 2,
+    "text_excerpt": "Main concepts of the sensitivities-based method The sensitivities of financial instruments to a prescribed list of risk factors are used to calculate the delta, vega and curvature risk capital requirements. These sensitivities are risk-weighted and then aggregated, first within risk buckets (risk fa",
+    "node_ids": [
+      "MAR21#main-concepts-of-the-sensitivities-based-method",
+      "MAR21.1"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR21#instruments-subject-to-each-component-of-the-sensitivities-based-method",
+    "heading_label": null,
+    "heading": "Instruments subject to each component of the sensitivities-based method",
+    "n_nodes": 2,
+    "text_excerpt": "Instruments subject to each component of the sensitivities-based method In applying the sensitivities-based method, all instruments held in trading desks as set out in MAR12 and subject to the sensitivities-based method (ie excluding instruments where the value at any point in time is purely driven ",
+    "node_ids": [
+      "MAR21#instruments-subject-to-each-component-of-the-sensitivities-based-method",
+      "MAR21.2"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR21#process-to-calculate-the-capital-requirement-under-the-sensitivities-based-method",
+    "heading_label": null,
+    "heading": "Process to calculate the capital requirement under the sensitivities-based method",
+    "n_nodes": 2,
+    "text_excerpt": "Process to calculate the capital requirement under the sensitivities-based method As set out in MAR21.1 , the capital requirement under the sensitivities-based method is calculated by aggregating delta, vega and curvature capital requirements. The relevant paragraphs that describe this process are a",
+    "node_ids": [
+      "MAR21#process-to-calculate-the-capital-requirement-under-the-sensitivities-based-method",
+      "MAR21.3"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR21#empty7",
+    "heading_label": null,
+    "heading": "Calculation of the delta and vega risk capital requirement for each risk class",
+    "n_nodes": 2,
+    "text_excerpt": "Calculation of the delta and vega risk capital requirement for each risk class For each risk class, a bank must determine its instruments’ sensitivity to a set of prescribed risk factors, risk weight those sensitivities, and aggregate the resulting risk-weighted sensitivities separately for delta an",
+    "node_ids": [
+      "MAR21#empty7",
+      "MAR21.4"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR21#empty9",
+    "heading_label": null,
+    "heading": "Calculation of the curvature risk capital requirement for each risk class",
+    "n_nodes": 2,
+    "text_excerpt": "Calculation of the curvature risk capital requirement for each risk class For each risk class, to calculate curvature risk capital requirements a bank must apply an upward shock and a downward shock to each prescribed risk factor and calculate the incremental loss for instruments sensitive to that r",
+    "node_ids": [
+      "MAR21#empty9",
+      "MAR21.5"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR21#empty11",
+    "heading_label": null,
+    "heading": "Calculation of aggregate sensitivities-based method capital requirement",
+    "n_nodes": 3,
+    "text_excerpt": "Calculation of aggregate sensitivities-based method capital requirement In order to address the risk that correlations increase or decrease in periods of financial stress, the aggregation of bucket level capital requirements and risk class level capital requirements per each risk class for delta, ve",
+    "node_ids": [
+      "MAR21#empty11",
+      "MAR21.6",
+      "MAR21.7"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR21#sensitivities-based-method-risk-factor-and-sensitivity-definitions",
+    "heading_label": null,
+    "heading": "Sensitivities-based method: risk factor and sensitivity definitions",
+    "n_nodes": 1,
+    "text_excerpt": "Sensitivities-based method: risk factor and sensitivity definitions",
+    "node_ids": [
+      "MAR21#sensitivities-based-method-risk-factor-and-sensitivity-definitions"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR21#empty15",
+    "heading_label": null,
+    "heading": "Risk factor definitions for delta, vega and curvature risks",
+    "n_nodes": 8,
+    "text_excerpt": "Risk factor definitions for delta, vega and curvature risks GIRR factors (1) Delta GIRR: the GIRR delta risk factors are defined along two dimensions: (i) a risk-free yield curve for each currency in which interest rate-sensitive instruments are denominated and (ii) the following tenors: 0.25 years,",
+    "node_ids": [
+      "MAR21#empty15",
+      "MAR21.8",
+      "MAR21.9",
+      "MAR21.10",
+      "MAR21.11"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR21#empty23",
+    "heading_label": null,
+    "heading": "Sensitivities-based method: definition of sensitivities",
+    "n_nodes": 3,
+    "text_excerpt": "Sensitivities-based method: definition of sensitivities Sensitivities for each risk class must be expressed in the reporting currency of the bank. For each risk factor defined in MAR21.8 to MAR21.14 , sensitivities are calculated as the change in the market value of the instrument as a result of app",
+    "node_ids": [
+      "MAR21#empty23",
+      "MAR21.15",
+      "MAR21.16"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR21#empty26",
+    "heading_label": null,
+    "heading": "Requirements on instrument price or pricing models for sensitivity calculation",
+    "n_nodes": 3,
+    "text_excerpt": "Requirements on instrument price or pricing models for sensitivity calculation In calculating the risk capital requirement under the sensitivities-based method in MAR21 , the bank must determine each delta and vega sensitivity and curvature scenario based on instrument prices or pricing models that ",
+    "node_ids": [
+      "MAR21#empty26",
+      "MAR21.17",
+      "MAR21.18"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR21#empty29",
+    "heading_label": null,
+    "heading": "Sensitivity definitions for delta risk",
+    "n_nodes": 7,
+    "text_excerpt": "Sensitivity definitions for delta risk Delta GIRR: the sensitivity is defined as the PV01. PV01 is measured by changing the interest rate r at tenor t (r t ) of the risk-free yield curve in a given currency by 1 basis point (ie 0.0001 in absolute terms) and dividing the resulting change in the marke",
+    "node_ids": [
+      "MAR21#empty29",
+      "MAR21.19",
+      "MAR21.20",
+      "MAR21.21",
+      "MAR21.22"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR21#empty36",
+    "heading_label": null,
+    "heading": "Sensitivity definitions for vega risk",
+    "n_nodes": 3,
+    "text_excerpt": "Sensitivity definitions for vega risk The option-level vega risk sensitivity to a given risk factor 8 is measured by multiplying vega by the implied volatility of the option as follows, where: (1) vega, [FORMULA:MAR21_20220101_67] , is defined as the change in the market value of the option [FORMULA",
+    "node_ids": [
+      "MAR21#empty36",
+      "MAR21.25",
+      "MAR21.26"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR21#empty39",
+    "heading_label": null,
+    "heading": "Requirements on sensitivity computations",
+    "n_nodes": 5,
+    "text_excerpt": "Requirements on sensitivity computations When computing a first-order sensitivity for instruments subject to optionality, banks should assume that the implied volatility either: (1) remains constant, consistent with a “sticky strike” approach; or (2) follows a “sticky delta” approach, such that impl",
+    "node_ids": [
+      "MAR21#empty39",
+      "MAR21.27",
+      "MAR21.28",
+      "MAR21.29",
+      "MAR21.30"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR21#empty44",
+    "heading_label": null,
+    "heading": "Treatment of index instruments and multi-underlying options",
+    "n_nodes": 5,
+    "text_excerpt": "Treatment of index instruments and multi-underlying options In the delta and curvature risk context: for index instruments and multi-underlying options, a look-through approach should be used. However, a bank may opt not to apply the look-through approach for instruments referencing any listed and w",
+    "node_ids": [
+      "MAR21#empty44",
+      "MAR21.31",
+      "MAR21.32",
+      "MAR21.33",
+      "MAR21.34"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR21#empty49",
+    "heading_label": null,
+    "heading": "Treatment of equity investments in funds",
+    "n_nodes": 4,
+    "text_excerpt": "Treatment of equity investments in funds For equity investments in funds that can be looked through as set out in RBC25.8 (5)(a), banks must apply a look-through approach and treat the underlying positions of the fund as if the positions were held directly by the bank (taking into account the bank’s",
+    "node_ids": [
+      "MAR21#empty49",
+      "MAR21.35",
+      "MAR21.36",
+      "MAR21.37"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR21#empty53",
+    "heading_label": null,
+    "heading": "Treatment of vega risk for multi-underlying instruments",
+    "n_nodes": 2,
+    "text_excerpt": "Treatment of vega risk for multi-underlying instruments In the vega risk context: (1) Multi-underlying options (including index options) are usually priced based on the implied volatility of the option, rather than the implied volatility of its underlying constituents and a look-through approach may",
+    "node_ids": [
+      "MAR21#empty53",
+      "MAR21.38"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR21#sensitivities-based-method-definition-of-delta-risk-buckets-risk-weights-and-correlations",
+    "heading_label": null,
+    "heading": "Sensitivities-based method: definition of delta risk buckets, risk weights and correlations",
+    "n_nodes": 3,
+    "text_excerpt": "Sensitivities-based method: definition of delta risk buckets, risk weights and correlations MAR21.41 to MAR21.89 set out buckets, risk weights and correlation parameters for each risk class to calculate delta risk capital requirement as set out in MAR21.4 . The prescribed risk weights and correlatio",
+    "node_ids": [
+      "MAR21#sensitivities-based-method-definition-of-delta-risk-buckets-risk-weights-and-correlations",
+      "MAR21.39",
+      "MAR21.40"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR21#empty58",
+    "heading_label": null,
+    "heading": "Delta GIRR buckets, risk weights and correlations",
+    "n_nodes": 11,
+    "text_excerpt": "Delta GIRR buckets, risk weights and correlations Each currency is a separate delta GIRR bucket, so all risk factors in risk-free yield curves for the same currency in which interest rate-sensitive instruments are denominated are grouped into the same bucket. For calculating weighted sensitivities, ",
+    "node_ids": [
+      "MAR21#empty58",
+      "MAR21.41",
+      "MAR21.42",
+      "MAR21.43",
+      "MAR21.44"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR21#empty69",
+    "heading_label": null,
+    "heading": "Delta CSR non-securitisations buckets, risk weights and correlations",
+    "n_nodes": 8,
+    "text_excerpt": "Delta CSR non-securitisations buckets, risk weights and correlations For delta CSR non-securitisations, buckets are set along two dimensions - credit quality and sector - as set out in Table 3. The CSR non-securitisation sensitivities or risk exposures should first be assigned to a bucket defined be",
+    "node_ids": [
+      "MAR21#empty69",
+      "MAR21.51",
+      "MAR21.52",
+      "MAR21.53",
+      "MAR21.54"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR21#empty77",
+    "heading_label": null,
+    "heading": "Delta CSR securitisation (CTP) buckets, risk weights and correlations",
+    "n_nodes": 5,
+    "text_excerpt": "Delta CSR securitisation (CTP) buckets, risk weights and correlations Sensitivities to CSR arising from the CTP and its hedges are treated as a separate risk class as set out in MAR21.1 . The buckets, risk weights and correlations for the CSR securitisations (CTP) apply as follows: (1) The same buck",
+    "node_ids": [
+      "MAR21#empty77",
+      "MAR21.58",
+      "MAR21.59",
+      "MAR21.60",
+      "MAR21.61"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR21#empty82",
+    "heading_label": null,
+    "heading": "Delta CSR securitisation (non-CTP) buckets, risk weights and correlations",
+    "n_nodes": 11,
+    "text_excerpt": "Delta CSR securitisation (non-CTP) buckets, risk weights and correlations For delta CSR securitisations not in the CTP, buckets are set along two dimensions – credit quality and sector – as set out in Table 7. The delta CSR securitisation (non-CTP) sensitivities or risk exposures must first be assig",
+    "node_ids": [
+      "MAR21#empty82",
+      "MAR21.62",
+      "MAR21.63",
+      "MAR21.64",
+      "MAR21.65"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR21#empty93",
+    "heading_label": null,
+    "heading": "Equity risk buckets, risk weights and correlations",
+    "n_nodes": 10,
+    "text_excerpt": "Equity risk buckets, risk weights and correlations For delta equity risk, buckets are set along three dimensions – market capitalisation, economy and sector – as set out in Table 9. The equity risk sensitivities or exposures must first be assigned to a bucket before calculating weighted sensitivitie",
+    "node_ids": [
+      "MAR21#empty93",
+      "MAR21.72",
+      "MAR21.73",
+      "MAR21.74",
+      "MAR21.75"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR21#empty103",
+    "heading_label": null,
+    "heading": "Commodity risk buckets, risk weights and correlations",
+    "n_nodes": 6,
+    "text_excerpt": "Commodity risk buckets, risk weights and correlations For delta commodity risk, 11 buckets that group commodities by common characteristics are set out in Table 11. For calculating weighted sensitivities, the risk weights for each bucket are set out in Table 11: Delta commodity buckets and risk weig",
+    "node_ids": [
+      "MAR21#empty103",
+      "MAR21.81",
+      "MAR21.82",
+      "MAR21.83",
+      "MAR21.84"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR21#empty109",
+    "heading_label": null,
+    "heading": "Foreign exchange risk buckets, risk weights and correlations",
+    "n_nodes": 5,
+    "text_excerpt": "Foreign exchange risk buckets, risk weights and correlations An FX risk bucket is set for each exchange rate between the currency in which an instrument is denominated and the reporting currency. A unique relative risk weight equal to 15% applies to all the FX sensitivities. For the specified curren",
+    "node_ids": [
+      "MAR21#empty109",
+      "MAR21.86",
+      "MAR21.87",
+      "MAR21.88",
+      "MAR21.89"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR21#sensitivities-based-method-definition-of-vega-risk-buckets-risk-weights-and-correlations",
+    "heading_label": null,
+    "heading": "Sensitivities-based method: definition of vega risk buckets, risk weights and correlations",
+    "n_nodes": 7,
+    "text_excerpt": "Sensitivities-based method: definition of vega risk buckets, risk weights and correlations MAR21.91 to MAR21.95 set out buckets, risk weights and correlation parameters to calculate vega risk capital requirement as set out in MAR21.4 . The same bucket definitions for each risk class are used for veg",
+    "node_ids": [
+      "MAR21#sensitivities-based-method-definition-of-vega-risk-buckets-risk-weights-and-correlations",
+      "MAR21.90",
+      "MAR21.91",
+      "MAR21.92",
+      "MAR21.93"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR21#sensitivities-based-method-definition-of-curvature-risk-buckets-risk-weights-and-correlations",
+    "heading_label": null,
+    "heading": "Sensitivities-based method: definition of curvature risk buckets, risk weights and correlations",
+    "n_nodes": 7,
+    "text_excerpt": "Sensitivities-based method: definition of curvature risk buckets, risk weights and correlations MAR21.97 to MAR21.101 set out buckets, risk weights and correlation parameters to calculate curvature risk capital requirement as set out in MAR21.5 . The delta buckets are replicated for the calculation ",
+    "node_ids": [
+      "MAR21#sensitivities-based-method-definition-of-curvature-risk-buckets-risk-weights-and-correlations",
+      "MAR21.96",
+      "MAR21.97",
+      "MAR21.98",
+      "MAR21.99"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR22#main-concepts-of-default-risk-capital-requirements",
+    "heading_label": null,
+    "heading": "Main concepts of default risk capital requirements",
+    "n_nodes": 2,
+    "text_excerpt": "Main concepts of default risk capital requirements The default risk capital (DRC) requirement is intended to capture jump-to-default (JTD) risk that may not be captured by credit spread shocks under the sensitivities-based method. DRC requirements provide some limited hedging recognition. In this ch",
+    "node_ids": [
+      "MAR22#main-concepts-of-default-risk-capital-requirements",
+      "MAR22.1"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR22#instruments-subject-to-the-default-risk-capital-requirement",
+    "heading_label": null,
+    "heading": "Instruments subject to the default risk capital requirement",
+    "n_nodes": 2,
+    "text_excerpt": "Instruments subject to the default risk capital requirement The DRC requirement must be calculated for instruments subject to default risk: (1) Non-securitisation portfolios (2) Securitisation portfolio (non-correlation trading portfolio, or non-CTP) (3) Securitisation (correlation trading portfolio",
+    "node_ids": [
+      "MAR22#instruments-subject-to-the-default-risk-capital-requirement",
+      "MAR22.2"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR22#overview-of-drc-requirement-calculation",
+    "heading_label": null,
+    "heading": "Overview of DRC requirement calculation",
+    "n_nodes": 7,
+    "text_excerpt": "Overview of DRC requirement calculation The following step-by-step approach must be followed for each risk class subject to default risk. The specific definition of gross JTD risk, net JTD risk, bucket, risk weight and the method for aggregation of DRC requirement across buckets are separately set o",
+    "node_ids": [
+      "MAR22#overview-of-drc-requirement-calculation",
+      "MAR22.3",
+      "MAR22.4",
+      "MAR22.5",
+      "MAR22.6"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR22#default-risk-capital-requirement-for-non-securitisations",
+    "heading_label": null,
+    "heading": "Default risk capital requirement for non-securitisations",
+    "n_nodes": 1,
+    "text_excerpt": "Default risk capital requirement for non-securitisations",
+    "node_ids": [
+      "MAR22#default-risk-capital-requirement-for-non-securitisations"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR22#empty13",
+    "heading_label": null,
+    "heading": "Gross jump-to-default risk positions (gross JTD)",
+    "n_nodes": 11,
+    "text_excerpt": "Gross jump-to-default risk positions (gross JTD) The gross JTD risk position is computed exposure by exposure. For instance, if a bank has a long position on a bond issued by Apple, and another short position on a bond issued by Apple, it must compute two separate JTD exposures. For the purpose of D",
+    "node_ids": [
+      "MAR22#empty13",
+      "MAR22.9",
+      "MAR22.10",
+      "MAR22.11",
+      "MAR22.12"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR22#empty24",
+    "heading_label": null,
+    "heading": "Net jump-to-default risk positions (net JTD)",
+    "n_nodes": 4,
+    "text_excerpt": "Net jump-to-default risk positions (net JTD) Exposures to the same obligator may be offset as follows: (1) The gross JTD risk positions of long and short exposures to the same obligor may be offset where the short exposure has the same or lower seniority relative to the long exposure. For example, a",
+    "node_ids": [
+      "MAR22#empty24",
+      "MAR22.19",
+      "MAR22.20",
+      "MAR22.21"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR22#empty28",
+    "heading_label": null,
+    "heading": "Calculation of default risk capital requirement for non-securitisation",
+    "n_nodes": 6,
+    "text_excerpt": "Calculation of default risk capital requirement for non-securitisation For the default risk of non-securitisations, three buckets are defined as: (1) corporates; (2) sovereigns; and (3) local governments and municipalities. In order to recognise hedging relationship between net long and net short po",
+    "node_ids": [
+      "MAR22#empty28",
+      "MAR22.22",
+      "MAR22.23",
+      "MAR22.24",
+      "MAR22.25"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR22#default-risk-capital-requirement-for-securitisations-non-ctp",
+    "heading_label": null,
+    "heading": "Default risk capital requirement for securitisations (non-CTP)",
+    "n_nodes": 1,
+    "text_excerpt": "Default risk capital requirement for securitisations (non-CTP)",
+    "node_ids": [
+      "MAR22#default-risk-capital-requirement-for-securitisations-non-ctp"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR22#empty35",
+    "heading_label": null,
+    "heading": "Gross jump-to-default risk positions (gross JTD)",
+    "n_nodes": 3,
+    "text_excerpt": "Gross jump-to-default risk positions (gross JTD) For the computation of gross JTD on securitisations, the same approach must be followed as for default risk (non-securitisations), except that an LGD ratio is not applied to the exposure. Because the LGD is already included in the default risk weights",
+    "node_ids": [
+      "MAR22#empty35",
+      "MAR22.27",
+      "MAR22.28"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR22#empty38",
+    "heading_label": null,
+    "heading": "Net jump-to-default risk positions (net JTD)",
+    "n_nodes": 3,
+    "text_excerpt": "Net jump-to-default risk positions (net JTD) For default risk of securitisations (non-CTP), offsetting is limited to a specific securitisation exposure (ie tranches with the same underlying asset pool). This means that: (1) no offsetting is permitted between securitisation exposures with different u",
+    "node_ids": [
+      "MAR22#empty38",
+      "MAR22.29",
+      "MAR22.30"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR22#empty41",
+    "heading_label": null,
+    "heading": "Calculation of default risk capital requirement for securitisations (non-CTP)",
+    "n_nodes": 6,
+    "text_excerpt": "Calculation of default risk capital requirement for securitisations (non-CTP) For default risk of securitisations (non-CTP), the buckets are defined as follows: (1) Corporates (excluding small and medium enterprises) – this bucket takes into account all regions. (2) Other buckets – these are defined",
+    "node_ids": [
+      "MAR22#empty41",
+      "MAR22.31",
+      "MAR22.32",
+      "MAR22.33",
+      "MAR22.34"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR22#default-risk-capital-requirement-for-securitisations-ctp",
+    "heading_label": null,
+    "heading": "Default risk capital requirement for securitisations (CTP)",
+    "n_nodes": 1,
+    "text_excerpt": "Default risk capital requirement for securitisations (CTP)",
+    "node_ids": [
+      "MAR22#default-risk-capital-requirement-for-securitisations-ctp"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR22#empty48",
+    "heading_label": null,
+    "heading": "Gross jump-to-default risk positions (gross JTD)",
+    "n_nodes": 4,
+    "text_excerpt": "Gross jump-to-default risk positions (gross JTD) For the computation of gross JTD on securitisations (CTP), the same approach must be followed as for default risk-securitisations (non-CTP) as described in MAR22.27 . The gross JTD for non-securitisations (CTP) (ie single-name and index hedges) positi",
+    "node_ids": [
+      "MAR22#empty48",
+      "MAR22.36",
+      "MAR22.37",
+      "MAR22.38"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR22#empty52",
+    "heading_label": null,
+    "heading": "Net jump-to-default risk positions (net JTD)",
+    "n_nodes": 2,
+    "text_excerpt": "Net jump-to-default risk positions (net JTD) Exposures that are otherwise identical except for maturity may be offset. The same concept of long and short positions from a perspective of loss or gain in the event of a default as set out in MAR22.10 and offsetting rules for non-securitisations includi",
+    "node_ids": [
+      "MAR22#empty52",
+      "MAR22.39"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR22#empty54",
+    "heading_label": null,
+    "heading": "Calculation of default risk capital requirement for securitisations (CTP)",
+    "n_nodes": 7,
+    "text_excerpt": "Calculation of default risk capital requirement for securitisations (CTP) For default risk of securitisations (CTP), each index is defined as a bucket of its own. A non-exhaustive list of indices include: CDX North America IG, iTraxx Europe IG, CDX HY, iTraxx XO, LCDX (loan index), iTraxx LevX (loan",
+    "node_ids": [
+      "MAR22#empty54",
+      "MAR22.40",
+      "MAR22.41",
+      "MAR22.42",
+      "MAR22.43"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR23#introduction",
+    "heading_label": null,
+    "heading": "Introduction",
+    "n_nodes": 2,
+    "text_excerpt": "Introduction The residual risk add-on (RRAO) is to be calculated for all instruments bearing residual risk separately in addition to other components of the capital requirement under the standardised approach.",
+    "node_ids": [
+      "MAR23#introduction",
+      "MAR23.1"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR23#instruments-subject-to-the-residual-risk-add-on",
+    "heading_label": null,
+    "heading": "Instruments subject to the residual risk add-on",
+    "n_nodes": 7,
+    "text_excerpt": "Instruments subject to the residual risk add-on Instruments with an exotic underlying and instruments bearing other residual risks are subject to the RRAO. Instruments with an exotic underlying are trading book instruments with an underlying exposure that is not within the scope of delta, vega or cu",
+    "node_ids": [
+      "MAR23#instruments-subject-to-the-residual-risk-add-on",
+      "MAR23.2",
+      "MAR23.3",
+      "MAR23.4",
+      "MAR23.5"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR23#calculation-of-the-residual-risk-add-on",
+    "heading_label": null,
+    "heading": "Calculation of the residual risk add-on",
+    "n_nodes": 2,
+    "text_excerpt": "Calculation of the residual risk add-on The residual risk add-on must be calculated in addition to any other capital requirements within the standardised approach. The residual risk add-on is to be calculated as follows. (1) The scope of instruments that are subject to the RRAO must not have an impa",
+    "node_ids": [
+      "MAR23#calculation-of-the-residual-risk-add-on",
+      "MAR23.8"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR30#general-criteria",
+    "heading_label": null,
+    "heading": "General criteria",
+    "n_nodes": 5,
+    "text_excerpt": "General criteria The use of internal models for the purposes of determining market risk capital requirements is conditional upon the explicit approval of the bank’s supervisory authority. The supervisory authority will only approve a bank's use of internal models to determine market risk capital req",
+    "node_ids": [
+      "MAR30#general-criteria",
+      "MAR30.1",
+      "MAR30.2",
+      "MAR30.3",
+      "MAR30.4"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR30#qualitative-standards",
+    "heading_label": null,
+    "heading": "Qualitative standards",
+    "n_nodes": 13,
+    "text_excerpt": "Qualitative standards In order to use the IMA to determine market risk capital requirements, the bank must have market risk management systems that are conceptually sound and implemented with integrity. Accordingly, the bank must meet the qualitative criteria set out below on an ongoing basis. Super",
+    "node_ids": [
+      "MAR30#qualitative-standards",
+      "MAR30.5",
+      "MAR30.6",
+      "MAR30.7",
+      "MAR30.8"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR30#model-validation-standards",
+    "heading_label": null,
+    "heading": "Model validation standards",
+    "n_nodes": 2,
+    "text_excerpt": "Model validation standards Banks must maintain a process to ensure that their internal models have been adequately validated by suitably qualified parties independent of the model development process to ensure that each model is conceptually sound and adequately reflects all material risks. Model va",
+    "node_ids": [
+      "MAR30#model-validation-standards",
+      "MAR30.17"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR30#external-validation",
+    "heading_label": null,
+    "heading": "External validation",
+    "n_nodes": 2,
+    "text_excerpt": "External validation The model validation conducted by external auditors and/or supervisory authorities of a bank’s internal model to determine market risk capital requirements should, at a minimum, include the following steps: (1) Verification that the internal validation processes described in MAR3",
+    "node_ids": [
+      "MAR30#external-validation",
+      "MAR30.18"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR30#stress-testing",
+    "heading_label": null,
+    "heading": "Stress testing",
+    "n_nodes": 6,
+    "text_excerpt": "Stress testing Banks that use the IMA for determining market risk capital requirements must have in place a rigorous and comprehensive stress testing programme both at the trading desk level and at the bank-wide level. Banks’ stress scenarios must cover a range of factors that (i) can create extraor",
+    "node_ids": [
+      "MAR30#stress-testing",
+      "MAR30.19",
+      "MAR30.20",
+      "MAR30.21",
+      "MAR30.22"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR31#specification-of-market-risk-factors",
+    "heading_label": null,
+    "heading": "Specification of market risk factors",
+    "n_nodes": 12,
+    "text_excerpt": "Specification of market risk factors An important part of a bank’s trading desk internal risk management model is the specification of an appropriate set of market risk factors. Risk factors are the market rates and prices that affect the value of the bank’s trading positions. The risk factors conta",
+    "node_ids": [
+      "MAR31#specification-of-market-risk-factors",
+      "MAR31.1",
+      "MAR31.2",
+      "MAR31.3",
+      "MAR31.4"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR31#model-eligibility-of-risk-factors",
+    "heading_label": null,
+    "heading": "Model eligibility of risk factors",
+    "n_nodes": 5,
+    "text_excerpt": "Model eligibility of risk factors A bank must determine which risk factors within its trading desks that have received approval to use the internal models approach as set out in MAR32 are eligible to be included in the bank’s internal expected shortfall (ES) model for regulatory capital requirements",
+    "node_ids": [
+      "MAR31#model-eligibility-of-risk-factors",
+      "MAR31.12",
+      "MAR31.13",
+      "MAR31.14",
+      "MAR31.15"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR31#empty18",
+    "heading_label": null,
+    "heading": "Bucketing approach for the RFET",
+    "n_nodes": 10,
+    "text_excerpt": "Bucketing approach for the RFET Where a risk factor is a point on a curve or a surface (and other higher dimensional objects such as cubes), in order to count real price observations for the RFET, banks may choose from the following bucketing approaches: (1) The *own bucketing approach*. Under this ",
+    "node_ids": [
+      "MAR31#empty18",
+      "MAR31.16",
+      "MAR31.17",
+      "MAR31.18",
+      "MAR31.19"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR31#empty28",
+    "heading_label": null,
+    "heading": "Principles for the modellability of risk factors that pass the RFET",
+    "n_nodes": 3,
+    "text_excerpt": "Principles for the modellability of risk factors that pass the RFET Banks use many different types of models to determine the risks resulting from trading positions. The data requirements for each model may be different. For any given model, banks may use different sources or types of data for the m",
+    "node_ids": [
+      "MAR31#empty28",
+      "MAR31.25",
+      "MAR31.26"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR32#introduction",
+    "heading_label": null,
+    "heading": "Introduction",
+    "n_nodes": 4,
+    "text_excerpt": "Introduction As set out in MAR30.4 , a bank that intends to use the internal models approach (IMA) to determine market risk capital requirements for a trading desk must conduct and successfully pass backtesting at the bank-wide level and both the backtesting and profit and loss (P&L) attribution (PL",
+    "node_ids": [
+      "MAR32#introduction",
+      "MAR32.1",
+      "MAR32.2",
+      "MAR32.3"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR32#backtesting-requirements",
+    "heading_label": null,
+    "heading": "Backtesting requirements",
+    "n_nodes": 13,
+    "text_excerpt": "Backtesting requirements Backtesting requirements compare the value-at-risk (VaR) measure calibrated to a one-day holding period against each of the actual P&L (APL) and hypothetical P&L (HPL) over the prior 12 months. Specific requirements to be applied at the bank-wide level and trading desk level",
+    "node_ids": [
+      "MAR32#backtesting-requirements",
+      "MAR32.4",
+      "MAR32.5",
+      "MAR32.6",
+      "MAR32.7"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR32#empty18",
+    "heading_label": null,
+    "heading": "Backtesting at the trading desk level",
+    "n_nodes": 5,
+    "text_excerpt": "Backtesting at the trading desk level The performance of a trading desk’s risk management model will be tested through daily backtesting. The backtesting assessment is considered to be complementary to the PLA assessment when determining the eligibility of a trading desk for the IMA. At the trading ",
+    "node_ids": [
+      "MAR32#empty18",
+      "MAR32.16",
+      "MAR32.17",
+      "MAR32.18",
+      "MAR32.19"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR32#pla-test-requirements",
+    "heading_label": null,
+    "heading": "PLA test requirements",
+    "n_nodes": 3,
+    "text_excerpt": "PLA test requirements The PLA test compares daily risk-theoretical P&L (RTPL) with the daily HPL for each trading desk. It intends to: (1) measure the materiality of simplifications in a banks’ internal models used for determining market risk capital requirements driven by missing risk factors and d",
+    "node_ids": [
+      "MAR32#pla-test-requirements",
+      "MAR32.20",
+      "MAR32.21"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR32#empty26",
+    "heading_label": null,
+    "heading": "Definition of profits and losses used for the PLA test and backtesting",
+    "n_nodes": 9,
+    "text_excerpt": "Definition of profits and losses used for the PLA test and backtesting The RTPL is the daily trading desk-level P&L that is produced by the valuation engine of the trading desk’s risk management model. (1) The trading desk’s risk management model must include all risk factors that are included in th",
+    "node_ids": [
+      "MAR32#empty26",
+      "MAR32.22",
+      "MAR32.23",
+      "MAR32.24",
+      "MAR32.25"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR32#empty35",
+    "heading_label": null,
+    "heading": "PLA test data input alignment",
+    "n_nodes": 5,
+    "text_excerpt": "PLA test data input alignment For the sole purpose of the PLA assessment, banks are allowed to align RTPL input data for its risk factors with the data used in HPL if these alignments are documented, justified to the supervisory authority and the requirements set out below are fulfilled: (1) Banks m",
+    "node_ids": [
+      "MAR32#empty35",
+      "MAR32.30",
+      "MAR32.31",
+      "MAR32.32",
+      "MAR32.33"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR32#empty40",
+    "heading_label": null,
+    "heading": "PLA test metrics",
+    "n_nodes": 3,
+    "text_excerpt": "PLA test metrics The PLA requirements are based on two test metrics: (1) the Spearman correlation metric to assess the correlation between RTPL and HPL; and (2) the Kolmogorov-Smirnov (KS) test metric to assess similarity of the distributions of RTPL and HPL. To calculate each test metric for a trad",
+    "node_ids": [
+      "MAR32#empty40",
+      "MAR32.34",
+      "MAR32.35"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR32#empty43",
+    "heading_label": null,
+    "heading": "Process for determining the Spearman correlation metric",
+    "n_nodes": 4,
+    "text_excerpt": "Process for determining the Spearman correlation metric For a time series of HPL, banks must produce a corresponding time series of ranks based on the size of the P&L [FORMULA:MAR32_20220101_1] . That is, the lowest value in the HPL time series receives a rank of 1, the next lowest value receives a ",
+    "node_ids": [
+      "MAR32#empty43",
+      "MAR32.36",
+      "MAR32.37",
+      "MAR32.38"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR32#empty47",
+    "heading_label": null,
+    "heading": "Process for determining Kolmogorov-Smirnov test metrics",
+    "n_nodes": 4,
+    "text_excerpt": "Process for determining Kolmogorov-Smirnov test metrics The bank must calculate the empirical cumulative distribution function of RTPL. For any value of RTPL, the empirical cumulative distribution is the product of 0.004 and the number of RTPL observations that are less than or equal to the specifie",
+    "node_ids": [
+      "MAR32#empty47",
+      "MAR32.39",
+      "MAR32.40",
+      "MAR32.41"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR32#empty51",
+    "heading_label": null,
+    "heading": "PLA test metrics evaluation",
+    "n_nodes": 4,
+    "text_excerpt": "PLA test metrics evaluation Based on the outcome of the metrics, a trading desk is allocated to a PLA test red zone, an amber zone or a green zone as set out in Table 2. (1) A trading desk is in the PLA test green zone if both (a) the correlation metric is above 0.80; and (b) the KS distributional t",
+    "node_ids": [
+      "MAR32#empty51",
+      "MAR32.42",
+      "MAR32.43",
+      "MAR32.44"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR32#treatment-for-exceptional-situations",
+    "heading_label": null,
+    "heading": "Treatment for exceptional situations",
+    "n_nodes": 2,
+    "text_excerpt": "Treatment for exceptional situations There may, on very rare occasions, be a valid reason why a series of accurate trading desk level-models across different banks will produce many backtesting exceptions or inadequately track the P&L produced by the front office pricing model (for instance, during ",
+    "node_ids": [
+      "MAR32#treatment-for-exceptional-situations",
+      "MAR32.45"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR33#calculation-of-expected-shortfall",
+    "heading_label": null,
+    "heading": "Calculation of expected shortfall",
+    "n_nodes": 13,
+    "text_excerpt": "Calculation of expected shortfall Banks will have flexibility in devising the precise nature of their expected shortfall (ES) models, but the following minimum standards will apply for the purpose of calculating market risk capital requirements. Individual banks or their supervisory authorities will",
+    "node_ids": [
+      "MAR33#calculation-of-expected-shortfall",
+      "MAR33.1",
+      "MAR33.2",
+      "MAR33.3",
+      "MAR33.4"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR33#calculation-of-capital-requirement-for-modellable-risk-factors",
+    "heading_label": null,
+    "heading": "Calculation of capital requirement for modellable risk factors",
+    "n_nodes": 4,
+    "text_excerpt": "Calculation of capital requirement for modellable risk factors For those trading desks that are permitted to use the IMA, all risk factors that are deemed to be modellable must be included in the bank’s internal, bank-wide ES model. The bank must calculate its internally modelled capital requirement",
+    "node_ids": [
+      "MAR33#calculation-of-capital-requirement-for-modellable-risk-factors",
+      "MAR33.13",
+      "MAR33.14",
+      "MAR33.15"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR33#calculation-of-capital-requirement-for-non-modellable-risk-factors",
+    "heading_label": null,
+    "heading": "Calculation of capital requirement for non-modellable risk factors",
+    "n_nodes": 3,
+    "text_excerpt": "Calculation of capital requirement for non-modellable risk factors Capital requirements for each non-modellable risk factor (NMRF) are to be determined using a stress scenario that is calibrated to be at least as prudent as the ES calibration used for modelled risks (ie a loss calibrated to a 97.5% ",
+    "node_ids": [
+      "MAR33#calculation-of-capital-requirement-for-non-modellable-risk-factors",
+      "MAR33.16",
+      "MAR33.17"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR33#calculation-of-default-risk-capital-requirement",
+    "heading_label": null,
+    "heading": "Calculation of default risk capital requirement",
+    "n_nodes": 23,
+    "text_excerpt": "Calculation of default risk capital requirement Banks must have a separate internal model to measure the default risk of trading book positions. The general criteria in MAR30.1 to MAR30.4 and the qualitative standards in MAR30.5 to MAR30.16 also apply to the default risk model. Default risk is the r",
+    "node_ids": [
+      "MAR33#calculation-of-default-risk-capital-requirement",
+      "MAR33.18",
+      "MAR33.19",
+      "MAR33.20",
+      "MAR33.21"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR33#calculation-of-capital-requirement-for-model-ineligible-trading-desks",
+    "heading_label": null,
+    "heading": "Calculation of capital requirement for model-ineligible trading desks",
+    "n_nodes": 2,
+    "text_excerpt": "Calculation of capital requirement for model-ineligible trading desks The regulatory capital requirement associated with trading desks that are either out-of-scope for model approval or that have been deemed ineligible to use an internal model (Cu) is to be calculated by aggregating all such risks a",
+    "node_ids": [
+      "MAR33#calculation-of-capital-requirement-for-model-ineligible-trading-desks",
+      "MAR33.40"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR33#aggregation-of-capital-requirement",
+    "heading_label": null,
+    "heading": "Aggregation of capital requirement",
+    "n_nodes": 7,
+    "text_excerpt": "Aggregation of capital requirement The aggregate (non-DRC) capital requirement for those trading desks approved and eligible for the IMA (ie trading desks that pass the backtesting requirements and that have been assigned to the PLA test green zone or amber zone (C A ) in MAR32.43 to MAR32.45 ) is e",
+    "node_ids": [
+      "MAR33#aggregation-of-capital-requirement",
+      "MAR33.41",
+      "MAR33.42",
+      "MAR33.43",
+      "MAR33.44"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR99#trading-desk-level-backtesting",
+    "heading_label": null,
+    "heading": "Trading desk-level backtesting",
+    "n_nodes": 9,
+    "text_excerpt": "Trading desk-level backtesting An additional consideration in specifying the appropriate risk measures and trading outcomes for profit and loss (P&L) attribution test and backtesting arises because the internally modelled risk measurement is generally based on the sensitivity of a static portfolio t",
+    "node_ids": [
+      "MAR99#trading-desk-level-backtesting",
+      "MAR99.1",
+      "MAR99.2",
+      "MAR99.3",
+      "MAR99.4"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR99#bank-wide-backtesting",
+    "heading_label": null,
+    "heading": "Bank-wide backtesting",
+    "n_nodes": 14,
+    "text_excerpt": "Bank-wide backtesting To place the definitions of three zones of the bank-wide backtesting in proper perspective, however, it is useful to examine the probabilities of obtaining various numbers of exceptions under different assumptions about the accuracy of a bank’s risk measurement model. Three zon",
+    "node_ids": [
+      "MAR99#bank-wide-backtesting",
+      "MAR99.9",
+      "MAR99.10",
+      "MAR99.11",
+      "MAR99.12"
+    ]
+  },
+  {
+    "unit_id": "BCBS:unit:MAR99#examples-of-the-application-of-the-principles-for-risk-factor-modellability",
+    "heading_label": null,
+    "heading": "Examples of the application of the principles for risk factor modellability",
+    "n_nodes": 2,
+    "text_excerpt": "Examples of the application of the principles for risk factor modellability Although supervisors may use discretion regarding the types of evidence required of banks to provide risk factor modellability, the following are examples of the types of evidence that banks may be required to provide. (1) R",
+    "node_ids": [
+      "MAR99#examples-of-the-application-of-the-principles-for-risk-factor-modellability",
+      "MAR99.22"
+    ]
+  }
+]

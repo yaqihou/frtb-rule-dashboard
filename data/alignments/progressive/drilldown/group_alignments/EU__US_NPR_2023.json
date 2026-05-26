@@ -1,0 +1,4516 @@
+[
+  {
+    "alignment_id": "pa.eu_us2023.001",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "Market risk capital approaches overview",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.eu_us2023.001.ga01",
+        "relation": "needs_review",
+        "needs_review": true,
+        "rationale": "EU market-risk approach taxonomy broadly overlaps US market-risk measure selection and standardized/models-based measure components, but the provisions are drafted at different levels of detail.",
+        "member_groups": [
+          {
+            "doc_id": "EU",
+            "group_ids": [
+              "pa.eu_us2023.001.EU.smg01"
+            ],
+            "node_ids": [
+              "EU:Article.325",
+              "EU:Article.325:p1",
+              "EU:Article.325:p2",
+              "EU:Article.325:p3",
+              "EU:Article.325:p4",
+              "EU:Article.325:p5",
+              "EU:Article.325:p6",
+              "EU:Article.325:p7",
+              "EU:Article.325:p8",
+              "EU:Article.325:p9",
+              "EU:Article.325:p10",
+              "EU:Article.325:p11",
+              "EU:Article.325:p12"
+            ]
+          },
+          {
+            "doc_id": "US_NPR_2023",
+            "group_ids": [
+              "pa.eu_us2023.001.US_NPR_2023.smg04",
+              "pa.eu_us2023.001.US_NPR_2023.smg05",
+              "pa.eu_us2023.001.US_NPR_2023.smg06"
+            ],
+            "node_ids": [
+              "US_NPR_2023:§__.204",
+              "US_NPR_2023:§__.204:p1",
+              "US_NPR_2023:§__.204:p2",
+              "US_NPR_2023:§__.204:p3",
+              "US_NPR_2023:§__.204:p4",
+              "US_NPR_2023:§__.204:p5",
+              "US_NPR_2023:§__.204:p6",
+              "US_NPR_2023:§__.204:p7",
+              "US_NPR_2023:§__.204:p8",
+              "US_NPR_2023:§__.204:p9",
+              "US_NPR_2023:§__.204:p10",
+              "US_NPR_2023:§__.204:p11",
+              "US_NPR_2023:§__.204:p12",
+              "US_NPR_2023:§__.204:p13",
+              "US_NPR_2023:§__.204:p14",
+              "US_NPR_2023:§__.204:p15",
+              "US_NPR_2023:§__.204:p16",
+              "US_NPR_2023:§__.204:p17",
+              "US_NPR_2023:§__.204:p18",
+              "US_NPR_2023:§__.204:p19",
+              "US_NPR_2023:§__.204:p20",
+              "US_NPR_2023:§__.204:p21",
+              "US_NPR_2023:§__.204:p22"
+            ]
+          }
+        ],
+        "group_label": "SMG alignment",
+        "confidence": 0.75
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.001.US_NPR_2023.smg01"
+        ],
+        "reason": "Purpose and covered risk measures"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.001.US_NPR_2023.smg02"
+        ],
+        "reason": "Applicability thresholds and ongoing scope"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.001.US_NPR_2023.smg03"
+        ],
+        "reason": "Supervisory reservations of authority"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.001.US_NPR_2023.smg07"
+        ],
+        "reason": "Fallback capital requirement for uncalculable positions"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.001.US_NPR_2023.smg08"
+        ],
+        "reason": "Capital add-ons for re-designated positions"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.001.US_NPR_2023.smg09"
+        ],
+        "reason": "Capital add-on for ineligible positions on model-eligible trading desks"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.001.US_NPR_2023.smg10"
+        ],
+        "reason": "Aggregate backtesting and capital multiplier"
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2023.002",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "Simplified standardised approach eligibility",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.eu_us2023.002.ga01",
+        "relation": "needs_review",
+        "needs_review": true,
+        "rationale": "EU simplified standardized approach eligibility is closest to US applicability thresholds and scope, but the regimes are not direct substitutes.",
+        "member_groups": [
+          {
+            "doc_id": "EU",
+            "group_ids": [
+              "pa.eu_us2023.002.EU.smg01"
+            ],
+            "node_ids": [
+              "EU:Article.325a",
+              "EU:Article.325a:p1",
+              "EU:Article.325a:p2",
+              "EU:Article.325a:p3",
+              "EU:Article.325a:p4",
+              "EU:Article.325a:p5",
+              "EU:Article.325a:p6",
+              "EU:Article.325a:p7",
+              "EU:Article.325a:p8",
+              "EU:Article.325a:p9"
+            ]
+          },
+          {
+            "doc_id": "US_NPR_2023",
+            "group_ids": [
+              "pa.eu_us2023.002.US_NPR_2023.smg02"
+            ],
+            "node_ids": [
+              "US_NPR_2023:§__.201:p4",
+              "US_NPR_2023:§__.201:p5",
+              "US_NPR_2023:§__.201:p6",
+              "US_NPR_2023:§__.201:p7",
+              "US_NPR_2023:§__.201:p8",
+              "US_NPR_2023:§__.201:p9",
+              "US_NPR_2023:§__.201:p10",
+              "US_NPR_2023:§__.201:p11",
+              "US_NPR_2023:§__.201:p12",
+              "US_NPR_2023:§__.201:p13",
+              "US_NPR_2023:§__.201:p14",
+              "US_NPR_2023:§__.201:p15",
+              "US_NPR_2023:§__.201:p16",
+              "US_NPR_2023:§__.201:p17"
+            ]
+          }
+        ],
+        "group_label": "SMG alignment",
+        "confidence": 0.75
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.002.US_NPR_2023.smg01"
+        ],
+        "reason": "Purpose and covered risk measures"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.002.US_NPR_2023.smg03"
+        ],
+        "reason": "Supervisory reservations of authority"
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2023.003",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "Consolidated/permission requirements",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [],
+    "unmatched_groups": [
+      {
+        "doc_id": "EU",
+        "group_ids": [
+          "pa.eu_us2023.003.EU.smg01"
+        ],
+        "reason": "Permission for consolidated requirements"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.003.US_NPR_2023.smg01"
+        ],
+        "reason": "Covered positions and scope exclusions"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.003.US_NPR_2023.smg02"
+        ],
+        "reason": "Trading Desks"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.003.US_NPR_2023.smg03"
+        ],
+        "reason": "Active management of market risk covered positions"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.003.US_NPR_2023.smg04"
+        ],
+        "reason": "Stress testing"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.003.US_NPR_2023.smg05"
+        ],
+        "reason": "Control and oversight"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.003.US_NPR_2023.smg06"
+        ],
+        "reason": "Valuation of market risk covered positions"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.003.US_NPR_2023.smg07"
+        ],
+        "reason": "Internal assessment of capital adequacy"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.003.US_NPR_2023.smg08"
+        ],
+        "reason": "Due diligence requirements for securitization positions"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.003.US_NPR_2023.smg09"
+        ],
+        "reason": "Conducting an analysis of the risk characteristics of a securitization position prior to acquiring the exposure and documenting such analysis promptly after acq"
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2023.004",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "Scope and qualitative requirements (ASA)",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.eu_us2023.004.ga01",
+        "relation": "needs_review",
+        "needs_review": true,
+        "rationale": "EU ASA scope and qualitative requirements broadly overlap US covered-position scope, trading desk, active management, stress testing, and control requirements.",
+        "member_groups": [
+          {
+            "doc_id": "EU",
+            "group_ids": [
+              "pa.eu_us2023.004.EU.smg01"
+            ],
+            "node_ids": [
+              "EU:Article.325c",
+              "EU:Article.325c:p1",
+              "EU:Article.325c:p2",
+              "EU:Article.325c:p3",
+              "EU:Article.325c:p4",
+              "EU:Article.325c:p5",
+              "EU:Article.325c:p6",
+              "EU:Article.325c:p7",
+              "EU:Article.325c:p8",
+              "EU:Article.325c:p9",
+              "EU:Article.325c:p10",
+              "EU:Article.325c:p11"
+            ]
+          },
+          {
+            "doc_id": "US_NPR_2023",
+            "group_ids": [
+              "pa.eu_us2023.004.US_NPR_2023.smg01",
+              "pa.eu_us2023.004.US_NPR_2023.smg02",
+              "pa.eu_us2023.004.US_NPR_2023.smg03",
+              "pa.eu_us2023.004.US_NPR_2023.smg04",
+              "pa.eu_us2023.004.US_NPR_2023.smg05"
+            ],
+            "node_ids": [
+              "US_NPR_2023:§__.203",
+              "US_NPR_2023:§__.203:p1",
+              "US_NPR_2023:§__.203:p2",
+              "US_NPR_2023:§__.203:p3",
+              "US_NPR_2023:§__.203:p4",
+              "US_NPR_2023:§__.203:p5",
+              "US_NPR_2023:§__.203:p6",
+              "US_NPR_2023:§__.203:p7",
+              "US_NPR_2023:§__.203:p8",
+              "US_NPR_2023:§__.203:p9",
+              "US_NPR_2023:§__.203:p10",
+              "US_NPR_2023:§__.203:p11",
+              "US_NPR_2023:§__.203:p12",
+              "US_NPR_2023:§__.203:p13",
+              "US_NPR_2023:§__.203:p14",
+              "US_NPR_2023:§__.203:p15",
+              "US_NPR_2023:§__.203:p16",
+              "US_NPR_2023:§__.203:p17",
+              "US_NPR_2023:§__.203:p18",
+              "US_NPR_2023:§__.203:p19",
+              "US_NPR_2023:§__.203:p20",
+              "US_NPR_2023:§__.203:p21",
+              "US_NPR_2023:§__.203:p22",
+              "US_NPR_2023:§__.203:p23",
+              "US_NPR_2023:§__.203:p24",
+              "US_NPR_2023:§__.203:p25",
+              "US_NPR_2023:§__.203:p26",
+              "US_NPR_2023:§__.203:p27",
+              "US_NPR_2023:§__.203:p28",
+              "US_NPR_2023:§__.203:p29",
+              "US_NPR_2023:§__.203:p30",
+              "US_NPR_2023:§__.203:p31",
+              "US_NPR_2023:§__.203:p32",
+              "US_NPR_2023:§__.203:p33",
+              "US_NPR_2023:§__.203:p34",
+              "US_NPR_2023:§__.203:p35",
+              "US_NPR_2023:§__.203:p36",
+              "US_NPR_2023:§__.203:p37",
+              "US_NPR_2023:§__.203:p38",
+              "US_NPR_2023:§__.203:p39",
+              "US_NPR_2023:§__.203:p40",
+              "US_NPR_2023:§__.203:p41",
+              "US_NPR_2023:§__.203:p42",
+              "US_NPR_2023:§__.203:p43",
+              "US_NPR_2023:§__.203:p44",
+              "US_NPR_2023:§__.203:p45"
+            ]
+          }
+        ],
+        "group_label": "SMG alignment",
+        "confidence": 0.75
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.004.US_NPR_2023.smg06"
+        ],
+        "reason": "Valuation of market risk covered positions"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.004.US_NPR_2023.smg07"
+        ],
+        "reason": "Internal assessment of capital adequacy"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.004.US_NPR_2023.smg08"
+        ],
+        "reason": "Due diligence requirements for securitization positions"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.004.US_NPR_2023.smg09"
+        ],
+        "reason": "Conducting an analysis of the risk characteristics of a securitization position prior to acquiring the exposure and documenting such analysis promptly after acq"
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2023.005",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "Definitions",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.eu_us2023.005.ga01",
+        "relation": "partial_overlap",
+        "needs_review": false,
+        "rationale": "Both sides provide definition clusters, with the US grouping subdividing terms by function while the EU SMG is a single definitions group.",
+        "member_groups": [
+          {
+            "doc_id": "EU",
+            "group_ids": [
+              "pa.eu_us2023.005.EU.smg01"
+            ],
+            "node_ids": [
+              "EU:Article.325d",
+              "EU:Article.325d:p1"
+            ]
+          },
+          {
+            "doc_id": "US_NPR_2023",
+            "group_ids": [
+              "pa.eu_us2023.005.US_NPR_2023.smg01",
+              "pa.eu_us2023.005.US_NPR_2023.smg02",
+              "pa.eu_us2023.005.US_NPR_2023.smg03",
+              "pa.eu_us2023.005.US_NPR_2023.smg04",
+              "pa.eu_us2023.005.US_NPR_2023.smg05",
+              "pa.eu_us2023.005.US_NPR_2023.smg06",
+              "pa.eu_us2023.005.US_NPR_2023.smg07"
+            ],
+            "node_ids": [
+              "US_NPR_2023:§__.202",
+              "US_NPR_2023:§__.202:p1",
+              "US_NPR_2023:§__.202:p2",
+              "US_NPR_2023:§__.202:p3",
+              "US_NPR_2023:§__.202:p4",
+              "US_NPR_2023:§__.202:p66",
+              "US_NPR_2023:§__.202:p73",
+              "US_NPR_2023:§__.202:p149",
+              "US_NPR_2023:§__.202:p151",
+              "US_NPR_2023:§__.202:p163",
+              "US_NPR_2023:§__.202:p190",
+              "US_NPR_2023:§__.202:p191",
+              "US_NPR_2023:§__.202:p5",
+              "US_NPR_2023:§__.202:p6",
+              "US_NPR_2023:§__.202:p20",
+              "US_NPR_2023:§__.202:p37",
+              "US_NPR_2023:§__.202:p42",
+              "US_NPR_2023:§__.202:p43",
+              "US_NPR_2023:§__.202:p44",
+              "US_NPR_2023:§__.202:p45",
+              "US_NPR_2023:§__.202:p46",
+              "US_NPR_2023:§__.202:p47",
+              "US_NPR_2023:§__.202:p48",
+              "US_NPR_2023:§__.202:p49",
+              "US_NPR_2023:§__.202:p50",
+              "US_NPR_2023:§__.202:p51",
+              "US_NPR_2023:§__.202:p52",
+              "US_NPR_2023:§__.202:p53",
+              "US_NPR_2023:§__.202:p54",
+              "US_NPR_2023:§__.202:p55",
+              "US_NPR_2023:§__.202:p56",
+              "US_NPR_2023:§__.202:p57",
+              "US_NPR_2023:§__.202:p58",
+              "US_NPR_2023:§__.202:p59",
+              "US_NPR_2023:§__.202:p60",
+              "US_NPR_2023:§__.202:p67",
+              "US_NPR_2023:§__.202:p169",
+              "US_NPR_2023:§__.202:p170",
+              "US_NPR_2023:§__.202:p7",
+              "US_NPR_2023:§__.202:p9",
+              "US_NPR_2023:§__.202:p11",
+              "US_NPR_2023:§__.202:p12",
+              "US_NPR_2023:§__.202:p13",
+              "US_NPR_2023:§__.202:p14",
+              "US_NPR_2023:§__.202:p15",
+              "US_NPR_2023:§__.202:p16",
+              "US_NPR_2023:§__.202:p17",
+              "US_NPR_2023:§__.202:p18",
+              "US_NPR_2023:§__.202:p19",
+              "US_NPR_2023:§__.202:p21",
+              "US_NPR_2023:§__.202:p22",
+              "US_NPR_2023:§__.202:p23",
+              "US_NPR_2023:§__.202:p24",
+              "US_NPR_2023:§__.202:p25",
+              "US_NPR_2023:§__.202:p26",
+              "US_NPR_2023:§__.202:p27",
+              "US_NPR_2023:§__.202:p28",
+              "US_NPR_2023:§__.202:p29",
+              "US_NPR_2023:§__.202:p30",
+              "US_NPR_2023:§__.202:p31",
+              "US_NPR_2023:§__.202:p32",
+              "US_NPR_2023:§__.202:p33",
+              "US_NPR_2023:§__.202:p34",
+              "US_NPR_2023:§__.202:p35",
+              "US_NPR_2023:§__.202:p62",
+              "US_NPR_2023:§__.202:p64",
+              "US_NPR_2023:§__.202:p65",
+              "US_NPR_2023:§__.202:p68",
+              "US_NPR_2023:§__.202:p69",
+              "US_NPR_2023:§__.202:p70",
+              "US_NPR_2023:§__.202:p72",
+              "US_NPR_2023:§__.202:p91",
+              "US_NPR_2023:§__.202:p92",
+              "US_NPR_2023:§__.202:p93",
+              "US_NPR_2023:§__.202:p94",
+              "US_NPR_2023:§__.202:p95",
+              "US_NPR_2023:§__.202:p96",
+              "US_NPR_2023:§__.202:p97",
+              "US_NPR_2023:§__.202:p130",
+              "US_NPR_2023:§__.202:p142",
+              "US_NPR_2023:§__.202:p143",
+              "US_NPR_2023:§__.202:p148",
+              "US_NPR_2023:§__.202:p150",
+              "US_NPR_2023:§__.202:p158",
+              "US_NPR_2023:§__.202:p159",
+              "US_NPR_2023:§__.202:p164",
+              "US_NPR_2023:§__.202:p165",
+              "US_NPR_2023:§__.202:p166",
+              "US_NPR_2023:§__.202:p168",
+              "US_NPR_2023:§__.202:p171",
+              "US_NPR_2023:§__.202:p172",
+              "US_NPR_2023:§__.202:p173",
+              "US_NPR_2023:§__.202:p174",
+              "US_NPR_2023:§__.202:p175",
+              "US_NPR_2023:§__.202:p176",
+              "US_NPR_2023:§__.202:p179",
+              "US_NPR_2023:§__.202:p188",
+              "US_NPR_2023:§__.202:p10",
+              "US_NPR_2023:§__.202:p36",
+              "US_NPR_2023:§__.202:p38",
+              "US_NPR_2023:§__.202:p39",
+              "US_NPR_2023:§__.202:p40",
+              "US_NPR_2023:§__.202:p61",
+              "US_NPR_2023:§__.202:p63",
+              "US_NPR_2023:§__.202:p74",
+              "US_NPR_2023:§__.202:p75",
+              "US_NPR_2023:§__.202:p76",
+              "US_NPR_2023:§__.202:p133",
+              "US_NPR_2023:§__.202:p141",
+              "US_NPR_2023:§__.202:p160",
+              "US_NPR_2023:§__.202:p161",
+              "US_NPR_2023:§__.202:p162",
+              "US_NPR_2023:§__.202:p177",
+              "US_NPR_2023:§__.202:p178",
+              "US_NPR_2023:§__.202:p77",
+              "US_NPR_2023:§__.202:p78",
+              "US_NPR_2023:§__.202:p79",
+              "US_NPR_2023:§__.202:p80",
+              "US_NPR_2023:§__.202:p81",
+              "US_NPR_2023:§__.202:p82",
+              "US_NPR_2023:§__.202:p83",
+              "US_NPR_2023:§__.202:p84",
+              "US_NPR_2023:§__.202:p85",
+              "US_NPR_2023:§__.202:p86",
+              "US_NPR_2023:§__.202:p87",
+              "US_NPR_2023:§__.202:p88",
+              "US_NPR_2023:§__.202:p89",
+              "US_NPR_2023:§__.202:p90",
+              "US_NPR_2023:§__.202:p131",
+              "US_NPR_2023:§__.202:p132",
+              "US_NPR_2023:§__.202:p134",
+              "US_NPR_2023:§__.202:p144",
+              "US_NPR_2023:§__.202:p145",
+              "US_NPR_2023:§__.202:p146",
+              "US_NPR_2023:§__.202:p147",
+              "US_NPR_2023:§__.202:p180",
+              "US_NPR_2023:§__.202:p181",
+              "US_NPR_2023:§__.202:p182",
+              "US_NPR_2023:§__.202:p183",
+              "US_NPR_2023:§__.202:p184",
+              "US_NPR_2023:§__.202:p185",
+              "US_NPR_2023:§__.202:p186",
+              "US_NPR_2023:§__.202:p187",
+              "US_NPR_2023:§__.202:p8",
+              "US_NPR_2023:§__.202:p41",
+              "US_NPR_2023:§__.202:p71",
+              "US_NPR_2023:§__.202:p98",
+              "US_NPR_2023:§__.202:p99",
+              "US_NPR_2023:§__.202:p100",
+              "US_NPR_2023:§__.202:p101",
+              "US_NPR_2023:§__.202:p102",
+              "US_NPR_2023:§__.202:p103",
+              "US_NPR_2023:§__.202:p104",
+              "US_NPR_2023:§__.202:p105",
+              "US_NPR_2023:§__.202:p106",
+              "US_NPR_2023:§__.202:p107",
+              "US_NPR_2023:§__.202:p108",
+              "US_NPR_2023:§__.202:p109",
+              "US_NPR_2023:§__.202:p110",
+              "US_NPR_2023:§__.202:p111",
+              "US_NPR_2023:§__.202:p112",
+              "US_NPR_2023:§__.202:p113",
+              "US_NPR_2023:§__.202:p114",
+              "US_NPR_2023:§__.202:p115",
+              "US_NPR_2023:§__.202:p116",
+              "US_NPR_2023:§__.202:p117",
+              "US_NPR_2023:§__.202:p118",
+              "US_NPR_2023:§__.202:p119",
+              "US_NPR_2023:§__.202:p120",
+              "US_NPR_2023:§__.202:p121",
+              "US_NPR_2023:§__.202:p122",
+              "US_NPR_2023:§__.202:p123",
+              "US_NPR_2023:§__.202:p124",
+              "US_NPR_2023:§__.202:p125",
+              "US_NPR_2023:§__.202:p126",
+              "US_NPR_2023:§__.202:p127",
+              "US_NPR_2023:§__.202:p128",
+              "US_NPR_2023:§__.202:p129",
+              "US_NPR_2023:§__.202:p135",
+              "US_NPR_2023:§__.202:p136",
+              "US_NPR_2023:§__.202:p137",
+              "US_NPR_2023:§__.202:p138",
+              "US_NPR_2023:§__.202:p139",
+              "US_NPR_2023:§__.202:p140",
+              "US_NPR_2023:§__.202:p152",
+              "US_NPR_2023:§__.202:p153",
+              "US_NPR_2023:§__.202:p154",
+              "US_NPR_2023:§__.202:p155",
+              "US_NPR_2023:§__.202:p156",
+              "US_NPR_2023:§__.202:p157",
+              "US_NPR_2023:§__.202:p167",
+              "US_NPR_2023:§__.202:p189"
+            ]
+          }
+        ],
+        "group_label": "SMG alignment",
+        "confidence": 0.75
+      }
+    ],
+    "unmatched_groups": []
+  },
+  {
+    "alignment_id": "pa.eu_us2023.006",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "Sensitivities-based method — components and aggregation",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.eu_us2023.006.ga01",
+        "relation": "equivalent_topic",
+        "needs_review": false,
+        "rationale": "Both groups introduce the sensitivities-based calculation framework.",
+        "member_groups": [
+          {
+            "doc_id": "EU",
+            "group_ids": [
+              "pa.eu_us2023.006.EU.smg01"
+            ],
+            "node_ids": [
+              "EU:Article.325e",
+              "EU:Article.325e:p1",
+              "EU:Article.325e:p2",
+              "EU:Article.325e:p3",
+              "EU:Article.325e:p4",
+              "EU:Article.325e:p5",
+              "EU:Article.325e:p6",
+              "EU:Article.325e:p7"
+            ]
+          },
+          {
+            "doc_id": "US_NPR_2023",
+            "group_ids": [
+              "pa.eu_us2023.006.US_NPR_2023.smg01"
+            ],
+            "node_ids": [
+              "US_NPR_2023:§__.206",
+              "US_NPR_2023:§__.206:p1",
+              "US_NPR_2023:§__.206:p2",
+              "US_NPR_2023:§__.206:p3",
+              "US_NPR_2023:§__.206:p4",
+              "US_NPR_2023:§__.206:p5",
+              "US_NPR_2023:§__.206:p6",
+              "US_NPR_2023:§__.206:p7",
+              "US_NPR_2023:§__.206:p8",
+              "US_NPR_2023:§__.206:p9",
+              "US_NPR_2023:§__.206:p10",
+              "US_NPR_2023:§__.206:p11",
+              "US_NPR_2023:§__.206:p12",
+              "US_NPR_2023:§__.206:p13",
+              "US_NPR_2023:§__.206:p14",
+              "US_NPR_2023:§__.206:p15",
+              "US_NPR_2023:§__.206:p16",
+              "US_NPR_2023:§__.206:p17",
+              "US_NPR_2023:§__.206:p18"
+            ]
+          }
+        ],
+        "group_label": "SMG alignment",
+        "confidence": 0.75
+      },
+      {
+        "group_alignment_id": "pa.eu_us2023.006.ga02",
+        "relation": "partial_overlap",
+        "needs_review": false,
+        "rationale": "The EU SMG combines delta and vega own-funds requirements, while the US SMGs split delta and vega capital requirements.",
+        "member_groups": [
+          {
+            "doc_id": "EU",
+            "group_ids": [
+              "pa.eu_us2023.006.EU.smg02"
+            ],
+            "node_ids": [
+              "EU:Article.325f",
+              "EU:Article.325f:p1",
+              "EU:Article.325f:p2",
+              "EU:Article.325f:p3",
+              "EU:Article.325f:p4",
+              "EU:Article.325f:p5",
+              "EU:Article.325f:p6",
+              "EU:Article.325f:p7",
+              "EU:Article.325f:p8",
+              "EU:Article.325f:p9"
+            ]
+          },
+          {
+            "doc_id": "US_NPR_2023",
+            "group_ids": [
+              "pa.eu_us2023.006.US_NPR_2023.smg02",
+              "pa.eu_us2023.006.US_NPR_2023.smg03"
+            ],
+            "node_ids": [
+              "US_NPR_2023:§__.206:p19",
+              "US_NPR_2023:§__.206:p20",
+              "US_NPR_2023:§__.206:p21",
+              "US_NPR_2023:§__.206:formula1",
+              "US_NPR_2023:§__.206:p22",
+              "US_NPR_2023:§__.206:formula2",
+              "US_NPR_2023:§__.206:p23",
+              "US_NPR_2023:§__.206:p24",
+              "US_NPR_2023:§__.206:p25",
+              "US_NPR_2023:§__.206:p26",
+              "US_NPR_2023:§__.206:p27",
+              "US_NPR_2023:§__.206:p28",
+              "US_NPR_2023:§__.206:p29",
+              "US_NPR_2023:§__.206:p30",
+              "US_NPR_2023:§__.206:formula3",
+              "US_NPR_2023:§__.206:p31",
+              "US_NPR_2023:§__.206:formula4",
+              "US_NPR_2023:§__.206:p32",
+              "US_NPR_2023:§__.206:p33",
+              "US_NPR_2023:§__.206:p34",
+              "US_NPR_2023:§__.206:p35",
+              "US_NPR_2023:§__.206:p36"
+            ]
+          }
+        ],
+        "group_label": "SMG alignment",
+        "confidence": 0.75
+      },
+      {
+        "group_alignment_id": "pa.eu_us2023.006.ga03",
+        "relation": "equivalent_topic",
+        "needs_review": false,
+        "rationale": "Both groups address curvature risk capital requirements.",
+        "member_groups": [
+          {
+            "doc_id": "EU",
+            "group_ids": [
+              "pa.eu_us2023.006.EU.smg03"
+            ],
+            "node_ids": [
+              "EU:Article.325g",
+              "EU:Article.325g:p1",
+              "EU:Article.325g:p2",
+              "EU:Article.325g:p3",
+              "EU:Article.325g:p4",
+              "EU:Article.325g:p5",
+              "EU:Article.325g:p6",
+              "EU:Article.325g:p7",
+              "EU:Article.325g:p8",
+              "EU:Article.325g:p9",
+              "EU:Article.325g:p10",
+              "EU:Article.325g:p11",
+              "EU:Article.325g:p12",
+              "EU:Article.325g:p13",
+              "EU:Article.325g:p14",
+              "EU:Article.325g:p15",
+              "EU:Article.325g:p16",
+              "EU:Article.325g:p17"
+            ]
+          },
+          {
+            "doc_id": "US_NPR_2023",
+            "group_ids": [
+              "pa.eu_us2023.006.US_NPR_2023.smg04"
+            ],
+            "node_ids": [
+              "US_NPR_2023:§__.206:p37",
+              "US_NPR_2023:§__.206:p38",
+              "US_NPR_2023:§__.206:formula5",
+              "US_NPR_2023:§__.206:p39",
+              "US_NPR_2023:§__.206:p40",
+              "US_NPR_2023:§__.206:p41",
+              "US_NPR_2023:§__.206:p42",
+              "US_NPR_2023:§__.206:p43",
+              "US_NPR_2023:§__.206:p44",
+              "US_NPR_2023:§__.206:p45",
+              "US_NPR_2023:§__.206:p46",
+              "US_NPR_2023:§__.206:p47",
+              "US_NPR_2023:§__.206:p48",
+              "US_NPR_2023:§__.206:p49",
+              "US_NPR_2023:§__.206:p50",
+              "US_NPR_2023:§__.206:p51",
+              "US_NPR_2023:§__.206:p52",
+              "US_NPR_2023:§__.206:p53",
+              "US_NPR_2023:§__.206:p54",
+              "US_NPR_2023:§__.206:p55",
+              "US_NPR_2023:§__.206:p56",
+              "US_NPR_2023:§__.206:formula6",
+              "US_NPR_2023:§__.206:p57",
+              "US_NPR_2023:§__.206:p58",
+              "US_NPR_2023:§__.206:p59",
+              "US_NPR_2023:§__.206:p60",
+              "US_NPR_2023:§__.206:p61",
+              "US_NPR_2023:§__.206:formula7",
+              "US_NPR_2023:§__.206:p62",
+              "US_NPR_2023:§__.206:p63",
+              "US_NPR_2023:§__.206:p64"
+            ]
+          }
+        ],
+        "group_label": "SMG alignment",
+        "confidence": 0.75
+      },
+      {
+        "group_alignment_id": "pa.eu_us2023.006.ga04",
+        "relation": "partial_overlap",
+        "needs_review": false,
+        "rationale": "Both groups address aggregation/correlation scenario treatment across sensitivities-based capital components.",
+        "member_groups": [
+          {
+            "doc_id": "EU",
+            "group_ids": [
+              "pa.eu_us2023.006.EU.smg04"
+            ],
+            "node_ids": [
+              "EU:Article.325h",
+              "EU:Article.325h:p1",
+              "EU:Article.325h:p2",
+              "EU:Article.325h:p3",
+              "EU:Article.325h:p4"
+            ]
+          },
+          {
+            "doc_id": "US_NPR_2023",
+            "group_ids": [
+              "pa.eu_us2023.006.US_NPR_2023.smg05"
+            ],
+            "node_ids": [
+              "US_NPR_2023:§__.206:p65",
+              "US_NPR_2023:§__.206:p66",
+              "US_NPR_2023:§__.206:p67",
+              "US_NPR_2023:§__.206:p68",
+              "US_NPR_2023:§__.206:p69",
+              "US_NPR_2023:§__.206:p70"
+            ]
+          }
+        ],
+        "group_label": "SMG alignment",
+        "confidence": 0.75
+      }
+    ],
+    "unmatched_groups": []
+  },
+  {
+    "alignment_id": "pa.eu_us2023.007",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "Index instruments and multi-underlying treatment",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.eu_us2023.007.ga01",
+        "relation": "equivalent_topic",
+        "needs_review": false,
+        "rationale": "Both groups address index instruments and multi-underlying instruments/options.",
+        "member_groups": [
+          {
+            "doc_id": "EU",
+            "group_ids": [
+              "pa.eu_us2023.007.EU.smg01"
+            ],
+            "node_ids": [
+              "EU:Article.325i",
+              "EU:Article.325i:p1",
+              "EU:Article.325i:p2",
+              "EU:Article.325i:p3",
+              "EU:Article.325i:p4",
+              "EU:Article.325i:p5",
+              "EU:Article.325i:p6"
+            ]
+          },
+          {
+            "doc_id": "US_NPR_2023",
+            "group_ids": [
+              "pa.eu_us2023.007.US_NPR_2023.smg04"
+            ],
+            "node_ids": [
+              "US_NPR_2023:§__.205:p5",
+              "US_NPR_2023:§__.205:p6",
+              "US_NPR_2023:§__.205:p7",
+              "US_NPR_2023:§__.205:p8",
+              "US_NPR_2023:§__.205:p9",
+              "US_NPR_2023:§__.205:p10",
+              "US_NPR_2023:§__.205:p11",
+              "US_NPR_2023:§__.205:p12",
+              "US_NPR_2023:§__.205:p13",
+              "US_NPR_2023:§__.205:p14",
+              "US_NPR_2023:§__.205:p15",
+              "US_NPR_2023:§__.205:p16",
+              "US_NPR_2023:§__.205:p17"
+            ]
+          }
+        ],
+        "group_label": "SMG alignment",
+        "confidence": 0.75
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.007.US_NPR_2023.smg01"
+        ],
+        "reason": "Net short risk position treatment"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.007.US_NPR_2023.smg02"
+        ],
+        "reason": "Treatment of securitization positions and defaulted and distressed market risk covered positions"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.007.US_NPR_2023.smg03"
+        ],
+        "reason": "Treatment of hybrid instruments in the standardized approach capital requirement"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.007.US_NPR_2023.smg05"
+        ],
+        "reason": "Treatment of equity positions in an investment fund in the standardized approach capital requirement"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.007.US_NPR_2023.smg06"
+        ],
+        "reason": "Treatment of equity positions in an investment fund in the models-based measure for market risk"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.007.US_NPR_2023.smg07"
+        ],
+        "reason": "Term repo-style transactions the [BANKING ORGANIZATION] elects to include in market risk"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.007.US_NPR_2023.smg08"
+        ],
+        "reason": "Internal risk transfers"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.007.US_NPR_2023.smg09"
+        ],
+        "reason": "Credit risk"
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2023.008",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "Collective investment undertakings (CIU) treatment",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.eu_us2023.008.ga01",
+        "relation": "partial_overlap",
+        "needs_review": false,
+        "rationale": "EU CIU treatment overlaps US treatment of equity positions in investment funds under standardized and models-based measures.",
+        "member_groups": [
+          {
+            "doc_id": "EU",
+            "group_ids": [
+              "pa.eu_us2023.008.EU.smg01"
+            ],
+            "node_ids": [
+              "EU:Article.325j",
+              "EU:Article.325j:p1",
+              "EU:Article.325j:p2",
+              "EU:Article.325j:p3",
+              "EU:Article.325j:p4",
+              "EU:Article.325j:p5",
+              "EU:Article.325j:p6",
+              "EU:Article.325j:p7",
+              "EU:Article.325j:p8",
+              "EU:Article.325j:p9",
+              "EU:Article.325j:p10",
+              "EU:Article.325j:p11",
+              "EU:Article.325j:p12",
+              "EU:Article.325j:p13"
+            ]
+          },
+          {
+            "doc_id": "US_NPR_2023",
+            "group_ids": [
+              "pa.eu_us2023.008.US_NPR_2023.smg05",
+              "pa.eu_us2023.008.US_NPR_2023.smg06"
+            ],
+            "node_ids": [
+              "US_NPR_2023:§__.205:p18",
+              "US_NPR_2023:§__.205:p19",
+              "US_NPR_2023:§__.205:p20",
+              "US_NPR_2023:§__.205:p21",
+              "US_NPR_2023:§__.205:p22",
+              "US_NPR_2023:§__.205:p23",
+              "US_NPR_2023:§__.205:p24",
+              "US_NPR_2023:§__.205:p25",
+              "US_NPR_2023:§__.205:p26",
+              "US_NPR_2023:§__.205:p27",
+              "US_NPR_2023:§__.205:p28",
+              "US_NPR_2023:§__.205:p29",
+              "US_NPR_2023:§__.205:p30",
+              "US_NPR_2023:§__.205:p31",
+              "US_NPR_2023:§__.205:p32",
+              "US_NPR_2023:§__.205:p33",
+              "US_NPR_2023:§__.205:p34",
+              "US_NPR_2023:§__.205:p35",
+              "US_NPR_2023:§__.205:p36"
+            ]
+          }
+        ],
+        "group_label": "SMG alignment",
+        "confidence": 0.75
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.008.US_NPR_2023.smg01"
+        ],
+        "reason": "Net short risk position treatment"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.008.US_NPR_2023.smg02"
+        ],
+        "reason": "Treatment of securitization positions and defaulted and distressed market risk covered positions"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.008.US_NPR_2023.smg03"
+        ],
+        "reason": "Treatment of hybrid instruments in the standardized approach capital requirement"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.008.US_NPR_2023.smg04"
+        ],
+        "reason": "Treatment of index instruments and multi-underlying options in the standardized approach capital requirement"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.008.US_NPR_2023.smg07"
+        ],
+        "reason": "Term repo-style transactions the [BANKING ORGANIZATION] elects to include in market risk"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.008.US_NPR_2023.smg08"
+        ],
+        "reason": "Internal risk transfers"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.008.US_NPR_2023.smg09"
+        ],
+        "reason": "Credit risk"
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2023.009",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "Underwriting positions",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [],
+    "unmatched_groups": [
+      {
+        "doc_id": "EU",
+        "group_ids": [
+          "pa.eu_us2023.009.EU.smg01"
+        ],
+        "reason": "Underwriting positions"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.009.US_NPR_2023.smg01"
+        ],
+        "reason": "Net short risk position treatment"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.009.US_NPR_2023.smg02"
+        ],
+        "reason": "Treatment of securitization positions and defaulted and distressed market risk covered positions"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.009.US_NPR_2023.smg03"
+        ],
+        "reason": "Treatment of hybrid instruments in the standardized approach capital requirement"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.009.US_NPR_2023.smg04"
+        ],
+        "reason": "Treatment of index instruments and multi-underlying options in the standardized approach capital requirement"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.009.US_NPR_2023.smg05"
+        ],
+        "reason": "Treatment of equity positions in an investment fund in the standardized approach capital requirement"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.009.US_NPR_2023.smg06"
+        ],
+        "reason": "Treatment of equity positions in an investment fund in the models-based measure for market risk"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.009.US_NPR_2023.smg07"
+        ],
+        "reason": "Term repo-style transactions the [BANKING ORGANIZATION] elects to include in market risk"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.009.US_NPR_2023.smg08"
+        ],
+        "reason": "Internal risk transfers"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.009.US_NPR_2023.smg09"
+        ],
+        "reason": "Credit risk"
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2023.010",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "General interest rate risk factors (GIRR)",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.eu_us2023.010.ga01",
+        "relation": "equivalent_topic",
+        "needs_review": false,
+        "rationale": "Both groups address interest-rate/GIRR risk factors.",
+        "member_groups": [
+          {
+            "doc_id": "EU",
+            "group_ids": [
+              "pa.eu_us2023.010.EU.smg01"
+            ],
+            "node_ids": [
+              "EU:Article.325l",
+              "EU:Article.325l:p1",
+              "EU:Article.325l:p2",
+              "EU:Article.325l:p3",
+              "EU:Article.325l:p4",
+              "EU:Article.325l:p5",
+              "EU:Article.325l:p6",
+              "EU:Article.325l:p7",
+              "EU:Article.325l:p8",
+              "EU:Article.325l:p9",
+              "EU:Article.325l:p10",
+              "EU:Article.325l:p11",
+              "EU:Article.325l:p12",
+              "EU:Article.325l:p13",
+              "EU:Article.325l:p14",
+              "EU:Article.325l:p15",
+              "EU:Article.325l:p16",
+              "EU:Article.325l:p17",
+              "EU:Article.325l:p18"
+            ]
+          },
+          {
+            "doc_id": "US_NPR_2023",
+            "group_ids": [
+              "pa.eu_us2023.010.US_NPR_2023.smg02"
+            ],
+            "node_ids": [
+              "US_NPR_2023:§__.208:p2",
+              "US_NPR_2023:§__.208:p3",
+              "US_NPR_2023:§__.208:p4",
+              "US_NPR_2023:§__.208:p5",
+              "US_NPR_2023:§__.208:p6",
+              "US_NPR_2023:§__.208:p7",
+              "US_NPR_2023:§__.208:p8",
+              "US_NPR_2023:§__.208:p9",
+              "US_NPR_2023:§__.208:p10",
+              "US_NPR_2023:§__.208:p11",
+              "US_NPR_2023:§__.208:p12",
+              "US_NPR_2023:§__.208:p13",
+              "US_NPR_2023:§__.208:p14",
+              "US_NPR_2023:§__.208:p15",
+              "US_NPR_2023:§__.208:p16"
+            ]
+          }
+        ],
+        "group_label": "SMG alignment",
+        "confidence": 0.75
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.010.US_NPR_2023.smg01"
+        ],
+        "reason": "For purposes of calculating the sensitivities-based capital requirement, a [BANKING ORGANIZATION] must identify all of the relevant risk factors in accordance w"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.010.US_NPR_2023.smg03"
+        ],
+        "reason": "Risk factors for credit spread risk for non-securitization positions"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.010.US_NPR_2023.smg04"
+        ],
+        "reason": "Risk factors for credit spread risk for securitization positions non-CTP"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.010.US_NPR_2023.smg05"
+        ],
+        "reason": "Risk factors for credit spread risk for correlation trading positions"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.010.US_NPR_2023.smg06"
+        ],
+        "reason": "Risk factors for equity risk"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.010.US_NPR_2023.smg07"
+        ],
+        "reason": "Risk factors for commodity risk"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.010.US_NPR_2023.smg08"
+        ],
+        "reason": "Risk factors for foreign exchange risk"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.010.US_NPR_2023.smg09"
+        ],
+        "reason": "For market risk covered positions that reference an exchange rate between a pair of non-reporting currencies, the delta risk factors for foreign exchange risk a"
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2023.011",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "Credit spread risk — non-securitisation risk factors",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.eu_us2023.011.ga01",
+        "relation": "equivalent_topic",
+        "needs_review": false,
+        "rationale": "Both groups address non-securitization credit spread risk factors.",
+        "member_groups": [
+          {
+            "doc_id": "EU",
+            "group_ids": [
+              "pa.eu_us2023.011.EU.smg01"
+            ],
+            "node_ids": [
+              "EU:Article.325m",
+              "EU:Article.325m:p1",
+              "EU:Article.325m:p2",
+              "EU:Article.325m:p3",
+              "EU:Article.325m:p4"
+            ]
+          },
+          {
+            "doc_id": "US_NPR_2023",
+            "group_ids": [
+              "pa.eu_us2023.011.US_NPR_2023.smg03"
+            ],
+            "node_ids": [
+              "US_NPR_2023:§__.208:p17",
+              "US_NPR_2023:§__.208:p18",
+              "US_NPR_2023:§__.208:p19",
+              "US_NPR_2023:§__.208:p20",
+              "US_NPR_2023:§__.208:p21"
+            ]
+          }
+        ],
+        "group_label": "SMG alignment",
+        "confidence": 0.75
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.011.US_NPR_2023.smg01"
+        ],
+        "reason": "For purposes of calculating the sensitivities-based capital requirement, a [BANKING ORGANIZATION] must identify all of the relevant risk factors in accordance w"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.011.US_NPR_2023.smg02"
+        ],
+        "reason": "Risk factors for interest rate risk"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.011.US_NPR_2023.smg04"
+        ],
+        "reason": "Risk factors for credit spread risk for securitization positions non-CTP"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.011.US_NPR_2023.smg05"
+        ],
+        "reason": "Risk factors for credit spread risk for correlation trading positions"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.011.US_NPR_2023.smg06"
+        ],
+        "reason": "Risk factors for equity risk"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.011.US_NPR_2023.smg07"
+        ],
+        "reason": "Risk factors for commodity risk"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.011.US_NPR_2023.smg08"
+        ],
+        "reason": "Risk factors for foreign exchange risk"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.011.US_NPR_2023.smg09"
+        ],
+        "reason": "For market risk covered positions that reference an exchange rate between a pair of non-reporting currencies, the delta risk factors for foreign exchange risk a"
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2023.012",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "Credit spread risk — securitisation risk factors",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.eu_us2023.012.ga01",
+        "relation": "equivalent_topic",
+        "needs_review": false,
+        "rationale": "Both groups address securitization credit spread risk factors outside the correlation trading portfolio.",
+        "member_groups": [
+          {
+            "doc_id": "EU",
+            "group_ids": [
+              "pa.eu_us2023.012.EU.smg01"
+            ],
+            "node_ids": [
+              "EU:Article.325n",
+              "EU:Article.325n:p1",
+              "EU:Article.325n:p2",
+              "EU:Article.325n:p3",
+              "EU:Article.325n:p4",
+              "EU:Article.325n:p5",
+              "EU:Article.325n:p6",
+              "EU:Article.325n:p7"
+            ]
+          },
+          {
+            "doc_id": "US_NPR_2023",
+            "group_ids": [
+              "pa.eu_us2023.012.US_NPR_2023.smg04"
+            ],
+            "node_ids": [
+              "US_NPR_2023:§__.208:p22",
+              "US_NPR_2023:§__.208:p23",
+              "US_NPR_2023:§__.208:p24",
+              "US_NPR_2023:§__.208:p25",
+              "US_NPR_2023:§__.208:p26"
+            ]
+          }
+        ],
+        "group_label": "SMG alignment",
+        "confidence": 0.75
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.012.US_NPR_2023.smg01"
+        ],
+        "reason": "For purposes of calculating the sensitivities-based capital requirement, a [BANKING ORGANIZATION] must identify all of the relevant risk factors in accordance w"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.012.US_NPR_2023.smg02"
+        ],
+        "reason": "Risk factors for interest rate risk"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.012.US_NPR_2023.smg03"
+        ],
+        "reason": "Risk factors for credit spread risk for non-securitization positions"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.012.US_NPR_2023.smg05"
+        ],
+        "reason": "Risk factors for credit spread risk for correlation trading positions"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.012.US_NPR_2023.smg06"
+        ],
+        "reason": "Risk factors for equity risk"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.012.US_NPR_2023.smg07"
+        ],
+        "reason": "Risk factors for commodity risk"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.012.US_NPR_2023.smg08"
+        ],
+        "reason": "Risk factors for foreign exchange risk"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.012.US_NPR_2023.smg09"
+        ],
+        "reason": "For market risk covered positions that reference an exchange rate between a pair of non-reporting currencies, the delta risk factors for foreign exchange risk a"
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2023.013",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "Equity risk factors",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.eu_us2023.013.ga01",
+        "relation": "equivalent_topic",
+        "needs_review": false,
+        "rationale": "Both groups address equity risk factors.",
+        "member_groups": [
+          {
+            "doc_id": "EU",
+            "group_ids": [
+              "pa.eu_us2023.013.EU.smg01"
+            ],
+            "node_ids": [
+              "EU:Article.325o",
+              "EU:Article.325o:p1",
+              "EU:Article.325o:p2",
+              "EU:Article.325o:p3",
+              "EU:Article.325o:p4",
+              "EU:Article.325o:p5",
+              "EU:Article.325o:p6"
+            ]
+          },
+          {
+            "doc_id": "US_NPR_2023",
+            "group_ids": [
+              "pa.eu_us2023.013.US_NPR_2023.smg06"
+            ],
+            "node_ids": [
+              "US_NPR_2023:§__.208:p32",
+              "US_NPR_2023:§__.208:p33",
+              "US_NPR_2023:§__.208:p34"
+            ]
+          }
+        ],
+        "group_label": "SMG alignment",
+        "confidence": 0.75
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.013.US_NPR_2023.smg01"
+        ],
+        "reason": "For purposes of calculating the sensitivities-based capital requirement, a [BANKING ORGANIZATION] must identify all of the relevant risk factors in accordance w"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.013.US_NPR_2023.smg02"
+        ],
+        "reason": "Risk factors for interest rate risk"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.013.US_NPR_2023.smg03"
+        ],
+        "reason": "Risk factors for credit spread risk for non-securitization positions"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.013.US_NPR_2023.smg04"
+        ],
+        "reason": "Risk factors for credit spread risk for securitization positions non-CTP"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.013.US_NPR_2023.smg05"
+        ],
+        "reason": "Risk factors for credit spread risk for correlation trading positions"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.013.US_NPR_2023.smg07"
+        ],
+        "reason": "Risk factors for commodity risk"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.013.US_NPR_2023.smg08"
+        ],
+        "reason": "Risk factors for foreign exchange risk"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.013.US_NPR_2023.smg09"
+        ],
+        "reason": "For market risk covered positions that reference an exchange rate between a pair of non-reporting currencies, the delta risk factors for foreign exchange risk a"
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2023.014",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "Commodity risk factors",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.eu_us2023.014.ga01",
+        "relation": "equivalent_topic",
+        "needs_review": false,
+        "rationale": "Both groups address commodity risk factors.",
+        "member_groups": [
+          {
+            "doc_id": "EU",
+            "group_ids": [
+              "pa.eu_us2023.014.EU.smg01"
+            ],
+            "node_ids": [
+              "EU:Article.325p",
+              "EU:Article.325p:p1",
+              "EU:Article.325p:p2",
+              "EU:Article.325p:p3",
+              "EU:Article.325p:p4",
+              "EU:Article.325p:p5"
+            ]
+          },
+          {
+            "doc_id": "US_NPR_2023",
+            "group_ids": [
+              "pa.eu_us2023.014.US_NPR_2023.smg07"
+            ],
+            "node_ids": [
+              "US_NPR_2023:§__.208:p35",
+              "US_NPR_2023:§__.208:p36",
+              "US_NPR_2023:§__.208:p37",
+              "US_NPR_2023:§__.208:p38",
+              "US_NPR_2023:§__.208:p39"
+            ]
+          }
+        ],
+        "group_label": "SMG alignment",
+        "confidence": 0.75
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.014.US_NPR_2023.smg01"
+        ],
+        "reason": "For purposes of calculating the sensitivities-based capital requirement, a [BANKING ORGANIZATION] must identify all of the relevant risk factors in accordance w"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.014.US_NPR_2023.smg02"
+        ],
+        "reason": "Risk factors for interest rate risk"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.014.US_NPR_2023.smg03"
+        ],
+        "reason": "Risk factors for credit spread risk for non-securitization positions"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.014.US_NPR_2023.smg04"
+        ],
+        "reason": "Risk factors for credit spread risk for securitization positions non-CTP"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.014.US_NPR_2023.smg05"
+        ],
+        "reason": "Risk factors for credit spread risk for correlation trading positions"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.014.US_NPR_2023.smg06"
+        ],
+        "reason": "Risk factors for equity risk"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.014.US_NPR_2023.smg08"
+        ],
+        "reason": "Risk factors for foreign exchange risk"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.014.US_NPR_2023.smg09"
+        ],
+        "reason": "For market risk covered positions that reference an exchange rate between a pair of non-reporting currencies, the delta risk factors for foreign exchange risk a"
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2023.015",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "Foreign exchange risk factors",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.eu_us2023.015.ga01",
+        "relation": "partial_overlap",
+        "needs_review": false,
+        "rationale": "The EU foreign-exchange risk-factor group overlaps both the US general FX risk-factor group and the specific non-reporting-currency exchange-rate treatment.",
+        "member_groups": [
+          {
+            "doc_id": "EU",
+            "group_ids": [
+              "pa.eu_us2023.015.EU.smg01"
+            ],
+            "node_ids": [
+              "EU:Article.325q",
+              "EU:Article.325q:p1",
+              "EU:Article.325q:p2",
+              "EU:Article.325q:p3",
+              "EU:Article.325q:p4",
+              "EU:Article.325q:p5",
+              "EU:Article.325q:p6",
+              "EU:Article.325q:p7"
+            ]
+          },
+          {
+            "doc_id": "US_NPR_2023",
+            "group_ids": [
+              "pa.eu_us2023.015.US_NPR_2023.smg08",
+              "pa.eu_us2023.015.US_NPR_2023.smg09"
+            ],
+            "node_ids": [
+              "US_NPR_2023:§__.208:p40",
+              "US_NPR_2023:§__.208:p41",
+              "US_NPR_2023:§__.208:p42",
+              "US_NPR_2023:§__.208:p43",
+              "US_NPR_2023:§__.208:p44",
+              "US_NPR_2023:§__.208:p45",
+              "US_NPR_2023:§__.208:p46",
+              "US_NPR_2023:§__.208:p47",
+              "US_NPR_2023:§__.208:p48",
+              "US_NPR_2023:§__.208:p49",
+              "US_NPR_2023:§__.208:p50",
+              "US_NPR_2023:§__.208:p51",
+              "US_NPR_2023:§__.208:p52",
+              "US_NPR_2023:§__.208:p53"
+            ]
+          }
+        ],
+        "group_label": "SMG alignment",
+        "confidence": 0.75
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.015.US_NPR_2023.smg01"
+        ],
+        "reason": "For purposes of calculating the sensitivities-based capital requirement, a [BANKING ORGANIZATION] must identify all of the relevant risk factors in accordance w"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.015.US_NPR_2023.smg02"
+        ],
+        "reason": "Risk factors for interest rate risk"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.015.US_NPR_2023.smg03"
+        ],
+        "reason": "Risk factors for credit spread risk for non-securitization positions"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.015.US_NPR_2023.smg04"
+        ],
+        "reason": "Risk factors for credit spread risk for securitization positions non-CTP"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.015.US_NPR_2023.smg05"
+        ],
+        "reason": "Risk factors for credit spread risk for correlation trading positions"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.015.US_NPR_2023.smg06"
+        ],
+        "reason": "Risk factors for equity risk"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.015.US_NPR_2023.smg07"
+        ],
+        "reason": "Risk factors for commodity risk"
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2023.016",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "Delta risk sensitivities",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.eu_us2023.016.ga01",
+        "relation": "equivalent_topic",
+        "needs_review": false,
+        "rationale": "Both groups address delta risk sensitivity definitions.",
+        "member_groups": [
+          {
+            "doc_id": "EU",
+            "group_ids": [
+              "pa.eu_us2023.016.EU.smg01"
+            ],
+            "node_ids": [
+              "EU:Article.325r",
+              "EU:Article.325r:p1",
+              "EU:Article.325r:p2",
+              "EU:Article.325r:p3",
+              "EU:Article.325r:p4",
+              "EU:Article.325r:p5"
+            ]
+          },
+          {
+            "doc_id": "US_NPR_2023",
+            "group_ids": [
+              "pa.eu_us2023.016.US_NPR_2023.smg02"
+            ],
+            "node_ids": [
+              "US_NPR_2023:§__.207:p14",
+              "US_NPR_2023:§__.207:formula1",
+              "US_NPR_2023:§__.207:p15",
+              "US_NPR_2023:§__.207:p16",
+              "US_NPR_2023:§__.207:p17",
+              "US_NPR_2023:§__.207:p18",
+              "US_NPR_2023:§__.207:p19",
+              "US_NPR_2023:§__.207:p20",
+              "US_NPR_2023:§__.207:p21",
+              "US_NPR_2023:§__.207:formula2",
+              "US_NPR_2023:§__.207:p22",
+              "US_NPR_2023:§__.207:p23",
+              "US_NPR_2023:§__.207:p24",
+              "US_NPR_2023:§__.207:p25",
+              "US_NPR_2023:§__.207:p26",
+              "US_NPR_2023:§__.207:p27",
+              "US_NPR_2023:§__.207:p28",
+              "US_NPR_2023:§__.207:p29",
+              "US_NPR_2023:§__.207:formula3",
+              "US_NPR_2023:§__.207:p30",
+              "US_NPR_2023:§__.207:p31",
+              "US_NPR_2023:§__.207:p32",
+              "US_NPR_2023:§__.207:p33",
+              "US_NPR_2023:§__.207:p34",
+              "US_NPR_2023:§__.207:p35",
+              "US_NPR_2023:§__.207:formula4",
+              "US_NPR_2023:§__.207:p36",
+              "US_NPR_2023:§__.207:p37",
+              "US_NPR_2023:§__.207:p38",
+              "US_NPR_2023:§__.207:p39",
+              "US_NPR_2023:§__.207:p40",
+              "US_NPR_2023:§__.207:formula5",
+              "US_NPR_2023:§__.207:p41",
+              "US_NPR_2023:§__.207:p42",
+              "US_NPR_2023:§__.207:p43",
+              "US_NPR_2023:§__.207:p44",
+              "US_NPR_2023:§__.207:p45",
+              "US_NPR_2023:§__.207:formula6",
+              "US_NPR_2023:§__.207:p46",
+              "US_NPR_2023:§__.207:p47",
+              "US_NPR_2023:§__.207:p48",
+              "US_NPR_2023:§__.207:p49"
+            ]
+          }
+        ],
+        "group_label": "SMG alignment",
+        "confidence": 0.75
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.016.US_NPR_2023.smg01"
+        ],
+        "reason": "General requirements"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.016.US_NPR_2023.smg03"
+        ],
+        "reason": "Sensitivity definitions for vega risk"
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2023.017",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "Vega risk sensitivities",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.eu_us2023.017.ga01",
+        "relation": "equivalent_topic",
+        "needs_review": false,
+        "rationale": "Both groups address vega risk sensitivity definitions.",
+        "member_groups": [
+          {
+            "doc_id": "EU",
+            "group_ids": [
+              "pa.eu_us2023.017.EU.smg01"
+            ],
+            "node_ids": [
+              "EU:Article.325s",
+              "EU:Article.325s:p1",
+              "EU:Article.325s:p2",
+              "EU:Article.325s:p3",
+              "EU:Article.325s:p4"
+            ]
+          },
+          {
+            "doc_id": "US_NPR_2023",
+            "group_ids": [
+              "pa.eu_us2023.017.US_NPR_2023.smg03"
+            ],
+            "node_ids": [
+              "US_NPR_2023:§__.207:p50",
+              "US_NPR_2023:§__.207:p51",
+              "US_NPR_2023:§__.207:p52",
+              "US_NPR_2023:§__.207:p53",
+              "US_NPR_2023:§__.207:p54",
+              "US_NPR_2023:§__.207:p55",
+              "US_NPR_2023:§__.207:p56",
+              "US_NPR_2023:§__.207:p57"
+            ]
+          }
+        ],
+        "group_label": "SMG alignment",
+        "confidence": 0.75
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.017.US_NPR_2023.smg01"
+        ],
+        "reason": "General requirements"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.017.US_NPR_2023.smg02"
+        ],
+        "reason": "Sensitivity definitions for delta risk— (1) Interest rate risk"
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2023.018",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "Curvature risk sensitivities",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [],
+    "unmatched_groups": [
+      {
+        "doc_id": "EU",
+        "group_ids": [
+          "pa.eu_us2023.018.EU.smg01"
+        ],
+        "reason": "Own funds requirements for curvature risk"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.018.US_NPR_2023.smg01"
+        ],
+        "reason": "General requirements"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.018.US_NPR_2023.smg02"
+        ],
+        "reason": "Sensitivity definitions for delta risk— (1) Interest rate risk"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.018.US_NPR_2023.smg03"
+        ],
+        "reason": "Sensitivity definitions for vega risk"
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2023.019",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "Sensitivity computation requirements",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.eu_us2023.019.ga01",
+        "relation": "partial_overlap",
+        "needs_review": false,
+        "rationale": "EU sensitivity-computation requirements overlap US general requirements for sensitivity definitions without collapsing delta and vega-specific groups.",
+        "member_groups": [
+          {
+            "doc_id": "EU",
+            "group_ids": [
+              "pa.eu_us2023.019.EU.smg01"
+            ],
+            "node_ids": [
+              "EU:Article.325t",
+              "EU:Article.325t:p1",
+              "EU:Article.325t:p2",
+              "EU:Article.325t:p3",
+              "EU:Article.325t:p4",
+              "EU:Article.325t:p5",
+              "EU:Article.325t:p6",
+              "EU:Article.325t:p7"
+            ]
+          },
+          {
+            "doc_id": "US_NPR_2023",
+            "group_ids": [
+              "pa.eu_us2023.019.US_NPR_2023.smg01"
+            ],
+            "node_ids": [
+              "US_NPR_2023:§__.207",
+              "US_NPR_2023:§__.207:p1",
+              "US_NPR_2023:§__.207:p2",
+              "US_NPR_2023:§__.207:p3",
+              "US_NPR_2023:§__.207:p4",
+              "US_NPR_2023:§__.207:p5",
+              "US_NPR_2023:§__.207:p6",
+              "US_NPR_2023:§__.207:p7",
+              "US_NPR_2023:§__.207:p8",
+              "US_NPR_2023:§__.207:p9",
+              "US_NPR_2023:§__.207:p10",
+              "US_NPR_2023:§__.207:p11",
+              "US_NPR_2023:§__.207:p12",
+              "US_NPR_2023:§__.207:p13"
+            ]
+          }
+        ],
+        "group_label": "SMG alignment",
+        "confidence": 0.75
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.019.US_NPR_2023.smg02"
+        ],
+        "reason": "Sensitivity definitions for delta risk— (1) Interest rate risk"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.019.US_NPR_2023.smg03"
+        ],
+        "reason": "Sensitivity definitions for vega risk"
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2023.020",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "Residual risk add-on",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.eu_us2023.020.ga01",
+        "relation": "equivalent_topic",
+        "needs_review": false,
+        "rationale": "Both sides address residual risk add-on scope and calculation.",
+        "member_groups": [
+          {
+            "doc_id": "EU",
+            "group_ids": [
+              "pa.eu_us2023.020.EU.smg01"
+            ],
+            "node_ids": [
+              "EU:Article.325u",
+              "EU:Article.325u:p1",
+              "EU:Article.325u:p2",
+              "EU:Article.325u:p3",
+              "EU:Article.325u:p4",
+              "EU:Article.325u:p5",
+              "EU:Article.325u:p6",
+              "EU:Article.325u:p7",
+              "EU:Article.325u:p8",
+              "EU:Article.325u:p9",
+              "EU:Article.325u:p10",
+              "EU:Article.325u:p11",
+              "EU:Article.325u:p12",
+              "EU:Article.325u:p13",
+              "EU:Article.325u:p14",
+              "EU:Article.325u:p15"
+            ]
+          },
+          {
+            "doc_id": "US_NPR_2023",
+            "group_ids": [
+              "pa.eu_us2023.020.US_NPR_2023.smg01",
+              "pa.eu_us2023.020.US_NPR_2023.smg02"
+            ],
+            "node_ids": [
+              "US_NPR_2023:§__.211",
+              "US_NPR_2023:§__.211:p1",
+              "US_NPR_2023:§__.211:p2",
+              "US_NPR_2023:§__.211:p3",
+              "US_NPR_2023:§__.211:p4",
+              "US_NPR_2023:§__.211:p5",
+              "US_NPR_2023:§__.211:p6",
+              "US_NPR_2023:§__.211:p7",
+              "US_NPR_2023:§__.211:p8",
+              "US_NPR_2023:§__.211:p9",
+              "US_NPR_2023:§__.211:p10",
+              "US_NPR_2023:§__.211:p11",
+              "US_NPR_2023:§__.211:p12",
+              "US_NPR_2023:§__.211:p13",
+              "US_NPR_2023:§__.211:p14",
+              "US_NPR_2023:§__.211:p15",
+              "US_NPR_2023:§__.211:p16",
+              "US_NPR_2023:§__.211:p17",
+              "US_NPR_2023:§__.211:p18",
+              "US_NPR_2023:§__.211:p19",
+              "US_NPR_2023:§__.211:p20",
+              "US_NPR_2023:§__.211:p21",
+              "US_NPR_2023:§__.211:p22",
+              "US_NPR_2023:§__.211:p23"
+            ]
+          }
+        ],
+        "group_label": "SMG alignment",
+        "confidence": 0.75
+      }
+    ],
+    "unmatched_groups": []
+  },
+  {
+    "alignment_id": "pa.eu_us2023.021",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "Default risk — definitions and gross JTD (non-securitisation)",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.eu_us2023.021.ga01",
+        "relation": "partial_overlap",
+        "needs_review": false,
+        "rationale": "EU default-risk definitions and gross JTD for non-securitization positions overlap the US standardized default-risk overview and non-securitization default capital group.",
+        "member_groups": [
+          {
+            "doc_id": "EU",
+            "group_ids": [
+              "pa.eu_us2023.021.EU.smg01",
+              "pa.eu_us2023.021.EU.smg02"
+            ],
+            "node_ids": [
+              "EU:Article.325v",
+              "EU:Article.325v:p1",
+              "EU:Article.325v:p2",
+              "EU:Article.325v:p3",
+              "EU:Article.325w",
+              "EU:Article.325w:p1",
+              "EU:Article.325w:p2",
+              "EU:Article.325w:p3",
+              "EU:Article.325w:p4",
+              "EU:Article.325w:p5",
+              "EU:Article.325w:p6",
+              "EU:Article.325w:p7",
+              "EU:Article.325w:p8",
+              "EU:Article.325w:p9",
+              "EU:Article.325w:p10"
+            ]
+          },
+          {
+            "doc_id": "US_NPR_2023",
+            "group_ids": [
+              "pa.eu_us2023.021.US_NPR_2023.smg01",
+              "pa.eu_us2023.021.US_NPR_2023.smg02"
+            ],
+            "node_ids": [
+              "US_NPR_2023:§__.210",
+              "US_NPR_2023:§__.210:p1",
+              "US_NPR_2023:§__.210:p2",
+              "US_NPR_2023:§__.210:p3",
+              "US_NPR_2023:§__.210:p4",
+              "US_NPR_2023:§__.210:p5",
+              "US_NPR_2023:§__.210:p6",
+              "US_NPR_2023:§__.210:p7",
+              "US_NPR_2023:§__.210:p8",
+              "US_NPR_2023:§__.210:p9",
+              "US_NPR_2023:§__.210:p10",
+              "US_NPR_2023:§__.210:p11",
+              "US_NPR_2023:§__.210:p12",
+              "US_NPR_2023:§__.210:p13",
+              "US_NPR_2023:§__.210:p14",
+              "US_NPR_2023:§__.210:p15",
+              "US_NPR_2023:§__.210:p16",
+              "US_NPR_2023:§__.210:formula1",
+              "US_NPR_2023:§__.210:p17",
+              "US_NPR_2023:§__.210:p18",
+              "US_NPR_2023:§__.210:p19",
+              "US_NPR_2023:§__.210:p20",
+              "US_NPR_2023:§__.210:p21",
+              "US_NPR_2023:§__.210:p22",
+              "US_NPR_2023:§__.210:p23",
+              "US_NPR_2023:§__.210:p24",
+              "US_NPR_2023:§__.210:p25",
+              "US_NPR_2023:§__.210:p26",
+              "US_NPR_2023:§__.210:p27",
+              "US_NPR_2023:§__.210:p28",
+              "US_NPR_2023:§__.210:p29",
+              "US_NPR_2023:§__.210:p30",
+              "US_NPR_2023:§__.210:p31",
+              "US_NPR_2023:§__.210:p32",
+              "US_NPR_2023:§__.210:p33",
+              "US_NPR_2023:§__.210:p34",
+              "US_NPR_2023:§__.210:p35",
+              "US_NPR_2023:§__.210:p36",
+              "US_NPR_2023:§__.210:p37",
+              "US_NPR_2023:§__.210:p38",
+              "US_NPR_2023:§__.210:p39",
+              "US_NPR_2023:§__.210:p40",
+              "US_NPR_2023:§__.210:p41",
+              "US_NPR_2023:§__.210:p42",
+              "US_NPR_2023:§__.210:p43",
+              "US_NPR_2023:§__.210:p44",
+              "US_NPR_2023:§__.210:p45",
+              "US_NPR_2023:§__.210:p46",
+              "US_NPR_2023:§__.210:p47",
+              "US_NPR_2023:§__.210:formula2",
+              "US_NPR_2023:§__.210:p48",
+              "US_NPR_2023:§__.210:formula3",
+              "US_NPR_2023:§__.210:p49"
+            ]
+          }
+        ],
+        "group_label": "SMG alignment",
+        "confidence": 0.75
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.021.US_NPR_2023.smg03"
+        ],
+        "reason": "Standardized default risk capital requirement for securitization positions non-CTP— (1) Gross default exposure"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.021.US_NPR_2023.smg04"
+        ],
+        "reason": "Standardized default risk capital requirement for correlation trading positions"
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2023.022",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "Default risk — net JTD and capital requirement (non-securitisation)",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.eu_us2023.022.ga01",
+        "relation": "partial_overlap",
+        "needs_review": false,
+        "rationale": "EU net JTD and default capital calculation for non-securitization positions overlap the US standardized default-risk overview and non-securitization default capital group.",
+        "member_groups": [
+          {
+            "doc_id": "EU",
+            "group_ids": [
+              "pa.eu_us2023.022.EU.smg01",
+              "pa.eu_us2023.022.EU.smg02"
+            ],
+            "node_ids": [
+              "EU:Article.325x",
+              "EU:Article.325x:p1",
+              "EU:Article.325x:p2",
+              "EU:Article.325x:p3",
+              "EU:Article.325x:p4",
+              "EU:Article.325x:p5",
+              "EU:Article.325y",
+              "EU:Article.325y:p1",
+              "EU:Article.325y:p2",
+              "EU:Article.325y:p3",
+              "EU:Article.325y:p4",
+              "EU:Article.325y:p5",
+              "EU:Article.325y:p6",
+              "EU:Article.325y:p7"
+            ]
+          },
+          {
+            "doc_id": "US_NPR_2023",
+            "group_ids": [
+              "pa.eu_us2023.022.US_NPR_2023.smg01",
+              "pa.eu_us2023.022.US_NPR_2023.smg02"
+            ],
+            "node_ids": [
+              "US_NPR_2023:§__.210",
+              "US_NPR_2023:§__.210:p1",
+              "US_NPR_2023:§__.210:p2",
+              "US_NPR_2023:§__.210:p3",
+              "US_NPR_2023:§__.210:p4",
+              "US_NPR_2023:§__.210:p5",
+              "US_NPR_2023:§__.210:p6",
+              "US_NPR_2023:§__.210:p7",
+              "US_NPR_2023:§__.210:p8",
+              "US_NPR_2023:§__.210:p9",
+              "US_NPR_2023:§__.210:p10",
+              "US_NPR_2023:§__.210:p11",
+              "US_NPR_2023:§__.210:p12",
+              "US_NPR_2023:§__.210:p13",
+              "US_NPR_2023:§__.210:p14",
+              "US_NPR_2023:§__.210:p15",
+              "US_NPR_2023:§__.210:p16",
+              "US_NPR_2023:§__.210:formula1",
+              "US_NPR_2023:§__.210:p17",
+              "US_NPR_2023:§__.210:p18",
+              "US_NPR_2023:§__.210:p19",
+              "US_NPR_2023:§__.210:p20",
+              "US_NPR_2023:§__.210:p21",
+              "US_NPR_2023:§__.210:p22",
+              "US_NPR_2023:§__.210:p23",
+              "US_NPR_2023:§__.210:p24",
+              "US_NPR_2023:§__.210:p25",
+              "US_NPR_2023:§__.210:p26",
+              "US_NPR_2023:§__.210:p27",
+              "US_NPR_2023:§__.210:p28",
+              "US_NPR_2023:§__.210:p29",
+              "US_NPR_2023:§__.210:p30",
+              "US_NPR_2023:§__.210:p31",
+              "US_NPR_2023:§__.210:p32",
+              "US_NPR_2023:§__.210:p33",
+              "US_NPR_2023:§__.210:p34",
+              "US_NPR_2023:§__.210:p35",
+              "US_NPR_2023:§__.210:p36",
+              "US_NPR_2023:§__.210:p37",
+              "US_NPR_2023:§__.210:p38",
+              "US_NPR_2023:§__.210:p39",
+              "US_NPR_2023:§__.210:p40",
+              "US_NPR_2023:§__.210:p41",
+              "US_NPR_2023:§__.210:p42",
+              "US_NPR_2023:§__.210:p43",
+              "US_NPR_2023:§__.210:p44",
+              "US_NPR_2023:§__.210:p45",
+              "US_NPR_2023:§__.210:p46",
+              "US_NPR_2023:§__.210:p47",
+              "US_NPR_2023:§__.210:formula2",
+              "US_NPR_2023:§__.210:p48",
+              "US_NPR_2023:§__.210:formula3",
+              "US_NPR_2023:§__.210:p49"
+            ]
+          }
+        ],
+        "group_label": "SMG alignment",
+        "confidence": 0.75
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.022.US_NPR_2023.smg03"
+        ],
+        "reason": "Standardized default risk capital requirement for securitization positions non-CTP— (1) Gross default exposure"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.022.US_NPR_2023.smg04"
+        ],
+        "reason": "Standardized default risk capital requirement for correlation trading positions"
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2023.023",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "Default risk — securitisation JTD",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.eu_us2023.023.ga01",
+        "relation": "needs_review",
+        "needs_review": true,
+        "rationale": "EU securitization JTD and capital calculation are closest to the US standardized default-risk overview and non-CTP securitization default exposure group, but the US SMG is narrower in label scope.",
+        "member_groups": [
+          {
+            "doc_id": "EU",
+            "group_ids": [
+              "pa.eu_us2023.023.EU.smg01",
+              "pa.eu_us2023.023.EU.smg02"
+            ],
+            "node_ids": [
+              "EU:Article.325z",
+              "EU:Article.325z:p1",
+              "EU:Article.325z:p2",
+              "EU:Article.325z:p3",
+              "EU:Article.325z:p4",
+              "EU:Article.325z:p5",
+              "EU:Article.325aa",
+              "EU:Article.325aa:p1",
+              "EU:Article.325aa:p2",
+              "EU:Article.325aa:p3",
+              "EU:Article.325aa:p4",
+              "EU:Article.325aa:p5",
+              "EU:Article.325aa:p6",
+              "EU:Article.325aa:p7",
+              "EU:Article.325aa:p8"
+            ]
+          },
+          {
+            "doc_id": "US_NPR_2023",
+            "group_ids": [
+              "pa.eu_us2023.023.US_NPR_2023.smg01",
+              "pa.eu_us2023.023.US_NPR_2023.smg03"
+            ],
+            "node_ids": [
+              "US_NPR_2023:§__.210",
+              "US_NPR_2023:§__.210:p1",
+              "US_NPR_2023:§__.210:p2",
+              "US_NPR_2023:§__.210:p3",
+              "US_NPR_2023:§__.210:p4",
+              "US_NPR_2023:§__.210:p5",
+              "US_NPR_2023:§__.210:p6",
+              "US_NPR_2023:§__.210:p7",
+              "US_NPR_2023:§__.210:p8",
+              "US_NPR_2023:§__.210:p9",
+              "US_NPR_2023:§__.210:p10",
+              "US_NPR_2023:§__.210:p11",
+              "US_NPR_2023:§__.210:p12",
+              "US_NPR_2023:§__.210:p13",
+              "US_NPR_2023:§__.210:p14",
+              "US_NPR_2023:§__.210:p15",
+              "US_NPR_2023:§__.210:p16",
+              "US_NPR_2023:§__.210:formula1",
+              "US_NPR_2023:§__.210:p17",
+              "US_NPR_2023:§__.210:p18",
+              "US_NPR_2023:§__.210:p19",
+              "US_NPR_2023:§__.210:p20",
+              "US_NPR_2023:§__.210:p21",
+              "US_NPR_2023:§__.210:p22",
+              "US_NPR_2023:§__.210:p23",
+              "US_NPR_2023:§__.210:p24",
+              "US_NPR_2023:§__.210:p50",
+              "US_NPR_2023:§__.210:p51",
+              "US_NPR_2023:§__.210:p52",
+              "US_NPR_2023:§__.210:p53",
+              "US_NPR_2023:§__.210:p54",
+              "US_NPR_2023:§__.210:p55",
+              "US_NPR_2023:§__.210:p56",
+              "US_NPR_2023:§__.210:p57",
+              "US_NPR_2023:§__.210:p58",
+              "US_NPR_2023:§__.210:p59",
+              "US_NPR_2023:§__.210:p60",
+              "US_NPR_2023:§__.210:p61",
+              "US_NPR_2023:§__.210:p62",
+              "US_NPR_2023:§__.210:formula4",
+              "US_NPR_2023:§__.210:p63",
+              "US_NPR_2023:§__.210:p64",
+              "US_NPR_2023:§__.210:p65",
+              "US_NPR_2023:§__.210:p66",
+              "US_NPR_2023:§__.210:p67",
+              "US_NPR_2023:§__.210:p68",
+              "US_NPR_2023:§__.210:p69",
+              "US_NPR_2023:§__.210:p70"
+            ]
+          }
+        ],
+        "group_label": "SMG alignment",
+        "confidence": 0.75
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.023.US_NPR_2023.smg02"
+        ],
+        "reason": "Standardized default risk capital requirement for non-securitization debt or equity positions"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.023.US_NPR_2023.smg04"
+        ],
+        "reason": "Standardized default risk capital requirement for correlation trading positions"
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2023.024",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "Default risk — ACTP/correlation trading portfolio",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.eu_us2023.024.ga01",
+        "relation": "partial_overlap",
+        "needs_review": false,
+        "rationale": "EU ACTP scope, JTD, and capital calculation overlap the US standardized default-risk overview and correlation-trading-position default capital group.",
+        "member_groups": [
+          {
+            "doc_id": "EU",
+            "group_ids": [
+              "pa.eu_us2023.024.EU.smg01",
+              "pa.eu_us2023.024.EU.smg02",
+              "pa.eu_us2023.024.EU.smg03"
+            ],
+            "node_ids": [
+              "EU:Article.325ab",
+              "EU:Article.325ab:p1",
+              "EU:Article.325ac",
+              "EU:Article.325ac:p1",
+              "EU:Article.325ac:p2",
+              "EU:Article.325ac:p3",
+              "EU:Article.325ac:p4",
+              "EU:Article.325ad",
+              "EU:Article.325ad:p1",
+              "EU:Article.325ad:p2",
+              "EU:Article.325ad:p3",
+              "EU:Article.325ad:p4"
+            ]
+          },
+          {
+            "doc_id": "US_NPR_2023",
+            "group_ids": [
+              "pa.eu_us2023.024.US_NPR_2023.smg01",
+              "pa.eu_us2023.024.US_NPR_2023.smg04"
+            ],
+            "node_ids": [
+              "US_NPR_2023:§__.210",
+              "US_NPR_2023:§__.210:p1",
+              "US_NPR_2023:§__.210:p2",
+              "US_NPR_2023:§__.210:p3",
+              "US_NPR_2023:§__.210:p4",
+              "US_NPR_2023:§__.210:p5",
+              "US_NPR_2023:§__.210:p6",
+              "US_NPR_2023:§__.210:p7",
+              "US_NPR_2023:§__.210:p8",
+              "US_NPR_2023:§__.210:p9",
+              "US_NPR_2023:§__.210:p10",
+              "US_NPR_2023:§__.210:p11",
+              "US_NPR_2023:§__.210:p12",
+              "US_NPR_2023:§__.210:p13",
+              "US_NPR_2023:§__.210:p14",
+              "US_NPR_2023:§__.210:p15",
+              "US_NPR_2023:§__.210:p16",
+              "US_NPR_2023:§__.210:formula1",
+              "US_NPR_2023:§__.210:p17",
+              "US_NPR_2023:§__.210:p18",
+              "US_NPR_2023:§__.210:p19",
+              "US_NPR_2023:§__.210:p20",
+              "US_NPR_2023:§__.210:p21",
+              "US_NPR_2023:§__.210:p22",
+              "US_NPR_2023:§__.210:p23",
+              "US_NPR_2023:§__.210:p24",
+              "US_NPR_2023:§__.210:p71",
+              "US_NPR_2023:§__.210:p72",
+              "US_NPR_2023:§__.210:formula5",
+              "US_NPR_2023:§__.210:p73",
+              "US_NPR_2023:§__.210:p74",
+              "US_NPR_2023:§__.210:p75",
+              "US_NPR_2023:§__.210:p76",
+              "US_NPR_2023:§__.210:p77",
+              "US_NPR_2023:§__.210:p78",
+              "US_NPR_2023:§__.210:p79",
+              "US_NPR_2023:§__.210:p80",
+              "US_NPR_2023:§__.210:p81",
+              "US_NPR_2023:§__.210:formula6",
+              "US_NPR_2023:§__.210:p82",
+              "US_NPR_2023:§__.210:p83",
+              "US_NPR_2023:§__.210:p84",
+              "US_NPR_2023:§__.210:p85",
+              "US_NPR_2023:§__.210:p86",
+              "US_NPR_2023:§__.210:p87",
+              "US_NPR_2023:§__.210:p88",
+              "US_NPR_2023:§__.210:p89",
+              "US_NPR_2023:§__.210:p90",
+              "US_NPR_2023:§__.210:p91",
+              "US_NPR_2023:§__.210:formula7"
+            ]
+          }
+        ],
+        "group_label": "SMG alignment",
+        "confidence": 0.75
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.024.US_NPR_2023.smg02"
+        ],
+        "reason": "Standardized default risk capital requirement for non-securitization debt or equity positions"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.024.US_NPR_2023.smg03"
+        ],
+        "reason": "Standardized default risk capital requirement for securitization positions non-CTP— (1) Gross default exposure"
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2023.025",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "GIRR risk weights and correlations",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.eu_us2023.025.ga01",
+        "relation": "partial_overlap",
+        "needs_review": false,
+        "rationale": "EU GIRR risk weights and correlations overlap the US bucket, risk-weight, and correlation identification group; delta, vega, and curvature capital groups are left distinct.",
+        "member_groups": [
+          {
+            "doc_id": "EU",
+            "group_ids": [
+              "pa.eu_us2023.025.EU.smg01",
+              "pa.eu_us2023.025.EU.smg02",
+              "pa.eu_us2023.025.EU.smg03"
+            ],
+            "node_ids": [
+              "EU:Article.325ae",
+              "EU:Article.325ae:p1",
+              "EU:Article.325ae:p2",
+              "EU:Article.325ae:p3",
+              "EU:Article.325af",
+              "EU:Article.325af:p1",
+              "EU:Article.325af:p2",
+              "EU:Article.325af:p3",
+              "EU:Article.325af:p4",
+              "EU:Article.325af:p5",
+              "EU:Article.325ag",
+              "EU:Article.325ag:p1",
+              "EU:Article.325ag:p2"
+            ]
+          },
+          {
+            "doc_id": "US_NPR_2023",
+            "group_ids": [
+              "pa.eu_us2023.025.US_NPR_2023.smg01"
+            ],
+            "node_ids": [
+              "US_NPR_2023:§__.209",
+              "US_NPR_2023:§__.209:p1"
+            ]
+          }
+        ],
+        "group_label": "SMG alignment",
+        "confidence": 0.75
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.025.US_NPR_2023.smg02"
+        ],
+        "reason": "Delta capital requirement"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.025.US_NPR_2023.smg03"
+        ],
+        "reason": "Vega capital requirement"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.025.US_NPR_2023.smg04"
+        ],
+        "reason": "The curvature capital requirement"
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2023.026",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "CSR non-securitisation risk weights and correlations",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.eu_us2023.026.ga01",
+        "relation": "partial_overlap",
+        "needs_review": false,
+        "rationale": "EU non-securitization CSR risk weights and correlations overlap the US bucket, risk-weight, and correlation identification group.",
+        "member_groups": [
+          {
+            "doc_id": "EU",
+            "group_ids": [
+              "pa.eu_us2023.026.EU.smg01",
+              "pa.eu_us2023.026.EU.smg02",
+              "pa.eu_us2023.026.EU.smg03"
+            ],
+            "node_ids": [
+              "EU:Article.325ah",
+              "EU:Article.325ah:p1",
+              "EU:Article.325ah:p2",
+              "EU:Article.325ah:p3",
+              "EU:Article.325ah:p4",
+              "EU:Article.325ai",
+              "EU:Article.325ai:p1",
+              "EU:Article.325ai:p2",
+              "EU:Article.325aj",
+              "EU:Article.325aj:p1"
+            ]
+          },
+          {
+            "doc_id": "US_NPR_2023",
+            "group_ids": [
+              "pa.eu_us2023.026.US_NPR_2023.smg01"
+            ],
+            "node_ids": [
+              "US_NPR_2023:§__.209",
+              "US_NPR_2023:§__.209:p1"
+            ]
+          }
+        ],
+        "group_label": "SMG alignment",
+        "confidence": 0.75
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.026.US_NPR_2023.smg02"
+        ],
+        "reason": "Delta capital requirement"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.026.US_NPR_2023.smg03"
+        ],
+        "reason": "Vega capital requirement"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.026.US_NPR_2023.smg04"
+        ],
+        "reason": "The curvature capital requirement"
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2023.027",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "CSR ACTP/correlation trading portfolio risk weights and correlations",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.eu_us2023.027.ga01",
+        "relation": "needs_review",
+        "needs_review": true,
+        "rationale": "EU ACTP securitization CSR risk weights and correlations overlap the US bucket/risk-weight/correlation group, but the US group label is broader than ACTP-specific treatment.",
+        "member_groups": [
+          {
+            "doc_id": "EU",
+            "group_ids": [
+              "pa.eu_us2023.027.EU.smg01",
+              "pa.eu_us2023.027.EU.smg02"
+            ],
+            "node_ids": [
+              "EU:Article.325ak",
+              "EU:Article.325ak:p1",
+              "EU:Article.325ak:p2",
+              "EU:Article.325ak:p3",
+              "EU:Article.325al",
+              "EU:Article.325al:p1",
+              "EU:Article.325al:p2"
+            ]
+          },
+          {
+            "doc_id": "US_NPR_2023",
+            "group_ids": [
+              "pa.eu_us2023.027.US_NPR_2023.smg01"
+            ],
+            "node_ids": [
+              "US_NPR_2023:§__.209",
+              "US_NPR_2023:§__.209:p1"
+            ]
+          }
+        ],
+        "group_label": "SMG alignment",
+        "confidence": 0.75
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.027.US_NPR_2023.smg02"
+        ],
+        "reason": "Delta capital requirement"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.027.US_NPR_2023.smg03"
+        ],
+        "reason": "Vega capital requirement"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.027.US_NPR_2023.smg04"
+        ],
+        "reason": "The curvature capital requirement"
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2023.028",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "CSR non-ACTP securitisation risk weights and correlations",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.eu_us2023.028.ga01",
+        "relation": "partial_overlap",
+        "needs_review": false,
+        "rationale": "EU non-ACTP securitization CSR risk weights and correlations overlap the US bucket, risk-weight, and correlation identification group.",
+        "member_groups": [
+          {
+            "doc_id": "EU",
+            "group_ids": [
+              "pa.eu_us2023.028.EU.smg01",
+              "pa.eu_us2023.028.EU.smg02",
+              "pa.eu_us2023.028.EU.smg03"
+            ],
+            "node_ids": [
+              "EU:Article.325am",
+              "EU:Article.325am:p1",
+              "EU:Article.325am:p2",
+              "EU:Article.325am:p3",
+              "EU:Article.325an",
+              "EU:Article.325an:p1",
+              "EU:Article.325an:p2",
+              "EU:Article.325ao",
+              "EU:Article.325ao:p1",
+              "EU:Article.325ao:p2"
+            ]
+          },
+          {
+            "doc_id": "US_NPR_2023",
+            "group_ids": [
+              "pa.eu_us2023.028.US_NPR_2023.smg01"
+            ],
+            "node_ids": [
+              "US_NPR_2023:§__.209",
+              "US_NPR_2023:§__.209:p1"
+            ]
+          }
+        ],
+        "group_label": "SMG alignment",
+        "confidence": 0.75
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.028.US_NPR_2023.smg02"
+        ],
+        "reason": "Delta capital requirement"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.028.US_NPR_2023.smg03"
+        ],
+        "reason": "Vega capital requirement"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.028.US_NPR_2023.smg04"
+        ],
+        "reason": "The curvature capital requirement"
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2023.029",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "Equity risk weights and correlations",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.eu_us2023.029.ga01",
+        "relation": "partial_overlap",
+        "needs_review": false,
+        "rationale": "EU equity risk weights and correlations overlap the US bucket, risk-weight, and correlation identification group.",
+        "member_groups": [
+          {
+            "doc_id": "EU",
+            "group_ids": [
+              "pa.eu_us2023.029.EU.smg01",
+              "pa.eu_us2023.029.EU.smg02",
+              "pa.eu_us2023.029.EU.smg03"
+            ],
+            "node_ids": [
+              "EU:Article.325ap",
+              "EU:Article.325ap:p1",
+              "EU:Article.325ap:p2",
+              "EU:Article.325ap:p3",
+              "EU:Article.325ap:p4",
+              "EU:Article.325ap:p5",
+              "EU:Article.325ap:p6",
+              "EU:Article.325aq",
+              "EU:Article.325aq:p1",
+              "EU:Article.325aq:p2",
+              "EU:Article.325aq:p3",
+              "EU:Article.325aq:p4",
+              "EU:Article.325aq:p5",
+              "EU:Article.325ar",
+              "EU:Article.325ar:p1",
+              "EU:Article.325ar:p2"
+            ]
+          },
+          {
+            "doc_id": "US_NPR_2023",
+            "group_ids": [
+              "pa.eu_us2023.029.US_NPR_2023.smg01"
+            ],
+            "node_ids": [
+              "US_NPR_2023:§__.209",
+              "US_NPR_2023:§__.209:p1"
+            ]
+          }
+        ],
+        "group_label": "SMG alignment",
+        "confidence": 0.75
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.029.US_NPR_2023.smg02"
+        ],
+        "reason": "Delta capital requirement"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.029.US_NPR_2023.smg03"
+        ],
+        "reason": "Vega capital requirement"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.029.US_NPR_2023.smg04"
+        ],
+        "reason": "The curvature capital requirement"
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2023.030",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "Commodity risk weights and correlations",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.eu_us2023.030.ga01",
+        "relation": "partial_overlap",
+        "needs_review": false,
+        "rationale": "EU commodity risk weights and correlations overlap the US bucket, risk-weight, and correlation identification group.",
+        "member_groups": [
+          {
+            "doc_id": "EU",
+            "group_ids": [
+              "pa.eu_us2023.030.EU.smg01",
+              "pa.eu_us2023.030.EU.smg02",
+              "pa.eu_us2023.030.EU.smg03"
+            ],
+            "node_ids": [
+              "EU:Article.325as",
+              "EU:Article.325as:p1",
+              "EU:Article.325at",
+              "EU:Article.325at:p1",
+              "EU:Article.325at:p2",
+              "EU:Article.325at:p3",
+              "EU:Article.325at:p4",
+              "EU:Article.325au",
+              "EU:Article.325au:p1"
+            ]
+          },
+          {
+            "doc_id": "US_NPR_2023",
+            "group_ids": [
+              "pa.eu_us2023.030.US_NPR_2023.smg01"
+            ],
+            "node_ids": [
+              "US_NPR_2023:§__.209",
+              "US_NPR_2023:§__.209:p1"
+            ]
+          }
+        ],
+        "group_label": "SMG alignment",
+        "confidence": 0.75
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.030.US_NPR_2023.smg02"
+        ],
+        "reason": "Delta capital requirement"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.030.US_NPR_2023.smg03"
+        ],
+        "reason": "Vega capital requirement"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.030.US_NPR_2023.smg04"
+        ],
+        "reason": "The curvature capital requirement"
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2023.031",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "FX risk weights and correlations",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.eu_us2023.031.ga01",
+        "relation": "partial_overlap",
+        "needs_review": false,
+        "rationale": "EU FX risk weights and correlations overlap the US bucket, risk-weight, and correlation identification group.",
+        "member_groups": [
+          {
+            "doc_id": "EU",
+            "group_ids": [
+              "pa.eu_us2023.031.EU.smg01",
+              "pa.eu_us2023.031.EU.smg02"
+            ],
+            "node_ids": [
+              "EU:Article.325av",
+              "EU:Article.325av:p1",
+              "EU:Article.325av:p2",
+              "EU:Article.325av:p3",
+              "EU:Article.325av:p4",
+              "EU:Article.325av:p5",
+              "EU:Article.325aw",
+              "EU:Article.325aw:p1"
+            ]
+          },
+          {
+            "doc_id": "US_NPR_2023",
+            "group_ids": [
+              "pa.eu_us2023.031.US_NPR_2023.smg01"
+            ],
+            "node_ids": [
+              "US_NPR_2023:§__.209",
+              "US_NPR_2023:§__.209:p1"
+            ]
+          }
+        ],
+        "group_label": "SMG alignment",
+        "confidence": 0.75
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.031.US_NPR_2023.smg02"
+        ],
+        "reason": "Delta capital requirement"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.031.US_NPR_2023.smg03"
+        ],
+        "reason": "Vega capital requirement"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.031.US_NPR_2023.smg04"
+        ],
+        "reason": "The curvature capital requirement"
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2023.032",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "Vega and curvature risk weights and correlations",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.eu_us2023.032.ga01",
+        "relation": "partial_overlap",
+        "needs_review": false,
+        "rationale": "EU vega/curvature risk weights and correlations overlap the US bucket, risk-weight, and correlation identification group; US capital-calculation groups remain separate.",
+        "member_groups": [
+          {
+            "doc_id": "EU",
+            "group_ids": [
+              "pa.eu_us2023.032.EU.smg01",
+              "pa.eu_us2023.032.EU.smg02"
+            ],
+            "node_ids": [
+              "EU:Article.325ax",
+              "EU:Article.325ax:p1",
+              "EU:Article.325ax:p2",
+              "EU:Article.325ax:p3",
+              "EU:Article.325ax:p4",
+              "EU:Article.325ax:p5",
+              "EU:Article.325ay",
+              "EU:Article.325ay:p1",
+              "EU:Article.325ay:p2",
+              "EU:Article.325ay:p3",
+              "EU:Article.325ay:p4",
+              "EU:Article.325ay:p5"
+            ]
+          },
+          {
+            "doc_id": "US_NPR_2023",
+            "group_ids": [
+              "pa.eu_us2023.032.US_NPR_2023.smg01"
+            ],
+            "node_ids": [
+              "US_NPR_2023:§__.209",
+              "US_NPR_2023:§__.209:p1"
+            ]
+          }
+        ],
+        "group_label": "SMG alignment",
+        "confidence": 0.75
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.032.US_NPR_2023.smg02"
+        ],
+        "reason": "Delta capital requirement"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.032.US_NPR_2023.smg03"
+        ],
+        "reason": "Vega capital requirement"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.032.US_NPR_2023.smg04"
+        ],
+        "reason": "The curvature capital requirement"
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2023.033",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "IMA permission and operational requirements",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.eu_us2023.033.ga01",
+        "relation": "needs_review",
+        "needs_review": true,
+        "rationale": "EU permission to use alternative internal models broadly overlaps the US models-based eligibility, approval, review, validation, and supervisory-action groups.",
+        "member_groups": [
+          {
+            "doc_id": "EU",
+            "group_ids": [
+              "pa.eu_us2023.033.EU.smg01"
+            ],
+            "node_ids": [
+              "EU:Article.325az",
+              "EU:Article.325az:p1",
+              "EU:Article.325az:p2",
+              "EU:Article.325az:p3",
+              "EU:Article.325az:p4",
+              "EU:Article.325az:p5",
+              "EU:Article.325az:p6",
+              "EU:Article.325az:p7",
+              "EU:Article.325az:p8",
+              "EU:Article.325az:p9",
+              "EU:Article.325az:p10",
+              "EU:Article.325az:p11",
+              "EU:Article.325az:p12",
+              "EU:Article.325az:p13",
+              "EU:Article.325az:p14",
+              "EU:Article.325az:p15",
+              "EU:Article.325az:p16",
+              "EU:Article.325az:p17"
+            ]
+          },
+          {
+            "doc_id": "US_NPR_2023",
+            "group_ids": [
+              "pa.eu_us2023.033.US_NPR_2023.smg01",
+              "pa.eu_us2023.033.US_NPR_2023.smg02",
+              "pa.eu_us2023.033.US_NPR_2023.smg03",
+              "pa.eu_us2023.033.US_NPR_2023.smg04",
+              "pa.eu_us2023.033.US_NPR_2023.smg05"
+            ],
+            "node_ids": [
+              "US_NPR_2023:§__.212",
+              "US_NPR_2023:§__.212:p1",
+              "US_NPR_2023:§__.212:p2",
+              "US_NPR_2023:§__.212:p3",
+              "US_NPR_2023:§__.212:p4",
+              "US_NPR_2023:§__.212:p5",
+              "US_NPR_2023:§__.212:p6",
+              "US_NPR_2023:§__.212:p7",
+              "US_NPR_2023:§__.212:p8",
+              "US_NPR_2023:§__.212:p9",
+              "US_NPR_2023:§__.212:p10",
+              "US_NPR_2023:§__.212:p11",
+              "US_NPR_2023:§__.212:p12",
+              "US_NPR_2023:§__.212:p13",
+              "US_NPR_2023:§__.212:p14",
+              "US_NPR_2023:§__.212:p15",
+              "US_NPR_2023:§__.212:p16",
+              "US_NPR_2023:§__.212:p17",
+              "US_NPR_2023:§__.212:p18",
+              "US_NPR_2023:§__.212:p19",
+              "US_NPR_2023:§__.212:p20",
+              "US_NPR_2023:§__.212:p21",
+              "US_NPR_2023:§__.212:p22",
+              "US_NPR_2023:§__.212:p23",
+              "US_NPR_2023:§__.212:p24",
+              "US_NPR_2023:§__.212:p25",
+              "US_NPR_2023:§__.212:p26",
+              "US_NPR_2023:§__.212:p27",
+              "US_NPR_2023:§__.212:p28",
+              "US_NPR_2023:§__.212:p29",
+              "US_NPR_2023:§__.212:p30",
+              "US_NPR_2023:§__.212:p31",
+              "US_NPR_2023:§__.212:p32",
+              "US_NPR_2023:§__.212:p33",
+              "US_NPR_2023:§__.212:p34",
+              "US_NPR_2023:§__.212:p35",
+              "US_NPR_2023:§__.212:p36",
+              "US_NPR_2023:§__.212:p37"
+            ]
+          }
+        ],
+        "group_label": "SMG alignment",
+        "confidence": 0.75
+      }
+    ],
+    "unmatched_groups": []
+  },
+  {
+    "alignment_id": "pa.eu_us2023.034",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "IMA own funds and expected shortfall measure",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.eu_us2023.034.ga01",
+        "relation": "partial_overlap",
+        "needs_review": false,
+        "rationale": "Both groups address own-funds/non-default capital measures under internal models.",
+        "member_groups": [
+          {
+            "doc_id": "EU",
+            "group_ids": [
+              "pa.eu_us2023.034.EU.smg01"
+            ],
+            "node_ids": [
+              "EU:Article.325ba",
+              "EU:Article.325ba:p1",
+              "EU:Article.325ba:p2",
+              "EU:Article.325ba:p3",
+              "EU:Article.325ba:p4",
+              "EU:Article.325ba:p5"
+            ]
+          },
+          {
+            "doc_id": "US_NPR_2023",
+            "group_ids": [
+              "pa.eu_us2023.034.US_NPR_2023.smg01"
+            ],
+            "node_ids": [
+              "US_NPR_2023:§__.215",
+              "US_NPR_2023:§__.215:p1"
+            ]
+          }
+        ],
+        "group_label": "SMG alignment",
+        "confidence": 0.75
+      },
+      {
+        "group_alignment_id": "pa.eu_us2023.034.ga02",
+        "relation": "equivalent_topic",
+        "needs_review": false,
+        "rationale": "Both groups address expected shortfall-based risk measurement.",
+        "member_groups": [
+          {
+            "doc_id": "EU",
+            "group_ids": [
+              "pa.eu_us2023.034.EU.smg02"
+            ],
+            "node_ids": [
+              "EU:Article.325bb",
+              "EU:Article.325bb:p1",
+              "EU:Article.325bb:p2",
+              "EU:Article.325bb:p3",
+              "EU:Article.325bb:p4"
+            ]
+          },
+          {
+            "doc_id": "US_NPR_2023",
+            "group_ids": [
+              "pa.eu_us2023.034.US_NPR_2023.smg02"
+            ],
+            "node_ids": [
+              "US_NPR_2023:§__.215:p2",
+              "US_NPR_2023:§__.215:p3",
+              "US_NPR_2023:§__.215:p4",
+              "US_NPR_2023:§__.215:p5",
+              "US_NPR_2023:§__.215:formula1",
+              "US_NPR_2023:§__.215:p6",
+              "US_NPR_2023:§__.215:p7",
+              "US_NPR_2023:§__.215:p8",
+              "US_NPR_2023:§__.215:p9",
+              "US_NPR_2023:§__.215:p10",
+              "US_NPR_2023:§__.215:p11",
+              "US_NPR_2023:§__.215:p12",
+              "US_NPR_2023:§__.215:formula2",
+              "US_NPR_2023:§__.215:p13",
+              "US_NPR_2023:§__.215:p14",
+              "US_NPR_2023:§__.215:p15",
+              "US_NPR_2023:§__.215:p16",
+              "US_NPR_2023:§__.215:p17",
+              "US_NPR_2023:§__.215:p18",
+              "US_NPR_2023:§__.215:formula3",
+              "US_NPR_2023:§__.215:p19",
+              "US_NPR_2023:§__.215:p20",
+              "US_NPR_2023:§__.215:p21",
+              "US_NPR_2023:§__.215:p22",
+              "US_NPR_2023:§__.215:p23",
+              "US_NPR_2023:§__.215:p24",
+              "US_NPR_2023:§__.215:p25",
+              "US_NPR_2023:§__.215:p26",
+              "US_NPR_2023:§__.215:p27",
+              "US_NPR_2023:§__.215:p28",
+              "US_NPR_2023:§__.215:p29",
+              "US_NPR_2023:§__.215:p30",
+              "US_NPR_2023:§__.215:formula4",
+              "US_NPR_2023:§__.215:p31",
+              "US_NPR_2023:§__.215:p32",
+              "US_NPR_2023:§__.215:p33",
+              "US_NPR_2023:§__.215:p34",
+              "US_NPR_2023:§__.215:p35",
+              "US_NPR_2023:§__.215:p36",
+              "US_NPR_2023:§__.215:p37",
+              "US_NPR_2023:§__.215:p38",
+              "US_NPR_2023:§__.215:p39",
+              "US_NPR_2023:§__.215:p40",
+              "US_NPR_2023:§__.215:p41",
+              "US_NPR_2023:§__.215:p42",
+              "US_NPR_2023:§__.215:p43",
+              "US_NPR_2023:§__.215:p44",
+              "US_NPR_2023:§__.215:p45",
+              "US_NPR_2023:§__.215:p46",
+              "US_NPR_2023:§__.215:p47",
+              "US_NPR_2023:§__.215:p48",
+              "US_NPR_2023:§__.215:formula5"
+            ]
+          }
+        ],
+        "group_label": "SMG alignment",
+        "confidence": 0.75
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.034.US_NPR_2023.smg03"
+        ],
+        "reason": "Modellable risk factors"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.034.US_NPR_2023.smg04"
+        ],
+        "reason": "Non-modellable risk factor capital measure"
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2023.035",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "Partial expected shortfall calculations and liquidity horizons",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.eu_us2023.035.ga01",
+        "relation": "partial_overlap",
+        "needs_review": false,
+        "rationale": "EU partial expected shortfall and liquidity-horizon treatment overlap the US expected shortfall-based measure group.",
+        "member_groups": [
+          {
+            "doc_id": "EU",
+            "group_ids": [
+              "pa.eu_us2023.035.EU.smg01",
+              "pa.eu_us2023.035.EU.smg02"
+            ],
+            "node_ids": [
+              "EU:Article.325bc",
+              "EU:Article.325bc:p1",
+              "EU:Article.325bc:p2",
+              "EU:Article.325bc:p3",
+              "EU:Article.325bc:p4",
+              "EU:Article.325bc:p5",
+              "EU:Article.325bc:p6",
+              "EU:Article.325bc:p7",
+              "EU:Article.325bc:p8",
+              "EU:Article.325bd",
+              "EU:Article.325bd:p1",
+              "EU:Article.325bd:p2",
+              "EU:Article.325bd:p3",
+              "EU:Article.325bd:p4",
+              "EU:Article.325bd:p5",
+              "EU:Article.325bd:p6",
+              "EU:Article.325bd:p7",
+              "EU:Article.325bd:p8",
+              "EU:Article.325bd:p9",
+              "EU:Article.325bd:p10",
+              "EU:Article.325bd:p11"
+            ]
+          },
+          {
+            "doc_id": "US_NPR_2023",
+            "group_ids": [
+              "pa.eu_us2023.035.US_NPR_2023.smg02"
+            ],
+            "node_ids": [
+              "US_NPR_2023:§__.215:p2",
+              "US_NPR_2023:§__.215:p3",
+              "US_NPR_2023:§__.215:p4",
+              "US_NPR_2023:§__.215:p5",
+              "US_NPR_2023:§__.215:formula1",
+              "US_NPR_2023:§__.215:p6",
+              "US_NPR_2023:§__.215:p7",
+              "US_NPR_2023:§__.215:p8",
+              "US_NPR_2023:§__.215:p9",
+              "US_NPR_2023:§__.215:p10",
+              "US_NPR_2023:§__.215:p11",
+              "US_NPR_2023:§__.215:p12",
+              "US_NPR_2023:§__.215:formula2",
+              "US_NPR_2023:§__.215:p13",
+              "US_NPR_2023:§__.215:p14",
+              "US_NPR_2023:§__.215:p15",
+              "US_NPR_2023:§__.215:p16",
+              "US_NPR_2023:§__.215:p17",
+              "US_NPR_2023:§__.215:p18",
+              "US_NPR_2023:§__.215:formula3",
+              "US_NPR_2023:§__.215:p19",
+              "US_NPR_2023:§__.215:p20",
+              "US_NPR_2023:§__.215:p21",
+              "US_NPR_2023:§__.215:p22",
+              "US_NPR_2023:§__.215:p23",
+              "US_NPR_2023:§__.215:p24",
+              "US_NPR_2023:§__.215:p25",
+              "US_NPR_2023:§__.215:p26",
+              "US_NPR_2023:§__.215:p27",
+              "US_NPR_2023:§__.215:p28",
+              "US_NPR_2023:§__.215:p29",
+              "US_NPR_2023:§__.215:p30",
+              "US_NPR_2023:§__.215:formula4",
+              "US_NPR_2023:§__.215:p31",
+              "US_NPR_2023:§__.215:p32",
+              "US_NPR_2023:§__.215:p33",
+              "US_NPR_2023:§__.215:p34",
+              "US_NPR_2023:§__.215:p35",
+              "US_NPR_2023:§__.215:p36",
+              "US_NPR_2023:§__.215:p37",
+              "US_NPR_2023:§__.215:p38",
+              "US_NPR_2023:§__.215:p39",
+              "US_NPR_2023:§__.215:p40",
+              "US_NPR_2023:§__.215:p41",
+              "US_NPR_2023:§__.215:p42",
+              "US_NPR_2023:§__.215:p43",
+              "US_NPR_2023:§__.215:p44",
+              "US_NPR_2023:§__.215:p45",
+              "US_NPR_2023:§__.215:p46",
+              "US_NPR_2023:§__.215:p47",
+              "US_NPR_2023:§__.215:p48",
+              "US_NPR_2023:§__.215:formula5"
+            ]
+          }
+        ],
+        "group_label": "SMG alignment",
+        "confidence": 0.75
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.035.US_NPR_2023.smg01"
+        ],
+        "reason": "A [BANKING ORGANIZATION] that calculates the non-default risk capital measure must calculate the ES-based measure, the aggregate capital measure for modellable"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.035.US_NPR_2023.smg03"
+        ],
+        "reason": "Modellable risk factors"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.035.US_NPR_2023.smg04"
+        ],
+        "reason": "Non-modellable risk factor capital measure"
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2023.036",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "Risk factor modellability assessment",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.eu_us2023.036.ga01",
+        "relation": "equivalent_topic",
+        "needs_review": false,
+        "rationale": "Both groups address risk-factor modellability assessment/eligibility.",
+        "member_groups": [
+          {
+            "doc_id": "EU",
+            "group_ids": [
+              "pa.eu_us2023.036.EU.smg01"
+            ],
+            "node_ids": [
+              "EU:Article.325be",
+              "EU:Article.325be:p1",
+              "EU:Article.325be:p2",
+              "EU:Article.325be:p3",
+              "EU:Article.325be:p4",
+              "EU:Article.325be:p5",
+              "EU:Article.325be:p6",
+              "EU:Article.325be:p7",
+              "EU:Article.325be:p8"
+            ]
+          },
+          {
+            "doc_id": "US_NPR_2023",
+            "group_ids": [
+              "pa.eu_us2023.036.US_NPR_2023.smg02"
+            ],
+            "node_ids": [
+              "US_NPR_2023:§__.214:p5",
+              "US_NPR_2023:§__.214:p6",
+              "US_NPR_2023:§__.214:p7",
+              "US_NPR_2023:§__.214:p8",
+              "US_NPR_2023:§__.214:p9",
+              "US_NPR_2023:§__.214:p10",
+              "US_NPR_2023:§__.214:p11",
+              "US_NPR_2023:§__.214:p12",
+              "US_NPR_2023:§__.214:p13",
+              "US_NPR_2023:§__.214:p14",
+              "US_NPR_2023:§__.214:p15",
+              "US_NPR_2023:§__.214:p16",
+              "US_NPR_2023:§__.214:p17",
+              "US_NPR_2023:§__.214:p18",
+              "US_NPR_2023:§__.214:p19",
+              "US_NPR_2023:§__.214:p20",
+              "US_NPR_2023:§__.214:p21",
+              "US_NPR_2023:§__.214:p22",
+              "US_NPR_2023:§__.214:p23",
+              "US_NPR_2023:§__.214:p24",
+              "US_NPR_2023:§__.214:formula1",
+              "US_NPR_2023:§__.214:p25",
+              "US_NPR_2023:§__.214:p26",
+              "US_NPR_2023:§__.214:p27",
+              "US_NPR_2023:§__.214:p28",
+              "US_NPR_2023:§__.214:p29",
+              "US_NPR_2023:§__.214:p30",
+              "US_NPR_2023:§__.214:p31",
+              "US_NPR_2023:§__.214:p32",
+              "US_NPR_2023:§__.214:p33",
+              "US_NPR_2023:§__.214:p34",
+              "US_NPR_2023:§__.214:p35",
+              "US_NPR_2023:§__.214:p36",
+              "US_NPR_2023:§__.214:p37",
+              "US_NPR_2023:§__.214:p38",
+              "US_NPR_2023:§__.214:p39",
+              "US_NPR_2023:§__.214:p40"
+            ]
+          }
+        ],
+        "group_label": "SMG alignment",
+        "confidence": 0.75
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.036.US_NPR_2023.smg01"
+        ],
+        "reason": "Identification of risk factors"
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2023.037",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "Backtesting and multiplication factors",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.eu_us2023.037.ga01",
+        "relation": "equivalent_topic",
+        "needs_review": false,
+        "rationale": "Both groups address backtesting requirements; PLA-specific groups are left separate.",
+        "member_groups": [
+          {
+            "doc_id": "EU",
+            "group_ids": [
+              "pa.eu_us2023.037.EU.smg01"
+            ],
+            "node_ids": [
+              "EU:Article.325bf",
+              "EU:Article.325bf:p1",
+              "EU:Article.325bf:p2",
+              "EU:Article.325bf:p3",
+              "EU:Article.325bf:p4",
+              "EU:Article.325bf:p5",
+              "EU:Article.325bf:p6",
+              "EU:Article.325bf:p7",
+              "EU:Article.325bf:p8",
+              "EU:Article.325bf:p9",
+              "EU:Article.325bf:p10",
+              "EU:Article.325bf:p11",
+              "EU:Article.325bf:p12",
+              "EU:Article.325bf:p13",
+              "EU:Article.325bf:p14",
+              "EU:Article.325bf:p15",
+              "EU:Article.325bf:p16"
+            ]
+          },
+          {
+            "doc_id": "US_NPR_2023",
+            "group_ids": [
+              "pa.eu_us2023.037.US_NPR_2023.smg02"
+            ],
+            "node_ids": [
+              "US_NPR_2023:§__.213:p2",
+              "US_NPR_2023:§__.213:p3",
+              "US_NPR_2023:§__.213:p4",
+              "US_NPR_2023:§__.213:p5",
+              "US_NPR_2023:§__.213:p6",
+              "US_NPR_2023:§__.213:p7",
+              "US_NPR_2023:§__.213:p8",
+              "US_NPR_2023:§__.213:p9",
+              "US_NPR_2023:§__.213:p10",
+              "US_NPR_2023:§__.213:p11",
+              "US_NPR_2023:§__.213:p12",
+              "US_NPR_2023:§__.213:p13",
+              "US_NPR_2023:§__.213:p14",
+              "US_NPR_2023:§__.213:p15"
+            ]
+          }
+        ],
+        "group_label": "SMG alignment",
+        "confidence": 0.75
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.037.US_NPR_2023.smg01"
+        ],
+        "reason": "A model-eligible trading desk must conduct backtesting as described in paragraph (b) of this section and PLA testing as described in paragraph (c) of this secti"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.037.US_NPR_2023.smg03"
+        ],
+        "reason": "Trading desk level PLA test requirements"
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2023.038",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "Profit and loss attribution (PLA) testing",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.eu_us2023.038.ga01",
+        "relation": "equivalent_topic",
+        "needs_review": false,
+        "rationale": "Both groups address profit-and-loss attribution testing.",
+        "member_groups": [
+          {
+            "doc_id": "EU",
+            "group_ids": [
+              "pa.eu_us2023.038.EU.smg01"
+            ],
+            "node_ids": [
+              "EU:Article.325bg",
+              "EU:Article.325bg:p1",
+              "EU:Article.325bg:p2",
+              "EU:Article.325bg:p3",
+              "EU:Article.325bg:p4",
+              "EU:Article.325bg:p5",
+              "EU:Article.325bg:p6"
+            ]
+          },
+          {
+            "doc_id": "US_NPR_2023",
+            "group_ids": [
+              "pa.eu_us2023.038.US_NPR_2023.smg03"
+            ],
+            "node_ids": [
+              "US_NPR_2023:§__.213:p16",
+              "US_NPR_2023:§__.213:p17",
+              "US_NPR_2023:§__.213:p18",
+              "US_NPR_2023:§__.213:p19",
+              "US_NPR_2023:§__.213:p20",
+              "US_NPR_2023:§__.213:p21",
+              "US_NPR_2023:§__.213:p22",
+              "US_NPR_2023:§__.213:p23",
+              "US_NPR_2023:§__.213:p24",
+              "US_NPR_2023:§__.213:formula1",
+              "US_NPR_2023:§__.213:p25",
+              "US_NPR_2023:§__.213:p26",
+              "US_NPR_2023:§__.213:p27",
+              "US_NPR_2023:§__.213:p28",
+              "US_NPR_2023:§__.213:p29",
+              "US_NPR_2023:§__.213:p30",
+              "US_NPR_2023:§__.213:formula2",
+              "US_NPR_2023:§__.213:p31",
+              "US_NPR_2023:§__.213:p32",
+              "US_NPR_2023:§__.213:p33",
+              "US_NPR_2023:§__.213:p34",
+              "US_NPR_2023:§__.213:p35",
+              "US_NPR_2023:§__.213:p36",
+              "US_NPR_2023:§__.213:p37",
+              "US_NPR_2023:§__.213:p38",
+              "US_NPR_2023:§__.213:p39",
+              "US_NPR_2023:§__.213:formula3",
+              "US_NPR_2023:§__.213:p40",
+              "US_NPR_2023:§__.213:p41",
+              "US_NPR_2023:§__.213:p42"
+            ]
+          }
+        ],
+        "group_label": "SMG alignment",
+        "confidence": 0.75
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.038.US_NPR_2023.smg01"
+        ],
+        "reason": "A model-eligible trading desk must conduct backtesting as described in paragraph (b) of this section and PLA testing as described in paragraph (c) of this secti"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.038.US_NPR_2023.smg02"
+        ],
+        "reason": "Trading desk level backtesting requirements"
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2023.039",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "Risk measurement and qualitative requirements",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.eu_us2023.039.ga01",
+        "relation": "needs_review",
+        "needs_review": true,
+        "rationale": "EU risk-measurement and qualitative requirements broadly overlap US models-based eligibility, approval, review, validation, and supervisory-action groups.",
+        "member_groups": [
+          {
+            "doc_id": "EU",
+            "group_ids": [
+              "pa.eu_us2023.039.EU.smg01",
+              "pa.eu_us2023.039.EU.smg02"
+            ],
+            "node_ids": [
+              "EU:Article.325bh",
+              "EU:Article.325bh:p1",
+              "EU:Article.325bh:p2",
+              "EU:Article.325bi",
+              "EU:Article.325bi:p1",
+              "EU:Article.325bi:p2",
+              "EU:Article.325bi:p3",
+              "EU:Article.325bi:p4",
+              "EU:Article.325bi:p5"
+            ]
+          },
+          {
+            "doc_id": "US_NPR_2023",
+            "group_ids": [
+              "pa.eu_us2023.039.US_NPR_2023.smg01",
+              "pa.eu_us2023.039.US_NPR_2023.smg02",
+              "pa.eu_us2023.039.US_NPR_2023.smg03",
+              "pa.eu_us2023.039.US_NPR_2023.smg04",
+              "pa.eu_us2023.039.US_NPR_2023.smg05"
+            ],
+            "node_ids": [
+              "US_NPR_2023:§__.212",
+              "US_NPR_2023:§__.212:p1",
+              "US_NPR_2023:§__.212:p2",
+              "US_NPR_2023:§__.212:p3",
+              "US_NPR_2023:§__.212:p4",
+              "US_NPR_2023:§__.212:p5",
+              "US_NPR_2023:§__.212:p6",
+              "US_NPR_2023:§__.212:p7",
+              "US_NPR_2023:§__.212:p8",
+              "US_NPR_2023:§__.212:p9",
+              "US_NPR_2023:§__.212:p10",
+              "US_NPR_2023:§__.212:p11",
+              "US_NPR_2023:§__.212:p12",
+              "US_NPR_2023:§__.212:p13",
+              "US_NPR_2023:§__.212:p14",
+              "US_NPR_2023:§__.212:p15",
+              "US_NPR_2023:§__.212:p16",
+              "US_NPR_2023:§__.212:p17",
+              "US_NPR_2023:§__.212:p18",
+              "US_NPR_2023:§__.212:p19",
+              "US_NPR_2023:§__.212:p20",
+              "US_NPR_2023:§__.212:p21",
+              "US_NPR_2023:§__.212:p22",
+              "US_NPR_2023:§__.212:p23",
+              "US_NPR_2023:§__.212:p24",
+              "US_NPR_2023:§__.212:p25",
+              "US_NPR_2023:§__.212:p26",
+              "US_NPR_2023:§__.212:p27",
+              "US_NPR_2023:§__.212:p28",
+              "US_NPR_2023:§__.212:p29",
+              "US_NPR_2023:§__.212:p30",
+              "US_NPR_2023:§__.212:p31",
+              "US_NPR_2023:§__.212:p32",
+              "US_NPR_2023:§__.212:p33",
+              "US_NPR_2023:§__.212:p34",
+              "US_NPR_2023:§__.212:p35",
+              "US_NPR_2023:§__.212:p36",
+              "US_NPR_2023:§__.212:p37"
+            ]
+          }
+        ],
+        "group_label": "SMG alignment",
+        "confidence": 0.75
+      }
+    ],
+    "unmatched_groups": []
+  },
+  {
+    "alignment_id": "pa.eu_us2023.040",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "Internal validation",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.eu_us2023.040.ga01",
+        "relation": "equivalent_topic",
+        "needs_review": false,
+        "rationale": "Both groups address internal model validation/review controls.",
+        "member_groups": [
+          {
+            "doc_id": "EU",
+            "group_ids": [
+              "pa.eu_us2023.040.EU.smg01"
+            ],
+            "node_ids": [
+              "EU:Article.325bj",
+              "EU:Article.325bj:p1",
+              "EU:Article.325bj:p2",
+              "EU:Article.325bj:p3"
+            ]
+          },
+          {
+            "doc_id": "US_NPR_2023",
+            "group_ids": [
+              "pa.eu_us2023.040.US_NPR_2023.smg04"
+            ],
+            "node_ids": [
+              "US_NPR_2023:§__.212:p29",
+              "US_NPR_2023:§__.212:p30",
+              "US_NPR_2023:§__.212:p31",
+              "US_NPR_2023:§__.212:p32",
+              "US_NPR_2023:§__.212:p33",
+              "US_NPR_2023:§__.212:p34",
+              "US_NPR_2023:§__.212:p35",
+              "US_NPR_2023:§__.212:p36"
+            ]
+          }
+        ],
+        "group_label": "SMG alignment",
+        "confidence": 0.75
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.040.US_NPR_2023.smg01"
+        ],
+        "reason": "Models-based measure eligibility prerequisites"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.040.US_NPR_2023.smg02"
+        ],
+        "reason": "Trading desk identification and approval"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.040.US_NPR_2023.smg03"
+        ],
+        "reason": "Internal model and SES methodology approval"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.040.US_NPR_2023.smg05"
+        ],
+        "reason": "Supervisory action for model-eligible trading desks"
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2023.041",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "Stress scenario risk measure (SES)",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [
+      {
+        "group_alignment_id": "pa.eu_us2023.041.ga01",
+        "relation": "equivalent_topic",
+        "needs_review": false,
+        "rationale": "Both groups address stress scenario/non-modellable risk-factor capital measurement.",
+        "member_groups": [
+          {
+            "doc_id": "EU",
+            "group_ids": [
+              "pa.eu_us2023.041.EU.smg01"
+            ],
+            "node_ids": [
+              "EU:Article.325bk",
+              "EU:Article.325bk:p1",
+              "EU:Article.325bk:p2",
+              "EU:Article.325bk:p3",
+              "EU:Article.325bk:p4",
+              "EU:Article.325bk:p5",
+              "EU:Article.325bk:p6"
+            ]
+          },
+          {
+            "doc_id": "US_NPR_2023",
+            "group_ids": [
+              "pa.eu_us2023.041.US_NPR_2023.smg04"
+            ],
+            "node_ids": [
+              "US_NPR_2023:§__.215:p60",
+              "US_NPR_2023:§__.215:p61",
+              "US_NPR_2023:§__.215:p62",
+              "US_NPR_2023:§__.215:p63",
+              "US_NPR_2023:§__.215:p64",
+              "US_NPR_2023:§__.215:p65",
+              "US_NPR_2023:§__.215:p66",
+              "US_NPR_2023:§__.215:formula7",
+              "US_NPR_2023:§__.215:p67",
+              "US_NPR_2023:§__.215:p68",
+              "US_NPR_2023:§__.215:p69",
+              "US_NPR_2023:§__.215:p70",
+              "US_NPR_2023:§__.215:p71",
+              "US_NPR_2023:§__.215:p72",
+              "US_NPR_2023:§__.215:p73",
+              "US_NPR_2023:§__.215:p74"
+            ]
+          }
+        ],
+        "group_label": "SMG alignment",
+        "confidence": 0.75
+      }
+    ],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.041.US_NPR_2023.smg01"
+        ],
+        "reason": "A [BANKING ORGANIZATION] that calculates the non-default risk capital measure must calculate the ES-based measure, the aggregate capital measure for modellable"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.041.US_NPR_2023.smg02"
+        ],
+        "reason": "Expected shortfall-based measure"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.041.US_NPR_2023.smg03"
+        ],
+        "reason": "Modellable risk factors"
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2023.042",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "Internal default risk model (scope, permission, calculation, hedges, requirements)",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [],
+    "unmatched_groups": [
+      {
+        "doc_id": "EU",
+        "group_ids": [
+          "pa.eu_us2023.042.EU.smg01"
+        ],
+        "reason": "Scope of the internal default risk model"
+      },
+      {
+        "doc_id": "EU",
+        "group_ids": [
+          "pa.eu_us2023.042.EU.smg02"
+        ],
+        "reason": "Permission to use an internal default risk model"
+      },
+      {
+        "doc_id": "EU",
+        "group_ids": [
+          "pa.eu_us2023.042.EU.smg03"
+        ],
+        "reason": "Own funds requirements for default risk using an internal default risk model"
+      },
+      {
+        "doc_id": "EU",
+        "group_ids": [
+          "pa.eu_us2023.042.EU.smg04"
+        ],
+        "reason": "Recognition of hedges in an internal default risk model"
+      },
+      {
+        "doc_id": "EU",
+        "group_ids": [
+          "pa.eu_us2023.042.EU.smg05"
+        ],
+        "reason": "Particular requirements for an internal default risk model"
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2023.043",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "Reporting and disclosures (US-specific)",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [],
+    "unmatched_groups": [
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.043.US_NPR_2023.smg01"
+        ],
+        "reason": "Reporting and disclosure scope"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.043.US_NPR_2023.smg02"
+        ],
+        "reason": "Reporting and disclosure timing"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.043.US_NPR_2023.smg03"
+        ],
+        "reason": "Reporting and disclosure governance"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.043.US_NPR_2023.smg04"
+        ],
+        "reason": "Confidential information handling"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.043.US_NPR_2023.smg05"
+        ],
+        "reason": "Disclosure publication location"
+      },
+      {
+        "doc_id": "US_NPR_2023",
+        "group_ids": [
+          "pa.eu_us2023.043.US_NPR_2023.smg06"
+        ],
+        "reason": "Required public and supervisory reports"
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2023.044",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "§__.216 [RESERVED]",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [],
+    "unmatched_groups": []
+  },
+  {
+    "alignment_id": "pa.eu_us2023.045",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "Legacy simplified — position risk overview and netting",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [],
+    "unmatched_groups": [
+      {
+        "doc_id": "EU",
+        "group_ids": [
+          "pa.eu_us2023.045.EU.smg01"
+        ],
+        "reason": "Own funds requirements for position risk"
+      },
+      {
+        "doc_id": "EU",
+        "group_ids": [
+          "pa.eu_us2023.045.EU.smg02"
+        ],
+        "reason": "Netting"
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2023.046",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "Legacy simplified — derivatives treatment",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [],
+    "unmatched_groups": [
+      {
+        "doc_id": "EU",
+        "group_ids": [
+          "pa.eu_us2023.046.EU.smg01"
+        ],
+        "reason": "Interest rate futures and forwards"
+      },
+      {
+        "doc_id": "EU",
+        "group_ids": [
+          "pa.eu_us2023.046.EU.smg02"
+        ],
+        "reason": "Options and warrants"
+      },
+      {
+        "doc_id": "EU",
+        "group_ids": [
+          "pa.eu_us2023.046.EU.smg03"
+        ],
+        "reason": "Swaps"
+      },
+      {
+        "doc_id": "EU",
+        "group_ids": [
+          "pa.eu_us2023.046.EU.smg04"
+        ],
+        "reason": "Interest rate risk on derivative instruments"
+      },
+      {
+        "doc_id": "EU",
+        "group_ids": [
+          "pa.eu_us2023.046.EU.smg05"
+        ],
+        "reason": "Credit Derivatives"
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2023.047",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "Legacy simplified — debt instrument risk",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [],
+    "unmatched_groups": [
+      {
+        "doc_id": "EU",
+        "group_ids": [
+          "pa.eu_us2023.047.EU.smg01"
+        ],
+        "reason": "Securities sold under a repurchase agreement or lent"
+      },
+      {
+        "doc_id": "EU",
+        "group_ids": [
+          "pa.eu_us2023.047.EU.smg02"
+        ],
+        "reason": "Net positions in debt instruments"
+      },
+      {
+        "doc_id": "EU",
+        "group_ids": [
+          "pa.eu_us2023.047.EU.smg03"
+        ],
+        "reason": "Cap on the own funds requirement for a net position"
+      },
+      {
+        "doc_id": "EU",
+        "group_ids": [
+          "pa.eu_us2023.047.EU.smg04"
+        ],
+        "reason": "Own funds requirement for non-securitisation debt instruments"
+      },
+      {
+        "doc_id": "EU",
+        "group_ids": [
+          "pa.eu_us2023.047.EU.smg05"
+        ],
+        "reason": "Own funds requirement for securitisation instruments"
+      },
+      {
+        "doc_id": "EU",
+        "group_ids": [
+          "pa.eu_us2023.047.EU.smg06"
+        ],
+        "reason": "Own funds requirement for the correlation trading portfolio"
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2023.048",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "Legacy simplified — interest rate general risk methods",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [],
+    "unmatched_groups": [
+      {
+        "doc_id": "EU",
+        "group_ids": [
+          "pa.eu_us2023.048.EU.smg01"
+        ],
+        "reason": "Maturity-based calculation of general risk"
+      },
+      {
+        "doc_id": "EU",
+        "group_ids": [
+          "pa.eu_us2023.048.EU.smg02"
+        ],
+        "reason": "Duration-based calculation of general risk"
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2023.049",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "Legacy simplified — equity risk",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [],
+    "unmatched_groups": [
+      {
+        "doc_id": "EU",
+        "group_ids": [
+          "pa.eu_us2023.049.EU.smg01"
+        ],
+        "reason": "Net positions in equity instruments"
+      },
+      {
+        "doc_id": "EU",
+        "group_ids": [
+          "pa.eu_us2023.049.EU.smg02"
+        ],
+        "reason": "Specific risk of equity instruments"
+      },
+      {
+        "doc_id": "EU",
+        "group_ids": [
+          "pa.eu_us2023.049.EU.smg03"
+        ],
+        "reason": "General risk of equity instruments"
+      },
+      {
+        "doc_id": "EU",
+        "group_ids": [
+          "pa.eu_us2023.049.EU.smg04"
+        ],
+        "reason": "Stock indices"
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2023.050",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "Legacy simplified — underwriting and credit derivative hedges",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [],
+    "unmatched_groups": [
+      {
+        "doc_id": "EU",
+        "group_ids": [
+          "pa.eu_us2023.050.EU.smg01"
+        ],
+        "reason": "Reduction of net positions"
+      },
+      {
+        "doc_id": "EU",
+        "group_ids": [
+          "pa.eu_us2023.050.EU.smg02"
+        ],
+        "reason": "Allowance for hedges by credit derivatives"
+      },
+      {
+        "doc_id": "EU",
+        "group_ids": [
+          "pa.eu_us2023.050.EU.smg03"
+        ],
+        "reason": "Allowance for hedges by first and nth-to default credit derivatives"
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2023.051",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "Legacy simplified — CIU treatment",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [],
+    "unmatched_groups": [
+      {
+        "doc_id": "EU",
+        "group_ids": [
+          "pa.eu_us2023.051.EU.smg01"
+        ],
+        "reason": "Own funds requirements for CIUs"
+      },
+      {
+        "doc_id": "EU",
+        "group_ids": [
+          "pa.eu_us2023.051.EU.smg02"
+        ],
+        "reason": "General criteria for CIUs"
+      },
+      {
+        "doc_id": "EU",
+        "group_ids": [
+          "pa.eu_us2023.051.EU.smg03"
+        ],
+        "reason": "Specific methods for CIUs"
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2023.052",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "Legacy simplified — foreign exchange risk",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [],
+    "unmatched_groups": [
+      {
+        "doc_id": "EU",
+        "group_ids": [
+          "pa.eu_us2023.052.EU.smg01"
+        ],
+        "reason": "De minimis and weighting for foreign exchange risk"
+      },
+      {
+        "doc_id": "EU",
+        "group_ids": [
+          "pa.eu_us2023.052.EU.smg02"
+        ],
+        "reason": "Calculation of the overall net foreign exchange position"
+      },
+      {
+        "doc_id": "EU",
+        "group_ids": [
+          "pa.eu_us2023.052.EU.smg03"
+        ],
+        "reason": "Foreign exchange risk of CIUs"
+      },
+      {
+        "doc_id": "EU",
+        "group_ids": [
+          "pa.eu_us2023.052.EU.smg04"
+        ],
+        "reason": "Closely correlated currencies"
+      }
+    ]
+  },
+  {
+    "alignment_id": "pa.eu_us2023.053",
+    "pair_key": "EU__US_NPR_2023",
+    "topic_label": "Legacy simplified — commodity risk",
+    "method": "alignment.progressive.group_alignment.llm.v1",
+    "group_alignments": [],
+    "unmatched_groups": [
+      {
+        "doc_id": "EU",
+        "group_ids": [
+          "pa.eu_us2023.053.EU.smg01"
+        ],
+        "reason": "Choice of method for commodities risk"
+      },
+      {
+        "doc_id": "EU",
+        "group_ids": [
+          "pa.eu_us2023.053.EU.smg02"
+        ],
+        "reason": "Ancillary commodities business"
+      },
+      {
+        "doc_id": "EU",
+        "group_ids": [
+          "pa.eu_us2023.053.EU.smg03"
+        ],
+        "reason": "Positions in commodities"
+      },
+      {
+        "doc_id": "EU",
+        "group_ids": [
+          "pa.eu_us2023.053.EU.smg04"
+        ],
+        "reason": "Particular instruments"
+      },
+      {
+        "doc_id": "EU",
+        "group_ids": [
+          "pa.eu_us2023.053.EU.smg05"
+        ],
+        "reason": "Maturity ladder approach"
+      },
+      {
+        "doc_id": "EU",
+        "group_ids": [
+          "pa.eu_us2023.053.EU.smg06"
+        ],
+        "reason": "Simplified approach"
+      },
+      {
+        "doc_id": "EU",
+        "group_ids": [
+          "pa.eu_us2023.053.EU.smg07"
+        ],
+        "reason": "Extended maturity ladder approach"
+      }
+    ]
+  }
+]

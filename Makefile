@@ -2,7 +2,7 @@ DOC ?=
 INGESTION_PROJECT := ingestion-pipeline/libs/frtb_align
 UV_INGEST := uv run --project $(INGESTION_PROJECT)
 
-.PHONY: parse enrich align align-eu-us2026 compare-eu-us2026 render-comparison dictionary-triage dictionary-extract dictionary-merge report test lint install-opencode-links validate-comparison
+.PHONY: parse enrich align build-units coverage-all align-eu-us2026 compare-eu-us2026 render-comparison dictionary-triage dictionary-extract dictionary-merge report test lint install-opencode-links validate-comparison
 
 parse:
 	$(UV_INGEST) python -m frtb_align.parse $(if $(DOC),--doc $(DOC),)
@@ -12,6 +12,16 @@ enrich:
 
 align:
 	$(UV_INGEST) python -m frtb_align.align
+
+# Build section-level alignment units from parsed market-risk data.
+# Writes data/alignments/progressive/units/{EU,US_NPR_2026,...}.jsonl.
+build-units:
+	$(UV_INGEST) python -m frtb_align.align build-units $(if $(DOC),--doc $(DOC),)
+
+# Run deterministic coverage validation on all 6 pairwise pairs.
+# Writes data/alignments/progressive/coverage/*.coverage.json.
+coverage-all:
+	$(UV_INGEST) python -m frtb_align.align coverage-all
 
 # Bidirectional EU <-> US_NPR_2026 market-risk lexical alignment.
 # Produces data/alignments/EU_vs_US_NPR_2026.jsonl and the reverse.

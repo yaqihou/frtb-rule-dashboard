@@ -1,0 +1,1381 @@
+[
+  {
+    "unit_id": "EU:unit:Article.325",
+    "heading_label": "Article 325",
+    "heading": "Approaches for calculating the own funds requirements for market risk",
+    "n_nodes": 13,
+    "text_excerpt": "Article 325 Approaches for calculating the own funds requirements for market risk 1. An institution shall calculate the own funds requirements for market risk for all its trading book positions and all its non-trading book positions that are subject to foreign exchange risk or commodity risk in acco",
+    "node_ids": [
+      "EU:Article.325",
+      "EU:Article.325:p1",
+      "EU:Article.325:p2",
+      "EU:Article.325:p3",
+      "EU:Article.325:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325a",
+    "heading_label": "Article 325a",
+    "heading": "Conditions for using the simplified standardised approach",
+    "n_nodes": 10,
+    "text_excerpt": "Article 325a Conditions for using the simplified standardised approach 1. ►M17 An institution may calculate the own funds requirements for market risk by using the simplified standardised approach referred to in Article 325(1), point (c), provided that the size of the institution’s on- and off-balan",
+    "node_ids": [
+      "EU:Article.325a",
+      "EU:Article.325a:p1",
+      "EU:Article.325a:p2",
+      "EU:Article.325a:p3",
+      "EU:Article.325a:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325b",
+    "heading_label": "Article 325b",
+    "heading": "Permission for consolidated requirements",
+    "n_nodes": 5,
+    "text_excerpt": "Article 325b Permission for consolidated requirements 1. Subject to paragraph 2, and only for the purpose of calculating net positions and own funds requirements in accordance with this Title on a consolidated basis, institutions may use positions in one institution or undertaking to offset position",
+    "node_ids": [
+      "EU:Article.325b",
+      "EU:Article.325b:p1",
+      "EU:Article.325b:p2",
+      "EU:Article.325b:p3",
+      "EU:Article.325b:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325c",
+    "heading_label": "Article 325c",
+    "heading": "Scope, structure and qualitative requirements of the alternative standardised approach",
+    "n_nodes": 12,
+    "text_excerpt": "Article 325c Scope, structure and qualitative requirements of the alternative standardised approach 1. Institutions shall have in place, and make available to the competent authorities, a documented set of internal policies, procedures and controls for monitoring and ensuring compliance with the req",
+    "node_ids": [
+      "EU:Article.325c",
+      "EU:Article.325c:p1",
+      "EU:Article.325c:p2",
+      "EU:Article.325c:p3",
+      "EU:Article.325c:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325d",
+    "heading_label": "Article 325d",
+    "heading": "Definitions",
+    "n_nodes": 2,
+    "text_excerpt": "Article 325d Definitions For the purposes of this Chapter, the following definitions apply:",
+    "node_ids": [
+      "EU:Article.325d",
+      "EU:Article.325d:p1"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325e",
+    "heading_label": "Article 325e",
+    "heading": "Components of the sensitivities-based method",
+    "n_nodes": 8,
+    "text_excerpt": "Article 325e Components of the sensitivities-based method 1. Institutions shall calculate the own funds requirement for market risk under the sensitivities-based method by aggregating the following three own funds requirements in accordance with Article 325h: (a) own funds requirements for delta ris",
+    "node_ids": [
+      "EU:Article.325e",
+      "EU:Article.325e:p1",
+      "EU:Article.325e:p2",
+      "EU:Article.325e:p3",
+      "EU:Article.325e:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325f",
+    "heading_label": "Article 325f",
+    "heading": "Own funds requirements for delta and vega risks",
+    "n_nodes": 10,
+    "text_excerpt": "Article 325f Own funds requirements for delta and vega risks 1. Institutions shall apply the delta and vega risk factors described in Subsection 1 of Section 3 to calculate the own funds requirements for delta and vega risks. 2. Institutions shall apply the process set out in paragraphs 3 to 8 to ca",
+    "node_ids": [
+      "EU:Article.325f",
+      "EU:Article.325f:p1",
+      "EU:Article.325f:p2",
+      "EU:Article.325f:p3",
+      "EU:Article.325f:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325g",
+    "heading_label": "Article 325g",
+    "heading": "Own funds requirements for curvature risk",
+    "n_nodes": 18,
+    "text_excerpt": "Article 325g Own funds requirements for curvature risk 1. Institutions shall perform the calculations laid down in paragraph 2 for each risk factor of the instruments subject to the own funds requirement for curvature risk, except for the risk factors referred to in paragraph 3. For a given risk fac",
+    "node_ids": [
+      "EU:Article.325g",
+      "EU:Article.325g:p1",
+      "EU:Article.325g:p2",
+      "EU:Article.325g:p3",
+      "EU:Article.325g:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325h",
+    "heading_label": "Article 325h",
+    "heading": "Aggregation of risk-class specific own funds requirements for delta, vega and curvature risks",
+    "n_nodes": 5,
+    "text_excerpt": "Article 325h Aggregation of risk-class specific own funds requirements for delta, vega and curvature risks 1. Institutions shall aggregate risk-class specific own funds requirements for delta, vega and curvature risks in accordance with the process set out in paragraphs 2, 3 and 4. 2. The process to",
+    "node_ids": [
+      "EU:Article.325h",
+      "EU:Article.325h:p1",
+      "EU:Article.325h:p2",
+      "EU:Article.325h:p3",
+      "EU:Article.325h:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325i",
+    "heading_label": "Article 325i",
+    "heading": "Treatment of index instruments and other multi-underlying instruments",
+    "n_nodes": 7,
+    "text_excerpt": "Article 325i Treatment of index instruments and other multi-underlying instruments 1. Institutions shall use a look-through approach for index and other multi-underlying instruments in accordance with the following: (a) for the purposes of calculating the own funds requirements for delta and curvatu",
+    "node_ids": [
+      "EU:Article.325i",
+      "EU:Article.325i:p1",
+      "EU:Article.325i:p2",
+      "EU:Article.325i:p3",
+      "EU:Article.325i:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325j",
+    "heading_label": "Article 325j",
+    "heading": "Treatment of collective investment undertakings",
+    "n_nodes": 14,
+    "text_excerpt": "Article 325j Treatment of collective investment undertakings 1. An institution shall calculate the own funds requirements for market risk of a position in a CIU using one of the following approaches: (a) an institution that meets the condition set out in Article 104(8), point (a), shall calculate th",
+    "node_ids": [
+      "EU:Article.325j",
+      "EU:Article.325j:p1",
+      "EU:Article.325j:p2",
+      "EU:Article.325j:p3",
+      "EU:Article.325j:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325k",
+    "heading_label": "Article 325k",
+    "heading": "Underwriting positions",
+    "n_nodes": 5,
+    "text_excerpt": "Article 325k Underwriting positions 1. Institutions may use the process set out in this Article for calculating the own funds requirements for market risk of underwriting positions of debt or equity instruments. 2. Institutions shall apply one of the appropriate multiplying factors listed in Table 1",
+    "node_ids": [
+      "EU:Article.325k",
+      "EU:Article.325k:p1",
+      "EU:Article.325k:p2",
+      "EU:Article.325k:p3",
+      "EU:Article.325k:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325l",
+    "heading_label": "Article 325l",
+    "heading": "General interest rate risk factors",
+    "n_nodes": 19,
+    "text_excerpt": "Article 325l General interest rate risk factors 1. For all general interest rate risk factors, including inflation risk and cross-currency basis risk, there shall be one bucket per currency, each containing different types of risk factor. The delta general interest rate risk factors applicable to in",
+    "node_ids": [
+      "EU:Article.325l",
+      "EU:Article.325l:p1",
+      "EU:Article.325l:p2",
+      "EU:Article.325l:p3",
+      "EU:Article.325l:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325m",
+    "heading_label": "Article 325m",
+    "heading": "Credit spread risk factors for non-securitisation",
+    "n_nodes": 5,
+    "text_excerpt": "Article 325m Credit spread risk factors for non-securitisation 1. The delta credit spread risk factors to be applied by institutions to non-securitisation instruments that are sensitive to credit spread shall be the issuer credit spread rates of those instruments, inferred from the relevant debt ins",
+    "node_ids": [
+      "EU:Article.325m",
+      "EU:Article.325m:p1",
+      "EU:Article.325m:p2",
+      "EU:Article.325m:p3",
+      "EU:Article.325m:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325n",
+    "heading_label": "Article 325n",
+    "heading": "Credit spread risk factors for securitisation",
+    "n_nodes": 8,
+    "text_excerpt": "Article 325n Credit spread risk factors for securitisation 1. Institutions shall apply the credit spread risk factors referred to in paragraph 3 to securitisation positions that are included in the ACTP, as referred to in Article 325(6), (7) and (8), Institutions shall apply the credit spread risk f",
+    "node_ids": [
+      "EU:Article.325n",
+      "EU:Article.325n:p1",
+      "EU:Article.325n:p2",
+      "EU:Article.325n:p3",
+      "EU:Article.325n:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325o",
+    "heading_label": "Article 325o",
+    "heading": "Equity risk factors",
+    "n_nodes": 7,
+    "text_excerpt": "Article 325o Equity risk factors 1. The buckets for all equity risk factors shall be the sector buckets referred to in Section 6. 2. The equity delta risk factors to be applied by institutions shall be all the equity spot prices and all equity repo rates. For the purposes of equity risk, a specific ",
+    "node_ids": [
+      "EU:Article.325o",
+      "EU:Article.325o:p1",
+      "EU:Article.325o:p2",
+      "EU:Article.325o:p3",
+      "EU:Article.325o:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325p",
+    "heading_label": "Article 325p",
+    "heading": "Commodity risk factors",
+    "n_nodes": 6,
+    "text_excerpt": "Article 325p Commodity risk factors 1. The buckets for all commodity risk factors shall be the sector buckets referred to in Section 6. 2. The commodity delta risk factors to be applied by institutions to commodity sensitive instruments shall be all the commodity spot prices per commodity type and p",
+    "node_ids": [
+      "EU:Article.325p",
+      "EU:Article.325p:p1",
+      "EU:Article.325p:p2",
+      "EU:Article.325p:p3",
+      "EU:Article.325p:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325q",
+    "heading_label": "Article 325q",
+    "heading": "Foreign exchange risk factors",
+    "n_nodes": 8,
+    "text_excerpt": "Article 325q Foreign exchange risk factors 1. The foreign exchange delta risk factors to be applied by institutions to foreign exchange sensitive instruments shall be all the spot exchange rates between the currency in which an instrument is denominated and the institution’s reporting currency or th",
+    "node_ids": [
+      "EU:Article.325q",
+      "EU:Article.325q:p1",
+      "EU:Article.325q:p2",
+      "EU:Article.325q:p3",
+      "EU:Article.325q:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325r",
+    "heading_label": "Article 325r",
+    "heading": "Delta risk sensitivities",
+    "n_nodes": 6,
+    "text_excerpt": "Article 325r Delta risk sensitivities 1. Institutions shall calculate delta general interest rate risk (GIRR) sensitivities as follows: (a) the sensitivities to risk factors consisting of risk-free rates shall be calculated as follows: where: = the sensitivities to risk factors consisting of risk-fr",
+    "node_ids": [
+      "EU:Article.325r",
+      "EU:Article.325r:p1",
+      "EU:Article.325r:p2",
+      "EU:Article.325r:p3",
+      "EU:Article.325r:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325s",
+    "heading_label": "Article 325s",
+    "heading": "Vega risk sensitivities",
+    "n_nodes": 5,
+    "text_excerpt": "Article 325s Vega risk sensitivities 1. Institutions shall calculate the vega risk sensitivity of an option to a given risk factor k as follows: where: s k = the vega risk sensitivity of an option; k = a specific vega risk factor, consisting of an implied volatility; vol k = the value of that risk f",
+    "node_ids": [
+      "EU:Article.325s",
+      "EU:Article.325s:p1",
+      "EU:Article.325s:p2",
+      "EU:Article.325s:p3",
+      "EU:Article.325s:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325t",
+    "heading_label": "Article 325t",
+    "heading": "Requirements on sensitivity computations",
+    "n_nodes": 8,
+    "text_excerpt": "Article 325t Requirements on sensitivity computations 1. Institutions shall derive sensitivities from the institution's pricing models that serve as a basis for reporting profit and loss to senior management, using the formulas set out in this Subsection. By way of derogation from the first subparag",
+    "node_ids": [
+      "EU:Article.325t",
+      "EU:Article.325t:p1",
+      "EU:Article.325t:p2",
+      "EU:Article.325t:p3",
+      "EU:Article.325t:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325u",
+    "heading_label": "Article 325u",
+    "heading": "Own funds requirements for residual risks",
+    "n_nodes": 16,
+    "text_excerpt": "Article 325u Own funds requirements for residual risks 1. In addition to the own funds requirements for market risk set out in Section 2, institutions shall apply additional own funds requirements to instruments exposed to residual risks in accordance with this Article. 2. Instruments are considered",
+    "node_ids": [
+      "EU:Article.325u",
+      "EU:Article.325u:p1",
+      "EU:Article.325u:p2",
+      "EU:Article.325u:p3",
+      "EU:Article.325u:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325v",
+    "heading_label": "Article 325v",
+    "heading": "Definitions and general provisions",
+    "n_nodes": 4,
+    "text_excerpt": "Article 325v Definitions and general provisions 1. For the purposes of this Section, the following definitions apply: (a) ‘short exposure’ means that the default of an issuer or group of issuers leads to a gain for the institution, regardless of the type of instrument or transaction creating the exp",
+    "node_ids": [
+      "EU:Article.325v",
+      "EU:Article.325v:p1",
+      "EU:Article.325v:p2",
+      "EU:Article.325v:p3"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325w",
+    "heading_label": "Article 325w",
+    "heading": "Gross jump-to-default amounts",
+    "n_nodes": 11,
+    "text_excerpt": "Article 325w Gross jump-to-default amounts 1. Institutions shall calculate the gross JTD amounts for each long exposure to debt instruments as follows: JTD long = max {LGD V notional + P&L long + Adjustment long ; 0} where: JTD long = the gross JTD amount for the long exposure; ▼C7 V notional = the ",
+    "node_ids": [
+      "EU:Article.325w",
+      "EU:Article.325w:p1",
+      "EU:Article.325w:p2",
+      "EU:Article.325w:p3",
+      "EU:Article.325w:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325x",
+    "heading_label": "Article 325x",
+    "heading": "Net jump-to-default amounts",
+    "n_nodes": 6,
+    "text_excerpt": "Article 325x Net jump-to-default amounts 1. Institutions shall calculate net JTD amounts by offsetting the gross JTD amounts of short exposures and long exposures. Offsetting shall only be possible between exposures to the same obligor where the short exposures have the same seniority as, or lower s",
+    "node_ids": [
+      "EU:Article.325x",
+      "EU:Article.325x:p1",
+      "EU:Article.325x:p2",
+      "EU:Article.325x:p3",
+      "EU:Article.325x:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325y",
+    "heading_label": "Article 325y",
+    "heading": "Calculation of the own funds requirements for the default risk",
+    "n_nodes": 8,
+    "text_excerpt": "Article 325y Calculation of the own funds requirements for the default risk 1. Net JTD amounts, irrespective of the type of counterparty, shall be multiplied by the default risk weights that correspond to their credit quality, as specified in Table 2: Table 2 Credit quality category Default risk wei",
+    "node_ids": [
+      "EU:Article.325y",
+      "EU:Article.325y:p1",
+      "EU:Article.325y:p2",
+      "EU:Article.325y:p3",
+      "EU:Article.325y:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325z",
+    "heading_label": "Article 325z",
+    "heading": "Jump-to-default amounts",
+    "n_nodes": 6,
+    "text_excerpt": "Article 325z Jump-to-default amounts 1. Gross jump-to-default amounts for securitisation exposures shall be their market value or, if their market value is not available, their fair value determined in accordance with the applicable accounting framework. 2. Net jump-to-default amounts shall be deter",
+    "node_ids": [
+      "EU:Article.325z",
+      "EU:Article.325z:p1",
+      "EU:Article.325z:p2",
+      "EU:Article.325z:p3",
+      "EU:Article.325z:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325aa",
+    "heading_label": "Article 325aa",
+    "heading": "Calculation of the own funds requirement for the default risk for securitisations",
+    "n_nodes": 9,
+    "text_excerpt": "Article 325aa Calculation of the own funds requirement for the default risk for securitisations 1. Net JTD amounts of securitisation exposures shall be multiplied by 8 % of the risk weight that applies to the relevant securitisation exposure, including STS securitisations, in the non-trading book in",
+    "node_ids": [
+      "EU:Article.325aa",
+      "EU:Article.325aa:p1",
+      "EU:Article.325aa:p2",
+      "EU:Article.325aa:p3",
+      "EU:Article.325aa:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325ab",
+    "heading_label": "Article 325ab",
+    "heading": "Scope",
+    "n_nodes": 2,
+    "text_excerpt": "Article 325ab Scope 1. For the ACTP, the own funds requirements shall include the default risk for securitisation exposures and for non-securitisation hedges. Those hedges shall be removed from the default risk calculations for non-securitisation. There shall be no diversification benefit between th",
+    "node_ids": [
+      "EU:Article.325ab",
+      "EU:Article.325ab:p1"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325ac",
+    "heading_label": "Article 325ac",
+    "heading": "Jump-to-default amounts for the ACTP",
+    "n_nodes": 5,
+    "text_excerpt": "Article 325ac Jump-to-default amounts for the ACTP 1. For the purposes of this Article, the following definitions apply: (a) ‘decomposition with a valuation model’ means that a single name constituent of a securitisation is valued as the difference between the unconditional value of the securitisati",
+    "node_ids": [
+      "EU:Article.325ac",
+      "EU:Article.325ac:p1",
+      "EU:Article.325ac:p2",
+      "EU:Article.325ac:p3",
+      "EU:Article.325ac:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325ad",
+    "heading_label": "Article 325ad",
+    "heading": "Calculation of the own funds requirements for the default risk for the ACTP",
+    "n_nodes": 5,
+    "text_excerpt": "Article 325ad Calculation of the own funds requirements for the default risk for the ACTP 1. Net JTD amounts shall be multiplied by: (a) for non-tranched products, the default risk weights corresponding to their credit quality as specified in Article 325y(1) and (2); (b) for tranched products, the d",
+    "node_ids": [
+      "EU:Article.325ad",
+      "EU:Article.325ad:p1",
+      "EU:Article.325ad:p2",
+      "EU:Article.325ad:p3",
+      "EU:Article.325ad:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325ae",
+    "heading_label": "Article 325ae",
+    "heading": "Risk weights for general interest rate risk",
+    "n_nodes": 4,
+    "text_excerpt": "Article 325ae Risk weights for general interest rate risk 1. For currencies not included in the most liquid currency sub-category as referred to in point (b) Article 325bd(7), the risk weights of the sensitivities to the risk-free rate risk factors shall be the following: Table 3 Bucket Maturity Ris",
+    "node_ids": [
+      "EU:Article.325ae",
+      "EU:Article.325ae:p1",
+      "EU:Article.325ae:p2",
+      "EU:Article.325ae:p3"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325af",
+    "heading_label": "Article 325af",
+    "heading": "Intra bucket correlations for general interest rate risk",
+    "n_nodes": 6,
+    "text_excerpt": "Article 325af Intra bucket correlations for general interest rate risk 1. Between two weighted sensitivities of general interest rate risk factors WS k and WS l within the same bucket, and with the same assigned maturity but corresponding to different curves, correlation ρ kl shall be set at 99,90 %",
+    "node_ids": [
+      "EU:Article.325af",
+      "EU:Article.325af:p1",
+      "EU:Article.325af:p2",
+      "EU:Article.325af:p3",
+      "EU:Article.325af:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325ag",
+    "heading_label": "Article 325ag",
+    "heading": "Correlations across buckets for general interest rate risk",
+    "n_nodes": 3,
+    "text_excerpt": "Article 325ag Correlations across buckets for general interest rate risk 1. The parameter γ bc = 50 % shall be used to aggregate risk factors belonging to different buckets. 2. The parameter γ bc = 80 % shall be used to aggregate an interest rate risk factor based on a currency as referred to in Art",
+    "node_ids": [
+      "EU:Article.325ag",
+      "EU:Article.325ag:p1",
+      "EU:Article.325ag:p2"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325ah",
+    "heading_label": "Article 325ah",
+    "heading": "Risk weights for credit spread risk for non-securitisations",
+    "n_nodes": 5,
+    "text_excerpt": "Article 325ah Risk weights for credit spread risk for non-securitisations 1. Risk weights for the sensitivities to credit spread risk factors for non-securitisations shall be the same for all maturities (0,5 years, 1 year, 3 years, 5 years, 10 years) within each bucket in Table 4: ▼M12 Table 4 Bucke",
+    "node_ids": [
+      "EU:Article.325ah",
+      "EU:Article.325ah:p1",
+      "EU:Article.325ah:p2",
+      "EU:Article.325ah:p3",
+      "EU:Article.325ah:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325ai",
+    "heading_label": "Article 325ai",
+    "heading": "Intra-bucket correlations for credit spread risk for non-securitisations",
+    "n_nodes": 3,
+    "text_excerpt": "Article 325ai Intra-bucket correlations for credit spread risk for non-securitisations 1. The correlation parameter ρ k l between two sensitivities W S k and W S l within the same bucket shall be set as follows: ρ kl = ρ kl (name) · ρ kl (tenor) · ρ kl (basis) where: ▼M17 ρ kl (name) shall be equal ",
+    "node_ids": [
+      "EU:Article.325ai",
+      "EU:Article.325ai:p1",
+      "EU:Article.325ai:p2"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325aj",
+    "heading_label": "Article 325aj",
+    "heading": "Correlations across buckets for credit spread risk for non-securitisations",
+    "n_nodes": 2,
+    "text_excerpt": "Article 325aj Correlations across buckets for credit spread risk for non-securitisations The correlation parameter γ bc that applies to the aggregation of sensitivities between different buckets shall be set as follows:",
+    "node_ids": [
+      "EU:Article.325aj",
+      "EU:Article.325aj:p1"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325ak",
+    "heading_label": "Article 325ak",
+    "heading": "Risk weights for credit spread risk for securitisations included in the ACTP",
+    "n_nodes": 4,
+    "text_excerpt": "Article 325ak Risk weights for credit spread risk for securitisations included in the ACTP Risk weights for the sensitivities to credit spread risk factors for securitisations included in the ACTP risk factors shall be the same for all maturities (0,5 years, 1 year, 3 years, 5 years, 10 years) withi",
+    "node_ids": [
+      "EU:Article.325ak",
+      "EU:Article.325ak:p1",
+      "EU:Article.325ak:p2",
+      "EU:Article.325ak:p3"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325al",
+    "heading_label": "Article 325al",
+    "heading": "Correlations for credit spread risk for securitisations included in the ACTP",
+    "n_nodes": 3,
+    "text_excerpt": "Article 325al Correlations for credit spread risk for securitisations included in the ACTP 1. The delta risk correlation ρ k l shall be derived in accordance with Article 325ai, except that, for the purposes of this paragraph, ρ k l (basis) shall be equal to 1 where the two sensitivities are related",
+    "node_ids": [
+      "EU:Article.325al",
+      "EU:Article.325al:p1",
+      "EU:Article.325al:p2"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325am",
+    "heading_label": "Article 325am",
+    "heading": "Risk weights for credit spread risk for securitisations not included in the ACTP",
+    "n_nodes": 4,
+    "text_excerpt": "Article 325am Risk weights for credit spread risk for securitisations not included in the ACTP 1. Risk weights for the sensitivities to credit spread risk factors for securitisation not included in the ACTP shall be the same for all maturities (0,5 years, 1 year, 3 years, 5 years, 10 years) within e",
+    "node_ids": [
+      "EU:Article.325am",
+      "EU:Article.325am:p1",
+      "EU:Article.325am:p2",
+      "EU:Article.325am:p3"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325an",
+    "heading_label": "Article 325an",
+    "heading": "Intra-bucket correlations for credit spread risk for securitisations not included in the ACTP",
+    "n_nodes": 3,
+    "text_excerpt": "Article 325an Intra-bucket correlations for credit spread risk for securitisations not included in the ACTP 1. Between two sensitivities W S k and W S l within the same bucket, the correlation parameter ρ k l shall be set as follows: ρ kl = ρ kl (tranche) · ρ kl (tenor) · ρ kl (basis) where: ►C7 ρ k",
+    "node_ids": [
+      "EU:Article.325an",
+      "EU:Article.325an:p1",
+      "EU:Article.325an:p2"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325ao",
+    "heading_label": "Article 325ao",
+    "heading": "Correlations across buckets for credit spread risk for securitisations not included in the ACTP",
+    "n_nodes": 3,
+    "text_excerpt": "Article 325ao Correlations across buckets for credit spread risk for securitisations not included in the ACTP 1. The correlation parameter γ b c shall apply to the aggregation of sensitivities between different buckets and shall be set at 0 %. 2. The own funds requirement for bucket 25 shall be adde",
+    "node_ids": [
+      "EU:Article.325ao",
+      "EU:Article.325ao:p1",
+      "EU:Article.325ao:p2"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325ap",
+    "heading_label": "Article 325ap",
+    "heading": "Risk weights for equity risk",
+    "n_nodes": 7,
+    "text_excerpt": "Article 325ap Risk weights for equity risk 1. Risk weights for the sensitivities to equity and equity repo rate risk factors shall be specified for each bucket in Table 8 pursuant to the delegated act referred to in Article 461a: ▼M12 Table 8 Bucket number Market capitali-sation Economy Sector Risk ",
+    "node_ids": [
+      "EU:Article.325ap",
+      "EU:Article.325ap:p1",
+      "EU:Article.325ap:p2",
+      "EU:Article.325ap:p3",
+      "EU:Article.325ap:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325aq",
+    "heading_label": "Article 325aq",
+    "heading": "Intra-bucket correlations for equity risk",
+    "n_nodes": 6,
+    "text_excerpt": "Article 325aq Intra-bucket correlations for equity risk 1. The delta risk correlation parameter ρ kl between two sensitivities W S k and W S l within the same bucket shall be set at 99,90 % where one is a sensitivity to an equity spot price and the other is a sensitivity to an equity repo rate and w",
+    "node_ids": [
+      "EU:Article.325aq",
+      "EU:Article.325aq:p1",
+      "EU:Article.325aq:p2",
+      "EU:Article.325aq:p3",
+      "EU:Article.325aq:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325ar",
+    "heading_label": "Article 325ar",
+    "heading": "Correlations across buckets for equity risk",
+    "n_nodes": 3,
+    "text_excerpt": "Article 325ar Correlations across buckets for equity risk The correlation parameter γ bc shall apply to the aggregation of sensitivities between different buckets. It shall be set in relation to the buckets of Table 8 in Article 325ap as follows:",
+    "node_ids": [
+      "EU:Article.325ar",
+      "EU:Article.325ar:p1",
+      "EU:Article.325ar:p2"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325as",
+    "heading_label": "Article 325as",
+    "heading": "Risk weights for commodity risk",
+    "n_nodes": 2,
+    "text_excerpt": "Article 325as Risk weights for commodity risk Risk weights for sensitivities to commodity risk factors shall be the following:",
+    "node_ids": [
+      "EU:Article.325as",
+      "EU:Article.325as:p1"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325at",
+    "heading_label": "Article 325at",
+    "heading": "Intra-bucket correlations for commodity risk",
+    "n_nodes": 5,
+    "text_excerpt": "Article 325at Intra-bucket correlations for commodity risk 1. For the purposes of this Article, any two commodities shall be considered distinct commodities where there exist in the market two contracts that are differentiated only by the underlying commodity to be delivered against each contract. 2",
+    "node_ids": [
+      "EU:Article.325at",
+      "EU:Article.325at:p1",
+      "EU:Article.325at:p2",
+      "EU:Article.325at:p3",
+      "EU:Article.325at:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325au",
+    "heading_label": "Article 325au",
+    "heading": "Correlations across buckets for commodity risk",
+    "n_nodes": 2,
+    "text_excerpt": "Article 325au Correlations across buckets for commodity risk The correlation parameter γ b c applying to the aggregation of sensitivities between different buckets shall be set at:",
+    "node_ids": [
+      "EU:Article.325au",
+      "EU:Article.325au:p1"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325av",
+    "heading_label": "Article 325av",
+    "heading": "Risk weights for foreign exchange risk",
+    "n_nodes": 6,
+    "text_excerpt": "Article 325av Risk weights for foreign exchange risk 1. A risk weight of 15 % shall be applied to all sensitivities of foreign exchange risk factors. 2. The risk weight of the foreign exchange risk factors concerning currency pairs which are composed of the euro and the currency of a Member State pa",
+    "node_ids": [
+      "EU:Article.325av",
+      "EU:Article.325av:p1",
+      "EU:Article.325av:p2",
+      "EU:Article.325av:p3",
+      "EU:Article.325av:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325aw",
+    "heading_label": "Article 325aw",
+    "heading": "Correlations for foreign exchange risk",
+    "n_nodes": 2,
+    "text_excerpt": "Article 325aw Correlations for foreign exchange risk A uniform correlation parameter γ b c equal to 60 % shall apply to the aggregation of sensitivities to foreign exchange risk factors.",
+    "node_ids": [
+      "EU:Article.325aw",
+      "EU:Article.325aw:p1"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325ax",
+    "heading_label": "Article 325ax",
+    "heading": "Vega and curvature risk weights",
+    "n_nodes": 6,
+    "text_excerpt": "Article 325ax Vega and curvature risk weights 1. Buckets for vega risk factors shall be similar to the buckets established for delta risk factors in accordance with Section 3, Subsection 1. 2. Risk weights for sensitivities to vega risk factors shall be assigned in accordance with the risk class of ",
+    "node_ids": [
+      "EU:Article.325ax",
+      "EU:Article.325ax:p1",
+      "EU:Article.325ax:p2",
+      "EU:Article.325ax:p3",
+      "EU:Article.325ax:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325ay",
+    "heading_label": "Article 325ay",
+    "heading": "Vega and curvature risk correlations",
+    "n_nodes": 6,
+    "text_excerpt": "Article 325ay Vega and curvature risk correlations 1. Between vega risk sensitivities within the same bucket of the general interest rate risk (GIRR) class, the correlation parameter ρ kl shall be set as follows:. ▼M8 where: shall be equal to where α shall be set at 1 %, T k and T l shall be equal t",
+    "node_ids": [
+      "EU:Article.325ay",
+      "EU:Article.325ay:p1",
+      "EU:Article.325ay:p2",
+      "EU:Article.325ay:p3",
+      "EU:Article.325ay:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325az",
+    "heading_label": "Article 325az",
+    "heading": "Alternative internal model approach and permission to use alternative internal models",
+    "n_nodes": 18,
+    "text_excerpt": "Article 325az Alternative internal model approach and permission to use alternative internal models 1. The alternative internal model approach may be used by an institution to calculate its own funds requirements for market risk, provided that the institution meets all of the requirements laid down ",
+    "node_ids": [
+      "EU:Article.325az",
+      "EU:Article.325az:p1",
+      "EU:Article.325az:p2",
+      "EU:Article.325az:p3",
+      "EU:Article.325az:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325ba",
+    "heading_label": "Article 325ba",
+    "heading": "Own funds requirements when using alternative internal models",
+    "n_nodes": 6,
+    "text_excerpt": "Article 325ba Own funds requirements when using alternative internal models 1. An institution using an alternative internal model shall calculate the own funds requirements for the portfolio of all positions assigned to the trading desks for which the institution has been granted permission as refer",
+    "node_ids": [
+      "EU:Article.325ba",
+      "EU:Article.325ba:p1",
+      "EU:Article.325ba:p2",
+      "EU:Article.325ba:p3",
+      "EU:Article.325ba:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325bb",
+    "heading_label": "Article 325bb",
+    "heading": "Expected shortfall risk measure",
+    "n_nodes": 5,
+    "text_excerpt": "Article 325bb Expected shortfall risk measure 1. Institutions shall calculate the expected shortfall risk measure referred to in point (a) of Article 325ba(1) for any given date ‘t’ and for any given portfolio of trading book positions and non-trading book positions that are subject to foreign excha",
+    "node_ids": [
+      "EU:Article.325bb",
+      "EU:Article.325bb:p1",
+      "EU:Article.325bb:p2",
+      "EU:Article.325bb:p3",
+      "EU:Article.325bb:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325bc",
+    "heading_label": "Article 325bc",
+    "heading": "Partial expected shortfall calculations",
+    "n_nodes": 9,
+    "text_excerpt": "Article 325bc Partial expected shortfall calculations 1. Institutions shall calculate all the partial expected shortfall measures referred to in Article 325bb(1) as follows: (a) daily calculations of the partial expected shortfall measures; (b) at 97,5th percentile, one tailed confidence interval; (",
+    "node_ids": [
+      "EU:Article.325bc",
+      "EU:Article.325bc:p1",
+      "EU:Article.325bc:p2",
+      "EU:Article.325bc:p3",
+      "EU:Article.325bc:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325bd",
+    "heading_label": "Article 325bd",
+    "heading": "Liquidity horizons",
+    "n_nodes": 12,
+    "text_excerpt": "Article 325bd Liquidity horizons 1. Institutions shall map each risk factor of positions assigned to the trading desks for which they have been granted permission as referred to in Article 325az(2), or for which they are in the process of being granted such permission, to one of the broad categories",
+    "node_ids": [
+      "EU:Article.325bd",
+      "EU:Article.325bd:p1",
+      "EU:Article.325bd:p2",
+      "EU:Article.325bd:p3",
+      "EU:Article.325bd:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325be",
+    "heading_label": "Article 325be",
+    "heading": "Assessment of the modellability of risk factors",
+    "n_nodes": 9,
+    "text_excerpt": "Article 325be Assessment of the modellability of risk factors 1. Institutions shall assess the modellability of all the risk factors of the positions assigned to the trading desks for which they have been granted permission as referred to in Article 325az(2) or are in the process of being granted su",
+    "node_ids": [
+      "EU:Article.325be",
+      "EU:Article.325be:p1",
+      "EU:Article.325be:p2",
+      "EU:Article.325be:p3",
+      "EU:Article.325be:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325bf",
+    "heading_label": "Article 325bf",
+    "heading": "Regulatory back-testing requirements and multiplication factors",
+    "n_nodes": 17,
+    "text_excerpt": "Article 325bf Regulatory back-testing requirements and multiplication factors 1. For the purposes of this Article, an ‘overshooting’ means a one-day change in the value of a portfolio composed of all the positions assigned to the trading desk that exceeds the related value-at-risk number calculated ",
+    "node_ids": [
+      "EU:Article.325bf",
+      "EU:Article.325bf:p1",
+      "EU:Article.325bf:p2",
+      "EU:Article.325bf:p3",
+      "EU:Article.325bf:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325bg",
+    "heading_label": "Article 325bg",
+    "heading": "Profit and loss attribution requirement",
+    "n_nodes": 7,
+    "text_excerpt": "Article 325bg Profit and loss attribution requirement 1. An institution’s trading desk meets the P&L attribution requirements where the theoretical changes in the value of that trading desk’s portfolio, based on the institution’s risk-measurement model, are either close or sufficiently close to the ",
+    "node_ids": [
+      "EU:Article.325bg",
+      "EU:Article.325bg:p1",
+      "EU:Article.325bg:p2",
+      "EU:Article.325bg:p3",
+      "EU:Article.325bg:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325bh",
+    "heading_label": "Article 325bh",
+    "heading": "Requirements on risk measurement",
+    "n_nodes": 3,
+    "text_excerpt": "Article 325bh Requirements on risk measurement 1. Institutions using an internal risk-measurement model that is used to calculate the own funds requirements for market risk as referred to in Article 325ba shall ensure that that model meets all the following requirements: (a) the internal risk-measur",
+    "node_ids": [
+      "EU:Article.325bh",
+      "EU:Article.325bh:p1",
+      "EU:Article.325bh:p2"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325bi",
+    "heading_label": "Article 325bi",
+    "heading": "Qualitative requirements",
+    "n_nodes": 6,
+    "text_excerpt": "Article 325bi Qualitative requirements 1. Any internal risk-measurement model used for the purposes of this Chapter shall be conceptually sound, shall be calculated and implemented with integrity, and shall comply with all the following qualitative requirements: (a) any internal risk-measurement mod",
+    "node_ids": [
+      "EU:Article.325bi",
+      "EU:Article.325bi:p1",
+      "EU:Article.325bi:p2",
+      "EU:Article.325bi:p3",
+      "EU:Article.325bi:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325bj",
+    "heading_label": "Article 325bj",
+    "heading": "Internal validation",
+    "n_nodes": 4,
+    "text_excerpt": "Article 325bj Internal validation 1. Institutions shall have processes in place to ensure that any internal risk-measurement models used for the purposes of this Chapter have been adequately validated by suitably qualified parties that are independent of the development process, in order to ensure t",
+    "node_ids": [
+      "EU:Article.325bj",
+      "EU:Article.325bj:p1",
+      "EU:Article.325bj:p2",
+      "EU:Article.325bj:p3"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325bk",
+    "heading_label": "Article 325bk",
+    "heading": "Calculation of stress scenario risk measure",
+    "n_nodes": 7,
+    "text_excerpt": "Article 325bk Calculation of stress scenario risk measure 1. The ‘stress scenario risk measure’ of a given non-modellable risk factor means the loss that is incurred in all trading book positions or non-trading book positions that are subject to foreign exchange or commodity risk of the portfolio wh",
+    "node_ids": [
+      "EU:Article.325bk",
+      "EU:Article.325bk:p1",
+      "EU:Article.325bk:p2",
+      "EU:Article.325bk:p3",
+      "EU:Article.325bk:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325bl",
+    "heading_label": "Article 325bl",
+    "heading": "Scope of the internal default risk model",
+    "n_nodes": 3,
+    "text_excerpt": "Article 325bl Scope of the internal default risk model 1. All the positions of an institution that have been assigned to the trading desks for which the institution has been granted permission as referred to in Article 325az(2) shall be subject to an own funds requirement for default risk where thos",
+    "node_ids": [
+      "EU:Article.325bl",
+      "EU:Article.325bl:p1",
+      "EU:Article.325bl:p2"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325bm",
+    "heading_label": "Article 325bm",
+    "heading": "Permission to use an internal default risk model",
+    "n_nodes": 3,
+    "text_excerpt": "Article 325bm Permission to use an internal default risk model 1. Competent authorities shall grant an institution permission to use an internal default risk model to calculate the own funds requirements referred to in Article 325ba(2) for all the trading book positions referred to in Article 325bl ",
+    "node_ids": [
+      "EU:Article.325bm",
+      "EU:Article.325bm:p1",
+      "EU:Article.325bm:p2"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325bn",
+    "heading_label": "Article 325bn",
+    "heading": "Own funds requirements for default risk using an internal default risk model",
+    "n_nodes": 4,
+    "text_excerpt": "Article 325bn Own funds requirements for default risk using an internal default risk model 1. Institutions shall calculate the own funds requirements for default risk using an internal default risk model for the portfolio of all trading book positions as referred to in Article 325bl as follows: (a) ",
+    "node_ids": [
+      "EU:Article.325bn",
+      "EU:Article.325bn:p1",
+      "EU:Article.325bn:p2",
+      "EU:Article.325bn:p3"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325bo",
+    "heading_label": "Article 325bo",
+    "heading": "Recognition of hedges in an internal default risk model",
+    "n_nodes": 6,
+    "text_excerpt": "Article 325bo Recognition of hedges in an internal default risk model 1. Institutions may incorporate hedges in their internal default risk model and may net positions where the long positions and short positions relate to the same financial instrument. 2. In their internal default risk models, inst",
+    "node_ids": [
+      "EU:Article.325bo",
+      "EU:Article.325bo:p1",
+      "EU:Article.325bo:p2",
+      "EU:Article.325bo:p3",
+      "EU:Article.325bo:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.325bp",
+    "heading_label": "Article 325bp",
+    "heading": "Particular requirements for an internal default risk model",
+    "n_nodes": 18,
+    "text_excerpt": "Article 325bp Particular requirements for an internal default risk model 1. The internal default risk model referred to in Article 325bm(1) shall be capable of modelling the default of individual issuers as well as the simultaneous default of multiple issuers, and shall take into account the impact ",
+    "node_ids": [
+      "EU:Article.325bp",
+      "EU:Article.325bp:p1",
+      "EU:Article.325bp:p2",
+      "EU:Article.325bp:p3",
+      "EU:Article.325bp:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.326",
+    "heading_label": "Article 326",
+    "heading": "Own funds requirements for position risk",
+    "n_nodes": 2,
+    "text_excerpt": "Article 326 Own funds requirements for position risk The institution's own funds requirement for position risk shall be the sum of the own funds requirements for the general and specific risk of its positions in debt and equity instruments. Securitisation positions in the trading book shall be treat",
+    "node_ids": [
+      "EU:Article.326",
+      "EU:Article.326:p1"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.327",
+    "heading_label": "Article 327",
+    "heading": "Netting",
+    "n_nodes": 4,
+    "text_excerpt": "Article 327 Netting 1. The absolute value of the excess of an institution's long (short) positions over its short (long) positions in the same equity, debt and convertible issues and identical financial futures, options, warrants and covered warrants shall be its net position in each of those differ",
+    "node_ids": [
+      "EU:Article.327",
+      "EU:Article.327:p1",
+      "EU:Article.327:p2",
+      "EU:Article.327:p3"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.328",
+    "heading_label": "Article 328",
+    "heading": "Interest rate futures and forwards",
+    "n_nodes": 3,
+    "text_excerpt": "Article 328 Interest rate futures and forwards 1. Interest-rate futures, forward-rate agreements (FRAs) and forward commitments to buy or sell debt instruments shall be treated as combinations of long and short positions. Thus a long interest-rate futures position shall be treated as a combination o",
+    "node_ids": [
+      "EU:Article.328",
+      "EU:Article.328:p1",
+      "EU:Article.328:p2"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.329",
+    "heading_label": "Article 329",
+    "heading": "Options and warrants",
+    "n_nodes": 7,
+    "text_excerpt": "Article 329 Options and warrants 1. Options and warrants on interest rates, debt instruments, equities, equity indices, financial futures, swaps and foreign currencies shall be treated as if they were positions equal in value to the amount of the underlying instrument to which the option refers, mul",
+    "node_ids": [
+      "EU:Article.329",
+      "EU:Article.329:p1",
+      "EU:Article.329:p2",
+      "EU:Article.329:p3",
+      "EU:Article.329:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.330",
+    "heading_label": "Article 330",
+    "heading": "Swaps",
+    "n_nodes": 2,
+    "text_excerpt": "Article 330 Swaps Swaps shall be treated for interest-rate risk purposes on the same basis as on-balance-sheet instruments. Thus, an interest-rate swap under which an institution receives floating-rate interest and pays fixed-rate interest shall be treated as equivalent to a long position in a float",
+    "node_ids": [
+      "EU:Article.330",
+      "EU:Article.330:p1"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.331",
+    "heading_label": "Article 331",
+    "heading": "Interest rate risk on derivative instruments",
+    "n_nodes": 3,
+    "text_excerpt": "Article 331 Interest rate risk on derivative instruments 1. Institutions which mark to market and manage the interest-rate risk on the derivative instruments covered in Articles 328 to 330 on a discounted-cash-flow basis may, subject to permission by the competent authorities, use sensitivity models",
+    "node_ids": [
+      "EU:Article.331",
+      "EU:Article.331:p1",
+      "EU:Article.331:p2"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.332",
+    "heading_label": "Article 332",
+    "heading": "Credit Derivatives",
+    "n_nodes": 6,
+    "text_excerpt": "Article 332 Credit Derivatives 1. When calculating the own funds requirement for general and specific risk of the party who assumes the credit risk (the ‘protection seller’), unless specified differently, the notional amount of the credit derivative contract shall be used. Notwithstanding the first ",
+    "node_ids": [
+      "EU:Article.332",
+      "EU:Article.332:p1",
+      "EU:Article.332:p2",
+      "EU:Article.332:p3",
+      "EU:Article.332:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.333",
+    "heading_label": "Article 333",
+    "heading": "Securities sold under a repurchase agreement or lent",
+    "n_nodes": 2,
+    "text_excerpt": "Article 333 Securities sold under a repurchase agreement or lent The transferor of securities or guaranteed rights relating to title to securities in a repurchase agreement and the lender of securities in a securities lending shall include these securities in the calculation of its own funds require",
+    "node_ids": [
+      "EU:Article.333",
+      "EU:Article.333:p1"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.334",
+    "heading_label": "Article 334",
+    "heading": "Net positions in debt instruments",
+    "n_nodes": 2,
+    "text_excerpt": "Article 334 Net positions in debt instruments Net positions shall be classified according to the currency in which they are denominated and shall calculate the own funds requirement for general and specific risk in each individual currency separately.",
+    "node_ids": [
+      "EU:Article.334",
+      "EU:Article.334:p1"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.335",
+    "heading_label": "Article 335",
+    "heading": "Cap on the own funds requirement for a net position",
+    "n_nodes": 2,
+    "text_excerpt": "Article 335 Cap on the own funds requirement for a net position The institution may cap the own funds requirement for specific risk of a net position in a debt instrument at the maximum possible default-risk related loss. For a short position, that limit may be calculated as a change in value due to",
+    "node_ids": [
+      "EU:Article.335",
+      "EU:Article.335:p1"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.336",
+    "heading_label": "Article 336",
+    "heading": "Own funds requirement for non-securitisation debt instruments",
+    "n_nodes": 6,
+    "text_excerpt": "Article 336 Own funds requirement for non-securitisation debt instruments 1. The institution shall assign its net positions in the trading book in instruments that are not securitisation positions as calculated in accordance with Article 327 to the appropriate categories in Table 1 on the basis of t",
+    "node_ids": [
+      "EU:Article.336",
+      "EU:Article.336:p1",
+      "EU:Article.336:p2",
+      "EU:Article.336:p3",
+      "EU:Article.336:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.337",
+    "heading_label": "Article 337",
+    "heading": "Own funds requirement for securitisation instruments",
+    "n_nodes": 7,
+    "text_excerpt": "Article 337 Own funds requirement for securitisation instruments 1. For instruments in the trading book that are securitisation positions, the institution shall weight the net positions as calculated in accordance with Article 327(1) with 8 % of the risk weight the institution would apply to the pos",
+    "node_ids": [
+      "EU:Article.337",
+      "EU:Article.337:p1",
+      "EU:Article.337:p2",
+      "EU:Article.337:p3",
+      "EU:Article.337:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.338",
+    "heading_label": "Article 338",
+    "heading": "Own funds requirement for the correlation trading portfolio",
+    "n_nodes": 3,
+    "text_excerpt": "Article 338 Own funds requirement for the correlation trading portfolio 1. For the purposes of this Article, an institution shall determine its correlation trading portfolio in accordance with Article 325(6), (7) and (8). 2. An institution shall determine the larger of the following amounts as the s",
+    "node_ids": [
+      "EU:Article.338",
+      "EU:Article.338:p1",
+      "EU:Article.338:p2"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.339",
+    "heading_label": "Article 339",
+    "heading": "Maturity-based calculation of general risk",
+    "n_nodes": 10,
+    "text_excerpt": "Article 339 Maturity-based calculation of general risk 1. In order to calculate own funds requirements against general risk all positions shall be weighted according to maturity as explained in paragraph 2 in order to compute the amount of own funds required against them. This requirement shall be r",
+    "node_ids": [
+      "EU:Article.339",
+      "EU:Article.339:p1",
+      "EU:Article.339:p2",
+      "EU:Article.339:p3",
+      "EU:Article.339:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.340",
+    "heading_label": "Article 340",
+    "heading": "Duration-based calculation of general risk",
+    "n_nodes": 10,
+    "text_excerpt": "Article 340 Duration-based calculation of general risk 1. Institutions may use an approach for calculating the own funds requirement for the general risk on debt instruments which reflects duration, instead of the approach set out in Article 339, provided that the institution does so on a consistent",
+    "node_ids": [
+      "EU:Article.340",
+      "EU:Article.340:p1",
+      "EU:Article.340:p2",
+      "EU:Article.340:p3",
+      "EU:Article.340:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.341",
+    "heading_label": "Article 341",
+    "heading": "Net positions in equity instruments",
+    "n_nodes": 6,
+    "text_excerpt": "Article 341 Net positions in equity instruments 1. The institution shall separately sum all its net long positions and all its net short positions in accordance with Article 327. The sum of the absolute values of the two figures shall be its overall gross position. 2. The institution shall calculate",
+    "node_ids": [
+      "EU:Article.341",
+      "EU:Article.341:p1",
+      "EU:Article.341:p2",
+      "EU:Article.341:p3",
+      "EU:Article.341:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.342",
+    "heading_label": "Article 342",
+    "heading": "Specific risk of equity instruments",
+    "n_nodes": 2,
+    "text_excerpt": "Article 342 Specific risk of equity instruments The institution shall multiply its overall gross position by 8 % in order to calculate its own funds requirement against specific risk.",
+    "node_ids": [
+      "EU:Article.342",
+      "EU:Article.342:p1"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.343",
+    "heading_label": "Article 343",
+    "heading": "General risk of equity instruments",
+    "n_nodes": 2,
+    "text_excerpt": "Article 343 General risk of equity instruments The own funds requirement against general risk shall be the institution's overall net position multiplied by 8 %.",
+    "node_ids": [
+      "EU:Article.343",
+      "EU:Article.343:p1"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.344",
+    "heading_label": "Article 344",
+    "heading": "Stock indices",
+    "n_nodes": 7,
+    "text_excerpt": "Article 344 Stock indices 1. EBA shall develop draft implementing technical standards listing the stock indices for which the treatments set out in the second sentence of paragraph 4 is available. EBA shall submit those draft implementing technical standards to the Commission by 1 January 2014. Powe",
+    "node_ids": [
+      "EU:Article.344",
+      "EU:Article.344:p1",
+      "EU:Article.344:p2",
+      "EU:Article.344:p3",
+      "EU:Article.344:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.345",
+    "heading_label": "Article 345",
+    "heading": "Reduction of net positions",
+    "n_nodes": 4,
+    "text_excerpt": "Article 345 Reduction of net positions 1. In the case of the underwriting of debt and equity instruments, an institution may use the following procedure in calculating its own funds requirements. The institution shall first calculate the net positions by deducting the underwriting positions which ar",
+    "node_ids": [
+      "EU:Article.345",
+      "EU:Article.345:p1",
+      "EU:Article.345:p2",
+      "EU:Article.345:p3"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.346",
+    "heading_label": "Article 346",
+    "heading": "Allowance for hedges by credit derivatives",
+    "n_nodes": 9,
+    "text_excerpt": "Article 346 Allowance for hedges by credit derivatives 1. An allowance shall be given for hedges provided by credit derivatives, in accordance with the principles set out in paragraphs 2 to 6. 2. Institutions shall treat the position in the credit derivative as one ‘leg’ and the hedged position that",
+    "node_ids": [
+      "EU:Article.346",
+      "EU:Article.346:p1",
+      "EU:Article.346:p2",
+      "EU:Article.346:p3",
+      "EU:Article.346:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.347",
+    "heading_label": "Article 347",
+    "heading": "Allowance for hedges by first and nth-to default credit derivatives",
+    "n_nodes": 2,
+    "text_excerpt": "Article 347 Allowance for hedges by first and nth-to default credit derivatives In the case of first-to-default credit derivatives and nth-to-default credit derivatives, the following treatment applies for the allowance to be given in accordance with Article 346:",
+    "node_ids": [
+      "EU:Article.347",
+      "EU:Article.347:p1"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.348",
+    "heading_label": "Article 348",
+    "heading": "Own funds requirements for CIUs",
+    "n_nodes": 3,
+    "text_excerpt": "Article 348 Own funds requirements for CIUs 1. Without prejudice to other provisions in this Section, positions in CIUs shall be subject to an own funds requirement for position risk, comprising general and specific risk, of 32 %. Without prejudice to Article 353 taken together with the amended gold",
+    "node_ids": [
+      "EU:Article.348",
+      "EU:Article.348:p1",
+      "EU:Article.348:p2"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.349",
+    "heading_label": "Article 349",
+    "heading": "General criteria for CIUs",
+    "n_nodes": 2,
+    "text_excerpt": "Article 349 General criteria for CIUs CIUs shall be eligible for the approach set out in Article 350, where all the following conditions are met:",
+    "node_ids": [
+      "EU:Article.349",
+      "EU:Article.349:p1"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.350",
+    "heading_label": "Article 350",
+    "heading": "Specific methods for CIUs",
+    "n_nodes": 6,
+    "text_excerpt": "Article 350 Specific methods for CIUs 1. Where the institution is aware of the underlying investments of the CIU on a daily basis, the institution may look through to those underlying investments in order to calculate the own funds requirements for position risk, comprising specific and general risk",
+    "node_ids": [
+      "EU:Article.350",
+      "EU:Article.350:p1",
+      "EU:Article.350:p2",
+      "EU:Article.350:p3",
+      "EU:Article.350:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.351",
+    "heading_label": "Article 351",
+    "heading": "De minimis and weighting for foreign exchange risk",
+    "n_nodes": 2,
+    "text_excerpt": "Article 351 De minimis and weighting for foreign exchange risk If the sum of an institution’s overall net foreign exchange position and its net gold position, calculated in accordance with the procedure set out in Article 352, exceeds 2 % of its total own funds, the institution shall calculate an ow",
+    "node_ids": [
+      "EU:Article.351",
+      "EU:Article.351:p1"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.352",
+    "heading_label": "Article 352",
+    "heading": "Calculation of the overall net foreign exchange position",
+    "n_nodes": 12,
+    "text_excerpt": "Article 352 Calculation of the overall net foreign exchange position 1. The institution's net open position in each currency (including the reporting currency) and in gold shall be calculated as the sum of the following elements (positive or negative): (a) the net spot position (i.e. all asset items",
+    "node_ids": [
+      "EU:Article.352",
+      "EU:Article.352:p1",
+      "EU:Article.352:p2",
+      "EU:Article.352:p3",
+      "EU:Article.352:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.353",
+    "heading_label": "Article 353",
+    "heading": "Foreign exchange risk of CIUs",
+    "n_nodes": 5,
+    "text_excerpt": "Article 353 Foreign exchange risk of CIUs 1. For the purposes of Article 352, in respect of CIUs the actual foreign exchange positions of the CIU shall be taken into account. 2. Institutions may rely on the following third parties' reporting of the foreign exchange positions in the CIU: (a) the depo",
+    "node_ids": [
+      "EU:Article.353",
+      "EU:Article.353:p1",
+      "EU:Article.353:p2",
+      "EU:Article.353:p3",
+      "EU:Article.353:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.354",
+    "heading_label": "Article 354",
+    "heading": "Closely correlated currencies",
+    "n_nodes": 9,
+    "text_excerpt": "Article 354 Closely correlated currencies 1. Institutions may provide lower own funds requirements against positions in relevant closely correlated currencies. A pair of currencies is deemed to be closely correlated only if the likelihood of a loss — calculated on the basis of daily exchange-rate da",
+    "node_ids": [
+      "EU:Article.354",
+      "EU:Article.354:p1",
+      "EU:Article.354:p2",
+      "EU:Article.354:p3",
+      "EU:Article.354:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.355",
+    "heading_label": "Article 355",
+    "heading": "Choice of method for commodities risk",
+    "n_nodes": 2,
+    "text_excerpt": "Article 355 Choice of method for commodities risk Subject to Articles 356 to 358, institutions shall calculate the own funds requirement for commodities risk with one of the methods set out in Article 359, 360 or 361.",
+    "node_ids": [
+      "EU:Article.355",
+      "EU:Article.355:p1"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.356",
+    "heading_label": "Article 356",
+    "heading": "Ancillary commodities business",
+    "n_nodes": 3,
+    "text_excerpt": "Article 356 Ancillary commodities business 1. Institutions with ancillary agricultural commodities business may determine the own funds requirements for their physical commodity stock at the end of each year for the following year where all of the following conditions are met: (a) at any time of the",
+    "node_ids": [
+      "EU:Article.356",
+      "EU:Article.356:p1",
+      "EU:Article.356:p2"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.357",
+    "heading_label": "Article 357",
+    "heading": "Positions in commodities",
+    "n_nodes": 5,
+    "text_excerpt": "Article 357 Positions in commodities 1. Each position in commodities or commodity derivatives shall be expressed in terms of the standard unit of measurement. The spot price in each commodity shall be expressed in the reporting currency. 2. Positions in gold or gold derivatives shall be considered a",
+    "node_ids": [
+      "EU:Article.357",
+      "EU:Article.357:p1",
+      "EU:Article.357:p2",
+      "EU:Article.357:p3",
+      "EU:Article.357:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.358",
+    "heading_label": "Article 358",
+    "heading": "Particular instruments",
+    "n_nodes": 10,
+    "text_excerpt": "Article 358 Particular instruments 1. Commodity futures and forward commitments to buy or sell individual commodities shall be incorporated in the measurement system as notional amounts in terms of the standard unit of measurement and assigned a maturity with reference to expiry date. 2. Commodity s",
+    "node_ids": [
+      "EU:Article.358",
+      "EU:Article.358:p1",
+      "EU:Article.358:p2",
+      "EU:Article.358:p3",
+      "EU:Article.358:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.359",
+    "heading_label": "Article 359",
+    "heading": "Maturity ladder approach",
+    "n_nodes": 7,
+    "text_excerpt": "Article 359 Maturity ladder approach 1. The institution shall use a separate maturity ladder in line with Table 1 for each commodity. All positions in that commodity shall be assigned to the appropriate maturity bands. Physical stocks shall be assigned to the first maturity band between 0 and up to ",
+    "node_ids": [
+      "EU:Article.359",
+      "EU:Article.359:p1",
+      "EU:Article.359:p2",
+      "EU:Article.359:p3",
+      "EU:Article.359:p4"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.360",
+    "heading_label": "Article 360",
+    "heading": "Simplified approach",
+    "n_nodes": 3,
+    "text_excerpt": "Article 360 Simplified approach 1. The institution's own funds requirement for each commodity shall be calculated as the sum of the following: (a) 15 % of the net position, long or short, multiplied by the spot price for the commodity; (b) 3 % of the gross position, long plus short, multiplied by th",
+    "node_ids": [
+      "EU:Article.360",
+      "EU:Article.360:p1",
+      "EU:Article.360:p2"
+    ]
+  },
+  {
+    "unit_id": "EU:unit:Article.361",
+    "heading_label": "Article 361",
+    "heading": "Extended maturity ladder approach",
+    "n_nodes": 3,
+    "text_excerpt": "Article 361 Extended maturity ladder approach Institutions may use the minimum spread, carry and outright rates set out in the following Table 2 instead of those indicated in Article 359 provided that the institutions: Institutions shall notify the use they make of this Article to their competent au",
+    "node_ids": [
+      "EU:Article.361",
+      "EU:Article.361:p1",
+      "EU:Article.361:p2"
+    ]
+  }
+]

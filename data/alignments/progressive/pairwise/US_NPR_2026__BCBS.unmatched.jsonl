@@ -1,0 +1,4 @@
+{"doc_id": "US_NPR_2026", "unit_id": "US_NPR_2026:unit:§__.216", "reason": "§__.216 is [RESERVED] with no regulatory content; no BCBS counterpart."}
+{"doc_id": "BCBS", "unit_id": "BCBS:unit:MAR99#trading-desk-level-backtesting", "reason": "MAR99 trading desk-level backtesting is guidance/examples; not codified in US NPR 2026 §__.213."}
+{"doc_id": "BCBS", "unit_id": "BCBS:unit:MAR99#bank-wide-backtesting", "reason": "MAR99 bank-wide backtesting zone definitions and examples are guidance; not codified in US NPR 2026."}
+{"doc_id": "BCBS", "unit_id": "BCBS:unit:MAR99#examples-of-the-application-of-the-principles-for-risk-factor-modellability", "reason": "MAR99 RF modellability examples are supplementary guidance; not codified in US NPR 2026 §__.214."}
