@@ -1,0 +1,68 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>FRTB Alignment Pipeline Report</title>
+<style>
+body{font-family:system-ui,sans-serif;margin:2rem;line-height:1.4}
+table{border-collapse:collapse;width:100%;margin:1rem 0}
+td,th{border:1px solid #ddd;padding:.4rem;text-align:left}
+th{background:#f6f6f6}
+</style>
+</head>
+<body>
+<h1>FRTB Alignment Pipeline Report</h1>
+<p>Generated at 2026-05-25T00:57:44.414404+00:00.</p>
+<h2>Parsed Outputs</h2>
+<table>
+<tr><th>Document</th><th>Scope Counts</th></tr>
+
+<tr><td>BCBS</td><td><code>{'cva': 92, 'market-risk': 457, 'other': 105}</code></td></tr>
+
+<tr><td>EU</td><td><code>{'market-risk': 648}</code></td></tr>
+
+<tr><td>US_NPR_2023</td><td><code>{'commentary': 1510, 'cva': 272, 'market-risk': 1136, 'other': 117}</code></td></tr>
+
+<tr><td>US_NPR_2026</td><td><code>{'commentary': 3200, 'cva': 297, 'market-risk': 1012, 'other': 97}</code></td></tr>
+
+</table>
+<h2>Enriched Outputs</h2>
+<table>
+<tr><th>Document</th><th>Scope Counts</th><th>Cache Hit Rate</th></tr>
+
+<tr>
+<td>BCBS</td><td><code>{'cva': 92, 'market-risk': 457, 'other': 105}</code></td>
+<td></td>
+</tr>
+
+<tr>
+<td>EU</td><td><code>{'market-risk': 648}</code></td>
+<td></td>
+</tr>
+
+<tr>
+<td>US_NPR_2023</td><td><code>{'commentary': 1510, 'cva': 272, 'market-risk': 1136, 'other': 117}</code></td>
+<td></td>
+</tr>
+
+<tr>
+<td>US_NPR_2026</td><td><code>{'commentary': 3200, 'cva': 297, 'market-risk': 1012, 'other': 97}</code></td>
+<td></td>
+</tr>
+
+</table>
+<h2>Alignments</h2>
+<table>
+<tr><th>Pair</th><th>Records</th></tr>
+
+<tr><td>BCBS_vs_EU</td><td>2511</td></tr>
+
+<tr><td>BCBS_vs_US_NPR_2023</td><td>2854</td></tr>
+
+<tr><td>BCBS_vs_US_NPR_2026</td><td>2751</td></tr>
+
+</table>
+<h2>Dictionary</h2>
+<p>pending (regex stage retired; triage + LLM stage in progress)</p>
+</body></html>

@@ -13,7 +13,7 @@ th{background:#f6f6f6}
 </head>
 <body>
 <h1>FRTB Alignment Pipeline Report</h1>
-<p>Generated at 2026-05-24T21:59:08.129754+00:00.</p>
+<p>Generated at 2026-05-25T21:54:27.704401+00:00.</p>
 <h2>Parsed Outputs</h2>
 <table>
 <tr><th>Document</th><th>Scope Counts</th></tr>
@@ -56,13 +56,43 @@ th{background:#f6f6f6}
 <table>
 <tr><th>Pair</th><th>Records</th></tr>
 
-<tr><td>BCBS_vs_EU</td><td>2285</td></tr>
+<tr><td>BCBS_vs_EU</td><td>2511</td></tr>
 
-<tr><td>BCBS_vs_US_NPR_2023</td><td>2285</td></tr>
+<tr><td>BCBS_vs_US_NPR_2023</td><td>2854</td></tr>
 
-<tr><td>BCBS_vs_US_NPR_2026</td><td>2285</td></tr>
+<tr><td>BCBS_vs_US_NPR_2026</td><td>2751</td></tr>
 
 </table>
 <h2>Dictionary</h2>
-<p>5043 terms.</p>
+<p>ok (Stage A triage + Stage B extraction + Stage C merge)</p>
+
+<h3>Per-doc Stage B output</h3>
+<table>
+<tr><th>Document</th><th>Terms</th><th>By category</th><th>By review status</th></tr>
+
+<tr><td>BCBS</td><td>50</td>
+<td><code>{'instrument': 5, 'methodology': 9, 'metric': 15, 'regulatory_construct': 9, 'risk_class': 7, 'risk_factor': 5}</code></td>
+<td><code>{'auto': 40, 'needs_review': 10}</code></td></tr>
+
+<tr><td>EU</td><td>32</td>
+<td><code>{'instrument': 8, 'legal_entity': 2, 'methodology': 3, 'metric': 6, 'regulatory_construct': 2, 'risk_class': 7, 'risk_factor': 4}</code></td>
+<td><code>{'auto': 25, 'needs_review': 7}</code></td></tr>
+
+<tr><td>US_NPR_2023</td><td>127</td>
+<td><code>{'instrument': 32, 'legal_entity': 7, 'methodology': 10, 'metric': 30, 'regulatory_construct': 28, 'risk_class': 10, 'risk_factor': 10}</code></td>
+<td><code>{'auto': 115, 'needs_review': 12}</code></td></tr>
+
+<tr><td>US_NPR_2026</td><td>141</td>
+<td><code>{'instrument': 35, 'legal_entity': 7, 'methodology': 20, 'metric': 29, 'regulatory_construct': 28, 'risk_class': 10, 'risk_factor': 12}</code></td>
+<td><code>{'auto': 130, 'needs_review': 11}</code></td></tr>
+
+</table>
+
+
+<h3>Cross-doc merged dictionary</h3>
+<p>200 merged terms.
+By doc count: <code>{'1': 80, '2': 98, '3': 14, '4': 8}</code>.
+By category: <code>{'instrument': 46, 'legal_entity': 10, 'methodology': 29, 'metric': 47, 'regulatory_construct': 41, 'risk_class': 12, 'risk_factor': 15}</code>.
+By review status: <code>{'auto': 157, 'needs_review': 43}</code>.</p>
+
 </body></html>

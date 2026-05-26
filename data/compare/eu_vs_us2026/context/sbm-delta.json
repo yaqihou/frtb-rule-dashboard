@@ -1,0 +1,1157 @@
+{
+  "alignments_eu_to_us": [
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325h",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207",
+      "explanation": "partial lexical match for UNKNOWN; score=60.456312; overlap=curvature, delta, vega.",
+      "hash": "sha256:b7ba2a9c279b2d2f327b0c5ef08cd68b0a7f56059d359de82d48fd577dbd9e5a",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 60.456312,
+      "source_hashes": {
+        "anchor": "sha256:147e2fd2fb90bf784520961432735689eb44a34ea51239b2a6751162b1793a2d",
+        "candidate": "sha256:f14278158004d05712bed16009fb6c61112d5c54649bf1838256900f65751f06"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325f",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207",
+      "explanation": "partial lexical match for UNKNOWN; score=41.488475; overlap=delta, vega.",
+      "hash": "sha256:1d365fb7385b1fbf90e038081a740d679cda1705fded95cc7b01b8085adc6a66",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 41.488475,
+      "source_hashes": {
+        "anchor": "sha256:341d2f6e68b8160584910dec9eaa0207d17c667e6863270f0bd961da371aac42",
+        "candidate": "sha256:f14278158004d05712bed16009fb6c61112d5c54649bf1838256900f65751f06"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325t",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.206:p20",
+      "explanation": "related lexical match for UNKNOWN; score=27.95563; overlap=sensitivity.",
+      "hash": "sha256:db94a43615c0b11a3582295d0bc64613b7625bb830180caa328cbd36ff79ed79",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "related",
+      "score": 27.95563,
+      "source_hashes": {
+        "anchor": "sha256:45ffaad68298c157d0b8b946abe61a368749f1b7f9e47a40b2d99e6602effcc1",
+        "candidate": "sha256:d7abb304c7cf26463e5375aa31d7ae6edd5a5109e6b5fb25335451dc0fd5de03"
+      }
+    }
+  ],
+  "alignments_us_to_eu": [
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.209",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325e",
+      "explanation": "partial lexical match for UNKNOWN; score=66.453887; overlap=method, sensitivities-based.",
+      "hash": "sha256:196faf23a1980a0bed78a2d76337edfe47e9faf2eac058171b55501ea7b99ed7",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "partial",
+      "score": 66.453887,
+      "source_hashes": {
+        "anchor": "sha256:8c0c5d6cc21a23ebc14c8e2cebf6b4c66070a8b09d8319ca0b53cc40302e6398",
+        "candidate": "sha256:60c75447b95015ca7369606ea797e12206e09a94caff9099a42eeb602df9162a"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.206:p2",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325e",
+      "explanation": "related lexical match for UNKNOWN; score=46.106165; overlap=sensitivities-based.",
+      "hash": "sha256:48a21202c29dadff5ae2eb30cf2284727841d3333c7680321be824e1df4429eb",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "related",
+      "score": 46.106165,
+      "source_hashes": {
+        "anchor": "sha256:55f41bfb406697e7d85cb89015cd36a9c657897d91fa8eedeb4e0c4091a8dbd6",
+        "candidate": "sha256:60c75447b95015ca7369606ea797e12206e09a94caff9099a42eeb602df9162a"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.206:p1",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325e",
+      "explanation": "related lexical match for UNKNOWN; score=41.268279; overlap=sensitivities-based.",
+      "hash": "sha256:6a526bd5f2d600b3a0f80384786ec534d9b8f700d8d3aad4fc35b6860b2f7fec",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "related",
+      "score": 41.268279,
+      "source_hashes": {
+        "anchor": "sha256:5a46119c23d103a834f6d84a4566cee01c14ab37a0e8a232ebf79537186a8ee4",
+        "candidate": "sha256:60c75447b95015ca7369606ea797e12206e09a94caff9099a42eeb602df9162a"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.206:p18",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325e",
+      "explanation": "related lexical match for UNKNOWN; score=38.849336; overlap=sensitivities-based.",
+      "hash": "sha256:903aa990f2afa3ac5ea88d6ace930c4f3e2c5ec3c945ca17f564df724a2202f6",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "related",
+      "score": 38.849336,
+      "source_hashes": {
+        "anchor": "sha256:b99c0dc2500a98180ce32f046accd6c9309f357cea4b09834f6ca4423fc01a41",
+        "candidate": "sha256:60c75447b95015ca7369606ea797e12206e09a94caff9099a42eeb602df9162a"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.206",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325e",
+      "explanation": "related lexical match for UNKNOWN; score=34.011451; overlap=sensitivities-based.",
+      "hash": "sha256:7a9a92a8d46333329e01deeb8ac61d806d203b140fc07e949573d6218ced882d",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "related",
+      "score": 34.011451,
+      "source_hashes": {
+        "anchor": "sha256:a586f885edbd53c14876547c9d8f28ad7ee54bcaf438f6ddb722b6e2e15918bd",
+        "candidate": "sha256:60c75447b95015ca7369606ea797e12206e09a94caff9099a42eeb602df9162a"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.208",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325e",
+      "explanation": "related lexical match for UNKNOWN; score=34.011451; overlap=sensitivities-based.",
+      "hash": "sha256:a6d81d989b4bdda35ab1863fdbb36d0066f4b910bb83520a8c47cb9d135713d0",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "related",
+      "score": 34.011451,
+      "source_hashes": {
+        "anchor": "sha256:23fb572032c91f95c367bf5ccf810bbfb4065785c19d7ec5fc87473d2b71fb39",
+        "candidate": "sha256:60c75447b95015ca7369606ea797e12206e09a94caff9099a42eeb602df9162a"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.206:p14",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325e",
+      "explanation": "related lexical match for UNKNOWN; score=27.927531; overlap=sensitivities-based.",
+      "hash": "sha256:fab21c0706dd07d271e77ea2a3fac821b9c52a2e3f9c1af9443b6e8ae2da9993",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "related",
+      "score": 27.927531,
+      "source_hashes": {
+        "anchor": "sha256:97bd2b9b65e29fc0248bd7c1524b8f2f5aa96dca053d16a4a8b87f412756e65c",
+        "candidate": "sha256:60c75447b95015ca7369606ea797e12206e09a94caff9099a42eeb602df9162a"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.206:p15",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325e",
+      "explanation": "related lexical match for UNKNOWN; score=27.927531; overlap=sensitivities-based.",
+      "hash": "sha256:c476bae334b454825be2f88576d69f2b7f14bb0f8ede419b862ebd26ff7ece1d",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "related",
+      "score": 27.927531,
+      "source_hashes": {
+        "anchor": "sha256:32e2802db67677d22de6e2cb7da838b12bf14c331cab2f1b0203e9c2cc585afd",
+        "candidate": "sha256:60c75447b95015ca7369606ea797e12206e09a94caff9099a42eeb602df9162a"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.206:p16",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325e",
+      "explanation": "related lexical match for UNKNOWN; score=27.927531; overlap=sensitivities-based.",
+      "hash": "sha256:d2209ded82f854043659a654af5ba7c24de766791501774d276a39f53f8d095c",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "related",
+      "score": 27.927531,
+      "source_hashes": {
+        "anchor": "sha256:eb56480dc71738013e5335f77b2cdc0e7ca1e2c7528c0aef34b341d1fa34d889",
+        "candidate": "sha256:60c75447b95015ca7369606ea797e12206e09a94caff9099a42eeb602df9162a"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.206:p17",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325e",
+      "explanation": "related lexical match for UNKNOWN; score=27.927531; overlap=sensitivities-based.",
+      "hash": "sha256:6c115c4e52e037ea62e04f70d0c541c5036a8f6ccc30bb9d863c406b4d9abd76",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "related",
+      "score": 27.927531,
+      "source_hashes": {
+        "anchor": "sha256:9cf1dd433126c45525e1d0cdf3d0385f8270ab7fc53c167537fb1013bb0229f6",
+        "candidate": "sha256:60c75447b95015ca7369606ea797e12206e09a94caff9099a42eeb602df9162a"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.206:p20",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325e",
+      "explanation": "related lexical match for UNKNOWN; score=27.927531; overlap=sensitivities-based.",
+      "hash": "sha256:0b32a7df4a8e384c40dfe2124c4817845b3125dca95bdeaf99a6fb4682b2b3f8",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "related",
+      "score": 27.927531,
+      "source_hashes": {
+        "anchor": "sha256:d7abb304c7cf26463e5375aa31d7ae6edd5a5109e6b5fb25335451dc0fd5de03",
+        "candidate": "sha256:60c75447b95015ca7369606ea797e12206e09a94caff9099a42eeb602df9162a"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.206:p20",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325af:p5",
+      "explanation": "related lexical match for UNKNOWN; score=27.801822; overlap=sensitivity.",
+      "hash": "sha256:e58ccacbdec0b0a0e07146e52f1a6beab77f20ca0998a08179048dda246078ed",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "related",
+      "score": 27.801822,
+      "source_hashes": {
+        "anchor": "sha256:d7abb304c7cf26463e5375aa31d7ae6edd5a5109e6b5fb25335451dc0fd5de03",
+        "candidate": "sha256:a15da6b1eaa6a72daad3635188a85b490cf7ca77a235d64d3968075759f298d3"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.206:formula1",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325e",
+      "explanation": "related lexical match for UNKNOWN; score=25.508588; overlap=sensitivities-based.",
+      "hash": "sha256:1c96828c08d1c6e75e94d2b8a257104fad2de520d8c6b103cc0664e1a51e611e",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "related",
+      "score": 25.508588,
+      "source_hashes": {
+        "anchor": "sha256:b869ee128766c09e6372cdc0bb8dc0b1917a7882f69c20b9b551d5e7606ab866",
+        "candidate": "sha256:60c75447b95015ca7369606ea797e12206e09a94caff9099a42eeb602df9162a"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.206:formula2",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325e",
+      "explanation": "related lexical match for UNKNOWN; score=25.508588; overlap=sensitivities-based.",
+      "hash": "sha256:765bd231924a3c44ed17bc47ae271bb5f9847574ada4bacab6a935c40a5f0851",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "related",
+      "score": 25.508588,
+      "source_hashes": {
+        "anchor": "sha256:6794eaa9bd6923245563d01f9a234feda7caa3006943bd3918d4c3f1f51bcf8b",
+        "candidate": "sha256:60c75447b95015ca7369606ea797e12206e09a94caff9099a42eeb602df9162a"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.206:formula3",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325e",
+      "explanation": "related lexical match for UNKNOWN; score=25.508588; overlap=sensitivities-based.",
+      "hash": "sha256:dae68b3c6b340231c50c20e85ae56b8d5c67bd74e8604a2cc1ac141d81728e42",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "related",
+      "score": 25.508588,
+      "source_hashes": {
+        "anchor": "sha256:d2fb14ff1a3f8b0190c6b74d7690c859807ad7f7b33c4f8954a3227b51bd71cc",
+        "candidate": "sha256:60c75447b95015ca7369606ea797e12206e09a94caff9099a42eeb602df9162a"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.206:formula4",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325e",
+      "explanation": "related lexical match for UNKNOWN; score=25.508588; overlap=sensitivities-based.",
+      "hash": "sha256:d99c2dd27d14fd3fb759e44f5337bfbaf7dea40ba3b9918af20e38b67efb44c0",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "related",
+      "score": 25.508588,
+      "source_hashes": {
+        "anchor": "sha256:c49fe6cdb706f5d8c1e776f9b1041a1043ad0192bdca36f151963f4979a0ff71",
+        "candidate": "sha256:60c75447b95015ca7369606ea797e12206e09a94caff9099a42eeb602df9162a"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.206:formula5",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325e",
+      "explanation": "related lexical match for UNKNOWN; score=25.508588; overlap=sensitivities-based.",
+      "hash": "sha256:7fbd925a9412395684cb81f2663408d32a8db6be34341916fb513e6ffb79eec8",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "related",
+      "score": 25.508588,
+      "source_hashes": {
+        "anchor": "sha256:b9efcfce3bc1327f83d38855d3b8213485211c47683be430bd3f28837e6d0ec9",
+        "candidate": "sha256:60c75447b95015ca7369606ea797e12206e09a94caff9099a42eeb602df9162a"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.206:formula6",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325e",
+      "explanation": "related lexical match for UNKNOWN; score=25.508588; overlap=sensitivities-based.",
+      "hash": "sha256:e6ae04bf414c20e6f7b5de0ecba480a8d54d503c6d4ec72c4e304327745093d2",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "related",
+      "score": 25.508588,
+      "source_hashes": {
+        "anchor": "sha256:c96fc3d637e84a0c09fa213fcd5209214ee15afafc8ec49ee652ac5e304e1d9c",
+        "candidate": "sha256:60c75447b95015ca7369606ea797e12206e09a94caff9099a42eeb602df9162a"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.206:formula7",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325e",
+      "explanation": "related lexical match for UNKNOWN; score=25.508588; overlap=sensitivities-based.",
+      "hash": "sha256:3819cf949d778c8e6ab4af014cf0a262c54ad2ba2beb228b7b32a89b3f56268e",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "related",
+      "score": 25.508588,
+      "source_hashes": {
+        "anchor": "sha256:4acbb39b1b3695c0b03a6c9c93ad5e2d0e037d1c5b3446a6a841640769ba9d28",
+        "candidate": "sha256:60c75447b95015ca7369606ea797e12206e09a94caff9099a42eeb602df9162a"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.206:formula8",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325e",
+      "explanation": "related lexical match for UNKNOWN; score=25.508588; overlap=sensitivities-based.",
+      "hash": "sha256:c2807ebc232b70a355a7c7a3c19aca1c3aefad68c7b893e44e5abf1b7c760bd8",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "related",
+      "score": 25.508588,
+      "source_hashes": {
+        "anchor": "sha256:7f7af8fbf758cb47a0d0ba144f8e0f270e427495f34f227295a2481bc852985b",
+        "candidate": "sha256:60c75447b95015ca7369606ea797e12206e09a94caff9099a42eeb602df9162a"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.206:formula9",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325e",
+      "explanation": "related lexical match for UNKNOWN; score=25.508588; overlap=sensitivities-based.",
+      "hash": "sha256:c1f976e8f13fcd4fa5b39a15201409c5fe878a3da7fda26988c9e5bb4c48e008",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "related",
+      "score": 25.508588,
+      "source_hashes": {
+        "anchor": "sha256:7eae15aaae0d59d9ed20ee287a70a4149d10644b808bb733e7e303e7e5d617d5",
+        "candidate": "sha256:60c75447b95015ca7369606ea797e12206e09a94caff9099a42eeb602df9162a"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.206:p21",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325e",
+      "explanation": "related lexical match for UNKNOWN; score=25.508588; overlap=sensitivities-based.",
+      "hash": "sha256:c7661853f3e370066856d5ea1805d9c7412d97987cf3e4d81feca7c0d59dc9bd",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "related",
+      "score": 25.508588,
+      "source_hashes": {
+        "anchor": "sha256:e00a0d4d8aab5d3ed719fff847c7f93c6a0af36a519d43191f28a78ce0f69dc7",
+        "candidate": "sha256:60c75447b95015ca7369606ea797e12206e09a94caff9099a42eeb602df9162a"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.206:p22",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325e",
+      "explanation": "related lexical match for UNKNOWN; score=25.508588; overlap=sensitivities-based.",
+      "hash": "sha256:3df87d4cc0bcab5697b36e2449b8dcdcd8ee532e607aa5779204e289b39784f3",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "related",
+      "score": 25.508588,
+      "source_hashes": {
+        "anchor": "sha256:f20a5ba8a6f65e1aebf2a1a8805a370279d15183b2a8079e1c7071c9d682cb41",
+        "candidate": "sha256:60c75447b95015ca7369606ea797e12206e09a94caff9099a42eeb602df9162a"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.206:p23",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325e",
+      "explanation": "related lexical match for UNKNOWN; score=25.508588; overlap=sensitivities-based.",
+      "hash": "sha256:c7bc95bcb70f5e586fed28e192abc87c3a287f30431626704e6dc55022727eac",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "related",
+      "score": 25.508588,
+      "source_hashes": {
+        "anchor": "sha256:23d7c01a4b6471699818762ec2bf88de353e053dddbe0a4f3c305b7472bc1d92",
+        "candidate": "sha256:60c75447b95015ca7369606ea797e12206e09a94caff9099a42eeb602df9162a"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.206:p24",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325e",
+      "explanation": "related lexical match for UNKNOWN; score=25.508588; overlap=sensitivities-based.",
+      "hash": "sha256:bba18c22d2efbaae2c8b30e06f0db9066825275fee7a7e5e7aae2d051f1698f9",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "related",
+      "score": 25.508588,
+      "source_hashes": {
+        "anchor": "sha256:fff6a4294dfdf5c5f56d3a831c26008465fc160e7c962a250e0724064095958c",
+        "candidate": "sha256:60c75447b95015ca7369606ea797e12206e09a94caff9099a42eeb602df9162a"
+      }
+    }
+  ],
+  "bundle_hash": "sha256:6704770ac789dd26c5404baeea9b2f5b53e025a07dd0fd8b790811bd5de81cdd",
+  "cluster": {
+    "bcbs_anchor": "MAR21",
+    "cluster_id": "sbm-delta",
+    "eu_seed_articles": [
+      "Article 325e",
+      "Article 325f",
+      "Article 325h",
+      "Article 325r",
+      "Article 325t",
+      "Article 325ae",
+      "Article 325af",
+      "Article 325ag",
+      "Article 325ah",
+      "Article 325ap",
+      "Article 325as",
+      "Article 325av"
+    ],
+    "keywords": [
+      "delta",
+      "sensitivity",
+      "risk weight",
+      "bucket",
+      "correlation"
+    ],
+    "name": "SBM — Delta",
+    "notes": "Delta sensitivities-based method across GIRR, CSR, equity, commodity, FX.",
+    "us2026_seed_sections": [
+      "§__.206",
+      "§__.207",
+      "§__.208",
+      "§__.209"
+    ]
+  },
+  "eu_nodes": [
+    {
+      "anchor": "art_325ae",
+      "heading": "Risk weights for general interest rate risk",
+      "heading_label": "Article 325ae",
+      "node_id": "EU:Article.325ae",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:0992f9ab7afbcab5a075177c1a433eb3eaaee120eb9fc209fca97bf651b94577",
+      "text": "Article 325ae Risk weights for general interest rate risk",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325ae"
+    },
+    {
+      "anchor": "art_325af",
+      "heading": "Intra bucket correlations for general interest rate risk",
+      "heading_label": "Article 325af",
+      "node_id": "EU:Article.325af",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:98e89164206d9f8f37145217d6c4c21ccd4b3b54b9e5b211b83f58a5925c6790",
+      "text": "Article 325af Intra bucket correlations for general interest rate risk",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325af"
+    },
+    {
+      "anchor": "art_325ag",
+      "heading": "Correlations across buckets for general interest rate risk",
+      "heading_label": "Article 325ag",
+      "node_id": "EU:Article.325ag",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:4ffa547324cb7a6c15fc8417a1e4e906e433d21fc181a01931a1827fe6a21c86",
+      "text": "Article 325ag Correlations across buckets for general interest rate risk",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325ag"
+    },
+    {
+      "anchor": "art_325ah",
+      "heading": "Risk weights for credit spread risk for non-securitisations",
+      "heading_label": "Article 325ah",
+      "node_id": "EU:Article.325ah",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:04dc48e28b3ff244af1b066782cea44a4e0f941b63313ae940dcb70966a4a8fe",
+      "text": "Article 325ah Risk weights for credit spread risk for non-securitisations",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325ah"
+    },
+    {
+      "anchor": "art_325ap",
+      "heading": "Risk weights for equity risk",
+      "heading_label": "Article 325ap",
+      "node_id": "EU:Article.325ap",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:7c8a174741db4ad6739d514e2fb7acce15f75b2755d7fd61478f2f5a1058e20f",
+      "text": "Article 325ap Risk weights for equity risk",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325ap"
+    },
+    {
+      "anchor": "art_325as",
+      "heading": "Risk weights for commodity risk",
+      "heading_label": "Article 325as",
+      "node_id": "EU:Article.325as",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:2d0ccb71f6eaf1125816273aaf77142732d70618c6afac80df7e0d5c0d9c04e2",
+      "text": "Article 325as Risk weights for commodity risk",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325as"
+    },
+    {
+      "anchor": "art_325av",
+      "heading": "Risk weights for foreign exchange risk",
+      "heading_label": "Article 325av",
+      "node_id": "EU:Article.325av",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:d8679654abede77e47d3ffbc70ee8fdd54d509809ffa13e5afea3aa9ba5e4000",
+      "text": "Article 325av Risk weights for foreign exchange risk",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325av"
+    },
+    {
+      "anchor": "art_325e",
+      "heading": "Components of the sensitivities-based method",
+      "heading_label": "Article 325e",
+      "node_id": "EU:Article.325e",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:60c75447b95015ca7369606ea797e12206e09a94caff9099a42eeb602df9162a",
+      "text": "Article 325e Components of the sensitivities-based method",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325e"
+    },
+    {
+      "anchor": "art_325f",
+      "heading": "Own funds requirements for delta and vega risks",
+      "heading_label": "Article 325f",
+      "node_id": "EU:Article.325f",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:341d2f6e68b8160584910dec9eaa0207d17c667e6863270f0bd961da371aac42",
+      "text": "Article 325f Own funds requirements for delta and vega risks",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325f"
+    },
+    {
+      "anchor": "art_325h",
+      "heading": "Aggregation of risk-class specific own funds requirements for delta, vega and curvature risks",
+      "heading_label": "Article 325h",
+      "node_id": "EU:Article.325h",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:147e2fd2fb90bf784520961432735689eb44a34ea51239b2a6751162b1793a2d",
+      "text": "Article 325h Aggregation of risk-class specific own funds requirements for delta, vega and curvature risks",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325h"
+    },
+    {
+      "anchor": "art_325r",
+      "heading": "Delta risk sensitivities",
+      "heading_label": "Article 325r",
+      "node_id": "EU:Article.325r",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:da416c851049bcbabdde9b34b58b45a08c5c58644d6842692a4e86b21ff618e8",
+      "text": "Article 325r Delta risk sensitivities",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325r"
+    },
+    {
+      "anchor": "art_325t",
+      "heading": "Requirements on sensitivity computations",
+      "heading_label": "Article 325t",
+      "node_id": "EU:Article.325t",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:45ffaad68298c157d0b8b946abe61a368749f1b7f9e47a40b2d99e6602effcc1",
+      "text": "Article 325t Requirements on sensitivity computations",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325t"
+    },
+    {
+      "anchor": "art_325ae.1",
+      "heading": "Risk weights for general interest rate risk",
+      "heading_label": null,
+      "node_id": "EU:Article.325ae:p1",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325ae",
+      "source_hash": "sha256:8dd9e57b588e1fc3e5b224e349fac02e6cc69977bc6010597f6a40b9c6f7a143",
+      "text": "1. For currencies not included in the most liquid currency sub-category as referred to in point (b) Article 325bd(7), the risk weights of the sensitivities to the risk-free rate risk factors shall be the following: Table 3 Bucket Maturity Risk Weight 1 0,25 years 1,7 % 2 0,5 years 1,7 % 3 1 year 1,6 % 4 2 years 1,3 % 5 3 years 1,2 % 6 5 years 1,1 % 7 10 years 1,1 % 8 15 years 1,1 % 9 20 years 1,1 % 10 30 years 1,1 %",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325ae.1"
+    },
+    {
+      "anchor": "art_325ae.2",
+      "heading": "Risk weights for general interest rate risk",
+      "heading_label": null,
+      "node_id": "EU:Article.325ae:p2",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325ae",
+      "source_hash": "sha256:a5c5ef6395dafd9152d1350d0b634d1c638c5bab8b17b631313c8194f900e599",
+      "text": "2. Institutions shall apply a risk weight of 1,6 % to all sensitivities of inflation and to cross currency basis risk factors.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325ae.2"
+    },
+    {
+      "anchor": "art_325ae.3",
+      "heading": "Risk weights for general interest rate risk",
+      "heading_label": null,
+      "node_id": "EU:Article.325ae:p3",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325ae",
+      "source_hash": "sha256:4f9887d7efbb07a68f4dcabc0452b967e3cbf9874cbcd0677c3bd12a70405317",
+      "text": "3. The risk weights of risk factors based on the currencies included in the most liquid currency sub-category as referred to in Article 325bd(7), point (b), and the domestic currency of the institution shall be the following: (a) for risk-free rate risk factors, the risk weights referred to in paragraph 1, Table 3, of this Article divided by ; (b) for inflation risk factor and cross currency basis risk factors, the risk weights referred to in paragraph 2 of this Article divided by .",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325ae.3"
+    },
+    {
+      "anchor": "art_325af.1",
+      "heading": "Intra bucket correlations for general interest rate risk",
+      "heading_label": null,
+      "node_id": "EU:Article.325af:p1",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325af",
+      "source_hash": "sha256:7af13f5c8f0f5218246a8820879294cce2b88b2fb6d5c8d89085a621c7b00bf2",
+      "text": "1. Between two weighted sensitivities of general interest rate risk factors WS k and WS l within the same bucket, and with the same assigned maturity but corresponding to different curves, correlation ρ kl shall be set at 99,90 %.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325af.1"
+    },
+    {
+      "anchor": "art_325af.2",
+      "heading": "Intra bucket correlations for general interest rate risk",
+      "heading_label": null,
+      "node_id": "EU:Article.325af:p2",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325af",
+      "source_hash": "sha256:33b9b79fa7a892382dd8815f8fa70f209d368f87de88859a81570491a54f62d0",
+      "text": "2. Between two weighted sensitivities of general interest rate risk factors WS k and WS l within the same bucket, corresponding to the same curve, but having different maturities, correlation shall be set in accordance with the following formula: where: T k (respectivelyT l ) = the maturity that relates to the risk free rate; θ = 3 %",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325af.2"
+    },
+    {
+      "anchor": "art_325af.3",
+      "heading": "Intra bucket correlations for general interest rate risk",
+      "heading_label": null,
+      "node_id": "EU:Article.325af:p3",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325af",
+      "source_hash": "sha256:6a90dd3f3e0c2630ca133dc815c125880179acd8acf7273652f33352ddaa7b8e",
+      "text": "3. Between two weighted sensitivities of general interest rate risk factors WS k and WS l within the same bucket, corresponding to different curves and having different maturities, the correlation ρ kl shall be equal to the correlation parameter specified in paragraph 2, multiplied by 99,90 %.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325af.3"
+    },
+    {
+      "anchor": "art_325af.4",
+      "heading": "Intra bucket correlations for general interest rate risk",
+      "heading_label": null,
+      "node_id": "EU:Article.325af:p4",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325af",
+      "source_hash": "sha256:ca55305335b1db83887b21b0b8392ab445e62d73cfcad73bfd8cc960d4f71c9e",
+      "text": "4. Between any given weighted sensitivity of general interest rate risk factors WS k and any given weighted sensitivity of inflation risk factors WS l , the correlation shall be set at 40 %.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325af.4"
+    },
+    {
+      "anchor": "art_325af.5",
+      "heading": "Intra bucket correlations for general interest rate risk",
+      "heading_label": null,
+      "node_id": "EU:Article.325af:p5",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325af",
+      "source_hash": "sha256:a15da6b1eaa6a72daad3635188a85b490cf7ca77a235d64d3968075759f298d3",
+      "text": "5. Between any given weighted sensitivity of cross-currency basis risk factors WS k and any given weighted sensitivity of general interest rate risk factors WS l , including another cross-currency basis risk factor, the correlation shall be set at 0 %.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325af.5"
+    },
+    {
+      "anchor": "art_325ag.1",
+      "heading": "Correlations across buckets for general interest rate risk",
+      "heading_label": null,
+      "node_id": "EU:Article.325ag:p1",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325ag",
+      "source_hash": "sha256:7dbea003ca7b2b0e524174d765f5ce904979b5c63661e449838da070ece68e3f",
+      "text": "1. The parameter γ bc = 50 % shall be used to aggregate risk factors belonging to different buckets.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325ag.1"
+    },
+    {
+      "anchor": "art_325ag.2",
+      "heading": "Correlations across buckets for general interest rate risk",
+      "heading_label": null,
+      "node_id": "EU:Article.325ag:p2",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325ag",
+      "source_hash": "sha256:e5ce2b4e6978a267329c6335775c6655a24929edaa9724de548f6421adaa5a80",
+      "text": "2. The parameter γ bc = 80 % shall be used to aggregate an interest rate risk factor based on a currency as referred to in Article 325av(3) and an interest rate risk factor based on the euro.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325ag.2"
+    },
+    {
+      "anchor": "art_325ah.1",
+      "heading": "Risk weights for credit spread risk for non-securitisations",
+      "heading_label": null,
+      "node_id": "EU:Article.325ah:p1",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325ah",
+      "source_hash": "sha256:4417fce41163ee15abafb18f309ea8ad4976b5f406d33a37b9c98d5fd0799d4a",
+      "text": "1. Risk weights for the sensitivities to credit spread risk factors for non-securitisations shall be the same for all maturities (0,5 years, 1 year, 3 years, 5 years, 10 years) within each bucket in Table 4: ▼M12 Table 4 Bucket number Credit quality Sector Risk weight 1 All Central government, including central banks, of Member States 0,5 % 2 Credit quality step 1 to 3 Central government, including central banks, of a third country, multilateral development banks and international organisations referred to in Article 117(2) or Article 118 0,5 % 3 Regional or local authority and public sector entities 1,0 % 4 Financial sector entities including credit institutions incorporated or established by a central government, a regional government or a local authority and promotional lenders 5,0 % 5 Basic materials, energy, industrials, agriculture, manufacturing, mining and quarrying 3,0 % 6 Consumer goods and services, transportation and storage, administrative and support service activities 3,0 % 7 Technology, telecommunications 2,0 % 8 Health care, utilities, professional and technical activities 1,5 % 9 Covered bonds issued by credit institutions established in Member States 1,0 % 10 Credit quality step 1 Covered bonds issued by credit institutions in third countries 1,5 % Credit quality steps 2 to 3 2,5 % 11 Credit quality step 4 to 6 and unrated Central government, including central banks, of a third country, multilateral development banks and international organisations referred to in Article 117(2) or Article 118 2 % 12 Regional or local authority and public sector entities 4,0 % 13 ►M17 Financial sector entities, including credit institutions incorporated or established by a central government, a regional government or a local authority, promotional lenders and covered bonds ◄ 12,0 % 14 Basic materials, energy, industrials, agriculture, manufacturing, mining and quarrying 7,0 % 15 Consumer goods and services, transportation and storage, administrative and support service activities 8,5 % 16 Technology, telecommunications 5,5 % 17 Health care, utilities, professional and technical activities 5,0 % 18 Other sector 12,0 % 19 Listed credit indices with a majority of its individual constituents being investment grade 1,5 % 20 Listed credit indices with a majority of its individual constituents being non-investment grade or unrated 5 %",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325ah.1"
+    },
+    {
+      "anchor": "art_325ah.2",
+      "heading": "Risk weights for credit spread risk for non-securitisations",
+      "heading_label": null,
+      "node_id": "EU:Article.325ah:p2",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325ah",
+      "source_hash": "sha256:cfceeffdd0fdb535fd6b5008533bc904c2391c441ba62967c492814f9996e0d9",
+      "text": "For the purposes of this Article, an exposure shall be assigned the credit quality category corresponding to the credit quality category that it would be assigned under the standardised approach for credit risk set out in Title II, Chapter 2.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325ah.2"
+    },
+    {
+      "anchor": "art_325ah.3",
+      "heading": "Risk weights for credit spread risk for non-securitisations",
+      "heading_label": null,
+      "node_id": "EU:Article.325ah:p3",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325ah",
+      "source_hash": "sha256:1485fa81ca16eb60724d3b14d4c5ca1072e8ea62bce711be589da43f3555e2e5",
+      "text": "2. To assign a risk exposure to a sector, institutions shall rely on a classification that is commonly used in the market for grouping issuers by sector. Institutions shall assign each issuer to only one of the sector buckets in Table 4. Risk exposures from any issuer that an institution cannot assign to a sector in such a manner shall be assigned to bucket 18 in Table 4.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325ah.3"
+    },
+    {
+      "anchor": "art_325ah.4",
+      "heading": "Risk weights for credit spread risk for non-securitisations",
+      "heading_label": null,
+      "node_id": "EU:Article.325ah:p4",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325ah",
+      "source_hash": "sha256:4ebf61de11f67eebad76472f0ea12e4d1fe24524782d7a2bf18eff3cfebab527",
+      "text": "3. By way of derogation from paragraph 2, institutions may assign a risk exposure of an unrated covered bond to bucket 4 where the institution that issued the covered bond has credit quality step 1 to 3.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325ah.4"
+    },
+    {
+      "anchor": "art_325ap.1",
+      "heading": "Risk weights for equity risk",
+      "heading_label": null,
+      "node_id": "EU:Article.325ap:p1",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325ap",
+      "source_hash": "sha256:2b6a10bc536c8957a3883657fbda9b6b566a3e0e04ca7ffa46b70a1363b6420b",
+      "text": "1. Risk weights for the sensitivities to equity and equity repo rate risk factors shall be specified for each bucket in Table 8 pursuant to the delegated act referred to in Article 461a: ▼M12 Table 8 Bucket number Market capitali-sation Economy Sector Risk weight for equity spot price Risk weight for equity repo rate 1 Large Emerging market economy Consumer goods and services, transportation and storage, administrative and support service activities, healthcare, utilities 55 % 0,55 % 2 Telecommunications, industrials 60 % 0,60 % 3 Basic materials, energy, agriculture, manufacturing, mining and quarrying 45 % 0,45 % 4 Financials including government-backed financials, real estate activities, technology 55 % 0,55 % 5 Advanced economy Consumer goods and services, transportation and storage, administrative and support service activities, healthcare, utilities 30 % 0,30 % 6 Telecommunications, industrials 35 % 0,35 % 7 Basic materials, energy, agriculture, manufacturing, mining and quarrying 40 % 0,40 % 8 Financials including government-backed financials, real estate activities, technology 50 % 0,50 % 9 Small Emerging market economy All sectors described under bucket numbers 1, 2, 3 and 4 70 % 0,70 % 10 Advanced economy All sectors described under bucket numbers 5, 6, 7 and 8 50 % 0,50 % 11 Other sector 70 % 0,70 % 12 Large market cap, advanced economy indices 15 % 0,15 % 13 Other indices 25 % 0,25 % ▼M8",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325ap.1"
+    },
+    {
+      "anchor": "art_325ap.2",
+      "heading": "Risk weights for equity risk",
+      "heading_label": null,
+      "node_id": "EU:Article.325ap:p2",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325ap",
+      "source_hash": "sha256:e75ff8c51450747fd72e760583af9c008edfc51c644c9b08a2265b27403286ff",
+      "text": "2. For the purposes of this Article, what constitutes a small and a large market capitalisation shall be specified in the regulatory technical standards referred to in Article 325bd(7).",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325ap.2"
+    },
+    {
+      "anchor": "art_325ap.3",
+      "heading": "Risk weights for equity risk",
+      "heading_label": null,
+      "node_id": "EU:Article.325ap:p3",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325ap",
+      "source_hash": "sha256:fe6d0ee98c65da2dfda3b5f2337f9bc8d15e7abb154f6a6d8c8bb6a2fe8b75a8",
+      "text": "3. For the purposes of this Article, EBA shall develop draft regulatory technical standards to specify what constitutes an emerging market and to specify what constitutes an advanced economy.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325ap.3"
+    },
+    {
+      "anchor": "art_325ap.4",
+      "heading": "Risk weights for equity risk",
+      "heading_label": null,
+      "node_id": "EU:Article.325ap:p4",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325ap",
+      "source_hash": "sha256:d940673d7a23b2fcdac274a684dbc4d53905f49800b798fbabe0a8168bbcc576",
+      "text": "EBA shall submit those draft regulatory technical standards to the Commission by 28 June 2021.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325ap.4"
+    }
+  ],
+  "limits": {
+    "expansion_rank_limit": 3,
+    "max_alignment_rows": 60,
+    "max_nodes_per_side": 30
+  },
+  "us2026_nodes": [
+    {
+      "anchor": "§__.206",
+      "heading": "Sensitivities-Based Capital Requirement",
+      "heading_label": "§__.206",
+      "node_id": "US_NPR_2026:§__.206",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:a586f885edbd53c14876547c9d8f28ad7ee54bcaf438f6ddb722b6e2e15918bd",
+      "text": "§__.206 Sensitivities-Based Capital Requirement",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#__-206"
+    },
+    {
+      "anchor": "§__.207",
+      "heading": "Sensitivities-Based Capital Requirement: Calculation of Delta Sensitivities, Vega Sensitivities and Curvature Scenarios",
+      "heading_label": "§__.207",
+      "node_id": "US_NPR_2026:§__.207",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:f14278158004d05712bed16009fb6c61112d5c54649bf1838256900f65751f06",
+      "text": "§__.207 Sensitivities-Based Capital Requirement: Calculation of Delta Sensitivities, Vega Sensitivities and Curvature Scenarios",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#__-207"
+    },
+    {
+      "anchor": "§__.208",
+      "heading": "Sensitivities-Based Capital Requirement: Risk Factor Definitions",
+      "heading_label": "§__.208",
+      "node_id": "US_NPR_2026:§__.208",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:23fb572032c91f95c367bf5ccf810bbfb4065785c19d7ec5fc87473d2b71fb39",
+      "text": "§__.208 Sensitivities-Based Capital Requirement: Risk Factor Definitions",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#__-208"
+    },
+    {
+      "anchor": "§__.209",
+      "heading": "Sensitivities-Based Method: Definitions of Buckets, Risk Weights and Correlation Parameters",
+      "heading_label": "§__.209",
+      "node_id": "US_NPR_2026:§__.209",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:8c0c5d6cc21a23ebc14c8e2cebf6b4c66070a8b09d8319ca0b53cc40302e6398",
+      "text": "§__.209 Sensitivities-Based Method: Definitions of Buckets, Risk Weights and Correlation Parameters",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#__-209"
+    },
+    {
+      "anchor": "EP27MR26.166",
+      "heading": "Sensitivities-Based Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.206:formula1",
+      "node_kind": "formula",
+      "parent_node_id": "US_NPR_2026:§__.206",
+      "source_hash": "sha256:b869ee128766c09e6372cdc0bb8dc0b1917a7882f69c20b9b551d5e7606ab866",
+      "text": "",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#__-206"
+    },
+    {
+      "anchor": "EP27MR26.167",
+      "heading": "Sensitivities-Based Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.206:formula2",
+      "node_kind": "formula",
+      "parent_node_id": "US_NPR_2026:§__.206",
+      "source_hash": "sha256:6794eaa9bd6923245563d01f9a234feda7caa3006943bd3918d4c3f1f51bcf8b",
+      "text": "",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#__-206"
+    },
+    {
+      "anchor": "EP27MR26.324",
+      "heading": "Sensitivities-Based Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.206:formula3",
+      "node_kind": "formula",
+      "parent_node_id": "US_NPR_2026:§__.206",
+      "source_hash": "sha256:d2fb14ff1a3f8b0190c6b74d7690c859807ad7f7b33c4f8954a3227b51bd71cc",
+      "text": "",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#__-206"
+    },
+    {
+      "anchor": "EP27MR26.168",
+      "heading": "Sensitivities-Based Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.206:formula4",
+      "node_kind": "formula",
+      "parent_node_id": "US_NPR_2026:§__.206",
+      "source_hash": "sha256:c49fe6cdb706f5d8c1e776f9b1041a1043ad0192bdca36f151963f4979a0ff71",
+      "text": "",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#__-206"
+    },
+    {
+      "anchor": "EP27MR26.169",
+      "heading": "Sensitivities-Based Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.206:formula5",
+      "node_kind": "formula",
+      "parent_node_id": "US_NPR_2026:§__.206",
+      "source_hash": "sha256:b9efcfce3bc1327f83d38855d3b8213485211c47683be430bd3f28837e6d0ec9",
+      "text": "",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#__-206"
+    },
+    {
+      "anchor": "EP27MR26.170",
+      "heading": "Sensitivities-Based Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.206:formula6",
+      "node_kind": "formula",
+      "parent_node_id": "US_NPR_2026:§__.206",
+      "source_hash": "sha256:c96fc3d637e84a0c09fa213fcd5209214ee15afafc8ec49ee652ac5e304e1d9c",
+      "text": "",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#__-206"
+    },
+    {
+      "anchor": "EP27MR26.171",
+      "heading": "Sensitivities-Based Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.206:formula7",
+      "node_kind": "formula",
+      "parent_node_id": "US_NPR_2026:§__.206",
+      "source_hash": "sha256:4acbb39b1b3695c0b03a6c9c93ad5e2d0e037d1c5b3446a6a841640769ba9d28",
+      "text": "",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#__-206"
+    },
+    {
+      "anchor": "EP27MR26.172",
+      "heading": "Sensitivities-Based Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.206:formula8",
+      "node_kind": "formula",
+      "parent_node_id": "US_NPR_2026:§__.206",
+      "source_hash": "sha256:7f7af8fbf758cb47a0d0ba144f8e0f270e427495f34f227295a2481bc852985b",
+      "text": "",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#__-206"
+    },
+    {
+      "anchor": "EP27MR26.325",
+      "heading": "Sensitivities-Based Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.206:formula9",
+      "node_kind": "formula",
+      "parent_node_id": "US_NPR_2026:§__.206",
+      "source_hash": "sha256:7eae15aaae0d59d9ed20ee287a70a4149d10644b808bb733e7e303e7e5d617d5",
+      "text": "",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#__-206"
+    },
+    {
+      "anchor": "p-3646",
+      "heading": "Sensitivities-Based Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.206:p1",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.206",
+      "source_hash": "sha256:5a46119c23d103a834f6d84a4566cee01c14ab37a0e8a232ebf79537186a8ee4",
+      "text": "(a) Overview of the calculation. A [BANKING ORGANIZATION] must follow the steps below to calculate the sensitivities-based capital requirement:",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3646"
+    },
+    {
+      "anchor": "p-3655",
+      "heading": "Sensitivities-Based Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.206:p10",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.206",
+      "source_hash": "sha256:c49200fa6e6f18b3229bb843f7581b6e553f0097f4f9a844e35c40c28ddc33ec",
+      "text": "(2) For each market risk covered position, a [BANKING ORGANIZATION] must identify all of the relevant risk factors as described in § __.208 for which it will calculate sensitivities for delta risk and vega risk as described in § __.207 and curvature scenarios for curvature risk as described in both paragraph (d) of this section and in § __.207. A [BANKING ORGANIZATION] must also identify the corresponding buckets related to these risk factors as described in § __.209.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3655"
+    },
+    {
+      "anchor": "p-3656",
+      "heading": "Sensitivities-Based Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.206:p11",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.206",
+      "source_hash": "sha256:413cc58d50637d1a39fb0743b211181ba033cc219234f4cad2f8e090324c5382",
+      "text": "(3) To calculate risk-weighted sensitivities a [BANKING ORGANIZATION] must aggregate the delta sensitivities and vega sensitivities, respectively, for each risk factor across all market risk covered positions and apply the corresponding risk weights as described in § __.209(b) and (c). To calculate the net curvature risk position, a [BANKING ORGANIZATION] must aggregate the incremental loss beyond the delta capital requirement by applying an upward and downward shock to each risk factor in accordance with paragraph (d)(1) of this section.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3656"
+    },
+    {
+      "anchor": "p-3657",
+      "heading": "Sensitivities-Based Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.206:p12",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.206",
+      "source_hash": "sha256:968f9d1fb269303647858c7b94fbbd218c2fa0bf72dc4a019e93f2bdb2a4c402",
+      "text": "(4) For each bucket, a [BANKING ORGANIZATION] must calculate a bucket-level risk position separately for delta risk and vega risk by aggregating the risk-weighted sensitivities across risk factors with common characteristics as described in paragraphs (b)(2) and (c)(2) of this section. Similarly, for curvature risk, a [BANKING ORGANIZATION] must calculate a bucket-level risk position for each bucket by aggregating the net curvature risk positions within each bucket as described in paragraph (d)(2) of this section.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3657"
+    },
+    {
+      "anchor": "p-3658",
+      "heading": "Sensitivities-Based Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.206:p13",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.206",
+      "source_hash": "sha256:9dd7346bb8b9dd9be02c259b668160f70ead7e4a8d76bd56589ccf7b940c8a8b",
+      "text": "(5) To calculate the risk class-level capital requirement a [BANKING ORGANIZATION] must aggregate the bucket-level risk positions for each risk class for delta risk, vega risk, and curvature risk (separately) under three correlation scenarios in accordance with paragraphs (b)(3), (c)(3), and (d)(3) of this section. For each risk class, the risk class-level capital requirement is the sum of the delta capital requirement, the vega capital requirement and the curvature capital requirement for the respective correlation scenario.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3658"
+    },
+    {
+      "anchor": "p-3659",
+      "heading": "Sensitivities-Based Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.206:p14",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.206",
+      "source_hash": "sha256:97bd2b9b65e29fc0248bd7c1524b8f2f5aa96dca053d16a4a8b87f412756e65c",
+      "text": "(i) The delta capital requirement is described in paragraph (b) of this section.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3659"
+    },
+    {
+      "anchor": "p-3660",
+      "heading": "Sensitivities-Based Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.206:p15",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.206",
+      "source_hash": "sha256:32e2802db67677d22de6e2cb7da838b12bf14c331cab2f1b0203e9c2cc585afd",
+      "text": "(ii) The vega capital requirement is described in paragraph (c) of this section.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3660"
+    },
+    {
+      "anchor": "p-3661",
+      "heading": "Sensitivities-Based Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.206:p16",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.206",
+      "source_hash": "sha256:eb56480dc71738013e5335f77b2cdc0e7ca1e2c7528c0aef34b341d1fa34d889",
+      "text": "(iii) The curvature capital requirement is described in paragraph (d) of this section.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3661"
+    },
+    {
+      "anchor": "p-3662",
+      "heading": "Sensitivities-Based Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.206:p17",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.206",
+      "source_hash": "sha256:9cf1dd433126c45525e1d0cdf3d0385f8270ab7fc53c167537fb1013bb0229f6",
+      "text": "(iv) The correlation scenarios are provided in paragraph (e) of this section and § __.209.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3662"
+    },
+    {
+      "anchor": "p-3663",
+      "heading": "Sensitivities-Based Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.206:p18",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.206",
+      "source_hash": "sha256:b99c0dc2500a98180ce32f046accd6c9309f357cea4b09834f6ca4423fc01a41",
+      "text": "(6) To calculate the sensitivities-based capital requirement, a [BANKING ORGANIZATION] must sum the risk class-level capital requirements for each risk class under each correlation scenario. The sensitivities-based capital requirement equals the largest capital requirement produced under the three correlation scenarios.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3663"
+    },
+    {
+      "anchor": "p-3664",
+      "heading": "Sensitivities-Based Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.206:p19",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.206",
+      "source_hash": "sha256:5d45ae7c1e5a43ecf666d3ef079fc7743ebb425b735ee4921448c4c15e2e113d",
+      "text": "(b) Delta capital requirement. For each risk class, a [BANKING ORGANIZATION] must calculate the delta capital requirement for all of its market risk covered positions, except for market risk covered positions whose value at any point in time exclusively depends on an exotic exposure. To calculate the delta capital requirement, for each risk class, a [BANKING ORGANIZATION] must calculate its market risk covered positions' delta sensitivities in accordance with § __.207 to the relevant risk factors specified in § __.208, multiply the sensitivities by the corresponding risk weights specified in paragraph § __.209(b), and aggregate the resulting risk-weighted delta sensitivities in accordance with the following:",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3664"
+    },
+    {
+      "anchor": "p-3647",
+      "heading": "Sensitivities-Based Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.206:p2",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.206",
+      "source_hash": "sha256:55f41bfb406697e7d85cb89015cd36a9c657897d91fa8eedeb4e0c4091a8dbd6",
+      "text": "(1) The [BANKING ORGANIZATION] must identify the market risks in each of its portfolios of market risk covered positions and include the relevant risk classes in its calculation of the sensitivities-based capital requirement. The risk classes are:",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3647"
+    },
+    {
+      "anchor": "p-3665",
+      "heading": "Sensitivities-Based Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.206:p20",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.206",
+      "source_hash": "sha256:d7abb304c7cf26463e5375aa31d7ae6edd5a5109e6b5fb25335451dc0fd5de03",
+      "text": "(1) Weighted sensitivity calculation. For each risk factor, a [BANKING ORGANIZATION] must calculate the delta sensitivity as described in § __.207. A [BANKING ORGANIZATION] must net the delta sensitivities of a risk factor k , irrespective of the market risk covered positions from which they derive, to produce a net delta sensitivity, s k , across all market risk covered positions. The risk-weighted delta sensitivity, WS k , equals the product of the net sensitivity, s k , and the corresponding risk weight specified in paragraph § __.209(b).",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3665"
+    },
+    {
+      "anchor": "p-3666",
+      "heading": "Sensitivities-Based Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.206:p21",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.206",
+      "source_hash": "sha256:e00a0d4d8aab5d3ed719fff847c7f93c6a0af36a519d43191f28a78ce0f69dc7",
+      "text": "(2) Within bucket aggregation. For each bucket, b , specified in paragraph § __.209(b), a [BANKING ORGANIZATION] must calculate the delta bucket-level risk position, K b , by aggregating the risk-weighted delta sensitivities of all risk factors that are within the same bucket, using the correlation parameter ρ kl as specified in §§ __.206(e) and __.209(b), as follows:",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3666"
+    },
+    {
+      "anchor": "p-3667",
+      "heading": "Sensitivities-Based Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.206:p22",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.206",
+      "source_hash": "sha256:f20a5ba8a6f65e1aebf2a1a8805a370279d15183b2a8079e1c7071c9d682cb41",
+      "text": "(3) Across bucket aggregation. A [BANKING ORGANIZATION] must calculate the delta capital requirement for each risk class by aggregating the delta bucket-level risk positions across all of the buckets within the risk class, using the cross-bucket correlation parameter g bc as specified in §§ __.206(e) and __.209(b), as follows:",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3667"
+    },
+    {
+      "anchor": "p-3672",
+      "heading": "Sensitivities-Based Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.206:p23",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.206",
+      "source_hash": "sha256:23d7c01a4b6471699818762ec2bf88de353e053dddbe0a4f3c305b7472bc1d92",
+      "text": "(A) S b = max ( min (Σ k WS k K b ),− K b ) for all risk factors in bucket b ; and",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3672"
+    },
+    {
+      "anchor": "p-3673",
+      "heading": "Sensitivities-Based Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.206:p24",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.206",
+      "source_hash": "sha256:fff6a4294dfdf5c5f56d3a831c26008465fc160e7c962a250e0724064095958c",
+      "text": "(B) S c = max ( min (Σ k WS k K c ),− K c ) for all risk factors in bucket c .",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3673"
+    }
+  ]
+}

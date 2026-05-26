@@ -1,0 +1,22 @@
+[project]
+name = "query-layer"
+version = "0.1.0"
+description = "User-facing query and reporting layer over generated FRTB data"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.uv.build-backend]
+module-name = "query_layer"
+module-root = "src"
+
+[build-system]
+requires = ["uv_build>=0.11.2,<0.12.0"]
+build-backend = "uv_build"

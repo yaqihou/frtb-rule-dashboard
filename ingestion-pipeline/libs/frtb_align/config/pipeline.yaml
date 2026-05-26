@@ -1,0 +1,45 @@
+paths:
+  reference_dir: ingestion-pipeline/libs/frtb_align/reference
+  parsed_dir: data/parsed
+  enriched_dir: data/enriched
+  alignments_dir: data/alignments
+  dictionary_dir: data/dictionary
+  reports_dir: reports
+
+# NOTE: This package is intentionally lexical and hardcoded only.
+# It does not call any LLM and has no prompt or model configuration.
+# LLM-powered polish is performed by an OpenCode agent outside this package,
+# writing side-car artifacts under data/enriched/<DOC>/semantic_enrichment.jsonl.
+
+bcbs:
+  doc_id: BCBS
+  source_file: ingestion-pipeline/libs/frtb_align/reference/BCBS/MAR - Calculation of RWA for market risk.html
+  published: "20200327"
+  inforce: "20230101"
+
+us_npr_2023:
+  doc_id: US_NPR_2023
+  source_file: ingestion-pipeline/libs/frtb_align/reference/US-NPR-2023-19200.xml
+  federal_register:
+    year: "2023"
+    month: "09"
+    day: "18"
+    fr_doc_no: "2023-19200"
+    slug: regulatory-capital-rule-large-banking-organizations-and-banking-organizations-with-significant-trading-activity
+
+us_npr_2026:
+  doc_id: US_NPR_2026
+  source_file: ingestion-pipeline/libs/frtb_align/reference/US-NPR-2026/US-NPR-2026-05959.xml
+  html_file: ingestion-pipeline/libs/frtb_align/reference/US-NPR-2026/US-NPR-2026.html
+  html_assets_dir: ingestion-pipeline/libs/frtb_align/reference/US-NPR-2026/US-NPR-2026_files
+  federal_register:
+    year: "2026"
+    month: "03"
+    day: "27"
+    fr_doc_no: "2026-05959"
+    slug: regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with
+
+eu:
+  doc_id: EU
+  source_file: ingestion-pipeline/libs/frtb_align/reference/EU-Rule-575-2013.html
+  celex_id: "02013R0575-20260101"

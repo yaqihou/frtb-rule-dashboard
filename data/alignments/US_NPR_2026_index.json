@@ -1,0 +1,14 @@
+{
+  "anchor_doc_id": "US_NPR_2026",
+  "generated_at": "2026-05-25T22:14:11.992649+00:00",
+  "stage_version": "align.lexical.v1",
+  "targets": {
+    "EU": {
+      "anchors_with_matches": 1012,
+      "candidates_matched": 409,
+      "candidates_total": 648,
+      "candidates_unmatched": 239,
+      "records": 5299
+    }
+  }
+}

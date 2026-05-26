@@ -1,0 +1,1096 @@
+{
+  "alignments_eu_to_us": [
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325a:p3",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.214:p30",
+      "explanation": "related lexical match for UNKNOWN; score=48.817827; overlap=approach.",
+      "hash": "sha256:1704ccca914c4bdeb2eb4abbcf9d577ef68f7c1173f0d8670b7a14f7a1e950b9",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "related",
+      "score": 48.817827,
+      "source_hashes": {
+        "anchor": "sha256:fede11d205845e7bcc041d3b5da21bbc4f441c583e0c2d6bb0b2d784d57d76ce",
+        "candidate": "sha256:1005f94c0f0405bc855fb9979eb0e00ac2b92c639446a8888634edfc199ff1b7"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325aa:p2",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.214:p29",
+      "explanation": "partial lexical match for UNKNOWN; score=48.699008; overlap=one, own.",
+      "hash": "sha256:0859c7ea898d829bd88444ccbe0bb0b13decbd245aa0684d706b0b07c27321a3",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 48.699008,
+      "source_hashes": {
+        "anchor": "sha256:90ccc065090afbae22c9bb7d5f848b5bee7906f318d4f33582e576c8a97b0e2b",
+        "candidate": "sha256:3736f036ac7b6b0969fc257261e5d394520be79c9079d4d6c9297a27453f8053"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325aa",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.214:p29",
+      "explanation": "related lexical match for UNKNOWN; score=48.082996; overlap=own.",
+      "hash": "sha256:3de7b363e6b00267939662bdec9ce25eccd40f805aa47a67df8fa04303eb47d9",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "related",
+      "score": 48.082996,
+      "source_hashes": {
+        "anchor": "sha256:f29870e23229c5657f918b178c4368545f0a6afc72196da2d8bc82d307266f41",
+        "candidate": "sha256:3736f036ac7b6b0969fc257261e5d394520be79c9079d4d6c9297a27453f8053"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325:p7",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.214:p28",
+      "explanation": "partial lexical match for UNKNOWN; score=47.081237; overlap=approaches, price.",
+      "hash": "sha256:0e82351f4324556b1d819b610af89189d9e586b4aeee8cc597e11ea658046c49",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 47.081237,
+      "source_hashes": {
+        "anchor": "sha256:efb50420409fc78b5a1555c5c9a59a4f97cd2c7922fe602b566ec8880bf154cf",
+        "candidate": "sha256:0d7e8c17b50cc562d28e8b5c4a23cfae870a533578b671d153f200c263aebcd3"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325be:p6",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.214:p15",
+      "explanation": "related lexical match for UNKNOWN; score=46.183619; overlap=no high-frequency keyword overlap.",
+      "hash": "sha256:fc519733b30dc3e672b70495f6e6c60d619ddeba809bb04b0d6da2d2fa6e5b57",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "related",
+      "score": 46.183619,
+      "source_hashes": {
+        "anchor": "sha256:2279afd72d36ddce2545ae6d72e92e1c3e7cedb26098fd71a8d867e70f12fcb3",
+        "candidate": "sha256:75ac9923d9dbec601cf4e854bf0c8e66001bcae4ced102736135f587287a9dc2"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325a:p5",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.214:p29",
+      "explanation": "related lexical match for UNKNOWN; score=36.570996; overlap=approach.",
+      "hash": "sha256:4ec813440555eacbe85c742e88a9dae05f550805b069e3b6f0bdff9cbf55101f",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "related",
+      "score": 36.570996,
+      "source_hashes": {
+        "anchor": "sha256:04a5b1cd930f9f57233dc76416a265c89dbbe34ab23eab9eafa635aa9a5a218b",
+        "candidate": "sha256:3736f036ac7b6b0969fc257261e5d394520be79c9079d4d6c9297a27453f8053"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325be:p2",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.214:p11",
+      "explanation": "related lexical match for UNKNOWN; score=35.784321; overlap=no high-frequency keyword overlap.",
+      "hash": "sha256:d85992ffa71436c0173d6b9fae237bf043e55341d600749ea48104e637fcf8e7",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "related",
+      "score": 35.784321,
+      "source_hashes": {
+        "anchor": "sha256:52314a48f395593f8d78549b1b75d0196763b8fd6a844724f3abdd366a2a17e7",
+        "candidate": "sha256:37eb10ae4ad9bef48a2efa05088152e5bcfce640a59ffcc193adb9826d8c3f8b"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.335",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.214:p29",
+      "explanation": "related lexical match for UNKNOWN; score=34.755874; overlap=own.",
+      "hash": "sha256:bf052aedf8bd331f279007d3b35f33d5f0d54208814e686c88907b738062b1e4",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "related",
+      "score": 34.755874,
+      "source_hashes": {
+        "anchor": "sha256:f84edbd2b432a9471844ad52a288765f6b9593395f58990846244909906e45c8",
+        "candidate": "sha256:3736f036ac7b6b0969fc257261e5d394520be79c9079d4d6c9297a27453f8053"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.338",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.214:p29",
+      "explanation": "related lexical match for UNKNOWN; score=34.755874; overlap=own.",
+      "hash": "sha256:0c4f98e3e1d4ef40eeea63042158192401c7e5ce4b1826f6549995ca637005e0",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "related",
+      "score": 34.755874,
+      "source_hashes": {
+        "anchor": "sha256:2205c861a888cf05a4b9f352eeb2f2a0721f058100b728e6e6a36778f2020064",
+        "candidate": "sha256:3736f036ac7b6b0969fc257261e5d394520be79c9079d4d6c9297a27453f8053"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325be:p2",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.214:p1",
+      "explanation": "partial lexical match for UNKNOWN; score=33.198725; overlap=factors, for, purposes.",
+      "hash": "sha256:286a156ce8c75dfba20925cfa68fc84775b0bc7a6f9ad8188b5fb7e1969f9d92",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 33.198725,
+      "source_hashes": {
+        "anchor": "sha256:52314a48f395593f8d78549b1b75d0196763b8fd6a844724f3abdd366a2a17e7",
+        "candidate": "sha256:c5f7780a18eee1b9e7830f3a26f464f6a896f3c9ca8d0bcda638de1d98de6978"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325be:p5",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.214:p2",
+      "explanation": "related lexical match for UNKNOWN; score=21.737964; overlap=factors.",
+      "hash": "sha256:270ef03146a7aa804424263fb5b83be17bafff222959857aaca10c381428c7ce",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "related",
+      "score": 21.737964,
+      "source_hashes": {
+        "anchor": "sha256:3af9005c5db5de428efe8e2299954b897dc13b9377444412740b8c1a11f12f5b",
+        "candidate": "sha256:2a281782affc1b0b0285cdc54de96b036009df9e3db57f1aac74583fec13328c"
+      }
+    }
+  ],
+  "alignments_us_to_eu": [
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.214:p14",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bk:p4",
+      "explanation": "partial lexical match for UNKNOWN; score=42.788193; overlap=market, stress.",
+      "hash": "sha256:4e0abd032845d66aebc2d0f72c1835216ed603a0070c60991a4aef78b79bdb73",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 42.788193,
+      "source_hashes": {
+        "anchor": "sha256:fcbb0106695bd20e35f95f3e6e9a37158881758b929d86f614c64aaae4a64067",
+        "candidate": "sha256:26681a650d07280a742a252eacd19cc4046acbafae322165d431fc6e06bbe1f2"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.214:p12",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325be:p6",
+      "explanation": "related lexical match for UNKNOWN; score=42.18646; overlap=no high-frequency keyword overlap.",
+      "hash": "sha256:9c0b64840ba00fd98ac00e0c767991a9b765407a4cc682e45aad01ad60b5b860",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "related",
+      "score": 42.18646,
+      "source_hashes": {
+        "anchor": "sha256:c334ea482b27c20184530e09bf9e3c2c286308f368a9d325dbcd8afe0a3bdb9b",
+        "candidate": "sha256:2279afd72d36ddce2545ae6d72e92e1c3e7cedb26098fd71a8d867e70f12fcb3"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.214:p12",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325:p7",
+      "explanation": "related lexical match for UNKNOWN; score=41.634379; overlap=price.",
+      "hash": "sha256:13744f94e6ccac9f23fcb4972c6c72096b52f21fd5999f9df5106d209e495328",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "related",
+      "score": 41.634379,
+      "source_hashes": {
+        "anchor": "sha256:c334ea482b27c20184530e09bf9e3c2c286308f368a9d325dbcd8afe0a3bdb9b",
+        "candidate": "sha256:efb50420409fc78b5a1555c5c9a59a4f97cd2c7922fe602b566ec8880bf154cf"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.214:p15",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325be:p6",
+      "explanation": "related lexical match for UNKNOWN; score=40.611998; overlap=no high-frequency keyword overlap.",
+      "hash": "sha256:f6a5e4c447fbd9c0f51ec5d358d0f059c0c035466c8f19624815c548d2bdb40e",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "related",
+      "score": 40.611998,
+      "source_hashes": {
+        "anchor": "sha256:75ac9923d9dbec601cf4e854bf0c8e66001bcae4ced102736135f587287a9dc2",
+        "candidate": "sha256:2279afd72d36ddce2545ae6d72e92e1c3e7cedb26098fd71a8d867e70f12fcb3"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.214:p14",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bk:p1",
+      "explanation": "related lexical match for UNKNOWN; score=34.6033; overlap=stress.",
+      "hash": "sha256:4dc399cd0ecf13543647d59862b4a39f5d90afad2d2cc53b623706609c279eef",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "related",
+      "score": 34.6033,
+      "source_hashes": {
+        "anchor": "sha256:fcbb0106695bd20e35f95f3e6e9a37158881758b929d86f614c64aaae4a64067",
+        "candidate": "sha256:73120f5f5906ba35407860ae904fa20c1819f103697808f2297a75dfe4e38f67"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.214:p15",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325be:p2",
+      "explanation": "related lexical match for UNKNOWN; score=34.164029; overlap=no high-frequency keyword overlap.",
+      "hash": "sha256:a1aa434ce359e89ed2087cbea4606d060889ef01611b5802ecf26094be1e841f",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "related",
+      "score": 34.164029,
+      "source_hashes": {
+        "anchor": "sha256:75ac9923d9dbec601cf4e854bf0c8e66001bcae4ced102736135f587287a9dc2",
+        "candidate": "sha256:52314a48f395593f8d78549b1b75d0196763b8fd6a844724f3abdd366a2a17e7"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.214:p14",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bk:p6",
+      "explanation": "related lexical match for UNKNOWN; score=33.51492; overlap=stress.",
+      "hash": "sha256:5ae3ce958776bcdb49fb1ece0af30ebe9059d433f7b9ee9dcdf0e5005c6b11fa",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "related",
+      "score": 33.51492,
+      "source_hashes": {
+        "anchor": "sha256:fcbb0106695bd20e35f95f3e6e9a37158881758b929d86f614c64aaae4a64067",
+        "candidate": "sha256:896d8aeafe03bee1f580d8041a78c4e03a7d77aa7e9e004f05322b1580026efa"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.214:p2",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bk:p4",
+      "explanation": "partial lexical match for UNKNOWN; score=33.163331; overlap=factor, market.",
+      "hash": "sha256:7c416cd4bb6afb9e88e6893f6cdcbe9b3bfeb70a266bab103b3958b7d9bf0f80",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 33.163331,
+      "source_hashes": {
+        "anchor": "sha256:2a281782affc1b0b0285cdc54de96b036009df9e3db57f1aac74583fec13328c",
+        "candidate": "sha256:26681a650d07280a742a252eacd19cc4046acbafae322165d431fc6e06bbe1f2"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.214:p19",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bk:p4",
+      "explanation": "related lexical match for UNKNOWN; score=25.642574; overlap=factor.",
+      "hash": "sha256:c7a14960919aca53985a44d4a2c1d8e67a74828b497c0082d3fae442cf8912c4",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "related",
+      "score": 25.642574,
+      "source_hashes": {
+        "anchor": "sha256:4db41971942331f1204f60d2b41a9d3cd66135d025a5e97bd14428764f2234d8",
+        "candidate": "sha256:26681a650d07280a742a252eacd19cc4046acbafae322165d431fc6e06bbe1f2"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.214:p17",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bk:p4",
+      "explanation": "related lexical match for UNKNOWN; score=25.336509; overlap=factor.",
+      "hash": "sha256:c9a1324bfb4083dc97a05e7594f6d5bb3745b235f0d89e6036d06b0e7c21a85c",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "related",
+      "score": 25.336509,
+      "source_hashes": {
+        "anchor": "sha256:68a985134fde9c2cd049b29e9240ae06e705fb5744a0b24a148bbd505128c63b",
+        "candidate": "sha256:26681a650d07280a742a252eacd19cc4046acbafae322165d431fc6e06bbe1f2"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.214:p16",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bk:p2",
+      "explanation": "related lexical match for UNKNOWN; score=25.236403; overlap=appropriate.",
+      "hash": "sha256:de8fc7069c5091930118661773557e6e870def5290c5a033c36f9265ee337ad3",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "related",
+      "score": 25.236403,
+      "source_hashes": {
+        "anchor": "sha256:35ad87e175be90b087ca503c0e22c1bcda81ba6a4288c04bb7d39e2a876175b5",
+        "candidate": "sha256:ed18817a2dbae4742395e04a4fec271e605660ebe3d42a9f59efbaaa4f6977e9"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.215",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325aa",
+      "explanation": "related lexical match for UNKNOWN; score=21.553948; overlap=requirement.",
+      "hash": "sha256:80fdb80de5b132141860b577874961e04eeded90cdcca5a37a42e6d194b91f36",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "related",
+      "score": 21.553948,
+      "source_hashes": {
+        "anchor": "sha256:f4d6c2720740a3a3ae35f89f8731b9e03c5c6e0f3e4bdf01576d09fbfca5d7a0",
+        "candidate": "sha256:f29870e23229c5657f918b178c4368545f0a6afc72196da2d8bc82d307266f41"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.215",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.335",
+      "explanation": "related lexical match for UNKNOWN; score=21.369765; overlap=requirement.",
+      "hash": "sha256:16cc1063624cd4ac7d15774b4ee114eb78db2e71d6261ece0e500e17da753886",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "related",
+      "score": 21.369765,
+      "source_hashes": {
+        "anchor": "sha256:f4d6c2720740a3a3ae35f89f8731b9e03c5c6e0f3e4bdf01576d09fbfca5d7a0",
+        "candidate": "sha256:f84edbd2b432a9471844ad52a288765f6b9593395f58990846244909906e45c8"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.215",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.338",
+      "explanation": "related lexical match for UNKNOWN; score=21.369765; overlap=requirement.",
+      "hash": "sha256:72c47a4b68fddde777924668065e6f4f8e4878d844840086c2bf1a4167e12fe5",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "related",
+      "score": 21.369765,
+      "source_hashes": {
+        "anchor": "sha256:f4d6c2720740a3a3ae35f89f8731b9e03c5c6e0f3e4bdf01576d09fbfca5d7a0",
+        "candidate": "sha256:2205c861a888cf05a4b9f352eeb2f2a0721f058100b728e6e6a36778f2020064"
+      }
+    }
+  ],
+  "bundle_hash": "sha256:df74a9d8f1e411a7665438b1efb7210ba20780ed9946e2eb3539512b75f75416",
+  "cluster": {
+    "bcbs_anchor": "MAR33",
+    "cluster_id": "nmrf",
+    "eu_seed_articles": [
+      "Article 325be",
+      "Article 325bk"
+    ],
+    "keywords": [
+      "non-modellable",
+      "modellability",
+      "stress scenario",
+      "NMRF"
+    ],
+    "name": "Non-modellable risk factors (NMRF)",
+    "notes": "Modellability assessment and stress scenario risk measure.",
+    "us2026_seed_sections": [
+      "§__.214",
+      "§__.215"
+    ]
+  },
+  "eu_nodes": [
+    {
+      "anchor": "art_325be",
+      "heading": "Assessment of the modellability of risk factors",
+      "heading_label": "Article 325be",
+      "node_id": "EU:Article.325be",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:8e89c6122d104cf5680ab26de9d4b769423f2b232d5821ebb7b181ddd981f6d4",
+      "text": "Article 325be Assessment of the modellability of risk factors",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325be"
+    },
+    {
+      "anchor": "art_325bk",
+      "heading": "Calculation of stress scenario risk measure",
+      "heading_label": "Article 325bk",
+      "node_id": "EU:Article.325bk",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:a766182c1709c2b300bf5087d3001779ace95294d03d5081ddddddcae2bea9cb",
+      "text": "Article 325bk Calculation of stress scenario risk measure",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325bk"
+    },
+    {
+      "anchor": "art_325be.1",
+      "heading": "Assessment of the modellability of risk factors",
+      "heading_label": null,
+      "node_id": "EU:Article.325be:p1",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325be",
+      "source_hash": "sha256:4163aeea68dcbc16cbd2092b34b42b4f9f7b65fdcd98e32744ccc721f4543693",
+      "text": "1. Institutions shall assess the modellability of all the risk factors of the positions assigned to the trading desks for which they have been granted permission as referred to in Article 325az(2) or are in the process of being granted such permission.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325be.1"
+    },
+    {
+      "anchor": "art_325be.2",
+      "heading": "Assessment of the modellability of risk factors",
+      "heading_label": null,
+      "node_id": "EU:Article.325be:p2",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325be",
+      "source_hash": "sha256:52314a48f395593f8d78549b1b75d0196763b8fd6a844724f3abdd366a2a17e7",
+      "text": "For the purposes of the assessment referred to in first subparagraph, competent authorities may allow institutions to use market data provided by third-party vendors.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325be.2"
+    },
+    {
+      "anchor": "art_325be.3",
+      "heading": "Assessment of the modellability of risk factors",
+      "heading_label": null,
+      "node_id": "EU:Article.325be:p3",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325be",
+      "source_hash": "sha256:82b7fcd66b1f75b4fa28ff80f57e637d413113f6e5126e500ffc7131452262ab",
+      "text": "1a. Competent authorities may require an institution to consider not modellable a risk factor that has been assessed as modellable by the institution in accordance with paragraph 1 of this Article, where the data inputs used to determine the scenarios of future shocks applied to the risk factor do not meet, to the satisfaction of the competent authorities, the requirements referred to in Article 325bc(6).",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325be.3"
+    },
+    {
+      "anchor": "art_325be.4",
+      "heading": "Assessment of the modellability of risk factors",
+      "heading_label": null,
+      "node_id": "EU:Article.325be:p4",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325be",
+      "source_hash": "sha256:ab1366ed526ee5ec5e26578969ee25fdc2a6831dd942a0628a2469db645635bb",
+      "text": "2. As part of the assessment referred to in paragraph 1 of this Article, institutions shall calculate the own funds requirements for market risk in accordance with Article 325bk for those risk factors that are not modellable.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325be.4"
+    },
+    {
+      "anchor": "art_325be.5",
+      "heading": "Assessment of the modellability of risk factors",
+      "heading_label": null,
+      "node_id": "EU:Article.325be:p5",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325be",
+      "source_hash": "sha256:3af9005c5db5de428efe8e2299954b897dc13b9377444412740b8c1a11f12f5b",
+      "text": "2a. In extraordinary circumstances, occurring during periods of significant reduction in certain trading activities across financial markets, competent authorities may allow institutions using the approach set out in this Chapter to consider as modellable risk factors that have been assessed as not modellable by those institutions in accordance with paragraph 1, provided that the following conditions are met: (a) the risk factors subject to the treatment correspond to the trading activities which are significantly reduced across financial markets; (b) the treatment is applied temporarily, and for not more than six months within one financial year; (c) the treatment does not significantly reduce the total own funds requirements for market risk of the institutions applying it; (d) competent authorities immediately notify EBA of any decision to allow institutions to apply the approach set out in this Chapter to consider as modellable risk factors that have been assessed as non-modellable, as well as of the trading activities concerned, and substantiate that decision.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325be.5"
+    },
+    {
+      "anchor": "art_325be.6",
+      "heading": "Assessment of the modellability of risk factors",
+      "heading_label": null,
+      "node_id": "EU:Article.325be:p6",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325be",
+      "source_hash": "sha256:2279afd72d36ddce2545ae6d72e92e1c3e7cedb26098fd71a8d867e70f12fcb3",
+      "text": "3. EBA shall develop draft regulatory technical standards to specify the criteria to assess the modellability of risk factors in accordance with paragraph 1, including where market data provided by third-party vendors are used, and the frequency of that assessment.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325be.6"
+    },
+    {
+      "anchor": "art_325be.7",
+      "heading": "Assessment of the modellability of risk factors",
+      "heading_label": null,
+      "node_id": "EU:Article.325be:p7",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325be",
+      "source_hash": "sha256:bfb2bddd9f88ccfca2574f2334d0a8f5d8df7b307d8cf55a27825584bbce5078",
+      "text": "EBA shall submit those draft regulatory technical standards to the Commission by 10 July 2025.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325be.7"
+    },
+    {
+      "anchor": "art_325be.8",
+      "heading": "Assessment of the modellability of risk factors",
+      "heading_label": null,
+      "node_id": "EU:Article.325be:p8",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325be",
+      "source_hash": "sha256:777d9d6b3a4d715450b4a7dba64127b701dc87cd7cb97d0cfbb985d77719c13d",
+      "text": "Power is delegated to the Commission to supplement this Regulation by adopting the regulatory technical standards referred to in the first subparagraph of this paragraph in accordance with Articles 10 to 14 of Regulation (EU) No 1093/2010.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325be.8"
+    },
+    {
+      "anchor": "art_325bk.1",
+      "heading": "Calculation of stress scenario risk measure",
+      "heading_label": null,
+      "node_id": "EU:Article.325bk:p1",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325bk",
+      "source_hash": "sha256:73120f5f5906ba35407860ae904fa20c1819f103697808f2297a75dfe4e38f67",
+      "text": "1. The ‘stress scenario risk measure’ of a given non-modellable risk factor means the loss that is incurred in all trading book positions or non-trading book positions that are subject to foreign exchange or commodity risk of the portfolio which includes that non-modellable risk factor when an extreme scenario of future shock is applied to that risk factor.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325bk.1"
+    },
+    {
+      "anchor": "art_325bk.2",
+      "heading": "Calculation of stress scenario risk measure",
+      "heading_label": null,
+      "node_id": "EU:Article.325bk:p2",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325bk",
+      "source_hash": "sha256:ed18817a2dbae4742395e04a4fec271e605660ebe3d42a9f59efbaaa4f6977e9",
+      "text": "2. Institutions shall develop appropriate extreme scenarios of future shock for all non-modellable risk factors, to the satisfaction of their competent authorities.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325bk.2"
+    },
+    {
+      "anchor": "art_325bk.3",
+      "heading": "Calculation of stress scenario risk measure",
+      "heading_label": null,
+      "node_id": "EU:Article.325bk:p3",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325bk",
+      "source_hash": "sha256:c1f310ff694834710eeb3818cbd88bbc411bdddcbb764549869d7b3cb2697034",
+      "text": "3. EBA shall develop draft regulatory technical standards to specify: (a) how institutions are to develop extreme scenarios of future shock applicable to non-modellable risk factors and how they are to apply those extreme scenarios of future shock to those risk factors; (b) a regulatory extreme scenario of future shock for each broad sub-category of risk factors listed in Table 2 of Article 325bd, which institutions may use when they are unable to develop an extreme scenario of future shock in accordance with point (a) of this subparagraph, or which competent authorities may require that institution apply if those authorities are not satisfied with the extreme scenario of future shock developed by the institution; (c) the circumstances under which institutions may calculate a stress scenario risk measure for more than one non-modellable risk factor; (d) how institutions are to aggregate the stress scenario risk measures of all non-modellable risk factors included in their trading book positions and non-trading book positions that are subject to foreign exchange risk or commodity risk.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325bk.3"
+    },
+    {
+      "anchor": "art_325bk.4",
+      "heading": "Calculation of stress scenario risk measure",
+      "heading_label": null,
+      "node_id": "EU:Article.325bk:p4",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325bk",
+      "source_hash": "sha256:26681a650d07280a742a252eacd19cc4046acbafae322165d431fc6e06bbe1f2",
+      "text": "In developing those draft regulatory technical standards, EBA shall take into consideration the requirement that the level of own funds requirements for market risk of a non-modellable risk factor as set out in this Article shall be as high as the level of own funds requirements for market risk that would have been calculated under this Chapter if that risk factor were modellable.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325bk.4"
+    },
+    {
+      "anchor": "art_325bk.5",
+      "heading": "Calculation of stress scenario risk measure",
+      "heading_label": null,
+      "node_id": "EU:Article.325bk:p5",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325bk",
+      "source_hash": "sha256:4dc0910d6d03692b2bc30e03e5f5213cf6ef84acd4f5f79b9dd6586ce9651fff",
+      "text": "EBA shall submit those draft regulatory technical standards to the Commission by 28 September 2020.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325bk.5"
+    },
+    {
+      "anchor": "art_325bk.6",
+      "heading": "Calculation of stress scenario risk measure",
+      "heading_label": null,
+      "node_id": "EU:Article.325bk:p6",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325bk",
+      "source_hash": "sha256:896d8aeafe03bee1f580d8041a78c4e03a7d77aa7e9e004f05322b1580026efa",
+      "text": "Power is delegated to the Commission to supplement this Regulation by adopting the regulatory technical standards referred to in the first subparagraph in accordance with Articles 10 to 14 of Regulation (EU) No 1093/2010.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325bk.6"
+    },
+    {
+      "anchor": "art_325a",
+      "heading": "Conditions for using the simplified standardised approach",
+      "heading_label": "Article 325a",
+      "node_id": "EU:Article.325a",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:ef8350595e3379bc916e7203e46b45d5a9149db576475b2de79e311b26801689",
+      "text": "Article 325a Conditions for using the simplified standardised approach",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325a"
+    },
+    {
+      "anchor": "art_325aa",
+      "heading": "Calculation of the own funds requirement for the default risk for securitisations",
+      "heading_label": "Article 325aa",
+      "node_id": "EU:Article.325aa",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:f29870e23229c5657f918b178c4368545f0a6afc72196da2d8bc82d307266f41",
+      "text": "Article 325aa Calculation of the own funds requirement for the default risk for securitisations",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325aa"
+    },
+    {
+      "anchor": "art_325bb",
+      "heading": "Expected shortfall risk measure",
+      "heading_label": "Article 325bb",
+      "node_id": "EU:Article.325bb",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:2e0145a6d18e4ba63d25dbb9abfe4e5baf7a5cf640e7d75945210e8de8b5dda6",
+      "text": "Article 325bb Expected shortfall risk measure",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325bb"
+    },
+    {
+      "anchor": "art_325bc",
+      "heading": "Partial expected shortfall calculations",
+      "heading_label": "Article 325bc",
+      "node_id": "EU:Article.325bc",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:f3a47f837465eedad571d70abd8939c1622f34142e62aeb9b0b34e25ec9b37c7",
+      "text": "Article 325bc Partial expected shortfall calculations",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325bc"
+    },
+    {
+      "anchor": "art_325bd",
+      "heading": "Liquidity horizons",
+      "heading_label": "Article 325bd",
+      "node_id": "EU:Article.325bd",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:56c59334575413575987c17ebc5e54402ae3874cf820a5d357a9e2fc76801297",
+      "text": "Article 325bd Liquidity horizons",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325bd"
+    },
+    {
+      "anchor": "art_325bg",
+      "heading": "Profit and loss attribution requirement",
+      "heading_label": "Article 325bg",
+      "node_id": "EU:Article.325bg",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:4af1b7068838e91e377ae4296110432268e65eaf9b0d679deb9d2434e9059c2c",
+      "text": "Article 325bg Profit and loss attribution requirement",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325bg"
+    },
+    {
+      "anchor": "art_335",
+      "heading": "Cap on the own funds requirement for a net position",
+      "heading_label": "Article 335",
+      "node_id": "EU:Article.335",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:f84edbd2b432a9471844ad52a288765f6b9593395f58990846244909906e45c8",
+      "text": "Article 335 Cap on the own funds requirement for a net position",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_335"
+    },
+    {
+      "anchor": "art_338",
+      "heading": "Own funds requirement for the correlation trading portfolio",
+      "heading_label": "Article 338",
+      "node_id": "EU:Article.338",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:2205c861a888cf05a4b9f352eeb2f2a0721f058100b728e6e6a36778f2020064",
+      "text": "Article 338 Own funds requirement for the correlation trading portfolio",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_338"
+    },
+    {
+      "anchor": "art_325.7",
+      "heading": "Approaches for calculating the own funds requirements for market risk",
+      "heading_label": null,
+      "node_id": "EU:Article.325:p7",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325",
+      "source_hash": "sha256:efb50420409fc78b5a1555c5c9a59a4f97cd2c7922fe602b566ec8880bf154cf",
+      "text": "A two-way market is considered to exist where there are independent bona fide offers to buy and sell, so that a price that is reasonably related to the last sales price or current bona fide competitive bid and offer quotations can be determined within one day and settled at that price within a relatively short time conforming to trade custom.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325.7"
+    },
+    {
+      "anchor": "art_325a.1",
+      "heading": "Conditions for using the simplified standardised approach",
+      "heading_label": null,
+      "node_id": "EU:Article.325a:p1",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325a",
+      "source_hash": "sha256:2865285f8a140dd340e080868617cb485ab36f1346cd7b311a574466f91d97e4",
+      "text": "1. ►M17 An institution may calculate the own funds requirements for market risk by using the simplified standardised approach referred to in Article 325(1), point (c), provided that the size of the institution’s on- and off-balance-sheet business that is subject to market risk is equal to or less than each of the following thresholds, on the basis of an assessment carried out on a monthly basis using data as of the last day of the month: ◄ (a) 10 % of the institution's total assets; (b) EUR 500 million.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325a.1"
+    },
+    {
+      "anchor": "art_325a.3",
+      "heading": "Conditions for using the simplified standardised approach",
+      "heading_label": null,
+      "node_id": "EU:Article.325a:p3",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325a",
+      "source_hash": "sha256:fede11d205845e7bcc041d3b5da21bbc4f441c583e0c2d6bb0b2d784d57d76ce",
+      "text": "For the purposes of the first subparagraph, the meaning of long and short positions is the same as the meaning set out in Article 94(3).",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325a.3"
+    },
+    {
+      "anchor": "art_325a.5",
+      "heading": "Conditions for using the simplified standardised approach",
+      "heading_label": null,
+      "node_id": "EU:Article.325a:p5",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325a",
+      "source_hash": "sha256:04a5b1cd930f9f57233dc76416a265c89dbbe34ab23eab9eafa635aa9a5a218b",
+      "text": "3. Institutions shall notify the competent authorities when they calculate, or cease to calculate, their own funds requirements for market risk in accordance with this Article.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325a.5"
+    },
+    {
+      "anchor": "art_325aa.2",
+      "heading": "Calculation of the own funds requirement for the default risk for securitisations",
+      "heading_label": null,
+      "node_id": "EU:Article.325aa:p2",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325aa",
+      "source_hash": "sha256:90ccc065090afbae22c9bb7d5f848b5bee7906f318d4f33582e576c8a97b0e2b",
+      "text": "2. A maturity of one year shall be applied to all tranches, where risk weights are calculated in accordance with the SEC-IRBA and SEC-ERBA.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325aa.2"
+    },
+    {
+      "anchor": "art_325aa.6",
+      "heading": "Calculation of the own funds requirement for the default risk for securitisations",
+      "heading_label": null,
+      "node_id": "EU:Article.325aa:p6",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325aa",
+      "source_hash": "sha256:4d248b7e997b45ad6bf181e0b655665c8f2ff2a59519351407ffc850a7ea375d",
+      "text": "5. In order to assign a securitisation exposure to a bucket, institutions shall rely on a classification commonly used in the market. Institutions shall assign each securitisation exposure to only one of the buckets referred to in paragraph 4. Any securitisation exposure that an institution cannot assign to a bucket for an asset class or region shall be assigned to the asset class ‘other retail’ or ‘other wholesale’ or to the region ‘rest of the world’, respectively.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325aa.6"
+    }
+  ],
+  "limits": {
+    "expansion_rank_limit": 3,
+    "max_alignment_rows": 60,
+    "max_nodes_per_side": 30
+  },
+  "us2026_nodes": [
+    {
+      "anchor": "§__.214",
+      "heading": "Risk Factor Identification",
+      "heading_label": "§__.214",
+      "node_id": "US_NPR_2026:§__.214",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:bcae0b1ecce072bf5d087d31a01b8ad386864a094099907061206da6a842f46f",
+      "text": "§__.214 Risk Factor Identification",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#__-214"
+    },
+    {
+      "anchor": "§__.215",
+      "heading": "The Models-Based Non-Default Capital Requirement",
+      "heading_label": "§__.215",
+      "node_id": "US_NPR_2026:§__.215",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:f4d6c2720740a3a3ae35f89f8731b9e03c5c6e0f3e4bdf01576d09fbfca5d7a0",
+      "text": "§__.215 The Models-Based Non-Default Capital Requirement",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#__-215"
+    },
+    {
+      "anchor": "EP27MR26.220",
+      "heading": "Risk Factor Identification",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.214:formula1",
+      "node_kind": "formula",
+      "parent_node_id": "US_NPR_2026:§__.214",
+      "source_hash": "sha256:0bc4a752bf436cc9edc5b0f48058fb7f9a0964585b263ba5841be6461e13091b",
+      "text": "",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#__-214"
+    },
+    {
+      "anchor": "p-4123",
+      "heading": "Risk Factor Identification",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.214:p1",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.214",
+      "source_hash": "sha256:c5f7780a18eee1b9e7830f3a26f464f6a896f3c9ca8d0bcda638de1d98de6978",
+      "text": "(a) Identification of risk factors. A [BANKING ORGANIZATION] must identify an appropriate set of risk factors to be used for purposes of calculating the internally modelled capital calculation, IMCC , and the stressed expected shortfall, SES , subject to the requirements below:",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4123"
+    },
+    {
+      "anchor": "p-4132",
+      "heading": "Risk Factor Identification",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.214:p10",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.214",
+      "source_hash": "sha256:414aaa34009e7997b8aa238f97e86b52e4a05e3870b1d0e96cf4f313f9712a4a",
+      "text": "(i) The data must allow the internal models used to calculate the ES-based measure to capture both idiosyncratic risk and systematic risk, if applicable.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4132"
+    },
+    {
+      "anchor": "p-4133",
+      "heading": "Risk Factor Identification",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.214:p11",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.214",
+      "source_hash": "sha256:37eb10ae4ad9bef48a2efa05088152e5bcfce640a59ffcc193adb9826d8c3f8b",
+      "text": "(ii) The data must allow the internal models used to calculate the ES-based measure to reflect volatility and correlation of risk factors of market risk covered positions.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4133"
+    },
+    {
+      "anchor": "p-4134",
+      "heading": "Risk Factor Identification",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.214:p12",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.214",
+      "source_hash": "sha256:c334ea482b27c20184530e09bf9e3c2c286308f368a9d325dbcd8afe0a3bdb9b",
+      "text": "(iii) The data must be reflective of prices observed or quoted in the market. Where data used are not derived from real price observations, the [BANKING ORGANIZATION] must be able to demonstrate that the data used are reasonably representative of real price observations.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4134"
+    },
+    {
+      "anchor": "p-4135",
+      "heading": "Risk Factor Identification",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.214:p13",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.214",
+      "source_hash": "sha256:3bf84153750aaf107d92a09768fee5978eb213152744da7973160430902cef72",
+      "text": "(iv) The data must be updated at a sufficient frequency to adequately reflect the performance of the risk factor, and at a minimum on a weekly basis. Where the [BANKING ORGANIZATION] uses regressions to estimate risk factor parameters, these must be re-estimated on a regular basis. The [BANKING ORGANIZATION] must have clear policies and procedures for backfilling and gap-filling missing data and for updating the sources of data used.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4135"
+    },
+    {
+      "anchor": "p-4136",
+      "heading": "Risk Factor Identification",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.214:p14",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.214",
+      "source_hash": "sha256:fcbb0106695bd20e35f95f3e6e9a37158881758b929d86f614c64aaae4a64067",
+      "text": "(v) The data to determine the liquidity horizon-adjusted ES-based measure must be reflective of market prices observed or quoted in the period of stress specified in § __.215(b)(5). The data should be sourced directly from the historical period whenever possible. The [BANKING ORGANIZATION] must empirically justify any instances where the market prices used in the period of stress are different from the market prices actually observed during that period. In cases where market risk covered positions that are currently traded did not exist during a period of significant financial stress, the [BANKING ORGANIZATION] must demonstrate that the prices used match changes in prices or spreads of similar instruments during the stress period.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4136"
+    },
+    {
+      "anchor": "p-4137",
+      "heading": "Risk Factor Identification",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.214:p15",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.214",
+      "source_hash": "sha256:75ac9923d9dbec601cf4e854bf0c8e66001bcae4ced102736135f587287a9dc2",
+      "text": "(vi) The data may include proxies provided the [BANKING ORGANIZATION] can demonstrate to the satisfaction of the [AGENCY] that the proxies are appropriate and that the following standards are satisfied:",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4137"
+    },
+    {
+      "anchor": "p-4138",
+      "heading": "Risk Factor Identification",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.214:p16",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.214",
+      "source_hash": "sha256:35ad87e175be90b087ca503c0e22c1bcda81ba6a4288c04bb7d39e2a876175b5",
+      "text": "(A) There is sufficient evidence demonstrating the appropriateness of the proxies, such as an appropriate track record for their representation of a market risk covered position;",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4138"
+    },
+    {
+      "anchor": "p-4139",
+      "heading": "Risk Factor Identification",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.214:p17",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.214",
+      "source_hash": "sha256:68a985134fde9c2cd049b29e9240ae06e705fb5744a0b24a148bbd505128c63b",
+      "text": "(B) The proxies have sufficiently similar characteristics to the transactions they represent in terms of volatility level and correlations; and",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4139"
+    },
+    {
+      "anchor": "p-4140",
+      "heading": "Risk Factor Identification",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.214:p18",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.214",
+      "source_hash": "sha256:3d14fd322b5704c9e9382ac8b1821c8f4ff5d0e30752943da0872285baa916c0",
+      "text": "(C) The proxies are appropriate for the region, credit spread, quality and type of instrument they are intended to represent.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4140"
+    },
+    {
+      "anchor": "p-4141",
+      "heading": "Risk Factor Identification",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.214:p19",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.214",
+      "source_hash": "sha256:4db41971942331f1204f60d2b41a9d3cd66135d025a5e97bd14428764f2234d8",
+      "text": "(vii) The [AGENCY] has not determined that the data is unsuitable to calibrate the [BANKING ORGANIZATION]'s ES-based measure.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4141"
+    },
+    {
+      "anchor": "p-4124",
+      "heading": "Risk Factor Identification",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.214:p2",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.214",
+      "source_hash": "sha256:2a281782affc1b0b0285cdc54de96b036009df9e3db57f1aac74583fec13328c",
+      "text": "(1) The set of risk factors must be sufficient to represent the risks inherent in the market risk covered positions held by model-eligible trading desks;",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4124"
+    },
+    {
+      "anchor": "p-4142",
+      "heading": "Risk Factor Identification",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.214:p20",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.214",
+      "source_hash": "sha256:bdc159346c6137edde4586d34b723ebf38afab66508eeebace21544ad46795e1",
+      "text": "(3) Risk factor quantitative test. To conduct the risk factor quantitative test, a [BANKING ORGANIZATION] must identify real price observations that meet the requirements set forth in paragraph (b)(3)(i) and allocate each real price observation into a bucket for a risk factor, as specified in paragraph (b)(3)(ii). To pass the risk factor quantitative test, a [BANKING ORGANIZATION] must identify real price observations in the bucket corresponding to the risk factor over the prior 12 months equal to or greater than the minimum number of real price observations specified in paragraph (b)(3)(iii).",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4142"
+    },
+    {
+      "anchor": "p-4143",
+      "heading": "Risk Factor Identification",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.214:p21",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.214",
+      "source_hash": "sha256:738fa6bed1f36375ceca827e27e2af1467331deef572a16db67bb897c2bcfc35",
+      "text": "(i) Requirements for real price observations.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4143"
+    },
+    {
+      "anchor": "p-4144",
+      "heading": "Risk Factor Identification",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.214:p22",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.214",
+      "source_hash": "sha256:60d94c3982fbf8ce715c522890a9e55cf97165590b1fc58f1b35b461b2013551",
+      "text": "(A) A real price is representative of a risk factor provided it can be used by the [BANKING ORGANIZATION] to inform the value of the risk factor.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4144"
+    },
+    {
+      "anchor": "p-4145",
+      "heading": "Risk Factor Identification",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.214:p23",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.214",
+      "source_hash": "sha256:08b3d5b5628316e8a5abaa725bef4d7f30d3facec1d80b131bef72d569adc266",
+      "text": "(B) The [BANKING ORGANIZATION] must not count more than one real price observation in a single day.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4145"
+    },
+    {
+      "anchor": "p-4146",
+      "heading": "Risk Factor Identification",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.214:p24",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.214",
+      "source_hash": "sha256:09e0570096b970757adcde26f1b75d87318fca38d1f3592539ba691591b2bc8f",
+      "text": "(C) When a [BANKING ORGANIZATION] uses real prices from a third-party provider:",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4146"
+    },
+    {
+      "anchor": "p-4147",
+      "heading": "Risk Factor Identification",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.214:p25",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.214",
+      "source_hash": "sha256:c336a25a22ab409a7e482b99b3796488db044b8cdcbfc811bd97e4af3a45c161",
+      "text": "(1) The third-party provider must provide a minimum necessary set of identifier information to enable the [BANKING ORGANIZATION] to map real prices observed to risk factors;",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4147"
+    },
+    {
+      "anchor": "p-4148",
+      "heading": "Risk Factor Identification",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.214:p26",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.214",
+      "source_hash": "sha256:c85ab310851901cf1e003bba1d61275971e87cb7882a4d538f79e85d639f8bb2",
+      "text": "(2) The third-party provider that is not a U.S. Government agency, an exchange, or a QCCP must be subject to an audit regarding the validity of its pricing information and the results and reports of this audit must be made public or available on request to the [BANKING ORGANIZATION], provided that if the audit of a third-party provider is not satisfactory to the [AGENCY], the data from the third-party provider may not be used for purposes of the risk factor quantitative test; and",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4148"
+    },
+    {
+      "anchor": "p-4149",
+      "heading": "Risk Factor Identification",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.214:p27",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.214",
+      "source_hash": "sha256:1a3bb886c772558ff0f04ea07c95edea926e939b73089225184b66b99e5729ca",
+      "text": "(3) When the real price observations are provided with a time lag, the period used for the risk factor quantitative test may differ from the period used to calibrate the [BANKING ORGANIZATION]'s ES-based measure, provided that the difference is no greater than one month.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4149"
+    },
+    {
+      "anchor": "p-4150",
+      "heading": "Risk Factor Identification",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.214:p28",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.214",
+      "source_hash": "sha256:0d7e8c17b50cc562d28e8b5c4a23cfae870a533578b671d153f200c263aebcd3",
+      "text": "(ii) Bucketing approaches. For the risk factor quantitative test, a [BANKING ORGANIZATION] must allocate real price observations into buckets corresponding to risk factors and must count all real price observations allocated to a bucket in order to establish whether the risk factors in the bucket pass the risk factor quantitative test. To allocate real price observations into buckets, the [BANKING ORGANIZATION] must group risk factors on a curve or surface level. Real price observations may be mapped to more than one risk factor. Each bucket may be defined by using either of the bucketing approaches specified in this paragraph (b)(3)(ii).",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4150"
+    },
+    {
+      "anchor": "p-4151",
+      "heading": "Risk Factor Identification",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.214:p29",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.214",
+      "source_hash": "sha256:3736f036ac7b6b0969fc257261e5d394520be79c9079d4d6c9297a27453f8053",
+      "text": "(A) Own bucketing approach. Under this approach, each bucket must include only one risk factor. Each risk factor must correspond to a risk factor included in the risk-theoretical profit and loss of the [BANKING ORGANIZATION].",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4151"
+    },
+    {
+      "anchor": "p-4125",
+      "heading": "Risk Factor Identification",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.214:p3",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.214",
+      "source_hash": "sha256:16706930a68cb5aa113c1a004be2436b172d8426ba3d4d0c651ec4a0150f3f8d",
+      "text": "(2) The [BANKING ORGANIZATION] must include all risk factors included in the [BANKING ORGANIZATION]'s internal risk management models or models used in reporting actual profits and losses; and",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4125"
+    },
+    {
+      "anchor": "p-4152",
+      "heading": "Risk Factor Identification",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.214:p30",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.214",
+      "source_hash": "sha256:1005f94c0f0405bc855fb9979eb0e00ac2b92c639446a8888634edfc199ff1b7",
+      "text": "(B) Standard bucketing approach. Under this approach, the [BANKING ORGANIZATION] must use the standard buckets as set out as follows:",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4152"
+    },
+    {
+      "anchor": "p-4153",
+      "heading": "Risk Factor Identification",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.214:p31",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.214",
+      "source_hash": "sha256:3303b720a6eed061a9c217899932569b85c989fc913ed331ff86f4a7abaabae8",
+      "text": "( 1 ) For interest rate, foreign exchange and commodity risk factors with a single maturity dimension (excluding implied volatilities), ( t , where t is measured in years), the buckets corresponding to the t values in row (A) of Table 1 to § __.214 must be used.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4153"
+    },
+    {
+      "anchor": "p-4154",
+      "heading": "Risk Factor Identification",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.214:p32",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.214",
+      "source_hash": "sha256:e9d093547cc17e6b502507367ceedd49765b58e2cf82e52b9a7b4d2d5ef2c320",
+      "text": "( 2 ) For interest rate, foreign exchange and commodity risk factors with several maturity dimensions (excluding implied volatilities) (, where is measured in years), the buckets corresponding to the t values in row (B) of Table 1 to § __.214 must be used.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4154"
+    },
+    {
+      "anchor": "p-4155",
+      "heading": "Risk Factor Identification",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.214:p33",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.214",
+      "source_hash": "sha256:de5da763169edf334dccd6ccf9896a4a220e349ab584314f8c9c04389b830017",
+      "text": "( 3 ) Credit spread and equity risk factors with one or several maturity dimensions (excluding implied volatilities) (, where is measured in years), the buckets corresponding to the t values in row (C) of Table 1 to § __.214 must be used.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4155"
+    }
+  ]
+}

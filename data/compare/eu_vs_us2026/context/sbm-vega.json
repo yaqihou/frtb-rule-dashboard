@@ -1,0 +1,2617 @@
+{
+  "alignments_eu_to_us": [
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325s:p2",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p24",
+      "explanation": "equivalent lexical match for UNKNOWN; score=94.40539; overlap=maturity, options, sensitivities, vega.",
+      "hash": "sha256:93c1d1b996d9272fcd6f3fdd8cca15553694257da8903bd875119a0fcb157162",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "equivalent",
+      "score": 94.40539,
+      "source_hashes": {
+        "anchor": "sha256:9a31e1e08a844f6d731c6f80b41f8027e591d10a390d771eae921bd3b086b754",
+        "candidate": "sha256:646208b88a368ec2c42016794a10c94cc09a999e5e2b687827c34031d16b5918"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325s:p3",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p25",
+      "explanation": "partial lexical match for UNKNOWN; score=84.476853; overlap=options, sensitivities, strike, vega.",
+      "hash": "sha256:4ff299c0f3b1274f0091cb53db8b096f7e2a5f14ad592b605b6aa8544764cbc8",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 84.476853,
+      "source_hashes": {
+        "anchor": "sha256:3f8271403ece805aaf9d4b75993cc2a4dd8574c9f05e742e846b40abd591da1a",
+        "candidate": "sha256:b162e174575dc7650d2d7ceefb4b006eb6f276d9b8a6c508bd58a558f4bf6c08"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ay:p3",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p12",
+      "explanation": "equivalent lexical match for UNKNOWN; score=82.88541; overlap=class, curvature, for, sensitivities, vega.",
+      "hash": "sha256:ab4e5329815faaf0b8c18ec54df170fc79b7b76837912a467b710b015ec8a5c9",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "equivalent",
+      "score": 82.88541,
+      "source_hashes": {
+        "anchor": "sha256:f574ea5570450ebd774c2a4df210e5beeee313daa74d536730305e893ccc37c5",
+        "candidate": "sha256:98c23c27bd570326d27b95e30833e7f930de99a1d0d9b4df433b530535d3217e"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ax:p5",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p10",
+      "explanation": "equivalent lexical match for UNKNOWN; score=79.013834; overlap=curvature, for, spread, vega.",
+      "hash": "sha256:db0f8aa99f7d2b23a46113e31fc5dc28a2bba85e83cf63e192136b00feaff89a",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "equivalent",
+      "score": 79.013834,
+      "source_hashes": {
+        "anchor": "sha256:3df93c67077494988ecc5964d4c580401a18024abd0c79258c5e7a5c91ba4fa2",
+        "candidate": "sha256:c727d60f202a8ad83b80516f12bb290394b76ae49682cb3ece74b6cf9ba166ac"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ax:p5",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p23",
+      "explanation": "equivalent lexical match for UNKNOWN; score=78.926239; overlap=curvature, for, interest, vega.",
+      "hash": "sha256:59bc2434fc5f202334ba768e51cb834d8e4bf43fa4eea45ed4067d552ff46d62",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "equivalent",
+      "score": 78.926239,
+      "source_hashes": {
+        "anchor": "sha256:3df93c67077494988ecc5964d4c580401a18024abd0c79258c5e7a5c91ba4fa2",
+        "candidate": "sha256:9681bf2d6ee4ba85c51dd764f88303b1aa294b639c9b24db0de4a78eea0bd01f"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ax:p5",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p11",
+      "explanation": "partial lexical match for UNKNOWN; score=77.294544; overlap=curvature, for, vega.",
+      "hash": "sha256:a23a027b9288003bcccc3ddf9ee824773e7d6c69d52a5fca48fadefc8346c24e",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 77.294544,
+      "source_hashes": {
+        "anchor": "sha256:3df93c67077494988ecc5964d4c580401a18024abd0c79258c5e7a5c91ba4fa2",
+        "candidate": "sha256:ffc85de3ce3075a25f4c0aa6838180f131b2e5c828b922f2f92e4714e26f89a2"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ax:p4",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p20",
+      "explanation": "equivalent lexical match for UNKNOWN; score=74.60452; overlap=curvature, exchange, foreign, vega.",
+      "hash": "sha256:298f57bcd6688566e8f3a811427398e546677c07534f7ec628d023fbc0751761",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "equivalent",
+      "score": 74.60452,
+      "source_hashes": {
+        "anchor": "sha256:4d166f5a649275d4053eace1510a3f563ec9a9c5f5f2ed448e6a12d8af770e19",
+        "candidate": "sha256:1480c03ecdda8eb07cb2db50a7734aba79e7da7d850d4befff38f0cdd96414af"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ay:p3",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p11",
+      "explanation": "equivalent lexical match for UNKNOWN; score=74.601871; overlap=curvature, for, sensitivities, vega.",
+      "hash": "sha256:ad2721556f046ff92c7ef56a5be25ac71fbd598539ba5cb74a7596e765581a52",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "equivalent",
+      "score": 74.601871,
+      "source_hashes": {
+        "anchor": "sha256:f574ea5570450ebd774c2a4df210e5beeee313daa74d536730305e893ccc37c5",
+        "candidate": "sha256:ffc85de3ce3075a25f4c0aa6838180f131b2e5c828b922f2f92e4714e26f89a2"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325s:p2",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p23",
+      "explanation": "partial lexical match for UNKNOWN; score=74.020343; overlap=sensitivities, vega.",
+      "hash": "sha256:c5a4a6269f2b2fcd242d5f054d87cf8e6f17564c389032b50319f380e660d49f",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 74.020343,
+      "source_hashes": {
+        "anchor": "sha256:9a31e1e08a844f6d731c6f80b41f8027e591d10a390d771eae921bd3b086b754",
+        "candidate": "sha256:9681bf2d6ee4ba85c51dd764f88303b1aa294b639c9b24db0de4a78eea0bd01f"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ay:p3",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p10",
+      "explanation": "partial lexical match for UNKNOWN; score=73.463444; overlap=curvature, for, sensitivities, vega.",
+      "hash": "sha256:8e9d9c4271aa2dfde6b554346ae9c6e6a02a461cbe55cc6a65ec2e3822c7b728",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 73.463444,
+      "source_hashes": {
+        "anchor": "sha256:f574ea5570450ebd774c2a4df210e5beeee313daa74d536730305e893ccc37c5",
+        "candidate": "sha256:c727d60f202a8ad83b80516f12bb290394b76ae49682cb3ece74b6cf9ba166ac"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325s:p2",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p25",
+      "explanation": "partial lexical match for UNKNOWN; score=72.897681; overlap=options, sensitivities, vega.",
+      "hash": "sha256:8b4c809d0ab2977e8d7ec7a4fda53beb291247795679c51275c530ffcf6f203e",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 72.897681,
+      "source_hashes": {
+        "anchor": "sha256:9a31e1e08a844f6d731c6f80b41f8027e591d10a390d771eae921bd3b086b754",
+        "candidate": "sha256:b162e174575dc7650d2d7ceefb4b006eb6f276d9b8a6c508bd58a558f4bf6c08"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ay:p4",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p10",
+      "explanation": "partial lexical match for UNKNOWN; score=71.214597; overlap=curvature, delta, vega.",
+      "hash": "sha256:85b931ff45db64f138c45980c7b84d40cc8942c913406b31b8b28b983fdbd6d5",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "partial",
+      "score": 71.214597,
+      "source_hashes": {
+        "anchor": "sha256:8b1ae95eafe5de05336f2e8cee1ad03d7144f7515fd9f0dbd2cde5492167386c",
+        "candidate": "sha256:c727d60f202a8ad83b80516f12bb290394b76ae49682cb3ece74b6cf9ba166ac"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ay:p4",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p11",
+      "explanation": "partial lexical match for UNKNOWN; score=70.698365; overlap=curvature, delta, vega.",
+      "hash": "sha256:806b521a74e3985bc0b9f47323302cb0b660b91e58fe5b9839c11b8d6ad23823",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 70.698365,
+      "source_hashes": {
+        "anchor": "sha256:8b1ae95eafe5de05336f2e8cee1ad03d7144f7515fd9f0dbd2cde5492167386c",
+        "candidate": "sha256:ffc85de3ce3075a25f4c0aa6838180f131b2e5c828b922f2f92e4714e26f89a2"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ay:p4",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p23",
+      "explanation": "partial lexical match for UNKNOWN; score=68.30399; overlap=curvature, delta, vega.",
+      "hash": "sha256:7773c14917563380ce497401d21fd5edcd4a5108b638b72ec8094fffc1b3e6f2",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 68.30399,
+      "source_hashes": {
+        "anchor": "sha256:8b1ae95eafe5de05336f2e8cee1ad03d7144f7515fd9f0dbd2cde5492167386c",
+        "candidate": "sha256:9681bf2d6ee4ba85c51dd764f88303b1aa294b639c9b24db0de4a78eea0bd01f"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ay:p4",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p21",
+      "explanation": "partial lexical match for UNKNOWN; score=65.65921; overlap=curvature, delta, vega.",
+      "hash": "sha256:6b8522109b80ed795a345ab871720565a57eaaad361d7046e351a41d7c7253b4",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 65.65921,
+      "source_hashes": {
+        "anchor": "sha256:8b1ae95eafe5de05336f2e8cee1ad03d7144f7515fd9f0dbd2cde5492167386c",
+        "candidate": "sha256:a08cc02810ee478bdfa04426d2a51dd5a90267a63fef0308859d53e0dfba8ce9"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ay:p4",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p19",
+      "explanation": "partial lexical match for UNKNOWN; score=65.047332; overlap=curvature, delta, vega.",
+      "hash": "sha256:07fbddadb1921c93bca08112f846befba44b19850787ae065cd93cf9faeb1043",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 65.047332,
+      "source_hashes": {
+        "anchor": "sha256:8b1ae95eafe5de05336f2e8cee1ad03d7144f7515fd9f0dbd2cde5492167386c",
+        "candidate": "sha256:fc2bc880008eb7411104a24c93972725586e06a4dfb82dba27a2bbb882b85661"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325f:p5",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p5",
+      "explanation": "equivalent lexical match for UNKNOWN; score=64.348025; overlap=delta, factor, sensitivities, vega.",
+      "hash": "sha256:b8c51cecb9348bf81450afad5dbb226887038337d28d805494a0b98e7b2cbf0e",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "equivalent",
+      "score": 64.348025,
+      "source_hashes": {
+        "anchor": "sha256:9e299fd4b35da94b2265eb121d42802fb2d046389b362501557a57e699d08ccf",
+        "candidate": "sha256:1dac15b4961935886089b4a00b1cf06a91e9a78a51c7b1b24572585c41bb0ef6"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325s:p3",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p24",
+      "explanation": "partial lexical match for UNKNOWN; score=63.473917; overlap=options, sensitivities, vega.",
+      "hash": "sha256:2bfc1ced160284dfc79903120197bb458b1c481b1515b833696c7140c590af38",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 63.473917,
+      "source_hashes": {
+        "anchor": "sha256:3f8271403ece805aaf9d4b75993cc2a4dd8574c9f05e742e846b40abd591da1a",
+        "candidate": "sha256:646208b88a368ec2c42016794a10c94cc09a999e5e2b687827c34031d16b5918"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ax:p4",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p16",
+      "explanation": "partial lexical match for UNKNOWN; score=62.362234; overlap=curvature, equity, vega.",
+      "hash": "sha256:50644352b18e75060373a7170461ad708dce744987ef577ebb437dd3141158ad",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 62.362234,
+      "source_hashes": {
+        "anchor": "sha256:4d166f5a649275d4053eace1510a3f563ec9a9c5f5f2ed448e6a12d8af770e19",
+        "candidate": "sha256:2be5296422e0915eaea6912c81e91b80742ca11ff174b15a17073b0cfe2cff0a"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325s:p4",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p12",
+      "explanation": "equivalent lexical match for UNKNOWN; score=61.444219; overlap=calculate, for, sensitivities, vega.",
+      "hash": "sha256:897de539530b3bef9aabb9dba087a750e93b5b0fc61ff6451cd252976afadeb2",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "equivalent",
+      "score": 61.444219,
+      "source_hashes": {
+        "anchor": "sha256:91d9c748bafa1cd0602c22249408b58166f333cb5048d3cb5ceb85929e01d0c4",
+        "candidate": "sha256:98c23c27bd570326d27b95e30833e7f930de99a1d0d9b4df433b530535d3217e"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325s:p4",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p5",
+      "explanation": "partial lexical match for UNKNOWN; score=61.358645; overlap=calculate, sensitivities, vega.",
+      "hash": "sha256:0f4b4eb62cbe369c3d49345923d01ce2364743c64ceeddaa50a61cc5d5154013",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 61.358645,
+      "source_hashes": {
+        "anchor": "sha256:91d9c748bafa1cd0602c22249408b58166f333cb5048d3cb5ceb85929e01d0c4",
+        "candidate": "sha256:1dac15b4961935886089b4a00b1cf06a91e9a78a51c7b1b24572585c41bb0ef6"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325s:p4",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p23",
+      "explanation": "partial lexical match for UNKNOWN; score=61.205176; overlap=for, sensitivities, vega.",
+      "hash": "sha256:a2a23b87afd094e7933d0e76ac522fadf29ee08e352c5f7bf16a1518e43f447e",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 61.205176,
+      "source_hashes": {
+        "anchor": "sha256:91d9c748bafa1cd0602c22249408b58166f333cb5048d3cb5ceb85929e01d0c4",
+        "candidate": "sha256:9681bf2d6ee4ba85c51dd764f88303b1aa294b639c9b24db0de4a78eea0bd01f"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325f:p1",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p1",
+      "explanation": "partial lexical match for UNKNOWN; score=60.60735; overlap=delta, requirements, vega.",
+      "hash": "sha256:8d967dab498aa244c4bf90870f0e85a73f366a34811fb761186e8d4752f8ec22",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 60.60735,
+      "source_hashes": {
+        "anchor": "sha256:f9fc92b3b0679ff1a7bb020541b715d1ed3e3cca17ae8a2f5d1ae47fc85d6ed1",
+        "candidate": "sha256:d4e68f9a36c349317c5f28deddfaa9c80ab8c53a496366f3542d05d05970fb94"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325s:p4",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p3",
+      "explanation": "partial lexical match for UNKNOWN; score=60.181092; overlap=calculate, sensitivities, vega.",
+      "hash": "sha256:24c4fac78b79ed6a6471776abc0138d100ead585b483c232b937b87b02bae74a",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 60.181092,
+      "source_hashes": {
+        "anchor": "sha256:91d9c748bafa1cd0602c22249408b58166f333cb5048d3cb5ceb85929e01d0c4",
+        "candidate": "sha256:386437991e17928cfa56d3c4b5c7eee913b56f962e1365260741906d1e6245d4"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ax:p1",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p10",
+      "explanation": "equivalent lexical match for UNKNOWN; score=58.899295; overlap=curvature, delta, for, vega.",
+      "hash": "sha256:d117012aca8ac0765cd0306dcc9a501f5e8f0a1b3f6c19a5b385d2045ff76694",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "equivalent",
+      "score": 58.899295,
+      "source_hashes": {
+        "anchor": "sha256:1654b9a09203747a1ac4770592b1c3786bc5dbb41035fd1c0a1a2ec1b27f6813",
+        "candidate": "sha256:c727d60f202a8ad83b80516f12bb290394b76ae49682cb3ece74b6cf9ba166ac"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325f:p1",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p3",
+      "explanation": "partial lexical match for UNKNOWN; score=58.614471; overlap=delta, vega.",
+      "hash": "sha256:ebd16f3bb6d4ab48f1e0dbfc8f0793b02c8c3d6d4bb740d7828142228fce381a",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 58.614471,
+      "source_hashes": {
+        "anchor": "sha256:f9fc92b3b0679ff1a7bb020541b715d1ed3e3cca17ae8a2f5d1ae47fc85d6ed1",
+        "candidate": "sha256:386437991e17928cfa56d3c4b5c7eee913b56f962e1365260741906d1e6245d4"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ax:p1",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p11",
+      "explanation": "equivalent lexical match for UNKNOWN; score=58.514713; overlap=curvature, delta, for, vega.",
+      "hash": "sha256:fc94d06aef2ae503f0d2d6ad052196a66bcff8965a75d8640a8008e017865248",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "equivalent",
+      "score": 58.514713,
+      "source_hashes": {
+        "anchor": "sha256:1654b9a09203747a1ac4770592b1c3786bc5dbb41035fd1c0a1a2ec1b27f6813",
+        "candidate": "sha256:ffc85de3ce3075a25f4c0aa6838180f131b2e5c828b922f2f92e4714e26f89a2"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325f:p1",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p12",
+      "explanation": "partial lexical match for UNKNOWN; score=58.410259; overlap=delta, for, vega.",
+      "hash": "sha256:b6406a83be98736a874b4ab5c6af7ae97b3af7b6f1a10d56b4080435769fe284",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 58.410259,
+      "source_hashes": {
+        "anchor": "sha256:f9fc92b3b0679ff1a7bb020541b715d1ed3e3cca17ae8a2f5d1ae47fc85d6ed1",
+        "candidate": "sha256:98c23c27bd570326d27b95e30833e7f930de99a1d0d9b4df433b530535d3217e"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325f:p1",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p5",
+      "explanation": "partial lexical match for UNKNOWN; score=58.312801; overlap=delta, vega.",
+      "hash": "sha256:c5e3da0b40c4a8303b81a44a2033b00a9c3dcef0462e41a875abe73d7ff7ddb7",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 58.312801,
+      "source_hashes": {
+        "anchor": "sha256:f9fc92b3b0679ff1a7bb020541b715d1ed3e3cca17ae8a2f5d1ae47fc85d6ed1",
+        "candidate": "sha256:1dac15b4961935886089b4a00b1cf06a91e9a78a51c7b1b24572585c41bb0ef6"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ay:p1",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p23",
+      "explanation": "partial lexical match for UNKNOWN; score=57.885626; overlap=for, sensitivities, vega.",
+      "hash": "sha256:fe600a87bf7edef95e2c2a90ba45cbf16687dc610b3c83cf7b3a5966cfbcbab3",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "partial",
+      "score": 57.885626,
+      "source_hashes": {
+        "anchor": "sha256:ff8eeefdcdca2d3b1e74e7492ba702446964b8f2659288edc943a37eacac8e4c",
+        "candidate": "sha256:9681bf2d6ee4ba85c51dd764f88303b1aa294b639c9b24db0de4a78eea0bd01f"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ay:p1",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p16",
+      "explanation": "partial lexical match for UNKNOWN; score=57.047698; overlap=sensitivities, vega.",
+      "hash": "sha256:48170171a01a97effd9ef413dc75125f1932ef0897bbe2b377024d673521db77",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 57.047698,
+      "source_hashes": {
+        "anchor": "sha256:ff8eeefdcdca2d3b1e74e7492ba702446964b8f2659288edc943a37eacac8e4c",
+        "candidate": "sha256:2be5296422e0915eaea6912c81e91b80742ca11ff174b15a17073b0cfe2cff0a"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ax:p3",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p11",
+      "explanation": "partial lexical match for UNKNOWN; score=56.992065; overlap=curvature, delta, vega.",
+      "hash": "sha256:0813bac0f1eb20dc2a6f92692261d4a646413e41d3aa004b78ead0acc982b22a",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "partial",
+      "score": 56.992065,
+      "source_hashes": {
+        "anchor": "sha256:64e86eae414600f6a20de20875081b0319206a9e96c1d29969be6c0fc1ffcd9b",
+        "candidate": "sha256:ffc85de3ce3075a25f4c0aa6838180f131b2e5c828b922f2f92e4714e26f89a2"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ax:p3",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p10",
+      "explanation": "partial lexical match for UNKNOWN; score=56.983267; overlap=curvature, delta, vega.",
+      "hash": "sha256:f4cd07ddcbb5318cb71ea7a70a4f64602f20ad91fd723776fa26f62aec2c7d8f",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 56.983267,
+      "source_hashes": {
+        "anchor": "sha256:64e86eae414600f6a20de20875081b0319206a9e96c1d29969be6c0fc1ffcd9b",
+        "candidate": "sha256:c727d60f202a8ad83b80516f12bb290394b76ae49682cb3ece74b6cf9ba166ac"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325f:p5",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p12",
+      "explanation": "partial lexical match for UNKNOWN; score=56.882903; overlap=delta, for, sensitivities, vega.",
+      "hash": "sha256:2b488f0cb178b6faf553109deb04e2b9e889c885823db81266bca4c8e11ce8f9",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 56.882903,
+      "source_hashes": {
+        "anchor": "sha256:9e299fd4b35da94b2265eb121d42802fb2d046389b362501557a57e699d08ccf",
+        "candidate": "sha256:98c23c27bd570326d27b95e30833e7f930de99a1d0d9b4df433b530535d3217e"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ay:p1",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p12",
+      "explanation": "partial lexical match for UNKNOWN; score=56.668089; overlap=for, sensitivities, vega.",
+      "hash": "sha256:6330f202acaee8b590138ef129db295e7282bde870d3050f8f317432657c5aec",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 56.668089,
+      "source_hashes": {
+        "anchor": "sha256:ff8eeefdcdca2d3b1e74e7492ba702446964b8f2659288edc943a37eacac8e4c",
+        "candidate": "sha256:98c23c27bd570326d27b95e30833e7f930de99a1d0d9b4df433b530535d3217e"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ay:p1",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p14",
+      "explanation": "partial lexical match for UNKNOWN; score=56.120095; overlap=for, sensitivities, vega.",
+      "hash": "sha256:0bbbeaab9397748518c237a7fe6634ddd18550c75c086589899a607f56619b89",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 56.120095,
+      "source_hashes": {
+        "anchor": "sha256:ff8eeefdcdca2d3b1e74e7492ba702446964b8f2659288edc943a37eacac8e4c",
+        "candidate": "sha256:a14255e92333c87f00699ef8ba0db709c59727b4238173d7d05e49856dafe695"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ax:p3",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p23",
+      "explanation": "partial lexical match for UNKNOWN; score=54.917527; overlap=curvature, delta, vega.",
+      "hash": "sha256:197da19225c58da48ba837a287a9c91d61aac2d03884456dbed163eb9e83f5b1",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 54.917527,
+      "source_hashes": {
+        "anchor": "sha256:64e86eae414600f6a20de20875081b0319206a9e96c1d29969be6c0fc1ffcd9b",
+        "candidate": "sha256:9681bf2d6ee4ba85c51dd764f88303b1aa294b639c9b24db0de4a78eea0bd01f"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ax:p1",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p23",
+      "explanation": "equivalent lexical match for UNKNOWN; score=54.814342; overlap=curvature, delta, for, vega.",
+      "hash": "sha256:6845a17c1b37ea63ba0b900c27179cc91df1ac6010f5e50d7174360c0ec19586",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "equivalent",
+      "score": 54.814342,
+      "source_hashes": {
+        "anchor": "sha256:1654b9a09203747a1ac4770592b1c3786bc5dbb41035fd1c0a1a2ec1b27f6813",
+        "candidate": "sha256:9681bf2d6ee4ba85c51dd764f88303b1aa294b639c9b24db0de4a78eea0bd01f"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ay:p5",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p11",
+      "explanation": "partial lexical match for UNKNOWN; score=54.192921; overlap=curvature, delta, vega.",
+      "hash": "sha256:03fefae9b08e9f4cfc42c7a82414087dddfdd77a1398e7dcfe5915907a296bac",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 54.192921,
+      "source_hashes": {
+        "anchor": "sha256:73fb9fcb1d4457046f558df9ea353c8fdd93da761a01b7671975cf8ce42d72e2",
+        "candidate": "sha256:ffc85de3ce3075a25f4c0aa6838180f131b2e5c828b922f2f92e4714e26f89a2"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ay:p5",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p10",
+      "explanation": "partial lexical match for UNKNOWN; score=54.112296; overlap=curvature, delta, vega.",
+      "hash": "sha256:09d36237008fbd48a462b148c64c5997c79e79f1da872291b1bfb616fc6b6d20",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 54.112296,
+      "source_hashes": {
+        "anchor": "sha256:73fb9fcb1d4457046f558df9ea353c8fdd93da761a01b7671975cf8ce42d72e2",
+        "candidate": "sha256:c727d60f202a8ad83b80516f12bb290394b76ae49682cb3ece74b6cf9ba166ac"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325f:p5",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p1",
+      "explanation": "partial lexical match for UNKNOWN; score=53.914906; overlap=delta, requirements, sensitivities, vega.",
+      "hash": "sha256:945b24280b979bc4b32d2593c6ac9a70dce1b0309198585ee7203a9c6c4452f0",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 53.914906,
+      "source_hashes": {
+        "anchor": "sha256:9e299fd4b35da94b2265eb121d42802fb2d046389b362501557a57e699d08ccf",
+        "candidate": "sha256:d4e68f9a36c349317c5f28deddfaa9c80ab8c53a496366f3542d05d05970fb94"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ay:p5",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p5",
+      "explanation": "partial lexical match for UNKNOWN; score=53.861318; overlap=curvature, delta, vega.",
+      "hash": "sha256:32c6e92a0a8d2914031183d67f3f3e5e18d723a0f95771540c05c7021f67519d",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 53.861318,
+      "source_hashes": {
+        "anchor": "sha256:73fb9fcb1d4457046f558df9ea353c8fdd93da761a01b7671975cf8ce42d72e2",
+        "candidate": "sha256:1dac15b4961935886089b4a00b1cf06a91e9a78a51c7b1b24572585c41bb0ef6"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ay:p5",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p12",
+      "explanation": "partial lexical match for UNKNOWN; score=53.56594; overlap=curvature, delta, vega.",
+      "hash": "sha256:6c5d79a965b58bf410b33788b7cef7572c91478bb386d2ef6dcf7469b13620ae",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 53.56594,
+      "source_hashes": {
+        "anchor": "sha256:73fb9fcb1d4457046f558df9ea353c8fdd93da761a01b7671975cf8ce42d72e2",
+        "candidate": "sha256:98c23c27bd570326d27b95e30833e7f930de99a1d0d9b4df433b530535d3217e"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ax:p3",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p5",
+      "explanation": "partial lexical match for UNKNOWN; score=51.761685; overlap=curvature, delta, vega.",
+      "hash": "sha256:33dc527864c8d569e0cf97804d577a15dfa98b43aaf37e551adfa17d308221a0",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 51.761685,
+      "source_hashes": {
+        "anchor": "sha256:64e86eae414600f6a20de20875081b0319206a9e96c1d29969be6c0fc1ffcd9b",
+        "candidate": "sha256:1dac15b4961935886089b4a00b1cf06a91e9a78a51c7b1b24572585c41bb0ef6"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ax:p3",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p12",
+      "explanation": "partial lexical match for UNKNOWN; score=51.478575; overlap=curvature, delta, vega.",
+      "hash": "sha256:06daa1f025ae0c8f4d51c006480bd1f8df8b4349b222f79636cf6de4f3f9c1cc",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 51.478575,
+      "source_hashes": {
+        "anchor": "sha256:64e86eae414600f6a20de20875081b0319206a9e96c1d29969be6c0fc1ffcd9b",
+        "candidate": "sha256:98c23c27bd570326d27b95e30833e7f930de99a1d0d9b4df433b530535d3217e"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325f",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p1",
+      "explanation": "partial lexical match for UNKNOWN; score=50.256199; overlap=delta, requirements, vega.",
+      "hash": "sha256:4a68be7eb0a604b4eb9b719f1ee473839c9ad97bc4e0a79cf8f90ccc9e520918",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "partial",
+      "score": 50.256199,
+      "source_hashes": {
+        "anchor": "sha256:341d2f6e68b8160584910dec9eaa0207d17c667e6863270f0bd961da371aac42",
+        "candidate": "sha256:d4e68f9a36c349317c5f28deddfaa9c80ab8c53a496366f3542d05d05970fb94"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325f:p2",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p1",
+      "explanation": "partial lexical match for UNKNOWN; score=50.256199; overlap=delta, requirements, vega.",
+      "hash": "sha256:fdb8c8e7e197d25db2e9e3e342e485b68aa4a9088251a7bc0f2e74c1319e37e7",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "partial",
+      "score": 50.256199,
+      "source_hashes": {
+        "anchor": "sha256:442394cfb96d619e610c4e934a69d36c3b2a1bbe5600ee1904e3906b84adcf7b",
+        "candidate": "sha256:d4e68f9a36c349317c5f28deddfaa9c80ab8c53a496366f3542d05d05970fb94"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325f:p9",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p10",
+      "explanation": "partial lexical match for UNKNOWN; score=50.032958; overlap=delta, for, vega.",
+      "hash": "sha256:c82149fc973a8c3ba828ec728ff26adafb491733fbd44289b7ab2bec6ae410e7",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 50.032958,
+      "source_hashes": {
+        "anchor": "sha256:ff353c8244cb499511d87aa7e87d1addb0f94549710600bd95396c25abb876c4",
+        "candidate": "sha256:c727d60f202a8ad83b80516f12bb290394b76ae49682cb3ece74b6cf9ba166ac"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325f:p7",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p16",
+      "explanation": "related lexical match for UNKNOWN; score=49.923893; overlap=sensitivities.",
+      "hash": "sha256:ad8a915ddf093c4773d9afb3e1d7d30a4359341628294f3f93fc0cc5972a8c9a",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "related",
+      "score": 49.923893,
+      "source_hashes": {
+        "anchor": "sha256:df7d391ddd3499525ba665909ba080ade50feaf15889b3c49a913f95208e799e",
+        "candidate": "sha256:2be5296422e0915eaea6912c81e91b80742ca11ff174b15a17073b0cfe2cff0a"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325f:p9",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p12",
+      "explanation": "partial lexical match for UNKNOWN; score=48.774164; overlap=delta, for, vega.",
+      "hash": "sha256:387ffb32f39ae7648072a503ae815779b3ed8f68ae12570b21dd13d73d8cd731",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 48.774164,
+      "source_hashes": {
+        "anchor": "sha256:ff353c8244cb499511d87aa7e87d1addb0f94549710600bd95396c25abb876c4",
+        "candidate": "sha256:98c23c27bd570326d27b95e30833e7f930de99a1d0d9b4df433b530535d3217e"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325f:p4",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p12",
+      "explanation": "equivalent lexical match for UNKNOWN; score=48.629573; overlap=delta, for, sensitivities, vega.",
+      "hash": "sha256:55098f48e343f39b6175941e870ba8b5f914c7ff35fbd4ef61bb6358609f1064",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "equivalent",
+      "score": 48.629573,
+      "source_hashes": {
+        "anchor": "sha256:8e71b927d5bbb67467ba49a3c638312a5b4fa971b84e376ba806a5c22880b24d",
+        "candidate": "sha256:98c23c27bd570326d27b95e30833e7f930de99a1d0d9b4df433b530535d3217e"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ax",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p21",
+      "explanation": "partial lexical match for UNKNOWN; score=48.408629; overlap=curvature, vega.",
+      "hash": "sha256:0c2c94a40a293f9cb7d9ca29eed7e79e9e66e9ccc30ca42adceb744c2dd5b09c",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "partial",
+      "score": 48.408629,
+      "source_hashes": {
+        "anchor": "sha256:a757a4c0a5025af61afb6702d027591e1d193a09925560ac7244946b9bffdd87",
+        "candidate": "sha256:a08cc02810ee478bdfa04426d2a51dd5a90267a63fef0308859d53e0dfba8ce9"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ay",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p21",
+      "explanation": "partial lexical match for UNKNOWN; score=48.408629; overlap=curvature, vega.",
+      "hash": "sha256:5c3e7fa0778ea86eb4d33214fd904c4d85b50dac848e8b0512971f8adbc16cf7",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "partial",
+      "score": 48.408629,
+      "source_hashes": {
+        "anchor": "sha256:bc0b5b5c787817ddd23911884b276e54af608ae6e3e71ba2eef46b69a83ea75e",
+        "candidate": "sha256:a08cc02810ee478bdfa04426d2a51dd5a90267a63fef0308859d53e0dfba8ce9"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325f:p9",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p1",
+      "explanation": "partial lexical match for UNKNOWN; score=48.198321; overlap=delta, requirements, vega.",
+      "hash": "sha256:c50f55fd34c4765123437d78e9534d6197787d4619145b53201bf65819db1896",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 48.198321,
+      "source_hashes": {
+        "anchor": "sha256:ff353c8244cb499511d87aa7e87d1addb0f94549710600bd95396c25abb876c4",
+        "candidate": "sha256:d4e68f9a36c349317c5f28deddfaa9c80ab8c53a496366f3542d05d05970fb94"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ax",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p19",
+      "explanation": "partial lexical match for UNKNOWN; score=47.791454; overlap=curvature, vega.",
+      "hash": "sha256:c2f8ad74bf232f37293d46e1753cbbfffe8d1b17493d0c978bca9af9cb8c69dd",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 47.791454,
+      "source_hashes": {
+        "anchor": "sha256:a757a4c0a5025af61afb6702d027591e1d193a09925560ac7244946b9bffdd87",
+        "candidate": "sha256:fc2bc880008eb7411104a24c93972725586e06a4dfb82dba27a2bbb882b85661"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ay",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p19",
+      "explanation": "partial lexical match for UNKNOWN; score=47.791454; overlap=curvature, vega.",
+      "hash": "sha256:118d38cc58404ec93b3a66fe83f701bf604f0eb4f383544edba819f127207bce",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 47.791454,
+      "source_hashes": {
+        "anchor": "sha256:bc0b5b5c787817ddd23911884b276e54af608ae6e3e71ba2eef46b69a83ea75e",
+        "candidate": "sha256:fc2bc880008eb7411104a24c93972725586e06a4dfb82dba27a2bbb882b85661"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ax",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p20",
+      "explanation": "partial lexical match for UNKNOWN; score=47.438905; overlap=curvature, vega.",
+      "hash": "sha256:8481b35d19f40578a9945a642d1f1815770756a85ff71c0629c0f4c5ea0a4db2",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 47.438905,
+      "source_hashes": {
+        "anchor": "sha256:a757a4c0a5025af61afb6702d027591e1d193a09925560ac7244946b9bffdd87",
+        "candidate": "sha256:1480c03ecdda8eb07cb2db50a7734aba79e7da7d850d4befff38f0cdd96414af"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ay",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p20",
+      "explanation": "partial lexical match for UNKNOWN; score=47.438905; overlap=curvature, vega.",
+      "hash": "sha256:6db4221b7ebfc2fd08c75d1b3f67f6f8a131e2b7877a6b29f8ace22580522e68",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 47.438905,
+      "source_hashes": {
+        "anchor": "sha256:bc0b5b5c787817ddd23911884b276e54af608ae6e3e71ba2eef46b69a83ea75e",
+        "candidate": "sha256:1480c03ecdda8eb07cb2db50a7734aba79e7da7d850d4befff38f0cdd96414af"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325f:p4",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p1",
+      "explanation": "equivalent lexical match for UNKNOWN; score=46.963912; overlap=delta, requirements, sensitivities, vega.",
+      "hash": "sha256:860b6314df907b2e1ba524957b5a7c7d14c6970a4be8c979d6099915c001b350",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "equivalent",
+      "score": 46.963912,
+      "source_hashes": {
+        "anchor": "sha256:8e71b927d5bbb67467ba49a3c638312a5b4fa971b84e376ba806a5c22880b24d",
+        "candidate": "sha256:d4e68f9a36c349317c5f28deddfaa9c80ab8c53a496366f3542d05d05970fb94"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ax",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.207:p5",
+      "explanation": "partial lexical match for UNKNOWN; score=46.255134; overlap=curvature, vega.",
+      "hash": "sha256:69a69378e517441dadeed46d4c211e1987f4604d6946ec18330d2060f5a70be9",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 46.255134,
+      "source_hashes": {
+        "anchor": "sha256:a757a4c0a5025af61afb6702d027591e1d193a09925560ac7244946b9bffdd87",
+        "candidate": "sha256:1dac15b4961935886089b4a00b1cf06a91e9a78a51c7b1b24572585c41bb0ef6"
+      }
+    }
+  ],
+  "alignments_us_to_eu": [
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p25",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325s:p3",
+      "explanation": "equivalent lexical match for UNKNOWN; score=106.696332; overlap=options, sensitivities, strike, vega.",
+      "hash": "sha256:e9e6a780d5b5b04510c524195f4e49695381d409ed7e0696afdf1e61ac5a44f5",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "equivalent",
+      "score": 106.696332,
+      "source_hashes": {
+        "anchor": "sha256:b162e174575dc7650d2d7ceefb4b006eb6f276d9b8a6c508bd58a558f4bf6c08",
+        "candidate": "sha256:3f8271403ece805aaf9d4b75993cc2a4dd8574c9f05e742e846b40abd591da1a"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p12",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325ay:p3",
+      "explanation": "equivalent lexical match for UNKNOWN; score=91.611604; overlap=class, curvature, for, sensitivities, vega.",
+      "hash": "sha256:64b6da641dbc8508144dfbd266ed9c9bad109cf1324b5f969dcee42e791bce83",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "equivalent",
+      "score": 91.611604,
+      "source_hashes": {
+        "anchor": "sha256:98c23c27bd570326d27b95e30833e7f930de99a1d0d9b4df433b530535d3217e",
+        "candidate": "sha256:f574ea5570450ebd774c2a4df210e5beeee313daa74d536730305e893ccc37c5"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p12",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325f:p4",
+      "explanation": "partial lexical match for UNKNOWN; score=82.209782; overlap=delta, for, sensitivities, vega.",
+      "hash": "sha256:a359f11d71249f7208eab6845f843596a8bfa69e537bbef99425ebb99847122d",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 82.209782,
+      "source_hashes": {
+        "anchor": "sha256:98c23c27bd570326d27b95e30833e7f930de99a1d0d9b4df433b530535d3217e",
+        "candidate": "sha256:8e71b927d5bbb67467ba49a3c638312a5b4fa971b84e376ba806a5c22880b24d"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p5",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325f:p5",
+      "explanation": "equivalent lexical match for UNKNOWN; score=82.058704; overlap=delta, factor, sensitivities, vega.",
+      "hash": "sha256:ca106d54a527ca7d71acb08ce8b0f565c3900faa74201dc6da8254eb251ebe55",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "equivalent",
+      "score": 82.058704,
+      "source_hashes": {
+        "anchor": "sha256:1dac15b4961935886089b4a00b1cf06a91e9a78a51c7b1b24572585c41bb0ef6",
+        "candidate": "sha256:9e299fd4b35da94b2265eb121d42802fb2d046389b362501557a57e699d08ccf"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p24",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325s:p2",
+      "explanation": "equivalent lexical match for UNKNOWN; score=82.05229; overlap=maturity, options, sensitivities, vega.",
+      "hash": "sha256:db4692ba89dc536fe03af8563ebe057f393ee94f4588c6dfff063bba76a0d5eb",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "equivalent",
+      "score": 82.05229,
+      "source_hashes": {
+        "anchor": "sha256:646208b88a368ec2c42016794a10c94cc09a999e5e2b687827c34031d16b5918",
+        "candidate": "sha256:9a31e1e08a844f6d731c6f80b41f8027e591d10a390d771eae921bd3b086b754"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p11",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325ay:p3",
+      "explanation": "equivalent lexical match for UNKNOWN; score=81.862521; overlap=curvature, for, sensitivities, vega.",
+      "hash": "sha256:63825e489abf828f78e9954c816865d774b119386494fe1de3bf97c7afca9455",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "equivalent",
+      "score": 81.862521,
+      "source_hashes": {
+        "anchor": "sha256:ffc85de3ce3075a25f4c0aa6838180f131b2e5c828b922f2f92e4714e26f89a2",
+        "candidate": "sha256:f574ea5570450ebd774c2a4df210e5beeee313daa74d536730305e893ccc37c5"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p12",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325s:p4",
+      "explanation": "partial lexical match for UNKNOWN; score=81.602779; overlap=calculate, for, sensitivities, vega.",
+      "hash": "sha256:97d10ca64881177a9cffe8fc20894ce4eaed90e17a99f7b2376ee32130442a7a",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 81.602779,
+      "source_hashes": {
+        "anchor": "sha256:98c23c27bd570326d27b95e30833e7f930de99a1d0d9b4df433b530535d3217e",
+        "candidate": "sha256:91d9c748bafa1cd0602c22249408b58166f333cb5048d3cb5ceb85929e01d0c4"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p5",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325s:p4",
+      "explanation": "partial lexical match for UNKNOWN; score=79.514573; overlap=calculate, sensitivities, vega.",
+      "hash": "sha256:3dfb69e1b573dfda9f207dd90323b7a5ab937d90d20fe4d03362086d146d9aa8",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 79.514573,
+      "source_hashes": {
+        "anchor": "sha256:1dac15b4961935886089b4a00b1cf06a91e9a78a51c7b1b24572585c41bb0ef6",
+        "candidate": "sha256:91d9c748bafa1cd0602c22249408b58166f333cb5048d3cb5ceb85929e01d0c4"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p5",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325ay:p3",
+      "explanation": "partial lexical match for UNKNOWN; score=77.895426; overlap=curvature, sensitivities, vega.",
+      "hash": "sha256:bd1a737049faef68cdc97c0a5114056e5d30ee2a1cfa79c9f6aabf91180a82e9",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 77.895426,
+      "source_hashes": {
+        "anchor": "sha256:1dac15b4961935886089b4a00b1cf06a91e9a78a51c7b1b24572585c41bb0ef6",
+        "candidate": "sha256:f574ea5570450ebd774c2a4df210e5beeee313daa74d536730305e893ccc37c5"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p10",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325ay:p3",
+      "explanation": "equivalent lexical match for UNKNOWN; score=77.813022; overlap=curvature, for, sensitivities, vega.",
+      "hash": "sha256:4ee77fa976792c7e957710bbf1a0056a1747eaf3c1b3350e4ff35b26d1328a41",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "equivalent",
+      "score": 77.813022,
+      "source_hashes": {
+        "anchor": "sha256:c727d60f202a8ad83b80516f12bb290394b76ae49682cb3ece74b6cf9ba166ac",
+        "candidate": "sha256:f574ea5570450ebd774c2a4df210e5beeee313daa74d536730305e893ccc37c5"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p12",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325ay:p1",
+      "explanation": "partial lexical match for UNKNOWN; score=77.686012; overlap=for, sensitivities, vega.",
+      "hash": "sha256:7c6281e9a423abed91ee0ee4d33a74246ec93a9ae129866121e3f5f30dfd11cf",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 77.686012,
+      "source_hashes": {
+        "anchor": "sha256:98c23c27bd570326d27b95e30833e7f930de99a1d0d9b4df433b530535d3217e",
+        "candidate": "sha256:ff8eeefdcdca2d3b1e74e7492ba702446964b8f2659288edc943a37eacac8e4c"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p11",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325s:p4",
+      "explanation": "partial lexical match for UNKNOWN; score=75.649826; overlap=for, sensitivities, vega.",
+      "hash": "sha256:eecd811f275ad84c90b2f5543dc8b37bfd6cd3dc725e203156feafa0c251f541",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 75.649826,
+      "source_hashes": {
+        "anchor": "sha256:ffc85de3ce3075a25f4c0aa6838180f131b2e5c828b922f2f92e4714e26f89a2",
+        "candidate": "sha256:91d9c748bafa1cd0602c22249408b58166f333cb5048d3cb5ceb85929e01d0c4"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p12",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325f:p5",
+      "explanation": "partial lexical match for UNKNOWN; score=75.283307; overlap=delta, for, sensitivities, vega.",
+      "hash": "sha256:108287f08e902aef6e52d32af74a4ed4ebdae4bf4a4a42bd26fcb9d0360f4b70",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 75.283307,
+      "source_hashes": {
+        "anchor": "sha256:98c23c27bd570326d27b95e30833e7f930de99a1d0d9b4df433b530535d3217e",
+        "candidate": "sha256:9e299fd4b35da94b2265eb121d42802fb2d046389b362501557a57e699d08ccf"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p5",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325s:p1",
+      "explanation": "partial lexical match for UNKNOWN; score=73.301596; overlap=calculate, factor, sensitivities, vega.",
+      "hash": "sha256:4989e6ff3220133ad618e461188db363ef52b2fa666f414581f4ff00aa0f3701",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 73.301596,
+      "source_hashes": {
+        "anchor": "sha256:1dac15b4961935886089b4a00b1cf06a91e9a78a51c7b1b24572585c41bb0ef6",
+        "candidate": "sha256:541dba882c67bb8d5739d324a0b5ccd1a84ecfa75fe68d4b253f4fea613a48f3"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p24",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325s:p3",
+      "explanation": "partial lexical match for UNKNOWN; score=72.836527; overlap=options, sensitivities, vega.",
+      "hash": "sha256:8920b298295c94805f8b7b9689f6341b250aab4d165bb4056489045f248f7a5c",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 72.836527,
+      "source_hashes": {
+        "anchor": "sha256:646208b88a368ec2c42016794a10c94cc09a999e5e2b687827c34031d16b5918",
+        "candidate": "sha256:3f8271403ece805aaf9d4b75993cc2a4dd8574c9f05e742e846b40abd591da1a"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p5",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325f:p4",
+      "explanation": "partial lexical match for UNKNOWN; score=72.389665; overlap=delta, sensitivities, vega.",
+      "hash": "sha256:ba1c01f3028545219cd7593e8cca493ee9ba18250872474ba03c223cd4fa8b54",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 72.389665,
+      "source_hashes": {
+        "anchor": "sha256:1dac15b4961935886089b4a00b1cf06a91e9a78a51c7b1b24572585c41bb0ef6",
+        "candidate": "sha256:8e71b927d5bbb67467ba49a3c638312a5b4fa971b84e376ba806a5c22880b24d"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p3",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325s:p4",
+      "explanation": "partial lexical match for UNKNOWN; score=71.991045; overlap=calculate, sensitivities, vega.",
+      "hash": "sha256:1218e669e9175e76554eef6fb800aee565223a54c8ded75eae3d37e19ca3163f",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "partial",
+      "score": 71.991045,
+      "source_hashes": {
+        "anchor": "sha256:386437991e17928cfa56d3c4b5c7eee913b56f962e1365260741906d1e6245d4",
+        "candidate": "sha256:91d9c748bafa1cd0602c22249408b58166f333cb5048d3cb5ceb85929e01d0c4"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p3",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325ay:p3",
+      "explanation": "partial lexical match for UNKNOWN; score=70.743822; overlap=curvature, sensitivities, vega.",
+      "hash": "sha256:8d434845e442f8c1e5165bc40e7d14894399213f2eb08f7504fb369fbd5e336f",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 70.743822,
+      "source_hashes": {
+        "anchor": "sha256:386437991e17928cfa56d3c4b5c7eee913b56f962e1365260741906d1e6245d4",
+        "candidate": "sha256:f574ea5570450ebd774c2a4df210e5beeee313daa74d536730305e893ccc37c5"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p4",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325s:p4",
+      "explanation": "partial lexical match for UNKNOWN; score=70.678523; overlap=calculate, sensitivities, vega.",
+      "hash": "sha256:7a45f33e21c96b52c7c892589a196c46f7b2bc854f05cde91d78ddcff3a45b4e",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "partial",
+      "score": 70.678523,
+      "source_hashes": {
+        "anchor": "sha256:d9b7d8a692ba383119fe57f47a37fc42ba87f3672d82f39c6a528b92c31f5139",
+        "candidate": "sha256:91d9c748bafa1cd0602c22249408b58166f333cb5048d3cb5ceb85929e01d0c4"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p25",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325s:p2",
+      "explanation": "partial lexical match for UNKNOWN; score=70.142817; overlap=options, sensitivities, vega.",
+      "hash": "sha256:f408bc8da2a70d0a21912b3e361833418bf7641852417a7024f3f963716b4830",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 70.142817,
+      "source_hashes": {
+        "anchor": "sha256:b162e174575dc7650d2d7ceefb4b006eb6f276d9b8a6c508bd58a558f4bf6c08",
+        "candidate": "sha256:9a31e1e08a844f6d731c6f80b41f8027e591d10a390d771eae921bd3b086b754"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p3",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325s:p1",
+      "explanation": "partial lexical match for UNKNOWN; score=69.873539; overlap=calculate, sensitivities, vega.",
+      "hash": "sha256:9c97dee8c37f3e884ab11b1dc247137a01f3fb1eff9d55e4cb87574d8c81f7ed",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 69.873539,
+      "source_hashes": {
+        "anchor": "sha256:386437991e17928cfa56d3c4b5c7eee913b56f962e1365260741906d1e6245d4",
+        "candidate": "sha256:541dba882c67bb8d5739d324a0b5ccd1a84ecfa75fe68d4b253f4fea613a48f3"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p10",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325s:p4",
+      "explanation": "partial lexical match for UNKNOWN; score=69.206004; overlap=for, sensitivities, vega.",
+      "hash": "sha256:6a4eea6da632dffb009a2f6b7e58d7fed27f5a7228ebae807cd57707bcb461a9",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 69.206004,
+      "source_hashes": {
+        "anchor": "sha256:c727d60f202a8ad83b80516f12bb290394b76ae49682cb3ece74b6cf9ba166ac",
+        "candidate": "sha256:91d9c748bafa1cd0602c22249408b58166f333cb5048d3cb5ceb85929e01d0c4"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p11",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325ay:p1",
+      "explanation": "partial lexical match for UNKNOWN; score=68.442576; overlap=for, sensitivities, vega.",
+      "hash": "sha256:8cf3e6a302cc52eaae8e1d39cbc6db9c39cde10e974dfb07efc010bbd57e9f90",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 68.442576,
+      "source_hashes": {
+        "anchor": "sha256:ffc85de3ce3075a25f4c0aa6838180f131b2e5c828b922f2f92e4714e26f89a2",
+        "candidate": "sha256:ff8eeefdcdca2d3b1e74e7492ba702446964b8f2659288edc943a37eacac8e4c"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p11",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325f:p5",
+      "explanation": "partial lexical match for UNKNOWN; score=67.672028; overlap=delta, for, sensitivities, vega.",
+      "hash": "sha256:e8264c464d8a3696bad0e97b3599263ce8b1172782876658819f671cfbcb5392",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 67.672028,
+      "source_hashes": {
+        "anchor": "sha256:ffc85de3ce3075a25f4c0aa6838180f131b2e5c828b922f2f92e4714e26f89a2",
+        "candidate": "sha256:9e299fd4b35da94b2265eb121d42802fb2d046389b362501557a57e699d08ccf"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p23",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325s:p4",
+      "explanation": "partial lexical match for UNKNOWN; score=67.516856; overlap=for, sensitivities, vega.",
+      "hash": "sha256:e19818338a1fce8622b6028026bbc1750a8afc0139ca311b38481b9cd0d223d7",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "partial",
+      "score": 67.516856,
+      "source_hashes": {
+        "anchor": "sha256:9681bf2d6ee4ba85c51dd764f88303b1aa294b639c9b24db0de4a78eea0bd01f",
+        "candidate": "sha256:91d9c748bafa1cd0602c22249408b58166f333cb5048d3cb5ceb85929e01d0c4"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p2",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325s:p4",
+      "explanation": "partial lexical match for UNKNOWN; score=67.129847; overlap=calculate, sensitivities, vega.",
+      "hash": "sha256:8d2594e1610456916bf722f9d0f26c0705995abfb0ccc4c25407470be961906d",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "partial",
+      "score": 67.129847,
+      "source_hashes": {
+        "anchor": "sha256:1efe67382b139c0f7b654d0c613f804be4e9d40ba9ef34538b7fdc914f02d997",
+        "candidate": "sha256:91d9c748bafa1cd0602c22249408b58166f333cb5048d3cb5ceb85929e01d0c4"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p16",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325ax:p4",
+      "explanation": "partial lexical match for UNKNOWN; score=66.98255; overlap=curvature, equity, vega.",
+      "hash": "sha256:7819ea1f6f109d7f82702d3db1dd382d79be1e5673316c096bba0f93d84fb170",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 66.98255,
+      "source_hashes": {
+        "anchor": "sha256:2be5296422e0915eaea6912c81e91b80742ca11ff174b15a17073b0cfe2cff0a",
+        "candidate": "sha256:4d166f5a649275d4053eace1510a3f563ec9a9c5f5f2ed448e6a12d8af770e19"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325ay:p3",
+      "explanation": "partial lexical match for UNKNOWN; score=66.939322; overlap=curvature, sensitivities, vega.",
+      "hash": "sha256:8faa1e9bb66c2b2292aba73b05e82845363dc3f57c96629f34ef17ec50de2a78",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 66.939322,
+      "source_hashes": {
+        "anchor": "sha256:f14278158004d05712bed16009fb6c61112d5c54649bf1838256900f65751f06",
+        "candidate": "sha256:f574ea5570450ebd774c2a4df210e5beeee313daa74d536730305e893ccc37c5"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p4",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325ay:p3",
+      "explanation": "partial lexical match for UNKNOWN; score=66.939322; overlap=curvature, sensitivities, vega.",
+      "hash": "sha256:60ea604721f10b1d322b50d73192d0ac90bb20041d3ea5a604582627a4cec88a",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 66.939322,
+      "source_hashes": {
+        "anchor": "sha256:d9b7d8a692ba383119fe57f47a37fc42ba87f3672d82f39c6a528b92c31f5139",
+        "candidate": "sha256:f574ea5570450ebd774c2a4df210e5beeee313daa74d536730305e893ccc37c5"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p10",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325f:p5",
+      "explanation": "partial lexical match for UNKNOWN; score=66.092744; overlap=delta, for, sensitivities, vega.",
+      "hash": "sha256:d5e0587dc1dadd55dd9a0b3f5d0a3b2a6842dd75a36481b9a9019e3ed6a57b7b",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 66.092744,
+      "source_hashes": {
+        "anchor": "sha256:c727d60f202a8ad83b80516f12bb290394b76ae49682cb3ece74b6cf9ba166ac",
+        "candidate": "sha256:9e299fd4b35da94b2265eb121d42802fb2d046389b362501557a57e699d08ccf"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p23",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325ay:p3",
+      "explanation": "equivalent lexical match for UNKNOWN; score=65.939114; overlap=curvature, for, sensitivities, vega.",
+      "hash": "sha256:065649d2bb636241f3af61e1488f9b4a2861a4624968ba8dbfba4ec548d24844",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "equivalent",
+      "score": 65.939114,
+      "source_hashes": {
+        "anchor": "sha256:9681bf2d6ee4ba85c51dd764f88303b1aa294b639c9b24db0de4a78eea0bd01f",
+        "candidate": "sha256:f574ea5570450ebd774c2a4df210e5beeee313daa74d536730305e893ccc37c5"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p2",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325ay:p3",
+      "explanation": "partial lexical match for UNKNOWN; score=65.229694; overlap=curvature, sensitivities, vega.",
+      "hash": "sha256:18b3671d6cda6207507ad2dcaab8f3546a8d1d67b9adab22fead2266213d39ef",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 65.229694,
+      "source_hashes": {
+        "anchor": "sha256:1efe67382b139c0f7b654d0c613f804be4e9d40ba9ef34538b7fdc914f02d997",
+        "candidate": "sha256:f574ea5570450ebd774c2a4df210e5beeee313daa74d536730305e893ccc37c5"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325ay:p2",
+      "explanation": "partial lexical match for UNKNOWN; score=65.034323; overlap=curvature, sensitivities, vega.",
+      "hash": "sha256:eda7c8ec3c6954ae79836ce77c799a9ea067ddce298d93249f3f87e256a097a3",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 65.034323,
+      "source_hashes": {
+        "anchor": "sha256:f14278158004d05712bed16009fb6c61112d5c54649bf1838256900f65751f06",
+        "candidate": "sha256:73eec3cc727b9867c6572fdfdf5e4dac672d936e8aab8aa8df8b9a537dcc13c0"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p4",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325ay:p2",
+      "explanation": "partial lexical match for UNKNOWN; score=65.034323; overlap=curvature, sensitivities, vega.",
+      "hash": "sha256:eb1153d1a578532425c17f9e46910ad847c35c53891c423f2f3641fc1c2cd864",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 65.034323,
+      "source_hashes": {
+        "anchor": "sha256:d9b7d8a692ba383119fe57f47a37fc42ba87f3672d82f39c6a528b92c31f5139",
+        "candidate": "sha256:73eec3cc727b9867c6572fdfdf5e4dac672d936e8aab8aa8df8b9a537dcc13c0"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325s:p4",
+      "explanation": "partial lexical match for UNKNOWN; score=64.007271; overlap=sensitivities, vega.",
+      "hash": "sha256:ca63ce9f0b81b02ccd8aa3612dcd548b7d170df5cdeb4958fe6b663ce5d04627",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 64.007271,
+      "source_hashes": {
+        "anchor": "sha256:f14278158004d05712bed16009fb6c61112d5c54649bf1838256900f65751f06",
+        "candidate": "sha256:91d9c748bafa1cd0602c22249408b58166f333cb5048d3cb5ceb85929e01d0c4"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p16",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325s:p4",
+      "explanation": "partial lexical match for UNKNOWN; score=63.982514; overlap=sensitivities, vega.",
+      "hash": "sha256:93e7873ab5fb699b434711579e694a971777482d7ea68cff852f70bbbfe92b1e",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 63.982514,
+      "source_hashes": {
+        "anchor": "sha256:2be5296422e0915eaea6912c81e91b80742ca11ff174b15a17073b0cfe2cff0a",
+        "candidate": "sha256:91d9c748bafa1cd0602c22249408b58166f333cb5048d3cb5ceb85929e01d0c4"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p3",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325s",
+      "explanation": "partial lexical match for UNKNOWN; score=63.765136; overlap=sensitivities, vega.",
+      "hash": "sha256:7e659f8adfb1e126348cbec82f64eefe7097e97103f1cf97c187ea05de7324c5",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 63.765136,
+      "source_hashes": {
+        "anchor": "sha256:386437991e17928cfa56d3c4b5c7eee913b56f962e1365260741906d1e6245d4",
+        "candidate": "sha256:36cdb979c3ab352c44c4e568c81b62f9b0c64cd49b7fd468712ec9c0889c11d1"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p23",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325ay:p1",
+      "explanation": "partial lexical match for UNKNOWN; score=63.632467; overlap=for, sensitivities, vega.",
+      "hash": "sha256:1a37a58c57f2eda73039eb07351a049e12bd307a534ea6d8ef32b37340ab96b4",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 63.632467,
+      "source_hashes": {
+        "anchor": "sha256:9681bf2d6ee4ba85c51dd764f88303b1aa294b639c9b24db0de4a78eea0bd01f",
+        "candidate": "sha256:ff8eeefdcdca2d3b1e74e7492ba702446964b8f2659288edc943a37eacac8e4c"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p16",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325ay:p3",
+      "explanation": "partial lexical match for UNKNOWN; score=63.517058; overlap=curvature, sensitivities, vega.",
+      "hash": "sha256:a81b2c38245edbee22ffb15a9abbe30b55b05c898b9ab7f1ac63b5436506bdf4",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 63.517058,
+      "source_hashes": {
+        "anchor": "sha256:2be5296422e0915eaea6912c81e91b80742ca11ff174b15a17073b0cfe2cff0a",
+        "candidate": "sha256:f574ea5570450ebd774c2a4df210e5beeee313daa74d536730305e893ccc37c5"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325f:p4",
+      "explanation": "partial lexical match for UNKNOWN; score=62.993302; overlap=delta, sensitivities, vega.",
+      "hash": "sha256:ba57f5f1f0d3d9f81cc4e42b1e3e0b53eb65e399df630c5822150bd7fa7bb97f",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 62.993302,
+      "source_hashes": {
+        "anchor": "sha256:f14278158004d05712bed16009fb6c61112d5c54649bf1838256900f65751f06",
+        "candidate": "sha256:8e71b927d5bbb67467ba49a3c638312a5b4fa971b84e376ba806a5c22880b24d"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p17",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325ax:p4",
+      "explanation": "partial lexical match for UNKNOWN; score=62.984616; overlap=curvature, equity, vega.",
+      "hash": "sha256:89bef6ac6b7839d45745b8d1d4098bc974c32ce1dfea203ccbfad4ce18d3faa0",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 62.984616,
+      "source_hashes": {
+        "anchor": "sha256:459ff6dd274d8cee40510800a24997fee6ab9761c85c704c909060688351e994",
+        "candidate": "sha256:4d166f5a649275d4053eace1510a3f563ec9a9c5f5f2ed448e6a12d8af770e19"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p17",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325f:p4",
+      "explanation": "partial lexical match for UNKNOWN; score=60.943898; overlap=delta, sensitivities, vega.",
+      "hash": "sha256:e667efd267a03a72fbe8f4331c7bc319b070ccd1a6c43ecb00a8df40fe984b09",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 60.943898,
+      "source_hashes": {
+        "anchor": "sha256:459ff6dd274d8cee40510800a24997fee6ab9761c85c704c909060688351e994",
+        "candidate": "sha256:8e71b927d5bbb67467ba49a3c638312a5b4fa971b84e376ba806a5c22880b24d"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p23",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325f:p4",
+      "explanation": "partial lexical match for UNKNOWN; score=60.36765; overlap=delta, for, sensitivities, vega.",
+      "hash": "sha256:22ba7a9865daecf9e7641a50b1bc83c9f97790a62e0f09afbf74124b36c6185a",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 60.36765,
+      "source_hashes": {
+        "anchor": "sha256:9681bf2d6ee4ba85c51dd764f88303b1aa294b639c9b24db0de4a78eea0bd01f",
+        "candidate": "sha256:8e71b927d5bbb67467ba49a3c638312a5b4fa971b84e376ba806a5c22880b24d"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p24",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325s:p4",
+      "explanation": "partial lexical match for UNKNOWN; score=60.123477; overlap=sensitivities, vega.",
+      "hash": "sha256:efda52ef625a36b5fc16e72ac6681b475a0b44eb7889ce9bc67e9990614dbf30",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 60.123477,
+      "source_hashes": {
+        "anchor": "sha256:646208b88a368ec2c42016794a10c94cc09a999e5e2b687827c34031d16b5918",
+        "candidate": "sha256:91d9c748bafa1cd0602c22249408b58166f333cb5048d3cb5ceb85929e01d0c4"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p17",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325s:p4",
+      "explanation": "partial lexical match for UNKNOWN; score=59.806101; overlap=sensitivities, vega.",
+      "hash": "sha256:b2fd445a709d9734cff2bbe9eafa324f46bae0ad5e60910df0b6c27fc5eea44e",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 59.806101,
+      "source_hashes": {
+        "anchor": "sha256:459ff6dd274d8cee40510800a24997fee6ab9761c85c704c909060688351e994",
+        "candidate": "sha256:91d9c748bafa1cd0602c22249408b58166f333cb5048d3cb5ceb85929e01d0c4"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p18",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325ax:p5",
+      "explanation": "partial lexical match for UNKNOWN; score=59.467255; overlap=curvature, rate, vega.",
+      "hash": "sha256:d3fd400e604e0a56ac3d3cf84c460c65bd666aacba832827cafa4e5426f34f6e",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 59.467255,
+      "source_hashes": {
+        "anchor": "sha256:a75cb9401d6281ab24d3fec1a0640827afde14a3830537e47a83f2ecdef02347",
+        "candidate": "sha256:3df93c67077494988ecc5964d4c580401a18024abd0c79258c5e7a5c91ba4fa2"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p22",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325s:p4",
+      "explanation": "partial lexical match for UNKNOWN; score=59.244186; overlap=sensitivities, vega.",
+      "hash": "sha256:2712a21056a889ac7b7c43876764e703d0114d1217047067b5f56d18722984d2",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "partial",
+      "score": 59.244186,
+      "source_hashes": {
+        "anchor": "sha256:c2dd3c76d582ffcb87964466a409aa60a18b3c70c389219da7801f0d565c5dd8",
+        "candidate": "sha256:91d9c748bafa1cd0602c22249408b58166f333cb5048d3cb5ceb85929e01d0c4"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p25",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325s:p4",
+      "explanation": "partial lexical match for UNKNOWN; score=59.080897; overlap=sensitivities, vega.",
+      "hash": "sha256:819b05386e5e3964a96d64641d4a7fbcdeaf63b32cde406229eedd9acaa8a486",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 59.080897,
+      "source_hashes": {
+        "anchor": "sha256:b162e174575dc7650d2d7ceefb4b006eb6f276d9b8a6c508bd58a558f4bf6c08",
+        "candidate": "sha256:91d9c748bafa1cd0602c22249408b58166f333cb5048d3cb5ceb85929e01d0c4"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p13",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325s:p4",
+      "explanation": "partial lexical match for UNKNOWN; score=58.932842; overlap=calculate, sensitivities, vega.",
+      "hash": "sha256:c86ea4563e4d6a9052e71e5429bc8955c78fc11c2e5552997df3bfb36931e610",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "partial",
+      "score": 58.932842,
+      "source_hashes": {
+        "anchor": "sha256:1833e456bf4e2ad32bd4056af2b547e173771d2da23116788311c0e5fec5c00d",
+        "candidate": "sha256:91d9c748bafa1cd0602c22249408b58166f333cb5048d3cb5ceb85929e01d0c4"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p18",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325f:p4",
+      "explanation": "partial lexical match for UNKNOWN; score=58.675205; overlap=delta, sensitivities, vega.",
+      "hash": "sha256:78597b6584cf24e4b6ed1cb0a72cc056cb3db2da38e93f1ab4472c70ffc6762b",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 58.675205,
+      "source_hashes": {
+        "anchor": "sha256:a75cb9401d6281ab24d3fec1a0640827afde14a3830537e47a83f2ecdef02347",
+        "candidate": "sha256:8e71b927d5bbb67467ba49a3c638312a5b4fa971b84e376ba806a5c22880b24d"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p21",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325ay:p3",
+      "explanation": "partial lexical match for UNKNOWN; score=58.265461; overlap=curvature, sensitivities, vega.",
+      "hash": "sha256:9521900b912fba070d960cf9670338591f2ce195ac4d2b053ae7e0e23e315c35",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "partial",
+      "score": 58.265461,
+      "source_hashes": {
+        "anchor": "sha256:a08cc02810ee478bdfa04426d2a51dd5a90267a63fef0308859d53e0dfba8ce9",
+        "candidate": "sha256:f574ea5570450ebd774c2a4df210e5beeee313daa74d536730305e893ccc37c5"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p18",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325s:p4",
+      "explanation": "partial lexical match for UNKNOWN; score=57.341104; overlap=sensitivities, vega.",
+      "hash": "sha256:e07e707b79a147908707b704e7e2858095cd06d906b16dfb2a2bcee0377e443f",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 57.341104,
+      "source_hashes": {
+        "anchor": "sha256:a75cb9401d6281ab24d3fec1a0640827afde14a3830537e47a83f2ecdef02347",
+        "candidate": "sha256:91d9c748bafa1cd0602c22249408b58166f333cb5048d3cb5ceb85929e01d0c4"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p14",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325f:p4",
+      "explanation": "equivalent lexical match for UNKNOWN; score=56.748773; overlap=delta, for, sensitivities, vega.",
+      "hash": "sha256:641b9b0e1a53ef1b4271266a38b4b992fd2a906493ebf68b695b9f12e7a5f65e",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "equivalent",
+      "score": 56.748773,
+      "source_hashes": {
+        "anchor": "sha256:a14255e92333c87f00699ef8ba0db709c59727b4238173d7d05e49856dafe695",
+        "candidate": "sha256:8e71b927d5bbb67467ba49a3c638312a5b4fa971b84e376ba806a5c22880b24d"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p14",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325ay:p1",
+      "explanation": "partial lexical match for UNKNOWN; score=56.609245; overlap=for, sensitivities, vega.",
+      "hash": "sha256:c226cbb0cab775abd11964709cfde2f03a12f77382f3be4309f557e97804b8cc",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 56.609245,
+      "source_hashes": {
+        "anchor": "sha256:a14255e92333c87f00699ef8ba0db709c59727b4238173d7d05e49856dafe695",
+        "candidate": "sha256:ff8eeefdcdca2d3b1e74e7492ba702446964b8f2659288edc943a37eacac8e4c"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p24",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325ay:p1",
+      "explanation": "partial lexical match for UNKNOWN; score=56.567445; overlap=options, sensitivities, vega.",
+      "hash": "sha256:41b876946e9633301327bbb522ad65f669709443041cb9edcd36c591616f4c94",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 56.567445,
+      "source_hashes": {
+        "anchor": "sha256:646208b88a368ec2c42016794a10c94cc09a999e5e2b687827c34031d16b5918",
+        "candidate": "sha256:ff8eeefdcdca2d3b1e74e7492ba702446964b8f2659288edc943a37eacac8e4c"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p21",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325s:p1",
+      "explanation": "partial lexical match for UNKNOWN; score=56.523371; overlap=sensitivities, sensitivity, vega.",
+      "hash": "sha256:7cdca726ddb12f031c821e4d9fb3da47af21f2ef95efe6cc5edf135a56e55898",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 56.523371,
+      "source_hashes": {
+        "anchor": "sha256:a08cc02810ee478bdfa04426d2a51dd5a90267a63fef0308859d53e0dfba8ce9",
+        "candidate": "sha256:541dba882c67bb8d5739d324a0b5ccd1a84ecfa75fe68d4b253f4fea613a48f3"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p14",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325ay:p3",
+      "explanation": "partial lexical match for UNKNOWN; score=56.262575; overlap=for, sensitivities, vega.",
+      "hash": "sha256:e5d233ba7d2acff427be615fc22558564de7e65bd48a54400f6fd59c867d25ea",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 56.262575,
+      "source_hashes": {
+        "anchor": "sha256:a14255e92333c87f00699ef8ba0db709c59727b4238173d7d05e49856dafe695",
+        "candidate": "sha256:f574ea5570450ebd774c2a4df210e5beeee313daa74d536730305e893ccc37c5"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p14",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325f:p5",
+      "explanation": "equivalent lexical match for UNKNOWN; score=55.961059; overlap=delta, for, sensitivities, vega.",
+      "hash": "sha256:e6af7a184850f3ceb678b835ebdda729e71fa30ee5e78ad76bd5271e6017732d",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "equivalent",
+      "score": 55.961059,
+      "source_hashes": {
+        "anchor": "sha256:a14255e92333c87f00699ef8ba0db709c59727b4238173d7d05e49856dafe695",
+        "candidate": "sha256:9e299fd4b35da94b2265eb121d42802fb2d046389b362501557a57e699d08ccf"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p21",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325s:p4",
+      "explanation": "partial lexical match for UNKNOWN; score=55.417858; overlap=sensitivities, vega.",
+      "hash": "sha256:5e2aca53da28ecfff6e3c30c07b0c1233a7df325029dc8b23d104db6fa3755f1",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 55.417858,
+      "source_hashes": {
+        "anchor": "sha256:a08cc02810ee478bdfa04426d2a51dd5a90267a63fef0308859d53e0dfba8ce9",
+        "candidate": "sha256:91d9c748bafa1cd0602c22249408b58166f333cb5048d3cb5ceb85929e01d0c4"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.207:p14",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325s:p4",
+      "explanation": "partial lexical match for UNKNOWN; score=55.135582; overlap=for, sensitivities, vega.",
+      "hash": "sha256:0a30398a3d011e1d08566d757a28f55dfd7659d7711c2d218d2b9139e82356c0",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 55.135582,
+      "source_hashes": {
+        "anchor": "sha256:a14255e92333c87f00699ef8ba0db709c59727b4238173d7d05e49856dafe695",
+        "candidate": "sha256:91d9c748bafa1cd0602c22249408b58166f333cb5048d3cb5ceb85929e01d0c4"
+      }
+    }
+  ],
+  "bundle_hash": "sha256:dc07971345c5bcb0a225a60c522598e1a5c8bd0b96ace1731da33115d8f6bac7",
+  "cluster": {
+    "bcbs_anchor": "MAR21",
+    "cluster_id": "sbm-vega",
+    "eu_seed_articles": [
+      "Article 325f",
+      "Article 325s",
+      "Article 325ax",
+      "Article 325ay"
+    ],
+    "keywords": [
+      "vega",
+      "implied volatility",
+      "option"
+    ],
+    "name": "SBM — Vega",
+    "notes": "Vega risk treatment under SBM.",
+    "us2026_seed_sections": [
+      "§__.207",
+      "§__.209"
+    ]
+  },
+  "eu_nodes": [
+    {
+      "anchor": "art_325ax",
+      "heading": "Vega and curvature risk weights",
+      "heading_label": "Article 325ax",
+      "node_id": "EU:Article.325ax",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:a757a4c0a5025af61afb6702d027591e1d193a09925560ac7244946b9bffdd87",
+      "text": "Article 325ax Vega and curvature risk weights",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325ax"
+    },
+    {
+      "anchor": "art_325ay",
+      "heading": "Vega and curvature risk correlations",
+      "heading_label": "Article 325ay",
+      "node_id": "EU:Article.325ay",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:bc0b5b5c787817ddd23911884b276e54af608ae6e3e71ba2eef46b69a83ea75e",
+      "text": "Article 325ay Vega and curvature risk correlations",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325ay"
+    },
+    {
+      "anchor": "art_325f",
+      "heading": "Own funds requirements for delta and vega risks",
+      "heading_label": "Article 325f",
+      "node_id": "EU:Article.325f",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:341d2f6e68b8160584910dec9eaa0207d17c667e6863270f0bd961da371aac42",
+      "text": "Article 325f Own funds requirements for delta and vega risks",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325f"
+    },
+    {
+      "anchor": "art_325s",
+      "heading": "Vega risk sensitivities",
+      "heading_label": "Article 325s",
+      "node_id": "EU:Article.325s",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:36cdb979c3ab352c44c4e568c81b62f9b0c64cd49b7fd468712ec9c0889c11d1",
+      "text": "Article 325s Vega risk sensitivities",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325s"
+    },
+    {
+      "anchor": "art_325ax.1",
+      "heading": "Vega and curvature risk weights",
+      "heading_label": null,
+      "node_id": "EU:Article.325ax:p1",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325ax",
+      "source_hash": "sha256:1654b9a09203747a1ac4770592b1c3786bc5dbb41035fd1c0a1a2ec1b27f6813",
+      "text": "1. Buckets for vega risk factors shall be similar to the buckets established for delta risk factors in accordance with Section 3, Subsection 1.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325ax.1"
+    },
+    {
+      "anchor": "art_325ax.2",
+      "heading": "Vega and curvature risk weights",
+      "heading_label": null,
+      "node_id": "EU:Article.325ax:p2",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325ax",
+      "source_hash": "sha256:264b8d422b55c60ae776bb4325b1b947c8315e3a5410b49ebf42b772528ffa06",
+      "text": "2. Risk weights for sensitivities to vega risk factors shall be assigned in accordance with the risk class of the risk factors, as follows: Table 1 Risk class Risk weights GIRR 100 % CSR non-securitisations 100 % CSR securitisations (ACTP) 100 % CSR securitisations (non-ACTP) 100 % Equity (large cap and indices) 77,78 % Equity (small cap and other sector) 100 % Commodity 100 % Foreign exchange 100 %",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325ax.2"
+    },
+    {
+      "anchor": "art_325ax.3",
+      "heading": "Vega and curvature risk weights",
+      "heading_label": null,
+      "node_id": "EU:Article.325ax:p3",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325ax",
+      "source_hash": "sha256:64e86eae414600f6a20de20875081b0319206a9e96c1d29969be6c0fc1ffcd9b",
+      "text": "4. Buckets used in the context of delta risk in Subsection 1 shall be used in the curvature risk context unless specified otherwise in this Chapter.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325ax.3"
+    },
+    {
+      "anchor": "art_325ax.4",
+      "heading": "Vega and curvature risk weights",
+      "heading_label": null,
+      "node_id": "EU:Article.325ax:p4",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325ax",
+      "source_hash": "sha256:4d166f5a649275d4053eace1510a3f563ec9a9c5f5f2ed448e6a12d8af770e19",
+      "text": "5. For foreign exchange and equity curvature risk factors, the curvature risk weights shall be relative shifts equal to the delta risk weights referred to in Subsection 1.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325ax.4"
+    },
+    {
+      "anchor": "art_325ax.5",
+      "heading": "Vega and curvature risk weights",
+      "heading_label": null,
+      "node_id": "EU:Article.325ax:p5",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325ax",
+      "source_hash": "sha256:3df93c67077494988ecc5964d4c580401a18024abd0c79258c5e7a5c91ba4fa2",
+      "text": "6. For general interest rate, credit spread and commodity curvature risk factors, the curvature risk weight shall be the parallel shift of all vertices for each curve on the basis of the highest prescribed delta risk weight referred to in Subsection 1 for the relevant risk bucket.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325ax.5"
+    },
+    {
+      "anchor": "art_325ay.1",
+      "heading": "Vega and curvature risk correlations",
+      "heading_label": null,
+      "node_id": "EU:Article.325ay:p1",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325ay",
+      "source_hash": "sha256:ff8eeefdcdca2d3b1e74e7492ba702446964b8f2659288edc943a37eacac8e4c",
+      "text": "1. Between vega risk sensitivities within the same bucket of the general interest rate risk (GIRR) class, the correlation parameter ρ kl shall be set as follows:. ▼M8 where: shall be equal to where α shall be set at 1 %, T k and T l shall be equal to the maturities of the options for which the vega sensitivities are derived, expressed as a number of years; and is equal to , where α is set at 1 %, and shall be equal to the maturities of the underlyings of the options for which the vega sensitivities are derived, minus the maturities of the corresponding options, expressed in both cases as a number of years.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325ay.1"
+    },
+    {
+      "anchor": "art_325ay.2",
+      "heading": "Vega and curvature risk correlations",
+      "heading_label": null,
+      "node_id": "EU:Article.325ay:p2",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325ay",
+      "source_hash": "sha256:73eec3cc727b9867c6572fdfdf5e4dac672d936e8aab8aa8df8b9a537dcc13c0",
+      "text": "2. Between vega risk sensitivities within a bucket of the other risk classes, the correlation parameter ρ kl shall be set as follows: where: shall be equal to the delta intra-bucket correlation corresponding to the bucket to which vega risk factors k and l would be allocated; and shall be set in accordance with paragraph 1.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325ay.2"
+    },
+    {
+      "anchor": "art_325ay.3",
+      "heading": "Vega and curvature risk correlations",
+      "heading_label": null,
+      "node_id": "EU:Article.325ay:p3",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325ay",
+      "source_hash": "sha256:f574ea5570450ebd774c2a4df210e5beeee313daa74d536730305e893ccc37c5",
+      "text": "3. With regard to vega risk sensitivities between buckets within a risk class (GIRR and non-GIRR), the same correlation parameters for γ bc , as specified for delta correlations for each risk class in Section 4, shall be used in the vega risk context.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325ay.3"
+    },
+    {
+      "anchor": "art_325ay.4",
+      "heading": "Vega and curvature risk correlations",
+      "heading_label": null,
+      "node_id": "EU:Article.325ay:p4",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325ay",
+      "source_hash": "sha256:8b1ae95eafe5de05336f2e8cee1ad03d7144f7515fd9f0dbd2cde5492167386c",
+      "text": "4. There shall be no diversification or hedging benefit recognised in the standardised approach between vega risk factors and delta risk factors. Vega risk charges and delta risk charges shall be aggregated by simple summation.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325ay.4"
+    },
+    {
+      "anchor": "art_325ay.5",
+      "heading": "Vega and curvature risk correlations",
+      "heading_label": null,
+      "node_id": "EU:Article.325ay:p5",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325ay",
+      "source_hash": "sha256:73fb9fcb1d4457046f558df9ea353c8fdd93da761a01b7671975cf8ce42d72e2",
+      "text": "5. The curvature risk correlations shall be the square of corresponding delta risk correlations ρ kl and γ bc referred to in Subsection 1.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325ay.5"
+    },
+    {
+      "anchor": "art_325f.1",
+      "heading": "Own funds requirements for delta and vega risks",
+      "heading_label": null,
+      "node_id": "EU:Article.325f:p1",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325f",
+      "source_hash": "sha256:f9fc92b3b0679ff1a7bb020541b715d1ed3e3cca17ae8a2f5d1ae47fc85d6ed1",
+      "text": "1. Institutions shall apply the delta and vega risk factors described in Subsection 1 of Section 3 to calculate the own funds requirements for delta and vega risks.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325f.1"
+    },
+    {
+      "anchor": "art_325f.2",
+      "heading": "Own funds requirements for delta and vega risks",
+      "heading_label": null,
+      "node_id": "EU:Article.325f:p2",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325f",
+      "source_hash": "sha256:442394cfb96d619e610c4e934a69d36c3b2a1bbe5600ee1904e3906b84adcf7b",
+      "text": "2. Institutions shall apply the process set out in paragraphs 3 to 8 to calculate own funds requirements for delta and vega risks.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325f.2"
+    },
+    {
+      "anchor": "art_325f.3",
+      "heading": "Own funds requirements for delta and vega risks",
+      "heading_label": null,
+      "node_id": "EU:Article.325f:p3",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325f",
+      "source_hash": "sha256:f5539c2aadbb776f4eebdb6af41bc6fd4369586751ffd8b9a51e0fc92ea4406b",
+      "text": "3. For each risk class, the sensitivity of all instruments in scope of the own funds requirements for delta or vega risks to each of the applicable delta or vega risk factors included in that risk class shall be calculated by using the corresponding formulas in Subsection 2 of Section 3. If the value of an instrument depends on several risk factors, the sensitivity shall be determined separately for each risk factor.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325f.3"
+    },
+    {
+      "anchor": "art_325f.4",
+      "heading": "Own funds requirements for delta and vega risks",
+      "heading_label": null,
+      "node_id": "EU:Article.325f:p4",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325f",
+      "source_hash": "sha256:8e71b927d5bbb67467ba49a3c638312a5b4fa971b84e376ba806a5c22880b24d",
+      "text": "4. Sensitivities shall be assigned to one of the buckets ‘b’ within each risk class.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325f.4"
+    },
+    {
+      "anchor": "art_325f.5",
+      "heading": "Own funds requirements for delta and vega risks",
+      "heading_label": null,
+      "node_id": "EU:Article.325f:p5",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325f",
+      "source_hash": "sha256:9e299fd4b35da94b2265eb121d42802fb2d046389b362501557a57e699d08ccf",
+      "text": "5. Within each bucket ‘b’, the positive and negative sensitivities to the same risk factor shall be netted, giving rise to net sensitivities (s k ) to each risk factor k within a bucket.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325f.5"
+    },
+    {
+      "anchor": "art_325f.6",
+      "heading": "Own funds requirements for delta and vega risks",
+      "heading_label": null,
+      "node_id": "EU:Article.325f:p6",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325f",
+      "source_hash": "sha256:c55e1c65b757cba779b24d54b6541024d4989b91d4dcd7335b01ac225878aff3",
+      "text": "6. The net sensitivities to each risk factor within each bucket shall be multiplied by the corresponding risk weights set out in Section 6, giving rise to weighted sensitivities to each risk factor within that bucket in accordance with the following formula: WS k = RW k · s k where: WS k = the weighted sensitivities; RW k = the risk weights; and s k = the risk factor.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325f.6"
+    },
+    {
+      "anchor": "art_325f.7",
+      "heading": "Own funds requirements for delta and vega risks",
+      "heading_label": null,
+      "node_id": "EU:Article.325f:p7",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325f",
+      "source_hash": "sha256:df7d391ddd3499525ba665909ba080ade50feaf15889b3c49a913f95208e799e",
+      "text": "7. The weighted sensitivities to the different risk factors within each bucket shall be aggregated in accordance with the formula below, where the quantity within the square root function is floored at zero, giving rise to the bucket-specific sensitivity. The corresponding correlations for weighted sensitivities within the same bucket (ρ kl ), set out in Section 6, shall be used. where: K b = the bucket-specific sensitivity; and WS = the weighted sensitivities.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325f.7"
+    },
+    {
+      "anchor": "art_325f.8",
+      "heading": "Own funds requirements for delta and vega risks",
+      "heading_label": null,
+      "node_id": "EU:Article.325f:p8",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325f",
+      "source_hash": "sha256:050f987fa6f63a8c2619f0cc2e47557ab943590caf33e50f711d529702ee1ee5",
+      "text": "8. The bucket-specific sensitivity shall be calculated for each bucket within a risk class in accordance with paragraphs 5, 6 and 7. Once the bucket-specific sensitivity has been calculated for all buckets, weighted sensitivities to all risk factors across buckets shall be aggregated in accordance with the formula below, using the corresponding correlations γbc for weighted sensitivities in different buckets set out in Section 6, giving rise to the risk-class specific own funds requirement for delta or vega risk: where: ▼C7 S b = Σ k WS k for all risk factors in bucket b and S c = Σ k WS k in bucket c; where those values for S b and S c produce a negative number for the overall sum of , the institution shall calculate the risk-class specific own funds requirements for delta or vega risk using an alternative specification whereby ▼M8 S b = max [min (Σ k WS k , K b ), – K b ] for all risk factors in bucket b and S c = max [min (Σ k WS k , K c ), – K c ] for all risk factors in bucket c.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325f.8"
+    },
+    {
+      "anchor": "art_325f.9",
+      "heading": "Own funds requirements for delta and vega risks",
+      "heading_label": null,
+      "node_id": "EU:Article.325f:p9",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325f",
+      "source_hash": "sha256:ff353c8244cb499511d87aa7e87d1addb0f94549710600bd95396c25abb876c4",
+      "text": "The risk-class specific own funds requirements for delta or vega risk shall be calculated for each risk class in accordance with paragraphs 1 to 8.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325f.9"
+    },
+    {
+      "anchor": "art_325s.1",
+      "heading": "Vega risk sensitivities",
+      "heading_label": null,
+      "node_id": "EU:Article.325s:p1",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325s",
+      "source_hash": "sha256:541dba882c67bb8d5739d324a0b5ccd1a84ecfa75fe68d4b253f4fea613a48f3",
+      "text": "1. Institutions shall calculate the vega risk sensitivity of an option to a given risk factor k as follows: where: s k = the vega risk sensitivity of an option; k = a specific vega risk factor, consisting of an implied volatility; vol k = the value of that risk factor, which should be expressed as a percentage; and x,y = risk factors other than vol k in the pricing function V i .",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325s.1"
+    },
+    {
+      "anchor": "art_325s.2",
+      "heading": "Vega risk sensitivities",
+      "heading_label": null,
+      "node_id": "EU:Article.325s:p2",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325s",
+      "source_hash": "sha256:9a31e1e08a844f6d731c6f80b41f8027e591d10a390d771eae921bd3b086b754",
+      "text": "2. In the case of risk classes where vega risk factors have a maturity dimension, but where the rules to map the risk factors are not applicable because the options do not have a maturity, institutions shall map those risk factors to the longest prescribed maturity. Those options shall be subject to the residual risks add-on.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325s.2"
+    },
+    {
+      "anchor": "art_325s.3",
+      "heading": "Vega risk sensitivities",
+      "heading_label": null,
+      "node_id": "EU:Article.325s:p3",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325s",
+      "source_hash": "sha256:3f8271403ece805aaf9d4b75993cc2a4dd8574c9f05e742e846b40abd591da1a",
+      "text": "3. In the case of options that do not have a strike or barrier and options that have multiple strikes or barriers, institutions shall apply the mapping to strikes and maturity used internally by the institution to price the option. Those options shall also be subject to the residual risks add-on.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325s.3"
+    },
+    {
+      "anchor": "art_325s.4",
+      "heading": "Vega risk sensitivities",
+      "heading_label": null,
+      "node_id": "EU:Article.325s:p4",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325s",
+      "source_hash": "sha256:91d9c748bafa1cd0602c22249408b58166f333cb5048d3cb5ceb85929e01d0c4",
+      "text": "4. Institutions shall not calculate the vega risk for securitisation tranches included in the ACTP, as referred to in Article 325(6), (7) and (8), that do not have an implied volatility. Own funds requirements for delta and curvature risk shall be computed for those securitisation tranches.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325s.4"
+    },
+    {
+      "anchor": "art_325ae",
+      "heading": "Risk weights for general interest rate risk",
+      "heading_label": "Article 325ae",
+      "node_id": "EU:Article.325ae",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:0992f9ab7afbcab5a075177c1a433eb3eaaee120eb9fc209fca97bf651b94577",
+      "text": "Article 325ae Risk weights for general interest rate risk",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325ae"
+    },
+    {
+      "anchor": "art_325ag",
+      "heading": "Correlations across buckets for general interest rate risk",
+      "heading_label": "Article 325ag",
+      "node_id": "EU:Article.325ag",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:4ffa547324cb7a6c15fc8417a1e4e906e433d21fc181a01931a1827fe6a21c86",
+      "text": "Article 325ag Correlations across buckets for general interest rate risk",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325ag"
+    },
+    {
+      "anchor": "art_325au",
+      "heading": "Correlations across buckets for commodity risk",
+      "heading_label": "Article 325au",
+      "node_id": "EU:Article.325au",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:65913388682cec62de9e469dff91831e2d53d842321a831c9669dc8f447a3373",
+      "text": "Article 325au Correlations across buckets for commodity risk",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325au"
+    }
+  ],
+  "limits": {
+    "expansion_rank_limit": 3,
+    "max_alignment_rows": 60,
+    "max_nodes_per_side": 30
+  },
+  "us2026_nodes": [
+    {
+      "anchor": "§__.207",
+      "heading": "Sensitivities-Based Capital Requirement: Calculation of Delta Sensitivities, Vega Sensitivities and Curvature Scenarios",
+      "heading_label": "§__.207",
+      "node_id": "US_NPR_2026:§__.207",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:f14278158004d05712bed16009fb6c61112d5c54649bf1838256900f65751f06",
+      "text": "§__.207 Sensitivities-Based Capital Requirement: Calculation of Delta Sensitivities, Vega Sensitivities and Curvature Scenarios",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#__-207"
+    },
+    {
+      "anchor": "§__.209",
+      "heading": "Sensitivities-Based Method: Definitions of Buckets, Risk Weights and Correlation Parameters",
+      "heading_label": "§__.209",
+      "node_id": "US_NPR_2026:§__.209",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:8c0c5d6cc21a23ebc14c8e2cebf6b4c66070a8b09d8319ca0b53cc40302e6398",
+      "text": "§__.209 Sensitivities-Based Method: Definitions of Buckets, Risk Weights and Correlation Parameters",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#__-209"
+    },
+    {
+      "anchor": "EP27MR26.174",
+      "heading": "Sensitivities-Based Capital Requirement: Calculation of Delta Sensitivities, Vega Sensitivities and Curvature Scenarios",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.207:formula1",
+      "node_kind": "formula",
+      "parent_node_id": "US_NPR_2026:§__.207",
+      "source_hash": "sha256:945ec14c88ae31401e9209c1fb906d036515f75dd8852ed412d9fc5b49dd6d1c",
+      "text": "",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#__-207"
+    },
+    {
+      "anchor": "EP27MR26.175",
+      "heading": "Sensitivities-Based Capital Requirement: Calculation of Delta Sensitivities, Vega Sensitivities and Curvature Scenarios",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.207:formula2",
+      "node_kind": "formula",
+      "parent_node_id": "US_NPR_2026:§__.207",
+      "source_hash": "sha256:5bc66d3bb74e40e95b39912aaeb4781dd5eb97aa88a33dabca55060019ab7c1e",
+      "text": "",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#__-207"
+    },
+    {
+      "anchor": "EP27MR26.176",
+      "heading": "Sensitivities-Based Capital Requirement: Calculation of Delta Sensitivities, Vega Sensitivities and Curvature Scenarios",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.207:formula3",
+      "node_kind": "formula",
+      "parent_node_id": "US_NPR_2026:§__.207",
+      "source_hash": "sha256:098664e34397c54c308bc4170122fbf6cd8e5ff4f5e51d07ac9e38a7205304d6",
+      "text": "",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#__-207"
+    },
+    {
+      "anchor": "EP27MR26.177",
+      "heading": "Sensitivities-Based Capital Requirement: Calculation of Delta Sensitivities, Vega Sensitivities and Curvature Scenarios",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.207:formula4",
+      "node_kind": "formula",
+      "parent_node_id": "US_NPR_2026:§__.207",
+      "source_hash": "sha256:cb4e7075b6d41a559515da782c76954cd76a88e42a5a4c58deb1998300eed61e",
+      "text": "",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#__-207"
+    },
+    {
+      "anchor": "EP27MR26.178",
+      "heading": "Sensitivities-Based Capital Requirement: Calculation of Delta Sensitivities, Vega Sensitivities and Curvature Scenarios",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.207:formula5",
+      "node_kind": "formula",
+      "parent_node_id": "US_NPR_2026:§__.207",
+      "source_hash": "sha256:36714e6afb43990eeb1a4ed986fe48fedec234dac825bcd287f386120c4d4bb4",
+      "text": "",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#__-207"
+    },
+    {
+      "anchor": "EP27MR26.179",
+      "heading": "Sensitivities-Based Capital Requirement: Calculation of Delta Sensitivities, Vega Sensitivities and Curvature Scenarios",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.207:formula6",
+      "node_kind": "formula",
+      "parent_node_id": "US_NPR_2026:§__.207",
+      "source_hash": "sha256:b786477826a84b95491942f993d65bfc56acddd451bdac1633304ab1925e22b3",
+      "text": "",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#__-207"
+    },
+    {
+      "anchor": "EP27MR26.180",
+      "heading": "Sensitivities-Based Capital Requirement: Calculation of Delta Sensitivities, Vega Sensitivities and Curvature Scenarios",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.207:formula7",
+      "node_kind": "formula",
+      "parent_node_id": "US_NPR_2026:§__.207",
+      "source_hash": "sha256:0d8b279c0e26cd160a0aa1ae9e31420d820597d6b81eac533ada2192c4659588",
+      "text": "",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#__-207"
+    },
+    {
+      "anchor": "p-3716",
+      "heading": "Sensitivities-Based Capital Requirement: Calculation of Delta Sensitivities, Vega Sensitivities and Curvature Scenarios",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.207:p1",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.207",
+      "source_hash": "sha256:d4e68f9a36c349317c5f28deddfaa9c80ab8c53a496366f3542d05d05970fb94",
+      "text": "(a) General requirements. For purposes of calculating the delta capital requirement, the vega capital requirement, and the curvature capital requirement, a [BANKING ORGANIZATION] must calculate the delta sensitivities, vega sensitivities, and curvature scenarios in accordance with the requirements set forth in this section.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3716"
+    },
+    {
+      "anchor": "p-3725",
+      "heading": "Sensitivities-Based Capital Requirement: Calculation of Delta Sensitivities, Vega Sensitivities and Curvature Scenarios",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.207:p10",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.207",
+      "source_hash": "sha256:c727d60f202a8ad83b80516f12bb290394b76ae49682cb3ece74b6cf9ba166ac",
+      "text": "(6) The curvature scenarios and sensitivities to the delta risk factors for credit spread risk for securitization positions non-CTP (as specified in § __.208(d)) must be calculated with respect to the spread of the tranche rather than the spread of the underlying position.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3725"
+    },
+    {
+      "anchor": "p-3726",
+      "heading": "Sensitivities-Based Capital Requirement: Calculation of Delta Sensitivities, Vega Sensitivities and Curvature Scenarios",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.207:p11",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.207",
+      "source_hash": "sha256:ffc85de3ce3075a25f4c0aa6838180f131b2e5c828b922f2f92e4714e26f89a2",
+      "text": "(7) The curvature scenarios and sensitivities to the delta risk factors for credit spread risk for correlation trading positions (as specified in § __.208(e)) must be computed with respect to the underlying names of the securitization position or nth-to-default position.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3726"
+    },
+    {
+      "anchor": "p-3727",
+      "heading": "Sensitivities-Based Capital Requirement: Calculation of Delta Sensitivities, Vega Sensitivities and Curvature Scenarios",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.207:p12",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.207",
+      "source_hash": "sha256:98c23c27bd570326d27b95e30833e7f930de99a1d0d9b4df433b530535d3217e",
+      "text": "(8) A [BANKING ORGANIZATION] must calculate the delta sensitivities, vega sensitivities, and curvature scenarios for each risk class in the reporting currency of the [BANKING ORGANIZATION], except for the foreign exchange risk class where, with prior approval of the [AGENCY], the [BANKING ORGANIZATION] may calculate sensitivities and curvature scenarios relative to a base currency instead of the reporting currency as specified in § __.208(h).",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3727"
+    },
+    {
+      "anchor": "p-3728",
+      "heading": "Sensitivities-Based Capital Requirement: Calculation of Delta Sensitivities, Vega Sensitivities and Curvature Scenarios",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.207:p13",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.207",
+      "source_hash": "sha256:1833e456bf4e2ad32bd4056af2b547e173771d2da23116788311c0e5fec5c00d",
+      "text": "(9) A [BANKING ORGANIZATION] must calculate all sensitivities ignoring the impact of CVA on fair values.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3728"
+    },
+    {
+      "anchor": "p-3729",
+      "heading": "Sensitivities-Based Capital Requirement: Calculation of Delta Sensitivities, Vega Sensitivities and Curvature Scenarios",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.207:p14",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.207",
+      "source_hash": "sha256:a14255e92333c87f00699ef8ba0db709c59727b4238173d7d05e49856dafe695",
+      "text": "(b) Sensitivity definitions for delta risk —(1) Interest rate risk. The delta sensitivity for interest rate risk is calculated by changing the interest rate at tenor of the relevant interest rate curve in a given currency by one basis point (0.0001 in absolute terms) and dividing the resulting change in the value of the market risk covered position, by 0.0001 as follows:",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3729"
+    },
+    {
+      "anchor": "p-3736",
+      "heading": "Sensitivities-Based Capital Requirement: Calculation of Delta Sensitivities, Vega Sensitivities and Curvature Scenarios",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.207:p15",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.207",
+      "source_hash": "sha256:15a171cee0ce143e5c909f72151c110e02572ffc60d190ad83f2c9cf5e8199e0",
+      "text": "(2) Credit spread risk. The delta sensitivity for credit spread risk for non-securitization positions, credit spread risk for securitization positions non-CTP, and credit spread risk for correlation trading positions is calculated by changing the relevant credit spread at tenor by one basis point (0.0001 in absolute terms) and dividing the resulting change in the value of the market risk covered position, by 0.0001 as follows:",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3736"
+    },
+    {
+      "anchor": "p-3743",
+      "heading": "Sensitivities-Based Capital Requirement: Calculation of Delta Sensitivities, Vega Sensitivities and Curvature Scenarios",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.207:p16",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.207",
+      "source_hash": "sha256:2be5296422e0915eaea6912c81e91b80742ca11ff174b15a17073b0cfe2cff0a",
+      "text": "(3) Equity risk. A [BANKING ORGANIZATION] must calculate the delta sensitivity for equity risk using the equity spot price and the equity repo rate as follows:",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3743"
+    },
+    {
+      "anchor": "p-3744",
+      "heading": "Sensitivities-Based Capital Requirement: Calculation of Delta Sensitivities, Vega Sensitivities and Curvature Scenarios",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.207:p17",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.207",
+      "source_hash": "sha256:459ff6dd274d8cee40510800a24997fee6ab9761c85c704c909060688351e994",
+      "text": "(i) A [BANKING ORGANIZATION] must calculate the delta sensitivity for equity spot price by changing the relevant equity spot price by one percentage point (0.01 in relative terms) and dividing the resulting change in the value of the market risk covered position, , by 0.01 as follows:",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3744"
+    },
+    {
+      "anchor": "p-3750",
+      "heading": "Sensitivities-Based Capital Requirement: Calculation of Delta Sensitivities, Vega Sensitivities and Curvature Scenarios",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.207:p18",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.207",
+      "source_hash": "sha256:a75cb9401d6281ab24d3fec1a0640827afde14a3830537e47a83f2ecdef02347",
+      "text": "(ii) A [BANKING ORGANIZATION] must calculate the delta sensitivity for equity repo rate by applying a parallel shift to the equity repo rate term structure by one basis point (0.0001 in absolute terms) and dividing the resulting change in the value of the market risk covered position, Vi, by 0.0001 as follows:",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3750"
+    },
+    {
+      "anchor": "p-3755",
+      "heading": "Sensitivities-Based Capital Requirement: Calculation of Delta Sensitivities, Vega Sensitivities and Curvature Scenarios",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.207:p19",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.207",
+      "source_hash": "sha256:fc2bc880008eb7411104a24c93972725586e06a4dfb82dba27a2bbb882b85661",
+      "text": "(4) Commodity risk. A [BANKING ORGANIZATION] must calculate the delta sensitivity for commodity risk by changing the relevant commodity spot price by one percentage point (0.01 in relative terms) and dividing the resulting change in the value of the market risk covered position (Vi) by 0.01 as follows:",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3755"
+    },
+    {
+      "anchor": "p-3717",
+      "heading": "Sensitivities-Based Capital Requirement: Calculation of Delta Sensitivities, Vega Sensitivities and Curvature Scenarios",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.207:p2",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.207",
+      "source_hash": "sha256:1efe67382b139c0f7b654d0c613f804be4e9d40ba9ef34538b7fdc914f02d997",
+      "text": "(1) To calculate delta sensitivities, a [BANKING ORGANIZATION] must use the sensitivity definitions for delta risk as provided in paragraph (b) of this section.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3717"
+    },
+    {
+      "anchor": "p-3760",
+      "heading": "Sensitivities-Based Capital Requirement: Calculation of Delta Sensitivities, Vega Sensitivities and Curvature Scenarios",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.207:p20",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.207",
+      "source_hash": "sha256:1480c03ecdda8eb07cb2db50a7734aba79e7da7d850d4befff38f0cdd96414af",
+      "text": "(5) Foreign exchange risk. A [BANKING ORGANIZATION] must calculate the delta sensitivity for foreign exchange risk by changing the relevant exchange rate by one percentage point (0.01 in relative terms) and dividing the resulting change in the value of the market risk covered position, Vi, by 0.01 as follows:",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3760"
+    },
+    {
+      "anchor": "p-3765",
+      "heading": "Sensitivities-Based Capital Requirement: Calculation of Delta Sensitivities, Vega Sensitivities and Curvature Scenarios",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.207:p21",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.207",
+      "source_hash": "sha256:a08cc02810ee478bdfa04426d2a51dd5a90267a63fef0308859d53e0dfba8ce9",
+      "text": "(c) Sensitivity definitions for vega risk. (1) A [BANKING ORGANIZATION] must calculate the vega sensitivity to a given risk factor (provided in § __.208) by multiplying vega by the volatility of the option as follows:",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3765"
+    },
+    {
+      "anchor": "p-3766",
+      "heading": "Sensitivities-Based Capital Requirement: Calculation of Delta Sensitivities, Vega Sensitivities and Curvature Scenarios",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.207:p22",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.207",
+      "source_hash": "sha256:c2dd3c76d582ffcb87964466a409aa60a18b3c70c389219da7801f0d565c5dd8",
+      "text": "S k = vega × volatility",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3766"
+    },
+    {
+      "anchor": "p-3771",
+      "heading": "Sensitivities-Based Capital Requirement: Calculation of Delta Sensitivities, Vega Sensitivities and Curvature Scenarios",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.207:p23",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.207",
+      "source_hash": "sha256:9681bf2d6ee4ba85c51dd764f88303b1aa294b639c9b24db0de4a78eea0bd01f",
+      "text": "(2) For interest rate risk, a [BANKING ORGANIZATION] must map the implied volatility of the option to one or more tenors specified in the risk factors definitions in § __.208(b)(2).",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3771"
+    },
+    {
+      "anchor": "p-3772",
+      "heading": "Sensitivities-Based Capital Requirement: Calculation of Delta Sensitivities, Vega Sensitivities and Curvature Scenarios",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.207:p24",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.207",
+      "source_hash": "sha256:646208b88a368ec2c42016794a10c94cc09a999e5e2b687827c34031d16b5918",
+      "text": "(3) A [BANKING ORGANIZATION] must assign market risk covered positions that are options or positions with embedded options that do not have a maturity to the longest prescribed maturity tenor.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3772"
+    },
+    {
+      "anchor": "p-3773",
+      "heading": "Sensitivities-Based Capital Requirement: Calculation of Delta Sensitivities, Vega Sensitivities and Curvature Scenarios",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.207:p25",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.207",
+      "source_hash": "sha256:b162e174575dc7650d2d7ceefb4b006eb6f276d9b8a6c508bd58a558f4bf6c08",
+      "text": "(4) A [BANKING ORGANIZATION] must map market risk covered positions that are options or positions with embedded options that do not have a strike price, that have multiple strike prices, or are barrier options, to the strike prices and maturities used for models used to calculate vega sensitivity to value these positions.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3773"
+    },
+    {
+      "anchor": "p-3718",
+      "heading": "Sensitivities-Based Capital Requirement: Calculation of Delta Sensitivities, Vega Sensitivities and Curvature Scenarios",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.207:p3",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.207",
+      "source_hash": "sha256:386437991e17928cfa56d3c4b5c7eee913b56f962e1365260741906d1e6245d4",
+      "text": "(2) To calculate its vega sensitivities, a [BANKING ORGANIZATION] must use the sensitivity definitions for vega risk as provided in paragraph (c) of this section.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3718"
+    },
+    {
+      "anchor": "p-3719",
+      "heading": "Sensitivities-Based Capital Requirement: Calculation of Delta Sensitivities, Vega Sensitivities and Curvature Scenarios",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.207:p4",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.207",
+      "source_hash": "sha256:d9b7d8a692ba383119fe57f47a37fc42ba87f3672d82f39c6a528b92c31f5139",
+      "text": "(3) A [BANKING ORGANIZATION] must calculate delta sensitivities, vega sensitivities, and curvature scenarios based on pricing models.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3719"
+    },
+    {
+      "anchor": "p-3720",
+      "heading": "Sensitivities-Based Capital Requirement: Calculation of Delta Sensitivities, Vega Sensitivities and Curvature Scenarios",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.207:p5",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.207",
+      "source_hash": "sha256:1dac15b4961935886089b4a00b1cf06a91e9a78a51c7b1b24572585c41bb0ef6",
+      "text": "(4) For each risk factor as provided in § __.208, a [BANKING ORGANIZATION] must calculate the delta sensitivities, vega sensitivities, and curvature scenarios as the change in the value of a market risk covered position as a result of applying a specified shift to each risk factor, assuming all other relevant risk factors are held at the current level. In cases where applying this assumption is ambiguous, a [BANKING ORGANIZATION] must perform the calculation consistently with the models specified in paragraph (a)(3) of this section. With prior approval from the [AGENCY], a [BANKING ORGANIZATION] may calculate delta sensitivities, vega sensitivities, and curvature scenarios using an alternative basis.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3720"
+    }
+  ]
+}

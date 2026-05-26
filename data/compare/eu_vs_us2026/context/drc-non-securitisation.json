@@ -1,0 +1,1466 @@
+{
+  "alignments_eu_to_us": [
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325y:p6",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.210:p19",
+      "explanation": "partial lexical match for UNKNOWN; score=62.26946; overlap=default, for, requirement.",
+      "hash": "sha256:ed431e9c431f9b03ccd77fdb4254f860e608f94c990febcb67018dc8a8493f37",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 62.26946,
+      "source_hashes": {
+        "anchor": "sha256:61597611e22d23d89efb910b6da83c22634e55800b6238dda73641b562aebe96",
+        "candidate": "sha256:18f72b248d0ad5e6cb63a1da9f160ed81589393c17365f8ee50a9c8d79d66fa1"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325y:p7",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.210:p17",
+      "explanation": "related lexical match for UNKNOWN; score=60.694426; overlap=default.",
+      "hash": "sha256:28ad60341bd5e66d530f7549872cba190662b4709368c6642dc90ea058f852b0",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "related",
+      "score": 60.694426,
+      "source_hashes": {
+        "anchor": "sha256:4bfdd42da4dfdf3ef02c4b4663ba3232ddb7cfcb5125ddf511b5d0d4302d0b14",
+        "candidate": "sha256:b26a96f5c190bc67460922ff66fa1ceea780c747a0366b3799b6e10921cf36d4"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325y",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.210:p1",
+      "explanation": "partial lexical match for UNKNOWN; score=51.436296; overlap=default, for, requirements.",
+      "hash": "sha256:3ba6874883e6fdfaa9b09732283a5a1ce20b9a1b7965efe1f0bc5637dadcd45f",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 51.436296,
+      "source_hashes": {
+        "anchor": "sha256:0d706bb50cf5172d98f9c867bf940d694adfb968ba738fea99530d31e67e7943",
+        "candidate": "sha256:4532749ee8f431e312c0c1f3325844e7a3df6f731cef59253825ed5ff24d8747"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325x:p4",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.210:p10",
+      "explanation": "related lexical match for UNKNOWN; score=51.425173; overlap=derivative.",
+      "hash": "sha256:edbd7e80ff38bc0a5f1ad96affaca3dd2ee714e383295818b7ce65e3d5d534e7",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "related",
+      "score": 51.425173,
+      "source_hashes": {
+        "anchor": "sha256:a5089353c6724b9c690e3592c5112edf0c3d0cf682df616f38fdcca4b29aba3e",
+        "candidate": "sha256:689d5d8c621877d57b04ac688b92fb3a1f9585c1664ea3d54cef2a2da7329dc3"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325y:p3",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.210:p18",
+      "explanation": "equivalent lexical match for UNKNOWN; score=51.382224; overlap=default, net, requirements, weighted.",
+      "hash": "sha256:137112e6caf0c29845c33201464e81ddc12234cb67266255d7a503bb8f9b3b05",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "equivalent",
+      "score": 51.382224,
+      "source_hashes": {
+        "anchor": "sha256:b138956d0060f815ed2edcb02a44d9ae3fc1f13765a2b5045aa921eaaf1c1bbd",
+        "candidate": "sha256:84dd2b98d254c7cdb7ad3356743f2b5f65926fcce1f1f3f4928e8556222d99b8"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325x:p3",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.210:p12",
+      "explanation": "partial lexical match for UNKNOWN; score=48.824684; overlap=gross, maturities, offsetting.",
+      "hash": "sha256:51953bae827d11f8ac514c3eea82f78a751e50fc9489fdbcc4cb6ce302fe772e",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 48.824684,
+      "source_hashes": {
+        "anchor": "sha256:eaf6340148159302b27346d6e67935a01a29d76ca289cc42a90131af7e0fab37",
+        "candidate": "sha256:ee1482f5ffa05488af0094f2dd618905d7d7c69cad842e6570206e000517ddc8"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325y:p3",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.210:p1",
+      "explanation": "partial lexical match for UNKNOWN; score=45.374971; overlap=default, for, requirements.",
+      "hash": "sha256:91f66f45dae9607c0dd80f9fb880386f3b3a8542ada2561924bd7512e1177fed",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 45.374971,
+      "source_hashes": {
+        "anchor": "sha256:b138956d0060f815ed2edcb02a44d9ae3fc1f13765a2b5045aa921eaaf1c1bbd",
+        "candidate": "sha256:4532749ee8f431e312c0c1f3325844e7a3df6f731cef59253825ed5ff24d8747"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325x:p3",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.210:p14",
+      "explanation": "partial lexical match for UNKNOWN; score=44.326279; overlap=gross, maturities, where.",
+      "hash": "sha256:67aff40c2c5ee5b10ba4e4b920b6024e8101ffc4a4ad9ab1b585625081d6eb7c",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 44.326279,
+      "source_hashes": {
+        "anchor": "sha256:eaf6340148159302b27346d6e67935a01a29d76ca289cc42a90131af7e0fab37",
+        "candidate": "sha256:ff6231817e6f5fe51390e3587b2315f89a4780a5c859272966b77317f275bb82"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325x:p1",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.210:p16",
+      "explanation": "related lexical match for UNKNOWN; score=43.661711; overlap=long.",
+      "hash": "sha256:e154edd973a5b05cc1da79b8dced96292d308f99477648f08184b6b3e6267540",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "related",
+      "score": 43.661711,
+      "source_hashes": {
+        "anchor": "sha256:83c209d2214a30ab2a38cb576e87d887bf04d58ec21f2ca233eaf48768ca78ad",
+        "candidate": "sha256:a0642ae707afff9c93a36555e0467f0cfda5214ba3ec4e1ac511cfcabc986a87"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325y:p1",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.210:p1",
+      "explanation": "partial lexical match for UNKNOWN; score=36.941765; overlap=default, for, requirements.",
+      "hash": "sha256:40e71c20843fcbdd88d63d6f21635a0dcc8bb201a9b10fc00fec2c7696b239b0",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 36.941765,
+      "source_hashes": {
+        "anchor": "sha256:0038c61320d9446bfb10d757df4160a730e1f21a02e7597a894a6908d2a7faa5",
+        "candidate": "sha256:4532749ee8f431e312c0c1f3325844e7a3df6f731cef59253825ed5ff24d8747"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325x:p4",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.210:p14",
+      "explanation": "related lexical match for UNKNOWN; score=35.842952; overlap=maturities.",
+      "hash": "sha256:3498ff67e6e933b834330a23a0ec0ecc40b5c3dd7caf6dcdf0647609fc3335c6",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "related",
+      "score": 35.842952,
+      "source_hashes": {
+        "anchor": "sha256:a5089353c6724b9c690e3592c5112edf0c3d0cf682df616f38fdcca4b29aba3e",
+        "candidate": "sha256:ff6231817e6f5fe51390e3587b2315f89a4780a5c859272966b77317f275bb82"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325w:p6",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.210:p27",
+      "explanation": "partial lexical match for UNKNOWN; score=34.608049; overlap=assign, equity, lgd.",
+      "hash": "sha256:61191155c0d65319087f2fb6095a0c208e16dbb6f1c16578dfce3b4e5b9140d7",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 34.608049,
+      "source_hashes": {
+        "anchor": "sha256:6058212ecad5f9f8fdfb553bc008fa9a4578875f1e54dbfac03106dbe3099184",
+        "candidate": "sha256:0497992d0d8cf68c05e07dfac11e14a6b774ac097e87aa5e2580c7c08df836c8"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325w:p6",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.210:p25",
+      "explanation": "partial lexical match for UNKNOWN; score=33.926559; overlap=gross, lgd.",
+      "hash": "sha256:58f4e6c6ecc828fa0da09bc0435bbcf3465e86248f622bdc7ad618f554d3e6d1",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 33.926559,
+      "source_hashes": {
+        "anchor": "sha256:6058212ecad5f9f8fdfb553bc008fa9a4578875f1e54dbfac03106dbe3099184",
+        "candidate": "sha256:69a3617fbce7687f42c2339b252f71a154f30863ee4d7cbe433f31123ff49557"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325w:p6",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.210:p26",
+      "explanation": "partial lexical match for UNKNOWN; score=33.926559; overlap=gross, lgd.",
+      "hash": "sha256:9fa01b353d29df2b0bb04a9f82e382ac726dc23b38ea29fabbc62fa9732bd3f1",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 33.926559,
+      "source_hashes": {
+        "anchor": "sha256:6058212ecad5f9f8fdfb553bc008fa9a4578875f1e54dbfac03106dbe3099184",
+        "candidate": "sha256:7fd7ecfc8bc957d8ee2096f646303954d3d48541c026263c2eff4540efc82ed8"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325w:p1",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.210:p25",
+      "explanation": "partial lexical match for UNKNOWN; score=29.469631; overlap=exposure, gross, long.",
+      "hash": "sha256:6e407e779c1d84af0130ad99a3c4c55b343123e6f0ff941e4890cfff7fcd8dc6",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 29.469631,
+      "source_hashes": {
+        "anchor": "sha256:99668a483fe4a7f5e19f645ea7076b9d56d3e553bf236f20ad9e0ec0055b8909",
+        "candidate": "sha256:69a3617fbce7687f42c2339b252f71a154f30863ee4d7cbe433f31123ff49557"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325w:p1",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.210:p14",
+      "explanation": "partial lexical match for UNKNOWN; score=26.954683; overlap=exposure, gross, long.",
+      "hash": "sha256:84a2b3e07a097f1e3c992537e26e32fe2e6929d639eba897ac5cfd5c7bcdd67f",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 26.954683,
+      "source_hashes": {
+        "anchor": "sha256:99668a483fe4a7f5e19f645ea7076b9d56d3e553bf236f20ad9e0ec0055b8909",
+        "candidate": "sha256:ff6231817e6f5fe51390e3587b2315f89a4780a5c859272966b77317f275bb82"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325w:p1",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.210:p23",
+      "explanation": "partial lexical match for UNKNOWN; score=26.902237; overlap=exposure, gross, long.",
+      "hash": "sha256:d1b6d3896d279f60aa72ef7d4b35e78479d27e5d7e8cbcd715ab58239b89620b",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 26.902237,
+      "source_hashes": {
+        "anchor": "sha256:99668a483fe4a7f5e19f645ea7076b9d56d3e553bf236f20ad9e0ec0055b8909",
+        "candidate": "sha256:9af75c651974ee865b305b1d971b899f1fe7c9093ea9da48296470aa25dd3e1a"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325w:p2",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.210:p26",
+      "explanation": "partial lexical match for UNKNOWN; score=26.612132; overlap=exposure, gross, short.",
+      "hash": "sha256:d6cf0cfa4066b66dac65ca75bc7aeef539d5a524b393eae6bd55a9e969db7335",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 26.612132,
+      "source_hashes": {
+        "anchor": "sha256:32d38d7155ea41d0e3fa3de875d8860eea740560b1dd060aff8be318499539a4",
+        "candidate": "sha256:7fd7ecfc8bc957d8ee2096f646303954d3d48541c026263c2eff4540efc82ed8"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325w:p8",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.210:p23",
+      "explanation": "partial lexical match for UNKNOWN; score=26.43517; overlap=gross, long, short.",
+      "hash": "sha256:7d5823f66273af4f881970ed0db21afa26fb7cf5a02f0ef599c1760896376e4e",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 26.43517,
+      "source_hashes": {
+        "anchor": "sha256:d955fcd7204757028c0f1e2923edf405ea7125783ab233cf577e723a48ef5510",
+        "candidate": "sha256:9af75c651974ee865b305b1d971b899f1fe7c9093ea9da48296470aa25dd3e1a"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325w:p3",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.210:p25",
+      "explanation": "partial lexical match for UNKNOWN; score=25.947046; overlap=gross, lgd.",
+      "hash": "sha256:7e96153088c089df36d939645b6b3e2d9c19abf96998e425d7a16738e1b84a7c",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 25.947046,
+      "source_hashes": {
+        "anchor": "sha256:1cce027ec8479c204b5cea62f1a20e7dd0bcb4f76f3538ce3dff4210467360c9",
+        "candidate": "sha256:69a3617fbce7687f42c2339b252f71a154f30863ee4d7cbe433f31123ff49557"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325w:p3",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.210:p26",
+      "explanation": "partial lexical match for UNKNOWN; score=25.947046; overlap=gross, lgd.",
+      "hash": "sha256:86450be5156229c24cad2e095cbbcd32b0147044e5c58c375383e77a28a8caa4",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 25.947046,
+      "source_hashes": {
+        "anchor": "sha256:1cce027ec8479c204b5cea62f1a20e7dd0bcb4f76f3538ce3dff4210467360c9",
+        "candidate": "sha256:7fd7ecfc8bc957d8ee2096f646303954d3d48541c026263c2eff4540efc82ed8"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325v:p1",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.210:p23",
+      "explanation": "partial lexical match for UNKNOWN; score=24.997554; overlap=default, exposure, gross.",
+      "hash": "sha256:24a0b1eb7b5ecf6992a6119ee78bd909ff9456b57e50322f9669f14cafbd3db9",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "partial",
+      "score": 24.997554,
+      "source_hashes": {
+        "anchor": "sha256:0aa5bdf44ab89796bc5948d213e0f38c1b236ea3ac9f01f560a40f90b6d76110",
+        "candidate": "sha256:9af75c651974ee865b305b1d971b899f1fe7c9093ea9da48296470aa25dd3e1a"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325w:p5",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.210:p25",
+      "explanation": "partial lexical match for UNKNOWN; score=24.788842; overlap=amount, long.",
+      "hash": "sha256:bc802f1c17d2d8eda05e2ae879474448ab288ba6326f68823f62bf5df3b4bd96",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 24.788842,
+      "source_hashes": {
+        "anchor": "sha256:b5d34e7bc0381f9dd6097add7fa61bea98e22e51f60274f30f684f9c94590a42",
+        "candidate": "sha256:69a3617fbce7687f42c2339b252f71a154f30863ee4d7cbe433f31123ff49557"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325w:p2",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.210:p14",
+      "explanation": "partial lexical match for UNKNOWN; score=24.613879; overlap=exposure, gross, short.",
+      "hash": "sha256:cd29675315f3bb2640837fe6f9798e9bd5d63b0407f34e64192d3c668ca1a198",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 24.613879,
+      "source_hashes": {
+        "anchor": "sha256:32d38d7155ea41d0e3fa3de875d8860eea740560b1dd060aff8be318499539a4",
+        "candidate": "sha256:ff6231817e6f5fe51390e3587b2315f89a4780a5c859272966b77317f275bb82"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325x:p2",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.210:p14",
+      "explanation": "partial lexical match for UNKNOWN; score=24.186097; overlap=exposures, maturities, where.",
+      "hash": "sha256:60261ef5d8e636fef7780b4a353b3571788f2e03a9c254642fd713a8fa01da86",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 24.186097,
+      "source_hashes": {
+        "anchor": "sha256:681a7456f6dd3e660b7e7e54f8ec2d1f1c85769c8eb33e83cc6dc5b1750c2d13",
+        "candidate": "sha256:ff6231817e6f5fe51390e3587b2315f89a4780a5c859272966b77317f275bb82"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325w:p2",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.210:p23",
+      "explanation": "partial lexical match for UNKNOWN; score=23.955255; overlap=exposure, gross, short.",
+      "hash": "sha256:a0c9f7e4b7a40a1ebca017e56b62053513904f5154f563ca02718256f435d65a",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 23.955255,
+      "source_hashes": {
+        "anchor": "sha256:32d38d7155ea41d0e3fa3de875d8860eea740560b1dd060aff8be318499539a4",
+        "candidate": "sha256:9af75c651974ee865b305b1d971b899f1fe7c9093ea9da48296470aa25dd3e1a"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325v:p1",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.210:p24",
+      "explanation": "partial lexical match for UNKNOWN; score=21.053312; overlap=default, exposure, gross, loss.",
+      "hash": "sha256:0f37f716002a5139ebf50faef3b67352f9152f12020ce2f95962c3ecc93284fd",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 21.053312,
+      "source_hashes": {
+        "anchor": "sha256:0aa5bdf44ab89796bc5948d213e0f38c1b236ea3ac9f01f560a40f90b6d76110",
+        "candidate": "sha256:60866dbbba3a001df850f0cfd28985d6b9b6edc8b40122f78c5f6a74d957e3bd"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325x:p2",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.210:p12",
+      "explanation": "partial lexical match for UNKNOWN; score=20.637729; overlap=exposures, maturities, offsetting.",
+      "hash": "sha256:f7b1c208b8925f56efbb0477d04ee1e2670f53b83e8cc3436d39741d92969e5e",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 20.637729,
+      "source_hashes": {
+        "anchor": "sha256:681a7456f6dd3e660b7e7e54f8ec2d1f1c85769c8eb33e83cc6dc5b1750c2d13",
+        "candidate": "sha256:ee1482f5ffa05488af0094f2dd618905d7d7c69cad842e6570206e000517ddc8"
+      }
+    }
+  ],
+  "alignments_us_to_eu": [
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.210:p21",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325y:p6",
+      "explanation": "partial lexical match for UNKNOWN; score=65.156757; overlap=default, requirement.",
+      "hash": "sha256:d5c33398a4ef14420c646e837d55edbdaf4b51b4a94eb42261d910e18b943929",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 65.156757,
+      "source_hashes": {
+        "anchor": "sha256:b2cfde6ebb81714e3ba63e05ac0e3e13d50ab700611f8769a60b33d406924f7a",
+        "candidate": "sha256:61597611e22d23d89efb910b6da83c22634e55800b6238dda73641b562aebe96"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.210:p1",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325y:p6",
+      "explanation": "partial lexical match for UNKNOWN; score=58.222757; overlap=default, for, requirement, requirements.",
+      "hash": "sha256:16c13a567f386804d4adfefd0478a6a1b034ef31671ef6a3f915aa14ebe3c822",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 58.222757,
+      "source_hashes": {
+        "anchor": "sha256:4532749ee8f431e312c0c1f3325844e7a3df6f731cef59253825ed5ff24d8747",
+        "candidate": "sha256:61597611e22d23d89efb910b6da83c22634e55800b6238dda73641b562aebe96"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.210:p19",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325y:p6",
+      "explanation": "partial lexical match for UNKNOWN; score=56.24637; overlap=default, for, requirement.",
+      "hash": "sha256:604531b11fbeb9d823c8468dfb0955d812985365ebc9ff478d0e9f03fb1c28f9",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 56.24637,
+      "source_hashes": {
+        "anchor": "sha256:18f72b248d0ad5e6cb63a1da9f160ed81589393c17365f8ee50a9c8d79d66fa1",
+        "candidate": "sha256:61597611e22d23d89efb910b6da83c22634e55800b6238dda73641b562aebe96"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.210:p20",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325y:p6",
+      "explanation": "equivalent lexical match for UNKNOWN; score=51.142201; overlap=calculated, default, for, requirement.",
+      "hash": "sha256:5d3d3e8c82a852f25161d1a2125446834ea98925dfaf2e5300549e9dceec54a6",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "equivalent",
+      "score": 51.142201,
+      "source_hashes": {
+        "anchor": "sha256:77b8c42e2a825110d69d6441c6651e11e729cb944a69e6a4dfab0781b9272357",
+        "candidate": "sha256:61597611e22d23d89efb910b6da83c22634e55800b6238dda73641b562aebe96"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.210:p14",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325x:p1",
+      "explanation": "partial lexical match for UNKNOWN; score=51.002974; overlap=exposures, long, short.",
+      "hash": "sha256:38bfd3515300def99b1bedacd1b77b7bad050cb8a79eaed79bbf33d2efbd3643",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 51.002974,
+      "source_hashes": {
+        "anchor": "sha256:ff6231817e6f5fe51390e3587b2315f89a4780a5c859272966b77317f275bb82",
+        "candidate": "sha256:83c209d2214a30ab2a38cb576e87d887bf04d58ec21f2ca233eaf48768ca78ad"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.210:p24",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325v:p1",
+      "explanation": "partial lexical match for UNKNOWN; score=49.10083; overlap=default, exposure, gross, loss.",
+      "hash": "sha256:47115bad54f56e99bc47f02877a3def190dc359d639fe13a8f67ac7298d2b60a",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 49.10083,
+      "source_hashes": {
+        "anchor": "sha256:60866dbbba3a001df850f0cfd28985d6b9b6edc8b40122f78c5f6a74d957e3bd",
+        "candidate": "sha256:0aa5bdf44ab89796bc5948d213e0f38c1b236ea3ac9f01f560a40f90b6d76110"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.210:p14",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325w:p7",
+      "explanation": "partial lexical match for UNKNOWN; score=47.562649; overlap=default, exposures, gross.",
+      "hash": "sha256:8c5fd440495caf2fc99a1f15c613d38602b34187850817fe7a6c47b37bad099c",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 47.562649,
+      "source_hashes": {
+        "anchor": "sha256:ff6231817e6f5fe51390e3587b2315f89a4780a5c859272966b77317f275bb82",
+        "candidate": "sha256:d6fee9ccbbbd0a4d547639f39048fc7c3ca658aa4291df8d45ef31f8ea7c428e"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.210:p18",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325y:p6",
+      "explanation": "partial lexical match for UNKNOWN; score=46.566014; overlap=default, requirement, requirements.",
+      "hash": "sha256:772d64337a20ff64ee076632d5c46ffcbc36be44e85332499942d3ee8bb4dec4",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 46.566014,
+      "source_hashes": {
+        "anchor": "sha256:84dd2b98d254c7cdb7ad3356743f2b5f65926fcce1f1f3f4928e8556222d99b8",
+        "candidate": "sha256:61597611e22d23d89efb910b6da83c22634e55800b6238dda73641b562aebe96"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.210:p23",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325v:p1",
+      "explanation": "partial lexical match for UNKNOWN; score=45.374987; overlap=default, exposure, gross.",
+      "hash": "sha256:27bcaa95bbcbbd8dae79e824c40b2230b6626d45bcde5a9bda77d68935343378",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 45.374987,
+      "source_hashes": {
+        "anchor": "sha256:9af75c651974ee865b305b1d971b899f1fe7c9093ea9da48296470aa25dd3e1a",
+        "candidate": "sha256:0aa5bdf44ab89796bc5948d213e0f38c1b236ea3ac9f01f560a40f90b6d76110"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.210:p18",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325y:p3",
+      "explanation": "partial lexical match for UNKNOWN; score=45.171429; overlap=default, net, requirements, weighted.",
+      "hash": "sha256:52ec069bf428b6c6ba52877d7f8402c51a03ea6bd0eff42c72e229e5f802d454",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 45.171429,
+      "source_hashes": {
+        "anchor": "sha256:84dd2b98d254c7cdb7ad3356743f2b5f65926fcce1f1f3f4928e8556222d99b8",
+        "candidate": "sha256:b138956d0060f815ed2edcb02a44d9ae3fc1f13765a2b5045aa921eaaf1c1bbd"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.210:p12",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325x:p3",
+      "explanation": "partial lexical match for UNKNOWN; score=41.673042; overlap=gross, maturities, offsetting.",
+      "hash": "sha256:585d2a500b1e1d48122b50180458c79511e52104ce4211c3265bbb53247ae17c",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 41.673042,
+      "source_hashes": {
+        "anchor": "sha256:ee1482f5ffa05488af0094f2dd618905d7d7c69cad842e6570206e000517ddc8",
+        "candidate": "sha256:eaf6340148159302b27346d6e67935a01a29d76ca289cc42a90131af7e0fab37"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.210:p10",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325x:p4",
+      "explanation": "related lexical match for UNKNOWN; score=39.374028; overlap=derivative.",
+      "hash": "sha256:5840e43934e67abc0603c24de029681965ab036fae3eec231ca134f4711289f1",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "related",
+      "score": 39.374028,
+      "source_hashes": {
+        "anchor": "sha256:689d5d8c621877d57b04ac688b92fb3a1f9585c1664ea3d54cef2a2da7329dc3",
+        "candidate": "sha256:a5089353c6724b9c690e3592c5112edf0c3d0cf682df616f38fdcca4b29aba3e"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.210:p27",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325w:p6",
+      "explanation": "partial lexical match for UNKNOWN; score=34.476655; overlap=assign, equity, lgd.",
+      "hash": "sha256:c07e5914e8f52d351620524e5204aa4ff13589a24d76c9bd587ae68daa8af120",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "partial",
+      "score": 34.476655,
+      "source_hashes": {
+        "anchor": "sha256:0497992d0d8cf68c05e07dfac11e14a6b774ac097e87aa5e2580c7c08df836c8",
+        "candidate": "sha256:6058212ecad5f9f8fdfb553bc008fa9a4578875f1e54dbfac03106dbe3099184"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.210:p29",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325w:p3",
+      "explanation": "equivalent lexical match for UNKNOWN; score=33.822352; overlap=assigned, debt, for, lgd.",
+      "hash": "sha256:1bebf5cc05c8ad5c836b4cdfb17e90987a0b0ab683272a0d9e45639fae1d5d93",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "equivalent",
+      "score": 33.822352,
+      "source_hashes": {
+        "anchor": "sha256:29ecf186f64126c46715ff1a4ee18f7ce3f87f515834b8e9451fb48d754e7c80",
+        "candidate": "sha256:1cce027ec8479c204b5cea62f1a20e7dd0bcb4f76f3538ce3dff4210467360c9"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.210:p13",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325w:p7",
+      "explanation": "partial lexical match for UNKNOWN; score=33.624995; overlap=default, exposures, gross.",
+      "hash": "sha256:a5ecd5da0f8946cdffadf29359c3c4d0ef0d245b5ef1be0b04c66e0ced75332c",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 33.624995,
+      "source_hashes": {
+        "anchor": "sha256:d212edb5080f5282f1306c05087a7715cdd153e9ae2bd22a26615a56c533c357",
+        "candidate": "sha256:d6fee9ccbbbd0a4d547639f39048fc7c3ca658aa4291df8d45ef31f8ea7c428e"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.210:p25",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325w:p5",
+      "explanation": "partial lexical match for UNKNOWN; score=30.782034; overlap=amount, long.",
+      "hash": "sha256:7bd5a723eaed31003a5fc5618a14006364193a5d43d4638c956b48451507aa12",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 30.782034,
+      "source_hashes": {
+        "anchor": "sha256:69a3617fbce7687f42c2339b252f71a154f30863ee4d7cbe433f31123ff49557",
+        "candidate": "sha256:b5d34e7bc0381f9dd6097add7fa61bea98e22e51f60274f30f684f9c94590a42"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.210:p26",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325w:p5",
+      "explanation": "partial lexical match for UNKNOWN; score=30.782034; overlap=amount, short.",
+      "hash": "sha256:7c6aef3f7a36a12494d72811bc193d7b3d08b2f290543fb39c240002db1f5d77",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 30.782034,
+      "source_hashes": {
+        "anchor": "sha256:7fd7ecfc8bc957d8ee2096f646303954d3d48541c026263c2eff4540efc82ed8",
+        "candidate": "sha256:b5d34e7bc0381f9dd6097add7fa61bea98e22e51f60274f30f684f9c94590a42"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.210:p25",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325w:p1",
+      "explanation": "partial lexical match for UNKNOWN; score=30.509155; overlap=exposure, gross, long.",
+      "hash": "sha256:95b64f767f874a30ed1bc7eb7cb0b9fbb1b03af76dfca09686d7905e8a0a8b2c",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 30.509155,
+      "source_hashes": {
+        "anchor": "sha256:69a3617fbce7687f42c2339b252f71a154f30863ee4d7cbe433f31123ff49557",
+        "candidate": "sha256:99668a483fe4a7f5e19f645ea7076b9d56d3e553bf236f20ad9e0ec0055b8909"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.210:p26",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325w:p2",
+      "explanation": "partial lexical match for UNKNOWN; score=30.509155; overlap=exposure, gross, short.",
+      "hash": "sha256:02811b645cc7c442873bdf2582f71913467586479809b20f4a783cf49895df37",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 30.509155,
+      "source_hashes": {
+        "anchor": "sha256:7fd7ecfc8bc957d8ee2096f646303954d3d48541c026263c2eff4540efc82ed8",
+        "candidate": "sha256:32d38d7155ea41d0e3fa3de875d8860eea740560b1dd060aff8be318499539a4"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.210:p15",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325y:p4",
+      "explanation": "partial lexical match for UNKNOWN; score=27.821892; overlap=bucket, default, within.",
+      "hash": "sha256:90d751ba60a840946c413ea3c2a8eb6586c85276d978a5878f1057f3eff2148b",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 27.821892,
+      "source_hashes": {
+        "anchor": "sha256:4b133baf0f28e3a07ba35b6e7d172ca30a83e3ff29b35c97a5726add6579cb96",
+        "candidate": "sha256:efc34333bed9c19ca951c75cda4ebeb00071d08bcf8f1f564f399afc5c43da0b"
+      }
+    }
+  ],
+  "bundle_hash": "sha256:f91cc6f34b3fe80be9a0d612fd392d6f65f8682b3789a41c388ae701aa9287bd",
+  "cluster": {
+    "bcbs_anchor": "MAR22",
+    "cluster_id": "drc-non-securitisation",
+    "eu_seed_articles": [
+      "Article 325v",
+      "Article 325w",
+      "Article 325x",
+      "Article 325y",
+      "Article 325z"
+    ],
+    "keywords": [
+      "default risk",
+      "jump-to-default",
+      "JTD",
+      "non-securitisation"
+    ],
+    "name": "DRC — non-securitisation",
+    "notes": "Default risk charge for non-securitisation positions.",
+    "us2026_seed_sections": [
+      "§__.210"
+    ]
+  },
+  "eu_nodes": [
+    {
+      "anchor": "art_325v",
+      "heading": "Definitions and general provisions",
+      "heading_label": "Article 325v",
+      "node_id": "EU:Article.325v",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:45adee31ef73fc734ab2b25e87dd53ed9718c0941432a4ad8faaa0324380c318",
+      "text": "Article 325v Definitions and general provisions",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325v"
+    },
+    {
+      "anchor": "art_325w",
+      "heading": "Gross jump-to-default amounts",
+      "heading_label": "Article 325w",
+      "node_id": "EU:Article.325w",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:e56885fe175538588a30f8da3bef8b9dc9127cf1469c2eb02215e0fe3aabbdf7",
+      "text": "Article 325w Gross jump-to-default amounts",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325w"
+    },
+    {
+      "anchor": "art_325x",
+      "heading": "Net jump-to-default amounts",
+      "heading_label": "Article 325x",
+      "node_id": "EU:Article.325x",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:d4873f7f9bd424669a3a2b051a34782cafa72cb54eb55febecb4d97b21329691",
+      "text": "Article 325x Net jump-to-default amounts",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325x"
+    },
+    {
+      "anchor": "art_325y",
+      "heading": "Calculation of the own funds requirements for the default risk",
+      "heading_label": "Article 325y",
+      "node_id": "EU:Article.325y",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:0d706bb50cf5172d98f9c867bf940d694adfb968ba738fea99530d31e67e7943",
+      "text": "Article 325y Calculation of the own funds requirements for the default risk",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325y"
+    },
+    {
+      "anchor": "art_325z",
+      "heading": "Jump-to-default amounts",
+      "heading_label": "Article 325z",
+      "node_id": "EU:Article.325z",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:55db4205b3ce78af914688fc68fc6eb255b31d0dcb29204ba7b4b98ee1b6ff4d",
+      "text": "Article 325z Jump-to-default amounts",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325z"
+    },
+    {
+      "anchor": "art_325v.1",
+      "heading": "Definitions and general provisions",
+      "heading_label": null,
+      "node_id": "EU:Article.325v:p1",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325v",
+      "source_hash": "sha256:0aa5bdf44ab89796bc5948d213e0f38c1b236ea3ac9f01f560a40f90b6d76110",
+      "text": "1. For the purposes of this Section, the following definitions apply: (a) ‘short exposure’ means that the default of an issuer or group of issuers leads to a gain for the institution, regardless of the type of instrument or transaction creating the exposure; (b) ‘long exposure’ means that the default of an issuer or group of issuers leads to a loss for the institution, regardless of the type of instrument or transaction creating the exposure; (c) ‘gross jump-to-default (gross JTD) amount’ means the estimated size of the loss or gain that the default of the obligor would produce for a specific exposure; (d) ‘net jump-to-default (net JTD) amount’ means the estimated size of the loss or gain that an institution would incur due to the default of an obligor, after offsetting between gross JTD amounts has taken place, (e) ‘loss given default’ or ‘LGD’ means the loss given default of the obligor on an instrument issued by that obligor expressed as a share of the notional amount of the instrument; (f) ‘default risk weight’ means the percentage representing the estimated probability of the default of each obligor, according to the creditworthiness of that obligor.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325v.1"
+    },
+    {
+      "anchor": "art_325v.2",
+      "heading": "Definitions and general provisions",
+      "heading_label": null,
+      "node_id": "EU:Article.325v:p2",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325v",
+      "source_hash": "sha256:b927ddde3b02448d954fbbca713da1e9db4a2c87beb2bf5779fe4c3f35ba6322",
+      "text": "2. Own funds requirements for the default risk shall apply to debt and equity instruments, to derivative instruments having those instruments as underlyings and to derivatives, the pay-offs or fair values of which are affected by the default of an obligor other than the counterparty to the derivative instrument itself. Institutions shall calculate default risk requirements separately for each of the following types of instruments: non-securitisations, securitisations that are not included in the ACTP, and securitisations that are included in the ACTP. The final own funds requirements for the default risk to be applied by institutions shall be the sum of those three components.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325v.2"
+    },
+    {
+      "anchor": "art_325v.3",
+      "heading": "Definitions and general provisions",
+      "heading_label": null,
+      "node_id": "EU:Article.325v:p3",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325v",
+      "source_hash": "sha256:6a432ecd7bde83d04320dff15481d190e5d8d76cc49608d231835c9dc7f3f756",
+      "text": "3. For traded non-securitisation credit and equity derivatives, JTD amounts by individual constituents shall be determined by applying a look-through approach.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325v.3"
+    },
+    {
+      "anchor": "art_325w.1",
+      "heading": "Gross jump-to-default amounts",
+      "heading_label": null,
+      "node_id": "EU:Article.325w:p1",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325w",
+      "source_hash": "sha256:99668a483fe4a7f5e19f645ea7076b9d56d3e553bf236f20ad9e0ec0055b8909",
+      "text": "1. Institutions shall calculate the gross JTD amounts for each long exposure to debt instruments as follows: JTD long = max {LGD V notional + P&L long + Adjustment long ; 0} where: JTD long = the gross JTD amount for the long exposure; ▼C7 V notional = the notional amount of the instrument from which the exposure arises; P&L long = a term which adjusts for gains or losses already accounted for by the institution due to changes in the fair value of the instrument creating the long exposure; gains shall enter into the formula with a positive sign and losses shall enter into the formula with a negative sign; and Adjustment long = where the instrument from which the exposure arises is a derivative instrument, the amount by which, due to the structure of the derivative instrument, the institution's loss in the event of default would be increased or reduced relative to the full loss on the underlying instrument; increases shall enter into the formula with a positive sign and decreases shall enter into the formula with a negative sign. ▼M8",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325w.1"
+    },
+    {
+      "anchor": "art_325w.10",
+      "heading": "Gross jump-to-default amounts",
+      "heading_label": null,
+      "node_id": "EU:Article.325w:p10",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325w",
+      "source_hash": "sha256:a44485e14a4496646e2b245162bd8121121e790370ac8b37a194bf7670bddc7b",
+      "text": "Power is delegated to the Commission to supplement this Regulation by adopting the regulatory technical standards referred to in the first subparagraph in accordance with Articles 10 to 14 of Regulation (EU) No 1093/2010.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325w.10"
+    },
+    {
+      "anchor": "art_325w.2",
+      "heading": "Gross jump-to-default amounts",
+      "heading_label": null,
+      "node_id": "EU:Article.325w:p2",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325w",
+      "source_hash": "sha256:32d38d7155ea41d0e3fa3de875d8860eea740560b1dd060aff8be318499539a4",
+      "text": "2. Institutions shall calculate the gross JTD amounts for each short exposure to debt instruments as follows: JTD short = min {LGD V notional + P&L short + Adjustment short ; 0} where: JTD short = the gross JTD amount for the short exposure; ▼C7 V notional = the notional amount of the instrument from which the exposure arises that shall enter into the formula with a negative sign; P&L short = a term which adjusts for gains or losses already accounted for by the institution due to changes in the fair value of the instrument creating the short exposure; gains shall enter into the formula with a positive sign and losses shall enter into the formula with a negative sign; and Adjustment short = where the instrument from which the exposure arises is a derivative instrument, the amount by which, due to the structure of the derivative instrument, the institution's gain in the event of default would be increased or reduced relative to the full loss on the underlying instrument; decreases shall enter into the formula with a positive sign and increases shall enter into the formula with a negative sign. ▼M8",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325w.2"
+    },
+    {
+      "anchor": "art_325w.3",
+      "heading": "Gross jump-to-default amounts",
+      "heading_label": null,
+      "node_id": "EU:Article.325w:p3",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325w",
+      "source_hash": "sha256:1cce027ec8479c204b5cea62f1a20e7dd0bcb4f76f3538ce3dff4210467360c9",
+      "text": "3. For the purposes of the calculation set out in paragraphs 1 and 2, the LGD for debt instruments to be applied by institutions shall be the following: (a) exposures to non-senior debt instruments shall be assigned an LGD of 100 %; (b) exposures to senior debt instruments shall be assigned an LGD of 75 %; (c) exposures to covered bonds, as referred to in Article 129, shall be assigned an LGD of 25 %.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325w.3"
+    },
+    {
+      "anchor": "art_325w.4",
+      "heading": "Gross jump-to-default amounts",
+      "heading_label": null,
+      "node_id": "EU:Article.325w:p4",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325w",
+      "source_hash": "sha256:e3bd34d8044c8c3b362863eb9f0d7a33d4c6876e79782fb36e3cd22f30907bf5",
+      "text": "4. For the purposes of the calculations set out in paragraphs 1 and 2, notional amounts shall be determined as follows:",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325w.4"
+    },
+    {
+      "anchor": "art_325w.5",
+      "heading": "Gross jump-to-default amounts",
+      "heading_label": null,
+      "node_id": "EU:Article.325w:p5",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325w",
+      "source_hash": "sha256:b5d34e7bc0381f9dd6097add7fa61bea98e22e51f60274f30f684f9c94590a42",
+      "text": "5. For exposures to equity instruments, institutions shall calculate the gross JTD amounts as follows: JTD long = max {LGD · V notional + P&L long + Adjustment long ; 0} JTD short = min {LGD · V notional + P&L short + Adjustment short ; 0} where: JTD long = the gross JTD amount for the long exposure; V notional = the notional amount of the instrument from which the exposure arises; the notional amount is the fair value of the equity for cash equity instruments; for the JTD short formula, the notional amount of the instrument shall enter into the formula with a negative sign; P&L long = a term which adjusts for gains or losses already accounted for by the institution due to changes in the fair value of the instrument creating the long exposure; gains shall enter into the formula with a positive sign and losses shall enter into the formula with a negative sign; Adjustment long = the amount by which, due to the structure of the derivative instrument, the institution's loss in the event of default would be increased or reduced relative to the full loss on the underlying instrument; increases shall enter into the formula with a positive sign and decreases shall enter into the formula with a negative sign; JTD short = the gross JTD amount for the short exposure; P&L short = a term which adjusts for gains or losses already accounted for by the institution due to changes in the fair value of the instrument creating the short exposure; gains shall enter into the formula with a positive sign and losses shall enter into the formula with a negative sign; and Adjustment short = the amount by which, due to the structure of the derivative instrument, the institution's gain in the event of default would be increased or reduced relative to the full loss on the underlying instrument; decreases shall enter into the formula with a positive sign and increases shall enter into the formula with a negative sign.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325w.5"
+    },
+    {
+      "anchor": "art_325w.6",
+      "heading": "Gross jump-to-default amounts",
+      "heading_label": null,
+      "node_id": "EU:Article.325w:p6",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325w",
+      "source_hash": "sha256:6058212ecad5f9f8fdfb553bc008fa9a4578875f1e54dbfac03106dbe3099184",
+      "text": "6. Institutions shall assign an LGD of 100 % to equity instruments for the purposes of the calculation set out in paragraph 5.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325w.6"
+    },
+    {
+      "anchor": "art_325w.7",
+      "heading": "Gross jump-to-default amounts",
+      "heading_label": null,
+      "node_id": "EU:Article.325w:p7",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325w",
+      "source_hash": "sha256:d6fee9ccbbbd0a4d547639f39048fc7c3ca658aa4291df8d45ef31f8ea7c428e",
+      "text": "7. In the case of exposures to default risk arising from derivative instruments whose pay-offs in the event of default of the obligor are not related to the notional amount of a specific instrument issued by that obligor or to the LGD of the obligor or an instrument issued by that obligor, institutions shall use alternative methodologies to estimate the gross JTD amounts.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325w.7"
+    },
+    {
+      "anchor": "art_325w.8",
+      "heading": "Gross jump-to-default amounts",
+      "heading_label": null,
+      "node_id": "EU:Article.325w:p8",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325w",
+      "source_hash": "sha256:d955fcd7204757028c0f1e2923edf405ea7125783ab233cf577e723a48ef5510",
+      "text": "8. EBA shall develop draft regulatory technical standards to specify: ▼C7 (a) how institutions are to determine the components P&L long , P&L short , Adjustment long and Adjustment short when calculating the JTD amounts for different types of instruments in accordance with this Article; ▼M8 (b) which alternative methodologies institutions are to use for the purposes of the estimation of gross JTD amounts referred to in paragraph 7. (c) the notional amounts of instruments other than the ones referred to in points (a) and (b) of paragraph 4.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325w.8"
+    },
+    {
+      "anchor": "art_325w.9",
+      "heading": "Gross jump-to-default amounts",
+      "heading_label": null,
+      "node_id": "EU:Article.325w:p9",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325w",
+      "source_hash": "sha256:0d73ab7ec0f0069ee97f7b301df5fd4339f94ee54a20b78eed8461228a04df5a",
+      "text": "EBA shall submit those draft regulatory technical standards to the Commission by 28 June 2021.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325w.9"
+    },
+    {
+      "anchor": "art_325x.1",
+      "heading": "Net jump-to-default amounts",
+      "heading_label": null,
+      "node_id": "EU:Article.325x:p1",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325x",
+      "source_hash": "sha256:83c209d2214a30ab2a38cb576e87d887bf04d58ec21f2ca233eaf48768ca78ad",
+      "text": "1. Institutions shall calculate net JTD amounts by offsetting the gross JTD amounts of short exposures and long exposures. Offsetting shall only be possible between exposures to the same obligor where the short exposures have the same seniority as, or lower seniority than, the long exposures.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325x.1"
+    },
+    {
+      "anchor": "art_325x.2",
+      "heading": "Net jump-to-default amounts",
+      "heading_label": null,
+      "node_id": "EU:Article.325x:p2",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325x",
+      "source_hash": "sha256:681a7456f6dd3e660b7e7e54f8ec2d1f1c85769c8eb33e83cc6dc5b1750c2d13",
+      "text": "2. Offsetting shall be either full or partial, depending on the maturities of the offsetting exposures: (a) offsetting shall be full where all offsetting exposures have maturities of one year or more; (b) offsetting shall be partial where at least one of the offsetting exposures has a maturity of less than one year, in which case the size of the JTD amount of each exposure with a maturity of less than one year shall be multiplied by the ratio of the exposure's maturity relative to one year.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325x.2"
+    },
+    {
+      "anchor": "art_325x.3",
+      "heading": "Net jump-to-default amounts",
+      "heading_label": null,
+      "node_id": "EU:Article.325x:p3",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325x",
+      "source_hash": "sha256:eaf6340148159302b27346d6e67935a01a29d76ca289cc42a90131af7e0fab37",
+      "text": "3. Where no offsetting is possible gross JTD amounts shall equal net JTD amounts in the case of exposures with maturities of one year or more. Gross JTD amounts with maturities of less than one year shall be multiplied by the ratio of the exposure's maturity relative to one year, with a floor of three months, to calculate net JTD amounts.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325x.3"
+    },
+    {
+      "anchor": "art_325x.4",
+      "heading": "Net jump-to-default amounts",
+      "heading_label": null,
+      "node_id": "EU:Article.325x:p4",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325x",
+      "source_hash": "sha256:a5089353c6724b9c690e3592c5112edf0c3d0cf682df616f38fdcca4b29aba3e",
+      "text": "4. For the purposes of paragraphs 2 and 3, the maturities of the derivative contracts shall be considered, rather than those of their underlyings. Cash equity exposures shall be assigned a maturity of either one year or three months, at the institution's discretion.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325x.4"
+    },
+    {
+      "anchor": "art_325x.5",
+      "heading": "Net jump-to-default amounts",
+      "heading_label": null,
+      "node_id": "EU:Article.325x:p5",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325x",
+      "source_hash": "sha256:b101ae9943a341dab98b1b7310e15fff18fbccbc7acc7537888645b47c901008",
+      "text": "5. Where the contractual or legal terms of a derivative position having a debt or equity cash instrument as an underlying, and hedged with that debt or equity cash instrument, allow an institution to close out both legs of that position at the time of the expiry of the first-to-mature of the two legs with no exposure to default risk of the underlying, the net jump-to-default amount of the combined position shall be set equal to zero.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325x.5"
+    },
+    {
+      "anchor": "art_325y.1",
+      "heading": "Calculation of the own funds requirements for the default risk",
+      "heading_label": null,
+      "node_id": "EU:Article.325y:p1",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325y",
+      "source_hash": "sha256:0038c61320d9446bfb10d757df4160a730e1f21a02e7597a894a6908d2a7faa5",
+      "text": "1. Net JTD amounts, irrespective of the type of counterparty, shall be multiplied by the default risk weights that correspond to their credit quality, as specified in Table 2: Table 2 Credit quality category Default risk weight Credit quality step 1 0,5 % Credit quality step 2 3 % Credit quality step 3 6 % Credit quality step 4 15 % Credit quality step 5 30 % Credit quality step 6 50 % Unrated 15 % Defaulted 100 %",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325y.1"
+    },
+    {
+      "anchor": "art_325y.2",
+      "heading": "Calculation of the own funds requirements for the default risk",
+      "heading_label": null,
+      "node_id": "EU:Article.325y:p2",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325y",
+      "source_hash": "sha256:67990e234cbd7280db8a31025b87eda4926981505b90f345e2530bb1171ce5c6",
+      "text": "2. Exposures which would receive a 0 % risk-weight under the Standardised Approach for credit risk in accordance with Chapter 2 of Title II shall receive a 0 % default risk weight for the own funds requirements for the default risk.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325y.2"
+    },
+    {
+      "anchor": "art_325y.3",
+      "heading": "Calculation of the own funds requirements for the default risk",
+      "heading_label": null,
+      "node_id": "EU:Article.325y:p3",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325y",
+      "source_hash": "sha256:b138956d0060f815ed2edcb02a44d9ae3fc1f13765a2b5045aa921eaaf1c1bbd",
+      "text": "3. The weighted net JTD shall be allocated to the following buckets: corporates, sovereigns, and local governments/municipalities.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325y.3"
+    },
+    {
+      "anchor": "art_325y.4",
+      "heading": "Calculation of the own funds requirements for the default risk",
+      "heading_label": null,
+      "node_id": "EU:Article.325y:p4",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325y",
+      "source_hash": "sha256:efc34333bed9c19ca951c75cda4ebeb00071d08bcf8f1f564f399afc5c43da0b",
+      "text": "4. Weighted net JTD amounts shall be aggregated within each bucket, in accordance with the following formula: DRC b = max {(Σ i ∈ long RW i · net JTD i ) – WtS · (Σ i ∈ short RW i · |net JTD i |); 0} where: DRC b = the own funds requirement for the default risk for bucket b; i = the index that denotes an instrument belonging to bucket b; RW i = the risk weight; and WtS = a ratio recognising a benefit for hedging relationships within a bucket, which shall be calculated as follows:",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325y.4"
+    },
+    {
+      "anchor": "art_325y.5",
+      "heading": "Calculation of the own funds requirements for the default risk",
+      "heading_label": null,
+      "node_id": "EU:Article.325y:p5",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325y",
+      "source_hash": "sha256:19faf1f6abf1866b51058986a02dd3d52894d620c31d71dc32776213259f8882",
+      "text": "For the purposes of calculating the DRC b and the WtS, the long positions and short positions shall be aggregated for all positions within a bucket, regardless of the credit quality step to which those positions are allocated, to produce the bucket-specific own funds requirements for the default risk.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325y.5"
+    },
+    {
+      "anchor": "art_325y.6",
+      "heading": "Calculation of the own funds requirements for the default risk",
+      "heading_label": null,
+      "node_id": "EU:Article.325y:p6",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325y",
+      "source_hash": "sha256:61597611e22d23d89efb910b6da83c22634e55800b6238dda73641b562aebe96",
+      "text": "5. The final own funds requirement for the default risk for non-securitisations shall be calculated as the simple sum of the bucket-level own funds requirements.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325y.6"
+    },
+    {
+      "anchor": "art_325y.7",
+      "heading": "Calculation of the own funds requirements for the default risk",
+      "heading_label": null,
+      "node_id": "EU:Article.325y:p7",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325y",
+      "source_hash": "sha256:4bfdd42da4dfdf3ef02c4b4663ba3232ddb7cfcb5125ddf511b5d0d4302d0b14",
+      "text": "6. For the purposes of this Article, an exposure shall be assigned the credit quality category corresponding to the credit quality category that it would be assigned under the standardised approach for credit risk set out in Title II, Chapter 2.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325y.7"
+    }
+  ],
+  "limits": {
+    "expansion_rank_limit": 3,
+    "max_alignment_rows": 60,
+    "max_nodes_per_side": 30
+  },
+  "us2026_nodes": [
+    {
+      "anchor": "§__.210",
+      "heading": "Default Risk Capital Requirement",
+      "heading_label": "§__.210",
+      "node_id": "US_NPR_2026:§__.210",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:8983f61e8810d4f9dd8937760268523f02fbee175921e57de1a6bb64729c31c7",
+      "text": "§__.210 Default Risk Capital Requirement",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#__-210"
+    },
+    {
+      "anchor": "EP27MR26.219",
+      "heading": "Default Risk Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.210:formula1",
+      "node_kind": "formula",
+      "parent_node_id": "US_NPR_2026:§__.210",
+      "source_hash": "sha256:c5f6041083389f2a02f366f118606f722017cca8cd845669c4c9bde4ff684f7c",
+      "text": "",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#__-210"
+    },
+    {
+      "anchor": "EP27MR26.329",
+      "heading": "Default Risk Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.210:formula2",
+      "node_kind": "formula",
+      "parent_node_id": "US_NPR_2026:§__.210",
+      "source_hash": "sha256:0cc1ef4985e741893db3efa717f504b1f0d6c0382127c5182b48573eaa8ed76c",
+      "text": "",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#__-210"
+    },
+    {
+      "anchor": "EP27MR26.330",
+      "heading": "Default Risk Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.210:formula3",
+      "node_kind": "formula",
+      "parent_node_id": "US_NPR_2026:§__.210",
+      "source_hash": "sha256:876638457f0892452869442a9333c1a478832d512fd1aa4277ed801227b0b35a",
+      "text": "",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#__-210"
+    },
+    {
+      "anchor": "EP27MR26.331",
+      "heading": "Default Risk Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.210:formula4",
+      "node_kind": "formula",
+      "parent_node_id": "US_NPR_2026:§__.210",
+      "source_hash": "sha256:23bb08f00a7acc096e0cfd3a447c46f94cfea7811fca49d7e2eb7a26e12a1b97",
+      "text": "",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#__-210"
+    },
+    {
+      "anchor": "EP27MR26.332",
+      "heading": "Default Risk Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.210:formula5",
+      "node_kind": "formula",
+      "parent_node_id": "US_NPR_2026:§__.210",
+      "source_hash": "sha256:4821a67fbb2b335dc6430d6f1004cd375b7429e8c3308c2af7d2149b11da17a9",
+      "text": "",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#__-210"
+    },
+    {
+      "anchor": "EP27MR26.333",
+      "heading": "Default Risk Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.210:formula6",
+      "node_kind": "formula",
+      "parent_node_id": "US_NPR_2026:§__.210",
+      "source_hash": "sha256:bd7ac226484d07e713a905f1f1c3b98d8846c4228b76d20802ebda53260d71ef",
+      "text": "",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#__-210"
+    },
+    {
+      "anchor": "EP27MR26.334",
+      "heading": "Default Risk Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.210:formula7",
+      "node_kind": "formula",
+      "parent_node_id": "US_NPR_2026:§__.210",
+      "source_hash": "sha256:1adaf2b984c4e008919e005acf65c5aa31fea39805a4c0cbd177cab4a297a403",
+      "text": "",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#__-210"
+    },
+    {
+      "anchor": "p-3935",
+      "heading": "Default Risk Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.210:p1",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.210",
+      "source_hash": "sha256:4532749ee8f431e312c0c1f3325844e7a3df6f731cef59253825ed5ff24d8747",
+      "text": "(a) Overview of the default risk capital requirements . (1) A [BANKING ORGANIZATION] must calculate default risk capital requirements for its default risk positions across the following default risk categories:",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3935"
+    },
+    {
+      "anchor": "p-3944",
+      "heading": "Default Risk Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.210:p10",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.210",
+      "source_hash": "sha256:689d5d8c621877d57b04ac688b92fb3a1f9585c1664ea3d54cef2a2da7329dc3",
+      "text": "( 1 ) A [BANKING ORGANIZATION] may assign unhedged cash equity positions to a maturity of either three months or one year. For cash equity positions that hedge derivative contracts, a [BANKING ORGANIZATION] may assign the same maturity to the cash equity position as the maturity of the derivative contract it hedges.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3944"
+    },
+    {
+      "anchor": "p-3945",
+      "heading": "Default Risk Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.210:p11",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.210",
+      "source_hash": "sha256:e805074ac4269fffc2d2ba882b402b7b93ab66208d37823870058571878663df",
+      "text": "( 2 ) For derivative transactions, eligibility for offsetting treatment is determined by the maturity of the derivative contract, not the maturity of the underlying. In the case where a default risk position can be delivered into a derivative contract that it hedges in fulfillment of the contract, a [BANKING ORGANIZATION] may align the maturity of the default risk position with the derivative contract it hedges to permit full offsetting.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3945"
+    },
+    {
+      "anchor": "p-3946",
+      "heading": "Default Risk Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.210:p12",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.210",
+      "source_hash": "sha256:ee1482f5ffa05488af0094f2dd618905d7d7c69cad842e6570206e000517ddc8",
+      "text": "(B) A [BANKING ORGANIZATION] may offset gross default exposures of different maturities that meet the offsetting criterion specified for the default risk category as follows:",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3946"
+    },
+    {
+      "anchor": "p-3947",
+      "heading": "Default Risk Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.210:p13",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.210",
+      "source_hash": "sha256:d212edb5080f5282f1306c05087a7715cdd153e9ae2bd22a26615a56c533c357",
+      "text": "( 1 ) Gross default exposures with maturities longer than the one-year capital horizon may be fully offset;",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3947"
+    },
+    {
+      "anchor": "p-3948",
+      "heading": "Default Risk Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.210:p14",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.210",
+      "source_hash": "sha256:ff6231817e6f5fe51390e3587b2315f89a4780a5c859272966b77317f275bb82",
+      "text": "( 2 ) Gross default exposures with a mix of long and short exposures where some maturities are less than the one-year capital horizon must be weighted by the ratio of each gross default exposure's maturity relative to the one-year capital horizon. In the case where long and short gross default exposures both have maturities under the one-year capital horizon, scaling must be applied to both the long and short gross default exposure.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3948"
+    },
+    {
+      "anchor": "p-3949",
+      "heading": "Default Risk Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.210:p15",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.210",
+      "source_hash": "sha256:4b133baf0f28e3a07ba35b6e7d172ca30a83e3ff29b35c97a5726add6579cb96",
+      "text": "(iv) Within a bucket, a [BANKING ORGANIZATION] must:",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3949"
+    },
+    {
+      "anchor": "p-3950",
+      "heading": "Default Risk Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.210:p16",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.210",
+      "source_hash": "sha256:a0642ae707afff9c93a36555e0467f0cfda5214ba3ec4e1ac511cfcabc986a87",
+      "text": "(A) Calculate a hedge benefit ratio (HBR) to recognize hedging between long and short net default exposures within a bucket as follows:",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3950"
+    },
+    {
+      "anchor": "p-3954",
+      "heading": "Default Risk Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.210:p17",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.210",
+      "source_hash": "sha256:b26a96f5c190bc67460922ff66fa1ceea780c747a0366b3799b6e10921cf36d4",
+      "text": "(B) Assign risk weights to the obligor-level net default exposures using the corresponding risk weights specified for the default risk category; and",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3954"
+    },
+    {
+      "anchor": "p-3955",
+      "heading": "Default Risk Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.210:p18",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.210",
+      "source_hash": "sha256:84dd2b98d254c7cdb7ad3356743f2b5f65926fcce1f1f3f4928e8556222d99b8",
+      "text": "(C) Generate bucket-level default risk capital requirements by aggregating risk weighted obligor-level net default exposures according to the specified aggregation formulas in paragraphs (b)(3)(ii), (c)(3)(iii) and (d)(3)(iv) of this section.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3955"
+    },
+    {
+      "anchor": "p-3956",
+      "heading": "Default Risk Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.210:p19",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.210",
+      "source_hash": "sha256:18f72b248d0ad5e6cb63a1da9f160ed81589393c17365f8ee50a9c8d79d66fa1",
+      "text": "(v) The default risk capital requirement for non-securitization debt and equity positions or securitization positions non-CTP equals the sum of the bucket-level default risk capital requirements.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3956"
+    },
+    {
+      "anchor": "p-3936",
+      "heading": "Default Risk Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.210:p2",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.210",
+      "source_hash": "sha256:e000375b7716d95c70d0c994ec34f30768d48ebd2f731c28a11a9ef394b5d8c9",
+      "text": "(i) Non-securitization debt or equity positions, other than U.S. sovereign exposures, specified supranational entities, or MDBs;",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3936"
+    },
+    {
+      "anchor": "p-3957",
+      "heading": "Default Risk Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.210:p20",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.210",
+      "source_hash": "sha256:77b8c42e2a825110d69d6441c6651e11e729cb944a69e6a4dfab0781b9272357",
+      "text": "(3) The default risk capital requirement for correlation trading positions must be calculated in accordance with the aggregation formula in paragraph (d)(3)(v) of this section, provided that such positions may be decomposed into single positions, applying the appropriate loss given default rates and risk weights for non-securitization debt or equity positions, specified below.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3957"
+    },
+    {
+      "anchor": "p-3958",
+      "heading": "Default Risk Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.210:p21",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.210",
+      "source_hash": "sha256:b2cfde6ebb81714e3ba63e05ac0e3e13d50ab700611f8769a60b33d406924f7a",
+      "text": "(4) A [BANKING ORGANIZATION] may not recognize any diversification benefits across default risk categories. The overall default risk capital requirement is the sum of the default risk capital requirement for each default risk category.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3958"
+    },
+    {
+      "anchor": "p-3959",
+      "heading": "Default Risk Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.210:p22",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.210",
+      "source_hash": "sha256:0b64ed398156b50b9db89885c1b609d440a3eade7420134bfbc2434e34a9d9d7",
+      "text": "(b) Default risk capital requirement for non-securitization debt or equity positions —(1) Gross default exposure . (i) A [BANKING ORGANIZATION] must calculate the gross default exposure for each non-securitization debt or equity position.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3959"
+    },
+    {
+      "anchor": "p-3960",
+      "heading": "Default Risk Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.210:p23",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.210",
+      "source_hash": "sha256:9af75c651974ee865b305b1d971b899f1fe7c9093ea9da48296470aa25dd3e1a",
+      "text": "(ii) A [BANKING ORGANIZATION] must determine the long and short direction of a gross default exposure with respect to whether there would be a loss (long) or a gain (short) in the event of a default.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3960"
+    },
+    {
+      "anchor": "p-3961",
+      "heading": "Default Risk Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.210:p24",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.210",
+      "source_hash": "sha256:60866dbbba3a001df850f0cfd28985d6b9b6edc8b40122f78c5f6a74d957e3bd",
+      "text": "(iii) A [BANKING ORGANIZATION] must calculate the gross default exposure based on the loss given default (LGD) rate, notional amount (or face value) and the cumulative profit and loss (P&L) already realized on the non-securitization position, as follows:",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3961"
+    },
+    {
+      "anchor": "p-3962",
+      "heading": "Default Risk Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.210:p25",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.210",
+      "source_hash": "sha256:69a3617fbce7687f42c2339b252f71a154f30863ee4d7cbe433f31123ff49557",
+      "text": "Gross default exposure (long) = max (( LGD rate × national amount + P&L), 0),",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3962"
+    },
+    {
+      "anchor": "p-3963",
+      "heading": "Default Risk Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.210:p26",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.210",
+      "source_hash": "sha256:7fd7ecfc8bc957d8ee2096f646303954d3d48541c026263c2eff4540efc82ed8",
+      "text": "Gross default exposure (short) = max (( LGD rate × national amount + P&L), 0),",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3963"
+    },
+    {
+      "anchor": "p-3964",
+      "heading": "Default Risk Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.210:p27",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.210",
+      "source_hash": "sha256:0497992d0d8cf68c05e07dfac11e14a6b774ac097e87aa5e2580c7c08df836c8",
+      "text": "(iv) A [BANKING ORGANIZATION] must assign LGD rates to non-securitization debt or equity positions as follows:",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3964"
+    },
+    {
+      "anchor": "p-3965",
+      "heading": "Default Risk Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.210:p28",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.210",
+      "source_hash": "sha256:3dda578fa5800381e6391278adb3810a012b3f127cdf952b1bf7c095f79a3dc5",
+      "text": "(A) 100 percent for equity, non-senior debt and defaulted positions;",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3965"
+    },
+    {
+      "anchor": "p-3966",
+      "heading": "Default Risk Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.210:p29",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.210",
+      "source_hash": "sha256:29ecf186f64126c46715ff1a4ee18f7ce3f87f515834b8e9451fb48d754e7c80",
+      "text": "(B) 75 percent for senior debt, unless a lower LGD is assigned;",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3966"
+    }
+  ]
+}

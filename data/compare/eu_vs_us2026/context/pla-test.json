@@ -1,0 +1,1846 @@
+{
+  "alignments_eu_to_us": [
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325bg",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.213:p14",
+      "explanation": "partial lexical match for UNKNOWN; score=50.920389; overlap=loss, profit.",
+      "hash": "sha256:321c6db58fc91426cb1060a34a471fe84c4d0114df6f3e45acc44a10ff0255a1",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 50.920389,
+      "source_hashes": {
+        "anchor": "sha256:4af1b7068838e91e377ae4296110432268e65eaf9b0d679deb9d2434e9059c2c",
+        "candidate": "sha256:bed82692909484d5f1bef28e6ac0806a5c7b386fc1222e214c0fca9158598aad"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325bg",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.213:p4",
+      "explanation": "partial lexical match for UNKNOWN; score=49.3044; overlap=loss, profit.",
+      "hash": "sha256:01e802fa251d1b01d1ae65ff8875c07eb2ce7e8eb739673e8547d7992d744b87",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 49.3044,
+      "source_hashes": {
+        "anchor": "sha256:4af1b7068838e91e377ae4296110432268e65eaf9b0d679deb9d2434e9059c2c",
+        "candidate": "sha256:c3f6c9732a0dc5ec7b3e77c5070b9c54fe0fee5fe255fa8241c136d6c34153ec"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325bg:p6",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.213:p14",
+      "explanation": "partial lexical match for UNKNOWN; score=42.5996; overlap=loss, profit.",
+      "hash": "sha256:4f5b953a66e97e1ea031a84a75a63372c6dae2182fc7625643de09f814501ade",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 42.5996,
+      "source_hashes": {
+        "anchor": "sha256:b54b0259284748242f7bec16738eed5a1fde0b57e0c7ba41fcc982cc7cf3345e",
+        "candidate": "sha256:bed82692909484d5f1bef28e6ac0806a5c7b386fc1222e214c0fca9158598aad"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325bg:p6",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.213:p4",
+      "explanation": "partial lexical match for UNKNOWN; score=42.55539; overlap=loss, profit.",
+      "hash": "sha256:f23fab300ca70b7f9f57337d37cb3ce73436f7af750a967fcd55ba138f33a982",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 42.55539,
+      "source_hashes": {
+        "anchor": "sha256:b54b0259284748242f7bec16738eed5a1fde0b57e0c7ba41fcc982cc7cf3345e",
+        "candidate": "sha256:c3f6c9732a0dc5ec7b3e77c5070b9c54fe0fee5fe255fa8241c136d6c34153ec"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325bg:p5",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.213:p14",
+      "explanation": "partial lexical match for UNKNOWN; score=39.190774; overlap=loss, profit.",
+      "hash": "sha256:98df56064302ff1b97af449cc529bb951b40ae68cf5c69c45068b7d50ac6c2f3",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 39.190774,
+      "source_hashes": {
+        "anchor": "sha256:d486e2d360b1d24696e98c6e7ee7558a2519a8b0ab1292fa07b5607a2260a7af",
+        "candidate": "sha256:bed82692909484d5f1bef28e6ac0806a5c7b386fc1222e214c0fca9158598aad"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325bg:p5",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.213:p4",
+      "explanation": "partial lexical match for UNKNOWN; score=38.404913; overlap=loss, profit.",
+      "hash": "sha256:1ba2557674062680ea0ffb433f16d29346b39ea60f6b732b6a730ff7e021c1a1",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 38.404913,
+      "source_hashes": {
+        "anchor": "sha256:d486e2d360b1d24696e98c6e7ee7558a2519a8b0ab1292fa07b5607a2260a7af",
+        "candidate": "sha256:c3f6c9732a0dc5ec7b3e77c5070b9c54fe0fee5fe255fa8241c136d6c34153ec"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325bg:p3",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.213:p14",
+      "explanation": "partial lexical match for UNKNOWN; score=37.486362; overlap=loss, profit.",
+      "hash": "sha256:ddc2d61a34369a89304a05c44bb8943b877939dc245a757b77465d30dbfb2419",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 37.486362,
+      "source_hashes": {
+        "anchor": "sha256:3fbce250849418b7dacfb735241964b43fadeab2176d044742d08b039524e74f",
+        "candidate": "sha256:bed82692909484d5f1bef28e6ac0806a5c7b386fc1222e214c0fca9158598aad"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325bg:p3",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.213:p4",
+      "explanation": "partial lexical match for UNKNOWN; score=36.329674; overlap=loss, profit.",
+      "hash": "sha256:00055f33f6c4cec34e0901b42661316f60adcf8d5d36677b9d696fb9a5e697f4",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 36.329674,
+      "source_hashes": {
+        "anchor": "sha256:3fbce250849418b7dacfb735241964b43fadeab2176d044742d08b039524e74f",
+        "candidate": "sha256:c3f6c9732a0dc5ec7b3e77c5070b9c54fe0fee5fe255fa8241c136d6c34153ec"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325bg:p1",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.213:p14",
+      "explanation": "partial lexical match for UNKNOWN; score=32.910704; overlap=desk, trading.",
+      "hash": "sha256:914a72a6a7e836347c9751f83329e5093c001451eb714ee21fbb20fefff09c93",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 32.910704,
+      "source_hashes": {
+        "anchor": "sha256:b61c1e0650ae7c9342555db2637aec591f061ba71601e33bc9429d0e489b815f",
+        "candidate": "sha256:bed82692909484d5f1bef28e6ac0806a5c7b386fc1222e214c0fca9158598aad"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325bg:p2",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.213:p14",
+      "explanation": "partial lexical match for UNKNOWN; score=32.910704; overlap=desk, trading.",
+      "hash": "sha256:0edbd6678afa61d09359bacefe059fc55632c1bbf3b5c81b6f761fc474596b25",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 32.910704,
+      "source_hashes": {
+        "anchor": "sha256:bbc46912db2143c2a77c3c4c1d7172f4f2d83102e392de93b0805c4b7ed330f2",
+        "candidate": "sha256:bed82692909484d5f1bef28e6ac0806a5c7b386fc1222e214c0fca9158598aad"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325bg:p4",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.213:p14",
+      "explanation": "partial lexical match for UNKNOWN; score=32.910704; overlap=desk, trading.",
+      "hash": "sha256:1f419368892e7bdd5c81c0b0e61d1cffd1b5c96c7bd08a8250ab2dc66a559eb1",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 32.910704,
+      "source_hashes": {
+        "anchor": "sha256:ca05f8ce1f366faeb6cb6b4417de54438581c4273ba11d3ff76303272534ec2b",
+        "candidate": "sha256:bed82692909484d5f1bef28e6ac0806a5c7b386fc1222e214c0fca9158598aad"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325bg:p4",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.213:p21",
+      "explanation": "related lexical match for UNKNOWN; score=28.811246; overlap=trading.",
+      "hash": "sha256:08d6c35a17145f7434ed1a3d61986a907ff765b50ca2a086a63de4c48f772a9e",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "related",
+      "score": 28.811246,
+      "source_hashes": {
+        "anchor": "sha256:ca05f8ce1f366faeb6cb6b4417de54438581c4273ba11d3ff76303272534ec2b",
+        "candidate": "sha256:d2d120565f5e8d5c1486e03f5e4768105efd32f96d86059fb120eae524f6fc34"
+      }
+    }
+  ],
+  "alignments_us_to_eu": [
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p14",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg:p1",
+      "explanation": "partial lexical match for UNKNOWN; score=104.076111; overlap=desk, trading.",
+      "hash": "sha256:dd6ab78c36c6bca14a861696ace831ede628491b499173e65785bfd22dec9430",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "partial",
+      "score": 104.076111,
+      "source_hashes": {
+        "anchor": "sha256:bed82692909484d5f1bef28e6ac0806a5c7b386fc1222e214c0fca9158598aad",
+        "candidate": "sha256:b61c1e0650ae7c9342555db2637aec591f061ba71601e33bc9429d0e489b815f"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p14",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg:p2",
+      "explanation": "partial lexical match for UNKNOWN; score=104.076111; overlap=desk, trading.",
+      "hash": "sha256:a4806ccef7550da7c7198fc9cb4bd58f768a70420a6ff4db3b9c54ce2ee194bd",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 104.076111,
+      "source_hashes": {
+        "anchor": "sha256:bed82692909484d5f1bef28e6ac0806a5c7b386fc1222e214c0fca9158598aad",
+        "candidate": "sha256:bbc46912db2143c2a77c3c4c1d7172f4f2d83102e392de93b0805c4b7ed330f2"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p14",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg:p4",
+      "explanation": "partial lexical match for UNKNOWN; score=104.076111; overlap=desk, trading.",
+      "hash": "sha256:bf203e67816ceeb0e9d8167fc1682956d0948dcb0f70e2efd42088110c525fef",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 104.076111,
+      "source_hashes": {
+        "anchor": "sha256:bed82692909484d5f1bef28e6ac0806a5c7b386fc1222e214c0fca9158598aad",
+        "candidate": "sha256:ca05f8ce1f366faeb6cb6b4417de54438581c4273ba11d3ff76303272534ec2b"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p14",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg",
+      "explanation": "partial lexical match for UNKNOWN; score=94.320699; overlap=loss, profit.",
+      "hash": "sha256:717c3e54c498473ca693a76a788935f0af22c07c849a7b1f6ff252921df686b3",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 94.320699,
+      "source_hashes": {
+        "anchor": "sha256:bed82692909484d5f1bef28e6ac0806a5c7b386fc1222e214c0fca9158598aad",
+        "candidate": "sha256:4af1b7068838e91e377ae4296110432268e65eaf9b0d679deb9d2434e9059c2c"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p14",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg:p3",
+      "explanation": "partial lexical match for UNKNOWN; score=88.185382; overlap=loss, profit.",
+      "hash": "sha256:817be911a1af3ea5ec97e5caf92109a02f8b140b1b342a094a89c1cf05f6f47e",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 88.185382,
+      "source_hashes": {
+        "anchor": "sha256:bed82692909484d5f1bef28e6ac0806a5c7b386fc1222e214c0fca9158598aad",
+        "candidate": "sha256:3fbce250849418b7dacfb735241964b43fadeab2176d044742d08b039524e74f"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p4",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg",
+      "explanation": "partial lexical match for UNKNOWN; score=82.307257; overlap=loss, profit.",
+      "hash": "sha256:393b84c49f1dc92c3424e6a44a1cdea2888402bf23b9d4e4ca4ee4f6774232d5",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "partial",
+      "score": 82.307257,
+      "source_hashes": {
+        "anchor": "sha256:c3f6c9732a0dc5ec7b3e77c5070b9c54fe0fee5fe255fa8241c136d6c34153ec",
+        "candidate": "sha256:4af1b7068838e91e377ae4296110432268e65eaf9b0d679deb9d2434e9059c2c"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p4",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg:p3",
+      "explanation": "partial lexical match for UNKNOWN; score=77.077746; overlap=loss, profit.",
+      "hash": "sha256:f337a120177a496fd04da9ce85be7ecf8258985bd6db585459cde983a9e7ad33",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 77.077746,
+      "source_hashes": {
+        "anchor": "sha256:c3f6c9732a0dc5ec7b3e77c5070b9c54fe0fee5fe255fa8241c136d6c34153ec",
+        "candidate": "sha256:3fbce250849418b7dacfb735241964b43fadeab2176d044742d08b039524e74f"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p4",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg:p1",
+      "explanation": "related lexical match for UNKNOWN; score=76.316026; overlap=no high-frequency keyword overlap.",
+      "hash": "sha256:0adb0abc94fbd8beff3f0712201fc1184e9d4690194ad9a1ef398812d1544628",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "related",
+      "score": 76.316026,
+      "source_hashes": {
+        "anchor": "sha256:c3f6c9732a0dc5ec7b3e77c5070b9c54fe0fee5fe255fa8241c136d6c34153ec",
+        "candidate": "sha256:b61c1e0650ae7c9342555db2637aec591f061ba71601e33bc9429d0e489b815f"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p4",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg:p2",
+      "explanation": "related lexical match for UNKNOWN; score=76.316026; overlap=no high-frequency keyword overlap.",
+      "hash": "sha256:5fc910dd675cfdf671dda38845b83ca59a05af8050d1948606e82f0eb5a04151",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "related",
+      "score": 76.316026,
+      "source_hashes": {
+        "anchor": "sha256:c3f6c9732a0dc5ec7b3e77c5070b9c54fe0fee5fe255fa8241c136d6c34153ec",
+        "candidate": "sha256:bbc46912db2143c2a77c3c4c1d7172f4f2d83102e392de93b0805c4b7ed330f2"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p4",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg:p4",
+      "explanation": "related lexical match for UNKNOWN; score=76.316026; overlap=no high-frequency keyword overlap.",
+      "hash": "sha256:1e6387f2b42c19ecc2d6d9bf05ab734196b85f550ad458361b92ae49e0d36749",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "related",
+      "score": 76.316026,
+      "source_hashes": {
+        "anchor": "sha256:c3f6c9732a0dc5ec7b3e77c5070b9c54fe0fee5fe255fa8241c136d6c34153ec",
+        "candidate": "sha256:ca05f8ce1f366faeb6cb6b4417de54438581c4273ba11d3ff76303272534ec2b"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p18",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg",
+      "explanation": "partial lexical match for UNKNOWN; score=73.80904; overlap=loss, profit.",
+      "hash": "sha256:e94b6fc1408ff6ecd2747f3e8e6f9e8bfe8c65c1512c148a79ab3a79a3d03afb",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "partial",
+      "score": 73.80904,
+      "source_hashes": {
+        "anchor": "sha256:81a4f3f0004aa782fb648dca9fbe63d20edaf1f4e032e6e7300497d10eba684e",
+        "candidate": "sha256:4af1b7068838e91e377ae4296110432268e65eaf9b0d679deb9d2434e9059c2c"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p18",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg:p3",
+      "explanation": "partial lexical match for UNKNOWN; score=70.854287; overlap=factors, loss, profit.",
+      "hash": "sha256:a9a71784f98240474089ab934ec0c291d49d116fd7f7f7de4ff1af33411d4586",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 70.854287,
+      "source_hashes": {
+        "anchor": "sha256:81a4f3f0004aa782fb648dca9fbe63d20edaf1f4e032e6e7300497d10eba684e",
+        "candidate": "sha256:3fbce250849418b7dacfb735241964b43fadeab2176d044742d08b039524e74f"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p18",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg:p1",
+      "explanation": "related lexical match for UNKNOWN; score=69.235429; overlap=no high-frequency keyword overlap.",
+      "hash": "sha256:c5d9845cd293e82123105053302be66d8eaecfbbfc8710b083402c34f1981d12",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "related",
+      "score": 69.235429,
+      "source_hashes": {
+        "anchor": "sha256:81a4f3f0004aa782fb648dca9fbe63d20edaf1f4e032e6e7300497d10eba684e",
+        "candidate": "sha256:b61c1e0650ae7c9342555db2637aec591f061ba71601e33bc9429d0e489b815f"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p18",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg:p2",
+      "explanation": "related lexical match for UNKNOWN; score=69.235429; overlap=no high-frequency keyword overlap.",
+      "hash": "sha256:a18ed22bcf904385e498a69225bf5f8c0c1ee5388453d04c6a81acd6a40f48c7",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "related",
+      "score": 69.235429,
+      "source_hashes": {
+        "anchor": "sha256:81a4f3f0004aa782fb648dca9fbe63d20edaf1f4e032e6e7300497d10eba684e",
+        "candidate": "sha256:bbc46912db2143c2a77c3c4c1d7172f4f2d83102e392de93b0805c4b7ed330f2"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p18",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg:p4",
+      "explanation": "related lexical match for UNKNOWN; score=69.235429; overlap=no high-frequency keyword overlap.",
+      "hash": "sha256:0641bbb36960235f0e91ed2783c85dfcfd32fa8695424bbcdf2664d730cb2c5c",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "related",
+      "score": 69.235429,
+      "source_hashes": {
+        "anchor": "sha256:81a4f3f0004aa782fb648dca9fbe63d20edaf1f4e032e6e7300497d10eba684e",
+        "candidate": "sha256:ca05f8ce1f366faeb6cb6b4417de54438581c4273ba11d3ff76303272534ec2b"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p29",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg:p1",
+      "explanation": "partial lexical match for UNKNOWN; score=66.953084; overlap=desk, trading.",
+      "hash": "sha256:77bd180cb841ec432d5856c052a76f89d49887d01141254d3b7a722a9df403f3",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "partial",
+      "score": 66.953084,
+      "source_hashes": {
+        "anchor": "sha256:81c5b2f13ccd4005cef69d432e55c36ebed6f42a27f45a5c17b99b9ab700e591",
+        "candidate": "sha256:b61c1e0650ae7c9342555db2637aec591f061ba71601e33bc9429d0e489b815f"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p29",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg:p2",
+      "explanation": "partial lexical match for UNKNOWN; score=66.953084; overlap=desk, trading.",
+      "hash": "sha256:8a6afe27dcc5ef35095a746d5d947e11aad7a594298bf65cf653408ab3652f9d",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 66.953084,
+      "source_hashes": {
+        "anchor": "sha256:81c5b2f13ccd4005cef69d432e55c36ebed6f42a27f45a5c17b99b9ab700e591",
+        "candidate": "sha256:bbc46912db2143c2a77c3c4c1d7172f4f2d83102e392de93b0805c4b7ed330f2"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p29",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg:p4",
+      "explanation": "partial lexical match for UNKNOWN; score=66.953084; overlap=desk, trading.",
+      "hash": "sha256:67ed5224031b3f84359b612ea6266aae7f66fd0a1c282a365ee9105dae498015",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 66.953084,
+      "source_hashes": {
+        "anchor": "sha256:81c5b2f13ccd4005cef69d432e55c36ebed6f42a27f45a5c17b99b9ab700e591",
+        "candidate": "sha256:ca05f8ce1f366faeb6cb6b4417de54438581c4273ba11d3ff76303272534ec2b"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p20",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg:p1",
+      "explanation": "related lexical match for UNKNOWN; score=66.730117; overlap=trading.",
+      "hash": "sha256:35d33603eac4636348444e6d130b8c53c68ff955f016dafe6cc2942171b5bbd0",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "related",
+      "score": 66.730117,
+      "source_hashes": {
+        "anchor": "sha256:7a1738fe0caea945a77086de2ed1d90624bf779bde17b12c5ed885ce1cf93074",
+        "candidate": "sha256:b61c1e0650ae7c9342555db2637aec591f061ba71601e33bc9429d0e489b815f"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p20",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg:p2",
+      "explanation": "related lexical match for UNKNOWN; score=66.730117; overlap=trading.",
+      "hash": "sha256:e2cb5e05b484ba261080a8d468d9bb23b9790e4783de2f91bb892874f7bb2644",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "related",
+      "score": 66.730117,
+      "source_hashes": {
+        "anchor": "sha256:7a1738fe0caea945a77086de2ed1d90624bf779bde17b12c5ed885ce1cf93074",
+        "candidate": "sha256:bbc46912db2143c2a77c3c4c1d7172f4f2d83102e392de93b0805c4b7ed330f2"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p20",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg:p4",
+      "explanation": "related lexical match for UNKNOWN; score=66.730117; overlap=trading.",
+      "hash": "sha256:465050a461e47586835c836865e4216a664d1feace865a9bd459950f6b03491b",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "related",
+      "score": 66.730117,
+      "source_hashes": {
+        "anchor": "sha256:7a1738fe0caea945a77086de2ed1d90624bf779bde17b12c5ed885ce1cf93074",
+        "candidate": "sha256:ca05f8ce1f366faeb6cb6b4417de54438581c4273ba11d3ff76303272534ec2b"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p17",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg",
+      "explanation": "partial lexical match for UNKNOWN; score=63.168531; overlap=loss, profit.",
+      "hash": "sha256:294bcc5e5a36edb06e7332ea4c33dd7b45ac5bf558363fe8cdafcea483babac8",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "partial",
+      "score": 63.168531,
+      "source_hashes": {
+        "anchor": "sha256:a56ce5810342cb7246d5726c448feb011535f3c2464a604f38eae78530eb0a08",
+        "candidate": "sha256:4af1b7068838e91e377ae4296110432268e65eaf9b0d679deb9d2434e9059c2c"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p21",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg:p1",
+      "explanation": "related lexical match for UNKNOWN; score=61.871248; overlap=trading.",
+      "hash": "sha256:cb55504da2237b07c7443e3740d2197a7a723dfd35c19c44c6bb7f82fbb5cfd1",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "related",
+      "score": 61.871248,
+      "source_hashes": {
+        "anchor": "sha256:d2d120565f5e8d5c1486e03f5e4768105efd32f96d86059fb120eae524f6fc34",
+        "candidate": "sha256:b61c1e0650ae7c9342555db2637aec591f061ba71601e33bc9429d0e489b815f"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p21",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg:p2",
+      "explanation": "related lexical match for UNKNOWN; score=61.871248; overlap=trading.",
+      "hash": "sha256:e8632016a75ba029c27edd9264fa58aa9bbb4a721576c92e2e4709bbdaa26742",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "related",
+      "score": 61.871248,
+      "source_hashes": {
+        "anchor": "sha256:d2d120565f5e8d5c1486e03f5e4768105efd32f96d86059fb120eae524f6fc34",
+        "candidate": "sha256:bbc46912db2143c2a77c3c4c1d7172f4f2d83102e392de93b0805c4b7ed330f2"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p21",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg:p4",
+      "explanation": "related lexical match for UNKNOWN; score=61.871248; overlap=trading.",
+      "hash": "sha256:ad33ca7541fa43d6fee3af7f78d364a864f37f78a600510346c4d366745a4aab",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "related",
+      "score": 61.871248,
+      "source_hashes": {
+        "anchor": "sha256:d2d120565f5e8d5c1486e03f5e4768105efd32f96d86059fb120eae524f6fc34",
+        "candidate": "sha256:ca05f8ce1f366faeb6cb6b4417de54438581c4273ba11d3ff76303272534ec2b"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p22",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg:p1",
+      "explanation": "related lexical match for UNKNOWN; score=61.871248; overlap=trading.",
+      "hash": "sha256:47ceae31ebf1e754507feb01f3c30ed7c41669d8cfcd75696c0abb95fc74ba74",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "related",
+      "score": 61.871248,
+      "source_hashes": {
+        "anchor": "sha256:d35f70186e1311af73599e4929f55741129e16d6892c7e6a3ef0d2b8fd3036ad",
+        "candidate": "sha256:b61c1e0650ae7c9342555db2637aec591f061ba71601e33bc9429d0e489b815f"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p22",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg:p2",
+      "explanation": "related lexical match for UNKNOWN; score=61.871248; overlap=trading.",
+      "hash": "sha256:51bbc91491e0304882a37fe9bd36d3ed11466fceff452f72bed13ea30235ba33",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "related",
+      "score": 61.871248,
+      "source_hashes": {
+        "anchor": "sha256:d35f70186e1311af73599e4929f55741129e16d6892c7e6a3ef0d2b8fd3036ad",
+        "candidate": "sha256:bbc46912db2143c2a77c3c4c1d7172f4f2d83102e392de93b0805c4b7ed330f2"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p22",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg:p4",
+      "explanation": "related lexical match for UNKNOWN; score=61.871248; overlap=trading.",
+      "hash": "sha256:557cf0aef0b5f7eb6d0f9e41794aa6474a12ed187018da40493f73da27c495f1",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "related",
+      "score": 61.871248,
+      "source_hashes": {
+        "anchor": "sha256:d35f70186e1311af73599e4929f55741129e16d6892c7e6a3ef0d2b8fd3036ad",
+        "candidate": "sha256:ca05f8ce1f366faeb6cb6b4417de54438581c4273ba11d3ff76303272534ec2b"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p17",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg:p3",
+      "explanation": "partial lexical match for UNKNOWN; score=60.971977; overlap=loss, profit.",
+      "hash": "sha256:512d76d89c209972604c7960017f5e54dccbef70c5f3da915b1f6bd69d6979ca",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 60.971977,
+      "source_hashes": {
+        "anchor": "sha256:a56ce5810342cb7246d5726c448feb011535f3c2464a604f38eae78530eb0a08",
+        "candidate": "sha256:3fbce250849418b7dacfb735241964b43fadeab2176d044742d08b039524e74f"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p17",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg:p6",
+      "explanation": "partial lexical match for UNKNOWN; score=60.293296; overlap=loss, profit.",
+      "hash": "sha256:79cdffc2e7b143e43fefc4f11f9a7b90beb734478e4e7baefe7c2d13c676a1df",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 60.293296,
+      "source_hashes": {
+        "anchor": "sha256:a56ce5810342cb7246d5726c448feb011535f3c2464a604f38eae78530eb0a08",
+        "candidate": "sha256:b54b0259284748242f7bec16738eed5a1fde0b57e0c7ba41fcc982cc7cf3345e"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p17",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg:p1",
+      "explanation": "related lexical match for UNKNOWN; score=60.207067; overlap=no high-frequency keyword overlap.",
+      "hash": "sha256:3e276f5f5d02e23aa5f6a2cfe3e9ebd7b117c83dc610ff64524f78994b7509a4",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "related",
+      "score": 60.207067,
+      "source_hashes": {
+        "anchor": "sha256:a56ce5810342cb7246d5726c448feb011535f3c2464a604f38eae78530eb0a08",
+        "candidate": "sha256:b61c1e0650ae7c9342555db2637aec591f061ba71601e33bc9429d0e489b815f"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p17",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg:p2",
+      "explanation": "related lexical match for UNKNOWN; score=60.207067; overlap=no high-frequency keyword overlap.",
+      "hash": "sha256:eba5d3efbdd779bcbb6baca99fe1d8c9bf1c9518786193e8ba152c84cde20041",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "related",
+      "score": 60.207067,
+      "source_hashes": {
+        "anchor": "sha256:a56ce5810342cb7246d5726c448feb011535f3c2464a604f38eae78530eb0a08",
+        "candidate": "sha256:bbc46912db2143c2a77c3c4c1d7172f4f2d83102e392de93b0805c4b7ed330f2"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p3",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg:p1",
+      "explanation": "related lexical match for UNKNOWN; score=57.198868; overlap=trading.",
+      "hash": "sha256:5fd9300d24f31c355c333a11d1c230903f7208e157ce21289897f25d77a713bd",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "related",
+      "score": 57.198868,
+      "source_hashes": {
+        "anchor": "sha256:a2d2a3780b05c9506ed3d20cdd805b7ff586e44da87ea372d0dd60c1a9dc5e7c",
+        "candidate": "sha256:b61c1e0650ae7c9342555db2637aec591f061ba71601e33bc9429d0e489b815f"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p3",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg:p2",
+      "explanation": "related lexical match for UNKNOWN; score=57.198868; overlap=trading.",
+      "hash": "sha256:7f65a4b921c390bdd7b949ef502eed4bf8c97e8295e72b22d9850fd4d541611e",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "related",
+      "score": 57.198868,
+      "source_hashes": {
+        "anchor": "sha256:a2d2a3780b05c9506ed3d20cdd805b7ff586e44da87ea372d0dd60c1a9dc5e7c",
+        "candidate": "sha256:bbc46912db2143c2a77c3c4c1d7172f4f2d83102e392de93b0805c4b7ed330f2"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p3",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg:p4",
+      "explanation": "related lexical match for UNKNOWN; score=57.198868; overlap=trading.",
+      "hash": "sha256:1913028821f9dfa982bfeb01026fe6793f84220170a8bb0aab5bc2a1a323700c",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "related",
+      "score": 57.198868,
+      "source_hashes": {
+        "anchor": "sha256:a2d2a3780b05c9506ed3d20cdd805b7ff586e44da87ea372d0dd60c1a9dc5e7c",
+        "candidate": "sha256:ca05f8ce1f366faeb6cb6b4417de54438581c4273ba11d3ff76303272534ec2b"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p20",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg:p6",
+      "explanation": "partial lexical match for UNKNOWN; score=56.850778; overlap=loss, profit.",
+      "hash": "sha256:8688a0719604a56fae74163ce6b2fb60876c0193393dc2d4e1ab5254ec75a734",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 56.850778,
+      "source_hashes": {
+        "anchor": "sha256:7a1738fe0caea945a77086de2ed1d90624bf779bde17b12c5ed885ce1cf93074",
+        "candidate": "sha256:b54b0259284748242f7bec16738eed5a1fde0b57e0c7ba41fcc982cc7cf3345e"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p20",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg",
+      "explanation": "partial lexical match for UNKNOWN; score=56.043246; overlap=loss, profit.",
+      "hash": "sha256:2b439e6908811746c64e7f885ba681bb8688aaad348289bad64f3477be5bb8ef",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 56.043246,
+      "source_hashes": {
+        "anchor": "sha256:7a1738fe0caea945a77086de2ed1d90624bf779bde17b12c5ed885ce1cf93074",
+        "candidate": "sha256:4af1b7068838e91e377ae4296110432268e65eaf9b0d679deb9d2434e9059c2c"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p21",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg",
+      "explanation": "partial lexical match for UNKNOWN; score=56.043246; overlap=loss, profit.",
+      "hash": "sha256:74644a6f87e2b8bef01e24c705a1a499ada26d7b599db0452012d126f350c24b",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 56.043246,
+      "source_hashes": {
+        "anchor": "sha256:d2d120565f5e8d5c1486e03f5e4768105efd32f96d86059fb120eae524f6fc34",
+        "candidate": "sha256:4af1b7068838e91e377ae4296110432268e65eaf9b0d679deb9d2434e9059c2c"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p22",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg",
+      "explanation": "partial lexical match for UNKNOWN; score=56.043246; overlap=loss, profit.",
+      "hash": "sha256:bc84c23ce7ad78b50aa41a36bf0da4205546c9318021247dcf45975ebfada9ed",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 56.043246,
+      "source_hashes": {
+        "anchor": "sha256:d35f70186e1311af73599e4929f55741129e16d6892c7e6a3ef0d2b8fd3036ad",
+        "candidate": "sha256:4af1b7068838e91e377ae4296110432268e65eaf9b0d679deb9d2434e9059c2c"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p21",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg:p6",
+      "explanation": "partial lexical match for UNKNOWN; score=54.783518; overlap=loss, profit.",
+      "hash": "sha256:5d476a747253380b4386c2a497469afcdb60be72677de3c6bb465dea3c9e18cb",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 54.783518,
+      "source_hashes": {
+        "anchor": "sha256:d2d120565f5e8d5c1486e03f5e4768105efd32f96d86059fb120eae524f6fc34",
+        "candidate": "sha256:b54b0259284748242f7bec16738eed5a1fde0b57e0c7ba41fcc982cc7cf3345e"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p22",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg:p5",
+      "explanation": "partial lexical match for UNKNOWN; score=53.113363; overlap=loss, profit.",
+      "hash": "sha256:65226b3ac7fd5c0d99c833362f253469de7fa48ab381cf3d8cae82d8ad372a94",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 53.113363,
+      "source_hashes": {
+        "anchor": "sha256:d35f70186e1311af73599e4929f55741129e16d6892c7e6a3ef0d2b8fd3036ad",
+        "candidate": "sha256:d486e2d360b1d24696e98c6e7ee7558a2519a8b0ab1292fa07b5607a2260a7af"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p13",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bd:p3",
+      "explanation": "partial lexical match for UNKNOWN; score=47.992738; overlap=desk, trading.",
+      "hash": "sha256:d72ebb97ffecf98dfb35976629cad5b2f4d9618764e869505c5f7fdb3c415df0",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "partial",
+      "score": 47.992738,
+      "source_hashes": {
+        "anchor": "sha256:5c5c514a0163c9c1be54f038569bd554ff56fc306c1a41291d5bf47315693c6e",
+        "candidate": "sha256:4f548ac125ed4976e9fb8f9168c38b5b3ec9966cb501e1dab1c1c0e983c12f70"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p28",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bd:p3",
+      "explanation": "partial lexical match for UNKNOWN; score=47.992738; overlap=desk, trading.",
+      "hash": "sha256:b5d36a2bebb5992634d26d7649db9b2ab9f4559b8ee97903cdf3c2b4b29aff25",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "partial",
+      "score": 47.992738,
+      "source_hashes": {
+        "anchor": "sha256:a20fcc067e4d643392c54a63fab9774b04e4806b6a849ca2445f33407db88c82",
+        "candidate": "sha256:4f548ac125ed4976e9fb8f9168c38b5b3ec9966cb501e1dab1c1c0e983c12f70"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p29",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bd:p3",
+      "explanation": "partial lexical match for UNKNOWN; score=45.530862; overlap=desk, for, trading.",
+      "hash": "sha256:57e1a72155663893ceb35a1c0bd93d0ebdf650cad7ee2371deb589821dd32e81",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 45.530862,
+      "source_hashes": {
+        "anchor": "sha256:81c5b2f13ccd4005cef69d432e55c36ebed6f42a27f45a5c17b99b9ab700e591",
+        "candidate": "sha256:4f548ac125ed4976e9fb8f9168c38b5b3ec9966cb501e1dab1c1c0e983c12f70"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p1",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bd:p3",
+      "explanation": "partial lexical match for UNKNOWN; score=45.233628; overlap=desk, trading.",
+      "hash": "sha256:a920467fdbffa868cf2ca160e3686b5d73f63d91246a89b12fc369e8b20ece55",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "partial",
+      "score": 45.233628,
+      "source_hashes": {
+        "anchor": "sha256:a8491f0b52440115456b98edc97a0ad7a20e3fb703bcb8429cacd29babe97931",
+        "candidate": "sha256:4f548ac125ed4976e9fb8f9168c38b5b3ec9966cb501e1dab1c1c0e983c12f70"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p3",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg",
+      "explanation": "partial lexical match for UNKNOWN; score=44.799165; overlap=loss, profit.",
+      "hash": "sha256:bed741b2b6fdab341559875ab6508ff8c13c79986c0c0e89434f7c22cc960792",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 44.799165,
+      "source_hashes": {
+        "anchor": "sha256:a2d2a3780b05c9506ed3d20cdd805b7ff586e44da87ea372d0dd60c1a9dc5e7c",
+        "candidate": "sha256:4af1b7068838e91e377ae4296110432268e65eaf9b0d679deb9d2434e9059c2c"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p13",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg:p1",
+      "explanation": "partial lexical match for UNKNOWN; score=44.713691; overlap=desk, trading.",
+      "hash": "sha256:68a64cebac5f7562e735006e36f646f890703c56d5030df8f427e5d4fdda922a",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 44.713691,
+      "source_hashes": {
+        "anchor": "sha256:5c5c514a0163c9c1be54f038569bd554ff56fc306c1a41291d5bf47315693c6e",
+        "candidate": "sha256:b61c1e0650ae7c9342555db2637aec591f061ba71601e33bc9429d0e489b815f"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p13",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg:p2",
+      "explanation": "partial lexical match for UNKNOWN; score=44.713691; overlap=desk, trading.",
+      "hash": "sha256:45143fe5b3f564a4c0b9b84e7a481ecf969f36e7646cd8ab16c779b4d9fdfa64",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 44.713691,
+      "source_hashes": {
+        "anchor": "sha256:5c5c514a0163c9c1be54f038569bd554ff56fc306c1a41291d5bf47315693c6e",
+        "candidate": "sha256:bbc46912db2143c2a77c3c4c1d7172f4f2d83102e392de93b0805c4b7ed330f2"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p13",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg:p4",
+      "explanation": "partial lexical match for UNKNOWN; score=44.713691; overlap=desk, trading.",
+      "hash": "sha256:cb7dd9c464bc466962083288fcbcecaaf7f2a1e0b0fe0dccb58fa2bdab0c5997",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 44.713691,
+      "source_hashes": {
+        "anchor": "sha256:5c5c514a0163c9c1be54f038569bd554ff56fc306c1a41291d5bf47315693c6e",
+        "candidate": "sha256:ca05f8ce1f366faeb6cb6b4417de54438581c4273ba11d3ff76303272534ec2b"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p28",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg:p1",
+      "explanation": "partial lexical match for UNKNOWN; score=44.713691; overlap=desk, trading.",
+      "hash": "sha256:01d40cf46ec31b32b96f2b085ce08c5bb94180dce3c31a9224d613a25a7cea36",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 44.713691,
+      "source_hashes": {
+        "anchor": "sha256:a20fcc067e4d643392c54a63fab9774b04e4806b6a849ca2445f33407db88c82",
+        "candidate": "sha256:b61c1e0650ae7c9342555db2637aec591f061ba71601e33bc9429d0e489b815f"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p28",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg:p2",
+      "explanation": "partial lexical match for UNKNOWN; score=44.713691; overlap=desk, trading.",
+      "hash": "sha256:2a0e6d77c4657a71c7d1ad8fb90d6efdb64fc2b2a1f10bcc6520233f819ef3dc",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 44.713691,
+      "source_hashes": {
+        "anchor": "sha256:a20fcc067e4d643392c54a63fab9774b04e4806b6a849ca2445f33407db88c82",
+        "candidate": "sha256:bbc46912db2143c2a77c3c4c1d7172f4f2d83102e392de93b0805c4b7ed330f2"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p28",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg:p4",
+      "explanation": "partial lexical match for UNKNOWN; score=44.713691; overlap=desk, trading.",
+      "hash": "sha256:039605bd3573541914d3f38e874a0ba4b0174611bc6ac45e29bf4f74b75f7940",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 44.713691,
+      "source_hashes": {
+        "anchor": "sha256:a20fcc067e4d643392c54a63fab9774b04e4806b6a849ca2445f33407db88c82",
+        "candidate": "sha256:ca05f8ce1f366faeb6cb6b4417de54438581c4273ba11d3ff76303272534ec2b"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p29",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg:p3",
+      "explanation": "partial lexical match for UNKNOWN; score=44.381501; overlap=loss, profit.",
+      "hash": "sha256:e95bc22e93ab0cec3be957879a41cd9f394607d406e15400e4954a5b63797ab2",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 44.381501,
+      "source_hashes": {
+        "anchor": "sha256:81c5b2f13ccd4005cef69d432e55c36ebed6f42a27f45a5c17b99b9ab700e591",
+        "candidate": "sha256:3fbce250849418b7dacfb735241964b43fadeab2176d044742d08b039524e74f"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p19",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg:p1",
+      "explanation": "related lexical match for UNKNOWN; score=43.662696; overlap=based.",
+      "hash": "sha256:6f49333d6abc602c27f97cdef01f4f1ad51285b929c86154d7eb7438b47261d5",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "related",
+      "score": 43.662696,
+      "source_hashes": {
+        "anchor": "sha256:e1e5c9ef9699ba551696eca88d4ae1b7fa1362b79ec80a1308223188d9722a52",
+        "candidate": "sha256:b61c1e0650ae7c9342555db2637aec591f061ba71601e33bc9429d0e489b815f"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p19",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg:p2",
+      "explanation": "related lexical match for UNKNOWN; score=43.662696; overlap=based.",
+      "hash": "sha256:08ec607df7c55fc1db5fbd2688511c5346dc0fc527b703ddb3c76df3b49820df",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "related",
+      "score": 43.662696,
+      "source_hashes": {
+        "anchor": "sha256:e1e5c9ef9699ba551696eca88d4ae1b7fa1362b79ec80a1308223188d9722a52",
+        "candidate": "sha256:bbc46912db2143c2a77c3c4c1d7172f4f2d83102e392de93b0805c4b7ed330f2"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p3",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg:p5",
+      "explanation": "partial lexical match for UNKNOWN; score=42.288942; overlap=loss, profit.",
+      "hash": "sha256:5891e9e4935dc448eaac46a978725cc935492411139abd5a010051f92cb471f1",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 42.288942,
+      "source_hashes": {
+        "anchor": "sha256:a2d2a3780b05c9506ed3d20cdd805b7ff586e44da87ea372d0dd60c1a9dc5e7c",
+        "candidate": "sha256:d486e2d360b1d24696e98c6e7ee7558a2519a8b0ab1292fa07b5607a2260a7af"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p16",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg:p1",
+      "explanation": "partial lexical match for UNKNOWN; score=40.865601; overlap=desk, trading.",
+      "hash": "sha256:cb6871643c2e8e00d484e14e740581966cc3d5b05f4b69ac73c4a0e83420de14",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "partial",
+      "score": 40.865601,
+      "source_hashes": {
+        "anchor": "sha256:9048e9a81eaf7e446e34da1a58feef87343bfd6d96164ecbd025b4bb9b89bae0",
+        "candidate": "sha256:b61c1e0650ae7c9342555db2637aec591f061ba71601e33bc9429d0e489b815f"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p16",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg:p2",
+      "explanation": "partial lexical match for UNKNOWN; score=40.865601; overlap=desk, trading.",
+      "hash": "sha256:96e3dc6cdeee25b3db60f4e7af2cd89e604b3d623e99fb037ae99b6f3f634624",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 40.865601,
+      "source_hashes": {
+        "anchor": "sha256:9048e9a81eaf7e446e34da1a58feef87343bfd6d96164ecbd025b4bb9b89bae0",
+        "candidate": "sha256:bbc46912db2143c2a77c3c4c1d7172f4f2d83102e392de93b0805c4b7ed330f2"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p16",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg:p4",
+      "explanation": "partial lexical match for UNKNOWN; score=40.865601; overlap=desk, trading.",
+      "hash": "sha256:656b9bcb93faa1e6e7ae710ff4dfebc4b7f27b272b94d5bfecd412c9abae7ac7",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 40.865601,
+      "source_hashes": {
+        "anchor": "sha256:9048e9a81eaf7e446e34da1a58feef87343bfd6d96164ecbd025b4bb9b89bae0",
+        "candidate": "sha256:ca05f8ce1f366faeb6cb6b4417de54438581c4273ba11d3ff76303272534ec2b"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.213:p19",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325bg:p4",
+      "explanation": "related lexical match for UNKNOWN; score=38.242837; overlap=no high-frequency keyword overlap.",
+      "hash": "sha256:a48b6e54f1e42ebe6edec4683283fdc56ed65f540ec1f7ae0d4e10d14cc5ba38",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "related",
+      "score": 38.242837,
+      "source_hashes": {
+        "anchor": "sha256:e1e5c9ef9699ba551696eca88d4ae1b7fa1362b79ec80a1308223188d9722a52",
+        "candidate": "sha256:ca05f8ce1f366faeb6cb6b4417de54438581c4273ba11d3ff76303272534ec2b"
+      }
+    }
+  ],
+  "bundle_hash": "sha256:316704b11a29e2ff8c216de7e358d2482687f7f49f1ae2a60d72601ff2cc98b6",
+  "cluster": {
+    "bcbs_anchor": "MAR32",
+    "cluster_id": "pla-test",
+    "eu_seed_articles": [
+      "Article 325bg"
+    ],
+    "keywords": [
+      "profit and loss attribution",
+      "PLA",
+      "hypothetical",
+      "risk-theoretical"
+    ],
+    "name": "P&L attribution test",
+    "notes": "PLA traffic-light test and desk eligibility consequences.",
+    "us2026_seed_sections": [
+      "§__.213"
+    ]
+  },
+  "eu_nodes": [
+    {
+      "anchor": "art_325bg",
+      "heading": "Profit and loss attribution requirement",
+      "heading_label": "Article 325bg",
+      "node_id": "EU:Article.325bg",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:4af1b7068838e91e377ae4296110432268e65eaf9b0d679deb9d2434e9059c2c",
+      "text": "Article 325bg Profit and loss attribution requirement",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325bg"
+    },
+    {
+      "anchor": "art_325bg.1",
+      "heading": "Profit and loss attribution requirement",
+      "heading_label": null,
+      "node_id": "EU:Article.325bg:p1",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325bg",
+      "source_hash": "sha256:b61c1e0650ae7c9342555db2637aec591f061ba71601e33bc9429d0e489b815f",
+      "text": "1. An institution’s trading desk meets the P&L attribution requirements where the theoretical changes in the value of that trading desk’s portfolio, based on the institution’s risk-measurement model, are either close or sufficiently close to the hypothetical changes in the value of that trading desk’s portfolio, based on the institution’s pricing model.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325bg.1"
+    },
+    {
+      "anchor": "art_325bg.2",
+      "heading": "Profit and loss attribution requirement",
+      "heading_label": null,
+      "node_id": "EU:Article.325bg:p2",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325bg",
+      "source_hash": "sha256:bbc46912db2143c2a77c3c4c1d7172f4f2d83102e392de93b0805c4b7ed330f2",
+      "text": "2. Notwithstanding paragraph 1 of this Article, where the theoretical changes in the value of a trading desk’s portfolio, based on the institution’s risk-measurement model, are sufficiently close to the hypothetical changes in the value of that trading desk’s portfolio, based on the institution’s pricing model, the institution shall calculate, for all positions assigned to that trading desk, an additional own funds requirement to the own funds requirements referred to in Article 325ba(1) and (2).",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325bg.2"
+    },
+    {
+      "anchor": "art_325bg.3",
+      "heading": "Profit and loss attribution requirement",
+      "heading_label": null,
+      "node_id": "EU:Article.325bg:p3",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325bg",
+      "source_hash": "sha256:3fbce250849418b7dacfb735241964b43fadeab2176d044742d08b039524e74f",
+      "text": "3. On the basis of the results of the P&L attribution requirement referred to in paragraph 1 of this Article, an institution shall determine and document a precise list of risk factors included in the institution’s risk-measurement model that are deemed appropriate for verifying the institution’s compliance with the back-testing requirement set out in Article 325bf. The institution shall track any change to the list of those risk factors.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325bg.3"
+    },
+    {
+      "anchor": "art_325bg.4",
+      "heading": "Profit and loss attribution requirement",
+      "heading_label": null,
+      "node_id": "EU:Article.325bg:p4",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325bg",
+      "source_hash": "sha256:ca05f8ce1f366faeb6cb6b4417de54438581c4273ba11d3ff76303272534ec2b",
+      "text": "4. EBA shall develop draft regulatory technical standards to specify: ▼M17 (a) the criteria specifying whether the theoretical changes in the value of a trading desk’s portfolio are either close or sufficiently close to the hypothetical changes in the value of a trading desk’s portfolio for the purposes of paragraph 1, taking into account international regulatory developments; (b) the additional own funds requirement referred to in paragraph 2; ▼M8 (c) the frequency at which the P&L attribution is to be performed by an institution; (d) the technical elements to be included in the theoretical and hypothetical changes in the value of a trading desk's portfolio for the purposes of this Article; ▼M17 —————",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325bg.4"
+    },
+    {
+      "anchor": "art_325bg.5",
+      "heading": "Profit and loss attribution requirement",
+      "heading_label": null,
+      "node_id": "EU:Article.325bg:p5",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325bg",
+      "source_hash": "sha256:d486e2d360b1d24696e98c6e7ee7558a2519a8b0ab1292fa07b5607a2260a7af",
+      "text": "EBA shall submit those draft regulatory technical standards to the Commission by 10 July 2025.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325bg.5"
+    },
+    {
+      "anchor": "art_325bg.6",
+      "heading": "Profit and loss attribution requirement",
+      "heading_label": null,
+      "node_id": "EU:Article.325bg:p6",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325bg",
+      "source_hash": "sha256:b54b0259284748242f7bec16738eed5a1fde0b57e0c7ba41fcc982cc7cf3345e",
+      "text": "Power is delegated to the Commission to supplement this Regulation by adopting the regulatory technical standards referred to in the first subparagraph in accordance with Articles 10 to 14 of Regulation (EU) No 1093/2010.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325bg.6"
+    },
+    {
+      "anchor": "art_325",
+      "heading": "Approaches for calculating the own funds requirements for market risk",
+      "heading_label": "Article 325",
+      "node_id": "EU:Article.325",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:2ce167a624fe6d8e16ecf54276a3e862a59e39f02f77d3855101923742a95785",
+      "text": "Article 325 Approaches for calculating the own funds requirements for market risk",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325"
+    },
+    {
+      "anchor": "art_325aa",
+      "heading": "Calculation of the own funds requirement for the default risk for securitisations",
+      "heading_label": "Article 325aa",
+      "node_id": "EU:Article.325aa",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:f29870e23229c5657f918b178c4368545f0a6afc72196da2d8bc82d307266f41",
+      "text": "Article 325aa Calculation of the own funds requirement for the default risk for securitisations",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325aa"
+    },
+    {
+      "anchor": "art_325d",
+      "heading": "Definitions",
+      "heading_label": "Article 325d",
+      "node_id": "EU:Article.325d",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:d234b643e0ddf3b4e20b163b95ad8229099ebfce83192c42f2ef3d644045e93d",
+      "text": "Article 325d Definitions",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325d"
+    },
+    {
+      "anchor": "art_325v",
+      "heading": "Definitions and general provisions",
+      "heading_label": "Article 325v",
+      "node_id": "EU:Article.325v",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:45adee31ef73fc734ab2b25e87dd53ed9718c0941432a4ad8faaa0324380c318",
+      "text": "Article 325v Definitions and general provisions",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325v"
+    },
+    {
+      "anchor": "art_338",
+      "heading": "Own funds requirement for the correlation trading portfolio",
+      "heading_label": "Article 338",
+      "node_id": "EU:Article.338",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:2205c861a888cf05a4b9f352eeb2f2a0721f058100b728e6e6a36778f2020064",
+      "text": "Article 338 Own funds requirement for the correlation trading portfolio",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_338"
+    },
+    {
+      "anchor": "art_325.2",
+      "heading": "Approaches for calculating the own funds requirements for market risk",
+      "heading_label": null,
+      "node_id": "EU:Article.325:p2",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325",
+      "source_hash": "sha256:151821300fc94a56c6f29832a4b0020ecc03ce1d286e77c0f76d163f23223c33",
+      "text": "2. The own funds requirements for market risk calculated in accordance with the simplified standardised approach shall be the sum of the following own funds requirements, as applicable: (a) the own funds requirements for position risk referred to in Chapter 2, multiplied by: (i) 1,3 , for the general and specific risks of positions in debt instruments, excluding securitisation instruments as referred to in Article 337; (ii) 3,5 , for the general and specific risks of positions in equity instruments; (b) the own funds requirements for foreign exchange risk referred to in Chapter 3, multiplied by 1,2 ; (c) the own funds requirements for commodity risk referred to in Chapter 4, multiplied by 1,9 ; (d) the own funds requirements for securitisation instruments as referred to in Article 337.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325.2"
+    },
+    {
+      "anchor": "art_325.5",
+      "heading": "Approaches for calculating the own funds requirements for market risk",
+      "heading_label": null,
+      "node_id": "EU:Article.325:p5",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325",
+      "source_hash": "sha256:ccf6f03e9d40a8162dfe64384a44f4480119a2fa562ac79ecd4fd67732bbaaaf",
+      "text": "5. An institution shall not use the alternative internal model approach referred to in paragraph 1, point (b), for instruments in its trading book that are securitisation positions or positions included in the alternative correlation trading portfolio (ACTP) set out in paragraphs 6, 7 and 8.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325.5"
+    },
+    {
+      "anchor": "art_325.6",
+      "heading": "Approaches for calculating the own funds requirements for market risk",
+      "heading_label": null,
+      "node_id": "EU:Article.325:p6",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325",
+      "source_hash": "sha256:4f96bf6a9659e2537b347b2e6f6e7767c319682fe970aaf82505a893afd341a4",
+      "text": "6. Securitisation positions and nth-to-default credit derivatives that meet all the following criteria shall be included in the ACTP: (a) the positions are neither re-securitisation positions, nor options on a securitisation tranche, nor any other derivatives of securitisation exposures that do not provide a pro-rata share in the proceeds of a securitisation tranche; (b) all their underlying instruments are: (i) single-name instruments, including single-name credit derivatives, for which a liquid two-way market exists; (ii) commonly-traded indices based on the instruments referred to in point (i).",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325.6"
+    },
+    {
+      "anchor": "art_325.7",
+      "heading": "Approaches for calculating the own funds requirements for market risk",
+      "heading_label": null,
+      "node_id": "EU:Article.325:p7",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325",
+      "source_hash": "sha256:efb50420409fc78b5a1555c5c9a59a4f97cd2c7922fe602b566ec8880bf154cf",
+      "text": "A two-way market is considered to exist where there are independent bona fide offers to buy and sell, so that a price that is reasonably related to the last sales price or current bona fide competitive bid and offer quotations can be determined within one day and settled at that price within a relatively short time conforming to trade custom.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325.7"
+    },
+    {
+      "anchor": "art_325aq.5",
+      "heading": "Intra-bucket correlations for equity risk",
+      "heading_label": null,
+      "node_id": "EU:Article.325aq:p5",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325aq",
+      "source_hash": "sha256:f3cf8793403fbd6af87812f608cbb3c4d7a331049bb4fa78d79a25c9b4bbc8db",
+      "text": "5. The correlation parameters specified in paragraphs 1 to 4 shall not apply to bucket 11. The capital requirement for the delta risk aggregation formula within bucket 11 shall be equal to the sum of the absolute values of the net weighted sensitivities allocated to that bucket:",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325aq.5"
+    },
+    {
+      "anchor": "art_325az.2",
+      "heading": "Alternative internal model approach and permission to use alternative internal models",
+      "heading_label": null,
+      "node_id": "EU:Article.325az:p2",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325az",
+      "source_hash": "sha256:32d5210ff5ce46d035e66fbc8c168150d21f6685997b6411547f29001ecfa15f",
+      "text": "2. After having verified institutions' compliance with the requirements set out in Articles 325bh, 325bi and 325bj, competent authorities shall grant permission to those institutions to calculate their own funds requirements for the portfolio of all positions assigned to trading desks by using their alternative internal models in accordance with Article 325ba, provided that all the following requirements are met: (a) the trading desks were established in accordance with Article 104b; (b) the institution has provided to the competent authority a rationale for the inclusion of the trading desks in the scope of the alternative internal model approach; ▼M17 (c) the trading desks have met the back-testing requirements referred to in Article 325bf(3); (d) the trading desks have met the profit and loss attribution (‘P&L attribution’) requirements referred to in Article 325bg; ▼M8 (e) for trading desks that have been assigned at least one of those trading book positions referred to in Article 325bl, the trading desks fulfil the requirements set out in Article 325bm for the internal default risk model; (f) no securitisation or re-securitisation positions have been assigned to the trading desks; ▼M17 (g) no positions in CIUs that meet the condition set out in Article 104(8), point (b), have been assigned to the trading desks. ▼M8",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325az.2"
+    },
+    {
+      "anchor": "art_325az.3",
+      "heading": "Alternative internal model approach and permission to use alternative internal models",
+      "heading_label": null,
+      "node_id": "EU:Article.325az:p3",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325az",
+      "source_hash": "sha256:ad3655d728aa64ef3c69841f6a1e01e2e730e4ea828761d661c133b7a63b1fa3",
+      "text": "For the purposes of point (b) of the first subparagraph of this paragraph, not including a trading desk in the scope of the alternative internal model approach shall not be motivated by the fact that the own funds requirement calculated under the alternative standardised approach set out in point (a) of Article 325(3) would be lower than the own funds requirement calculated under the alternative internal model approach.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325az.3"
+    },
+    {
+      "anchor": "art_325az.4",
+      "heading": "Alternative internal model approach and permission to use alternative internal models",
+      "heading_label": null,
+      "node_id": "EU:Article.325az:p4",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325az",
+      "source_hash": "sha256:5bd4e5b1fe11e172c546e080f96af640f84e8e514450f302bbb07d95617f891d",
+      "text": "3. Institutions that have been granted permission to use the alternative internal model approach shall also meet the reporting requirement set out in Article 325(3).",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325az.4"
+    },
+    {
+      "anchor": "art_325ba.5",
+      "heading": "Own funds requirements when using alternative internal models",
+      "heading_label": null,
+      "node_id": "EU:Article.325ba:p5",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325ba",
+      "source_hash": "sha256:c1a01a874435783e034f90ce8bb8d60b6bc4a28341f6f15151b0a397d9f4e9ec",
+      "text": "3. An institution using an alternative internal model shall calculate the total own funds requirements for market risk for all trading book positions and all non-trading book positions generating foreign exchange risk or commodity risk in accordance with the following formula: where: AIMA = the sum of the own funds requirements referred to in paragraphs 1 and 2; PLA addon = the additional own funds requirement referred to in Article 325bg(2); ASA non–aima = the own funds requirements for market risk as calculated under the alternative standardised approach referred to in Article 325(1), point (a), for the portfolio of trading book positions and non-trading book positions generating foreign exchange risk or commodity risk for which the institution uses the alternative standardised approach to calculate the own funds requirements for market risk; ASA all portofolio = the own funds requirements for market risk as calculated under the alternative standardised approach referred to in Article 325(1), point (a), for the portfolio of all trading book positions and all non-trading book positions generating foreign exchange risk or commodity risk; ASA aima = the own funds requirements for market risk as calculated under the alternative standardised approach referred to in Article 325(1), point (a), for the portfolio of trading book positions and non-trading book positions generating foreign exchange risk or commodity risk for which the institution uses the approach referred to in Article 325(1), point (b), to calculate the own funds requirements for market risk.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325ba.5"
+    },
+    {
+      "anchor": "art_325bb.1",
+      "heading": "Expected shortfall risk measure",
+      "heading_label": null,
+      "node_id": "EU:Article.325bb:p1",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325bb",
+      "source_hash": "sha256:2df283b96d7566d123f1d8eaa4506b52f0fe9af3ebf65071ad4f424fe12630dc",
+      "text": "1. Institutions shall calculate the expected shortfall risk measure referred to in point (a) of Article 325ba(1) for any given date ‘t’ and for any given portfolio of trading book positions and non-trading book positions that are subject to foreign exchange or commodity risk as follows: ▼M8 where: ES t = the expected shortfall risk measure; i = the index that denotes the five broad categories of risk factors listed in the first column of Table 2 of Article 325bd; UES t = the unconstrained expected shortfall measure calculated as follows: = the unconstrained expected shortfall measure for broad risk factor category i and calculated as follows: ρ = the supervisory correlation factor across broad categories of risk; ρ = 50 %; = the partial expected shortfall measure that shall be calculated for all the positions in the portfolio in accordance with Article 325bc(2); = the partial expected shortfall measure that shall be calculated for all the positions in the portfolio in accordance with Article 325bc(3); = the partial expected shortfall measure that shall be calculated for all the positions in the portfolio in accordance with Article 325bc(4); = the partial expected shortfall measure for broad risk factor category i that shall be calculated for all the positions in the portfolio in accordance with Article 325bc(2); = the partial expected shortfall measure for broad risk factor category i that shall be calculated for all the positions in the portfolio in accordance with Article 325bc(3); and = the partial expected shortfall measure for broad risk factor category i that shall be calculated for all the positions in the portfolio in accordance with of Article 325bc(4).",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325bb.1"
+    },
+    {
+      "anchor": "art_325bb.3",
+      "heading": "Expected shortfall risk measure",
+      "heading_label": null,
+      "node_id": "EU:Article.325bb:p3",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325bb",
+      "source_hash": "sha256:057d0d7d8bb83726878bb72ee9b8092f19bb8c886746532dab31513f4df9212f",
+      "text": "3. Where at least one transaction of the portfolio has at least one modellable risk factor which has been mapped to the broad risk factor category i in accordance with Article 325bd, institutions shall calculate the unconstrained expected shortfall measure for the broad risk factor category i and include it in the formula for the expected shortfall risk measure referred to in paragraph 1 of this Article.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325bb.3"
+    },
+    {
+      "anchor": "art_325bd.3",
+      "heading": "Liquidity horizons",
+      "heading_label": null,
+      "node_id": "EU:Article.325bd:p3",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325bd",
+      "source_hash": "sha256:4f548ac125ed4976e9fb8f9168c38b5b3ec9966cb501e1dab1c1c0e983c12f70",
+      "text": "3. By way of derogation from paragraph 1 of this Article, for a given trading desk, an institution may decide to replace the liquidity horizon of a broad sub-category of risk factors listed in Table 2 of this Article with one of the longer liquidity horizons listed in Table 1 of Article 325bc. Where an institution takes such a decision, the longer liquidity horizon shall apply to all the modellable risk factors of the positions assigned to that trading desk that have been mapped to that broad sub-category of risk factors for the purpose of calculating the partial expected shortfall measures in accordance with point (c) of Article 325bc(1).",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325bd.3"
+    },
+    {
+      "anchor": "art_325bd.4",
+      "heading": "Liquidity horizons",
+      "heading_label": null,
+      "node_id": "EU:Article.325bd:p4",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325bd",
+      "source_hash": "sha256:a6d160ba36f05396f696c63c2be047aa4c421afde7c80a6059d356d1be8278ee",
+      "text": "An institution shall notify the competent authorities of the trading desks and the broad sub-categories of risk factors to which it decides to apply the treatment referred to in the first subparagraph.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325bd.4"
+    },
+    {
+      "anchor": "art_325be.5",
+      "heading": "Assessment of the modellability of risk factors",
+      "heading_label": null,
+      "node_id": "EU:Article.325be:p5",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325be",
+      "source_hash": "sha256:3af9005c5db5de428efe8e2299954b897dc13b9377444412740b8c1a11f12f5b",
+      "text": "2a. In extraordinary circumstances, occurring during periods of significant reduction in certain trading activities across financial markets, competent authorities may allow institutions using the approach set out in this Chapter to consider as modellable risk factors that have been assessed as not modellable by those institutions in accordance with paragraph 1, provided that the following conditions are met: (a) the risk factors subject to the treatment correspond to the trading activities which are significantly reduced across financial markets; (b) the treatment is applied temporarily, and for not more than six months within one financial year; (c) the treatment does not significantly reduce the total own funds requirements for market risk of the institutions applying it; (d) competent authorities immediately notify EBA of any decision to allow institutions to apply the approach set out in this Chapter to consider as modellable risk factors that have been assessed as non-modellable, as well as of the trading activities concerned, and substantiate that decision.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325be.5"
+    },
+    {
+      "anchor": "art_325bf.11",
+      "heading": "Regulatory back-testing requirements and multiplication factors",
+      "heading_label": null,
+      "node_id": "EU:Article.325bf:p11",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325bf",
+      "source_hash": "sha256:8aab8a815fc50f82417f5ac0dcd43cd2b469c396a21a536e6d253d81916a94a5",
+      "text": "9. EBA shall develop draft regulatory technical standards to specify the technical elements to be included in the actual and hypothetical changes to the value of the portfolio of an institution for the purposes of this Article.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325bf.11"
+    },
+    {
+      "anchor": "art_325bf.2",
+      "heading": "Regulatory back-testing requirements and multiplication factors",
+      "heading_label": null,
+      "node_id": "EU:Article.325bf:p2",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325bf",
+      "source_hash": "sha256:0b99b2d360518d07c24549fa069a5ff2b81ad1cd6546f26b7014b49beba48169",
+      "text": "2. Institutions shall count daily overshootings on the basis of back-testing of the hypothetical and actual changes in the value of the portfolio composed of all the positions assigned to the trading desk.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325bf.2"
+    },
+    {
+      "anchor": "art_325bf.3",
+      "heading": "Regulatory back-testing requirements and multiplication factors",
+      "heading_label": null,
+      "node_id": "EU:Article.325bf:p3",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325bf",
+      "source_hash": "sha256:541b7cd5996344c6d0405a5e60e70104a7d065f7ae68a30b59bfb2574017dcaa",
+      "text": "3. An institution's trading desk shall be deemed to meet the back-testing requirements where the number of overshootings for that trading desk that occurred over the most recent 250 business days does not exceed any of the following: (a) 12 overshootings for the value-at-risk number, calculated at a 99th percentile one tailed-confidence interval on the basis of back-testing of the hypothetical changes in the value of the portfolio; (b) 12 overshootings for the value-at-risk number, calculated at a 99th percentile one tailed-confidence interval on the basis of back-testing of the actual changes in the value of the portfolio; (c) 30 overshootings for the value-at-risk number, calculated at a 97,5th percentile one tailed-confidence interval on the basis of back-testing of the hypothetical changes in the value of the portfolio; (d) 30 overshootings for the value-at-risk number, calculated at a 97,5th percentile one tailed-confidence interval on the basis of back-testing of the actual changes in the value of the portfolio.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325bf.3"
+    },
+    {
+      "anchor": "art_325bf.4",
+      "heading": "Regulatory back-testing requirements and multiplication factors",
+      "heading_label": null,
+      "node_id": "EU:Article.325bf:p4",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325bf",
+      "source_hash": "sha256:2edd1a5fb5c7f933bf104c958839b326d4386cb0264826e9e00c8d7c0cf6441a",
+      "text": "4. Institutions shall count daily overshootings in accordance with the following: (a) the back-testing of hypothetical changes in the value of the portfolio shall be based on a comparison between the end-of-day value of the portfolio and, assuming unchanged positions, the value of the portfolio at the end of the subsequent day; (b) the back-testing of actual changes in the value of the portfolio shall be based on a comparison between the end-of-day value of the portfolio and its actual value at the end of the subsequent day, excluding fees and commissions; (c) an overshooting shall be counted for each business day for which the institution is not able to assess the value of the portfolio or is not able to calculate the value-at-risk number referred to in paragraph 3.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325bf.4"
+    }
+  ],
+  "limits": {
+    "expansion_rank_limit": 3,
+    "max_alignment_rows": 60,
+    "max_nodes_per_side": 30
+  },
+  "us2026_nodes": [
+    {
+      "anchor": "§__.213",
+      "heading": "Trading Desk-Level Backtesting and PLA Testing",
+      "heading_label": "§__.213",
+      "node_id": "US_NPR_2026:§__.213",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:f3b1d25e988fc350599976a6a2a4157ac22e6457a9aaa3f06ac727cefeacd73b",
+      "text": "§__.213 Trading Desk-Level Backtesting and PLA Testing",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#__-213"
+    },
+    {
+      "anchor": "EP27MR26.335",
+      "heading": "Trading Desk-Level Backtesting and PLA Testing",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.213:formula1",
+      "node_kind": "formula",
+      "parent_node_id": "US_NPR_2026:§__.213",
+      "source_hash": "sha256:bb06a76d941f4bd0165cd87164712c0ed348f9ad10b5247182e1cc21973bd1da",
+      "text": "",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#__-213"
+    },
+    {
+      "anchor": "EP27MR26.336",
+      "heading": "Trading Desk-Level Backtesting and PLA Testing",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.213:formula2",
+      "node_kind": "formula",
+      "parent_node_id": "US_NPR_2026:§__.213",
+      "source_hash": "sha256:1c7bb57d3ead183d3e9c49a7f3b66bc35a0b818d7472998d8059c6da8a2ed437",
+      "text": "",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#__-213"
+    },
+    {
+      "anchor": "p-4088",
+      "heading": "Trading Desk-Level Backtesting and PLA Testing",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.213:p1",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.213",
+      "source_hash": "sha256:a8491f0b52440115456b98edc97a0ad7a20e3fb703bcb8429cacd29babe97931",
+      "text": "(a) A model-eligible trading desk must conduct backtesting as described in paragraph (b) of this section and PLA testing as described in paragraph (c) of this section at the trading desk level on a quarterly basis.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4088"
+    },
+    {
+      "anchor": "p-4097",
+      "heading": "Trading Desk-Level Backtesting and PLA Testing",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.213:p10",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.213",
+      "source_hash": "sha256:77bba09b961cc1ce16b8cddf0df71087196db042d76349af52e5441fa40971c6",
+      "text": "(4) Notwithstanding paragraphs (b)(2) and (3) of this section, in cases where a model-eligible trading desk is approved pursuant to § __.212(b)(2)(ii)(B), (C) or (D):",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4097"
+    },
+    {
+      "anchor": "p-4098",
+      "heading": "Trading Desk-Level Backtesting and PLA Testing",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.213:p11",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.213",
+      "source_hash": "sha256:9725b73b8d91ac03bcaf9b138f7ff29ca8f159075b21e97f1cb79e739bf55a36",
+      "text": "(i) The model-eligible trading desk that has fewer than 250 business days of backtesting data available must use all available backtesting data; and",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4098"
+    },
+    {
+      "anchor": "p-4099",
+      "heading": "Trading Desk-Level Backtesting and PLA Testing",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.213:p12",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.213",
+      "source_hash": "sha256:56aca5cdea536e619702c606718c42effd91733a2f457d283bb102f71163829f",
+      "text": "(ii) The [BANKING ORGANIZATION] must prorate the number of allowable exceptions under paragraph (b)(3) of this section by the number of business days for which backtesting data are available for the model-eligible trading desk.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4099"
+    },
+    {
+      "anchor": "p-4100",
+      "heading": "Trading Desk-Level Backtesting and PLA Testing",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.213:p13",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.213",
+      "source_hash": "sha256:5c5c514a0163c9c1be54f038569bd554ff56fc306c1a41291d5bf47315693c6e",
+      "text": "(5) A trading desk that becomes a model-ineligible trading desk under paragraph (b)(3) of this section becomes a model-eligible trading desk when:",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4100"
+    },
+    {
+      "anchor": "p-4101",
+      "heading": "Trading Desk-Level Backtesting and PLA Testing",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.213:p14",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.213",
+      "source_hash": "sha256:bed82692909484d5f1bef28e6ac0806a5c7b386fc1222e214c0fca9158598aad",
+      "text": "(i) The trading desk experiences less than or equal to 12 exceptions for actual profit and loss and 12 exceptions for hypothetical profit and loss at the 99.0th percentile, and 30 exceptions for actual profit and loss and 30 exceptions for hypothetical profit and loss at the 97.5th percentile in the most recent 250 business day period and, beginning [THREE YEARS AFTER EFFECTIVE DATE], the trading desk produces results in the PLA test green zone or PLA test amber zone; or",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4101"
+    },
+    {
+      "anchor": "p-4102",
+      "heading": "Trading Desk-Level Backtesting and PLA Testing",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.213:p15",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.213",
+      "source_hash": "sha256:cb71dc4c7bb00d75570b10240f6a7ab9cd1f96b6c243e6234021cbd52f511d00",
+      "text": "(ii) The [BANKING ORGANIZATION] receives approval of the [AGENCY].",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4102"
+    },
+    {
+      "anchor": "p-4103",
+      "heading": "Trading Desk-Level Backtesting and PLA Testing",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.213:p16",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.213",
+      "source_hash": "sha256:9048e9a81eaf7e446e34da1a58feef87343bfd6d96164ecbd025b4bb9b89bae0",
+      "text": "(c) Trading desk level PLA test requirements —(1) General requirements . At the trading desk level, the [BANKING ORGANIZATION] must compare each of its most recent 250 business days' hypothetical profit and loss with the corresponding daily risk-theoretical profit and loss. Time effects must be treated in a consistent manner in the hypothetical profit and loss and the risk-theoretical profit and loss.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4103"
+    },
+    {
+      "anchor": "p-4104",
+      "heading": "Trading Desk-Level Backtesting and PLA Testing",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.213:p17",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.213",
+      "source_hash": "sha256:a56ce5810342cb7246d5726c448feb011535f3c2464a604f38eae78530eb0a08",
+      "text": "(i) For the purpose of PLA testing, the [BANKING ORGANIZATION] may align risk-theoretical profit and loss input data for its risk factors with the data used in hypothetical profit and loss, where the [BANKING ORGANIZATION] is able to demonstrate that hypothetical profit and loss input data can be used appropriately for risk-theoretical profit and loss purposes.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4104"
+    },
+    {
+      "anchor": "p-4105",
+      "heading": "Trading Desk-Level Backtesting and PLA Testing",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.213:p18",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.213",
+      "source_hash": "sha256:81a4f3f0004aa782fb648dca9fbe63d20edaf1f4e032e6e7300497d10eba684e",
+      "text": "(ii) The [BANKING ORGANIZATION] may adjust risk-theoretical profit and loss input data when the input data for a given risk factor that is included in both the risk-theoretical profit and loss and the hypothetical profit and loss differs due to different market data sources, time fixing of market data sources, or transformations of market data into input data suitable for the risk factors of the underlying valuation engines. When transforming input data into a format that can be applied to the risk factors used in internal risk management models, the [BANKING ORGANIZATION] must demonstrate that no differences in the risk factors or in the valuation models have been omitted.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4105"
+    },
+    {
+      "anchor": "p-4106",
+      "heading": "Trading Desk-Level Backtesting and PLA Testing",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.213:p19",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.213",
+      "source_hash": "sha256:e1e5c9ef9699ba551696eca88d4ae1b7fa1362b79ec80a1308223188d9722a52",
+      "text": "(iii) The [BANKING ORGANIZATION] must be able to assess the effect that input data alignments would have on the risk-theoretical profit and loss. The [BANKING ORGANIZATION] must be able to compare the risk-theoretical profit and loss based on the hypothetical profit and loss aligned market data with the risk-theoretical profit and loss based on market data without alignment. This comparison must be performed when designing or changing the input data alignment process or at the request of the [AGENCY].",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4106"
+    },
+    {
+      "anchor": "p-4089",
+      "heading": "Trading Desk-Level Backtesting and PLA Testing",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.213:p2",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.213",
+      "source_hash": "sha256:a97e943a9f844ae6c33f3ff7fad9f3bf55fd7af514e540ba5ea8acaac2386b0e",
+      "text": "(b) Trading desk-level backtesting requirements . (1) Beginning on the business day a trading desk becomes a model-eligible trading desk, the [BANKING ORGANIZATION] must generate backtesting data by separately comparing each business day's actual profit and loss and hypothetical profit and loss with the corresponding VaR-based measure calculated by the [BANKING ORGANIZATION]'s internal models for that business day, at both the 97.5th percentile and the 99.0th percentile one-tail confidence levels at the trading desk level. Time effects must be treated in a consistent manner in the hypothetical profit and loss used for backtesting.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4089"
+    },
+    {
+      "anchor": "p-4107",
+      "heading": "Trading Desk-Level Backtesting and PLA Testing",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.213:p20",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.213",
+      "source_hash": "sha256:7a1738fe0caea945a77086de2ed1d90624bf779bde17b12c5ed885ce1cf93074",
+      "text": "(2) PLA test metric . (i) A [BANKING ORGANIZATION] must calculate the Kolmogorov-Smirnov metric in this paragraph (c)(2) at the trading desk level, using the most recent 250 business days of the risk-theoretical profit and loss and the hypothetical profit and loss.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4107"
+    },
+    {
+      "anchor": "p-4108",
+      "heading": "Trading Desk-Level Backtesting and PLA Testing",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.213:p21",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.213",
+      "source_hash": "sha256:d2d120565f5e8d5c1486e03f5e4768105efd32f96d86059fb120eae524f6fc34",
+      "text": "(ii) A [BANKING ORGANIZATION] must calculate the empirical cumulative distribution function of the risk-theoretical profit and loss where, for any value of risk-theoretical profit and loss, the empirical cumulative distribution is the product of 0.004 and the number of risk-theoretical profit and loss observations that are less than or equal to the specified risk-theoretical profit and loss.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4108"
+    },
+    {
+      "anchor": "p-4109",
+      "heading": "Trading Desk-Level Backtesting and PLA Testing",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.213:p22",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.213",
+      "source_hash": "sha256:d35f70186e1311af73599e4929f55741129e16d6892c7e6a3ef0d2b8fd3036ad",
+      "text": "(iii) A [BANKING ORGANIZATION] must calculate the empirical cumulative distribution function of hypothetical profit and loss where, for any value of hypothetical profit and loss, the empirical cumulative distribution is the product of 0.004 and the number of hypothetical profit and loss observations that are less than or equal to the specified hypothetical profit and loss.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4109"
+    },
+    {
+      "anchor": "p-4110",
+      "heading": "Trading Desk-Level Backtesting and PLA Testing",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.213:p23",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.213",
+      "source_hash": "sha256:54eef96fcff1cc5600a69ad2381e8c0efa281c2c9fcf1f911e38866b58036bd2",
+      "text": "(iv) A [BANKING ORGANIZATION] must calculate the Kolmogorov-Smirnov metric as the largest absolute difference observed between these two empirical cumulative distribution functions at any profit and loss value.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4110"
+    },
+    {
+      "anchor": "p-4111",
+      "heading": "Trading Desk-Level Backtesting and PLA Testing",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.213:p24",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.213",
+      "source_hash": "sha256:ca17c625af0ae7530d01445908346f596be23a6430dcba65e094b40a010f00a0",
+      "text": "(3) PLA test evaluation . (i) A [BANKING ORGANIZATION] must identify the PLA test zone of the trading desk's PLA test results as set out in Table 1 to § __.213.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4111"
+    },
+    {
+      "anchor": "p-4112",
+      "heading": "Trading Desk-Level Backtesting and PLA Testing",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.213:p25",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.213",
+      "source_hash": "sha256:a38d3e9d5bdfe849b2def412c729918c69366b8eb2133116b6ef1b5a33977b7f",
+      "text": "(ii) Notwithstanding paragraph (c)(3)(i) of this section, the [AGENCY] may determine that a [BANKING ORGANIZATION] must identify the PLA test zone of a trading desk's PLA test results as a different PLA test zone.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4112"
+    },
+    {
+      "anchor": "p-4113",
+      "heading": "Trading Desk-Level Backtesting and PLA Testing",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.213:p26",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.213",
+      "source_hash": "sha256:a7f35acd482da0980cd05bf0d8aa5a4991a6713b51d1e480919c60afe06bbce0",
+      "text": "(iii) Beginning [THREE YEARS AFTER EFFECTIVE DATE], upon the completion of the quarterly review of the relevant PLA test data, a trading desk that produces results in the PLA test amber zone, pursuant to paragraph (c)(3)(i) or (c)(3)(ii) of this section, is subject to the PLA add-on.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4113"
+    },
+    {
+      "anchor": "p-4114",
+      "heading": "Trading Desk-Level Backtesting and PLA Testing",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.213:p27",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.213",
+      "source_hash": "sha256:70eb805e7b6b9fc15a66c9ed5c999b521fb7884723880572004378521ab8c0bd",
+      "text": "(iv) Beginning [THREE YEARS AFTER EFFECTIVE DATE], upon the completion of the quarterly review of the relevant PLA test data, a trading desk that produces results in the PLA test red zone, pursuant to paragraph (c)(3)(i) or (c)(3)(ii) of this section, is a model-ineligible trading desk.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4114"
+    },
+    {
+      "anchor": "p-4115",
+      "heading": "Trading Desk-Level Backtesting and PLA Testing",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.213:p28",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.213",
+      "source_hash": "sha256:a20fcc067e4d643392c54a63fab9774b04e4806b6a849ca2445f33407db88c82",
+      "text": "(v) A trading desk that becomes a model-ineligible trading desk under paragraph (c)(3)(iv) of this section will become a model-eligible trading desk when:",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4115"
+    },
+    {
+      "anchor": "p-4116",
+      "heading": "Trading Desk-Level Backtesting and PLA Testing",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.213:p29",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.213",
+      "source_hash": "sha256:81c5b2f13ccd4005cef69d432e55c36ebed6f42a27f45a5c17b99b9ab700e591",
+      "text": "(A) The trading desk produces results in the PLA test green zone or PLA test amber zone; and in the most recent 250 business day period, the trading desk experiences less than or equal to 12 backtesting exceptions for actual profit and loss and 12 exceptions for hypothetical profit and loss at the 99.0th percentile, or less than or equal to 30 backtesting exceptions for actual profit and loss and 30 backtesting exceptions for hypothetical profit and loss at the 97.5th percentile; or",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4116"
+    },
+    {
+      "anchor": "p-4090",
+      "heading": "Trading Desk-Level Backtesting and PLA Testing",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.213:p3",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.213",
+      "source_hash": "sha256:a2d2a3780b05c9506ed3d20cdd805b7ff586e44da87ea372d0dd60c1a9dc5e7c",
+      "text": "(i) An exception for actual profit and loss at either percentile occurs when the actual loss of the model-eligible trading desk exceeds the corresponding VaR-based measure calculated at that percentile. An exception for hypothetical profit and loss at either percentile occurs when the hypothetical loss of the model-eligible trading desk exceeds the corresponding VaR-based measure calculated at that percentile.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4090"
+    },
+    {
+      "anchor": "p-4117",
+      "heading": "Trading Desk-Level Backtesting and PLA Testing",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.213:p30",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.213",
+      "source_hash": "sha256:5c0eb0c37d2799adbdd70039aa9f161c081808f9cf0395d17ffadb678eb41d2b",
+      "text": "(B) The [BANKING ORGANIZATION] receives approval of the [AGENCY].",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4117"
+    },
+    {
+      "anchor": "p-4118",
+      "heading": "Trading Desk-Level Backtesting and PLA Testing",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.213:p31",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.213",
+      "source_hash": "sha256:16bd7ef7c645728070b64330374425714970be0eb75ca998f86dd5276bb12b3a",
+      "text": "(4) PLA add-on. The PLA add-on, if required under paragraph (c)(3)(iii) of this section, § __.212(b)(2)(ii)(D), or § __.212(b)(4), equals:",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4118"
+    },
+    {
+      "anchor": "p-4091",
+      "heading": "Trading Desk-Level Backtesting and PLA Testing",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.213:p4",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.213",
+      "source_hash": "sha256:c3f6c9732a0dc5ec7b3e77c5070b9c54fe0fee5fe255fa8241c136d6c34153ec",
+      "text": "(ii) If either the business day's actual or hypothetical profit and loss is not available or the [BANKING ORGANIZATION] is unable to compute the business day's actual or hypothetical profit and loss, an exception for actual profit and loss or for hypothetical profit and loss, respectively, at each percentile occurs. If the VaR-based measure for a business day is not available or the [BANKING ORGANIZATION] is unable to compute the VaR-based measure for a particular business day, exceptions for actual profit and loss and for hypothetical profit and loss at each percentile occur. No exception will occur if the unavailability or inability is related to an official holiday.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4091"
+    },
+    {
+      "anchor": "p-4092",
+      "heading": "Trading Desk-Level Backtesting and PLA Testing",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.213:p5",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.213",
+      "source_hash": "sha256:732b5c87c695e55b2b873e1fa09841bfa2927956d6dbcd18e9d6073ffd06a0f2",
+      "text": "(iii) With approval of the [AGENCY], a [BANKING ORGANIZATION] may consider an exception not to have occurred if:",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4092"
+    }
+  ]
+}

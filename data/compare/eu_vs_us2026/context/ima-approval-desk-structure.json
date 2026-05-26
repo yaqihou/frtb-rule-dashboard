@@ -1,0 +1,1164 @@
+{
+  "alignments_eu_to_us": [
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325az:p1",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.212:p24",
+      "explanation": "partial lexical match for UNKNOWN; score=69.141726; overlap=internal, model, requirements.",
+      "hash": "sha256:c43a798da84d75d6bf6fcaebb9e33c1cf5b38dc6619d96471fdf916da811e79e",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 69.141726,
+      "source_hashes": {
+        "anchor": "sha256:70ec0ae11e55a02d7e585890effcd99c5098f65e0a21141592b450d4275303a8",
+        "candidate": "sha256:6105a99748fee963d2d90d2d5bde4fc485b9efbe4880ef83df283fedee8873af"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ba:p2",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.212:p30",
+      "explanation": "partial lexical match for UNKNOWN; score=64.90747; overlap=for, internal, models, when.",
+      "hash": "sha256:0ba216613a143b136188c3d9144dd20bc93d7eec53219b9668cf5414155002d9",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 64.90747,
+      "source_hashes": {
+        "anchor": "sha256:3f42dd9394ac82973b8b6f79e745e9db1719ce4b12d42d9883401686e20337aa",
+        "candidate": "sha256:10ab52ff78c7b873735d250d3e50decfdf5ea6c94839daee6f337b5981859ffa"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ba",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.212:p30",
+      "explanation": "partial lexical match for UNKNOWN; score=57.047804; overlap=internal, models, when.",
+      "hash": "sha256:8051cf010f1b0acff20eaa8e7679ca0638c4963d62844644bc4a0750b8618742",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 57.047804,
+      "source_hashes": {
+        "anchor": "sha256:5660d4cddb5853ace4246c22392b5d004ce3594e588a11f7e5e5ccb456ff141c",
+        "candidate": "sha256:10ab52ff78c7b873735d250d3e50decfdf5ea6c94839daee6f337b5981859ffa"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ba:p2",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.212:p29",
+      "explanation": "partial lexical match for UNKNOWN; score=56.657544; overlap=for, internal, models, requirements.",
+      "hash": "sha256:ea3fa2d326e500aae41ca0ab5e92d64c15ece68bb5c531f7e7a3b82bbbcc0b59",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 56.657544,
+      "source_hashes": {
+        "anchor": "sha256:3f42dd9394ac82973b8b6f79e745e9db1719ce4b12d42d9883401686e20337aa",
+        "candidate": "sha256:cf453d915991b11fe1714c0fb447b058b25827a438301b05b6e3465c40cc6e78"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ba:p2",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.212:p32",
+      "explanation": "partial lexical match for UNKNOWN; score=53.780387; overlap=for, internal, models, requirements.",
+      "hash": "sha256:283aa9113ec9b3d526501e55d874f10ed0ebac827dab191a239905b530fce1eb",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 53.780387,
+      "source_hashes": {
+        "anchor": "sha256:3f42dd9394ac82973b8b6f79e745e9db1719ce4b12d42d9883401686e20337aa",
+        "candidate": "sha256:baea88cfffcb590435873b9d11fc29bedd5a01d515e5f6debdcb35a992c8bd35"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ba:p4",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.212:p30",
+      "explanation": "partial lexical match for UNKNOWN; score=52.294295; overlap=internal, models, when.",
+      "hash": "sha256:41e2ba4e442ecab2fd920e50b866c6eddc45fda89819e39b43133afe1b58a6b3",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 52.294295,
+      "source_hashes": {
+        "anchor": "sha256:f28f21f80c153ae38e74f742ccee7f7e4d6cd0ccb171bac5a120a94aafc8de4e",
+        "candidate": "sha256:10ab52ff78c7b873735d250d3e50decfdf5ea6c94839daee6f337b5981859ffa"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ba:p4",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.212:p29",
+      "explanation": "partial lexical match for UNKNOWN; score=41.427684; overlap=internal, models, requirements.",
+      "hash": "sha256:b72f620d5e38a92c0653106693a21a9688d8c70b2cc7df9749065dd5feb28300",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 41.427684,
+      "source_hashes": {
+        "anchor": "sha256:f28f21f80c153ae38e74f742ccee7f7e4d6cd0ccb171bac5a120a94aafc8de4e",
+        "candidate": "sha256:cf453d915991b11fe1714c0fb447b058b25827a438301b05b6e3465c40cc6e78"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ba:p3",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.212:p30",
+      "explanation": "partial lexical match for UNKNOWN; score=37.737536; overlap=internal, when.",
+      "hash": "sha256:3a965cbc51738f4289e3b4186f4ddb6fbc7365b6fbce875e5c03a76dc9213cae",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 37.737536,
+      "source_hashes": {
+        "anchor": "sha256:13ed989a99e61b9051d13d68f43967356d283a4ca1af097fb69e9ddee62c39d9",
+        "candidate": "sha256:10ab52ff78c7b873735d250d3e50decfdf5ea6c94839daee6f337b5981859ffa"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ba:p1",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.212:p30",
+      "explanation": "related lexical match for UNKNOWN; score=34.372937; overlap=for.",
+      "hash": "sha256:d45c113334823855a8d02ff3cae32a37174e367c7f309ff902e9d9a0413a5296",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "related",
+      "score": 34.372937,
+      "source_hashes": {
+        "anchor": "sha256:cbd380555ec69a9e5abddff8ccd932dc40489bc77743687c5c2d5f63aeb29164",
+        "candidate": "sha256:10ab52ff78c7b873735d250d3e50decfdf5ea6c94839daee6f337b5981859ffa"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325bj",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.212:p30",
+      "explanation": "partial lexical match for UNKNOWN; score=32.88506; overlap=internal, validation.",
+      "hash": "sha256:19299d4be986570fe109f4fc79bad63d33dd9f95f9e48aa9a9740952543cef39",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "partial",
+      "score": 32.88506,
+      "source_hashes": {
+        "anchor": "sha256:cbedc44cf03e580acbc94202197c8548cc8c9ac10e2f61fd742ca18f65cfd19e",
+        "candidate": "sha256:10ab52ff78c7b873735d250d3e50decfdf5ea6c94839daee6f337b5981859ffa"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ba:p5",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.212:p30",
+      "explanation": "partial lexical match for UNKNOWN; score=32.51257; overlap=for, market.",
+      "hash": "sha256:55f9ecb05fde907445629003ea62d6d923683036d87a2a3e7a767affabd1f4bc",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 32.51257,
+      "source_hashes": {
+        "anchor": "sha256:c1a01a874435783e034f90ce8bb8d60b6bc4a28341f6f15151b0a397d9f4e9ec",
+        "candidate": "sha256:10ab52ff78c7b873735d250d3e50decfdf5ea6c94839daee6f337b5981859ffa"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325bj",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.212:p28",
+      "explanation": "related lexical match for UNKNOWN; score=31.687709; overlap=internal.",
+      "hash": "sha256:82ee6e6651625f0e79f679afc4a335b8dacc8165bbacf9eff529363dfe6d1cec",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "related",
+      "score": 31.687709,
+      "source_hashes": {
+        "anchor": "sha256:cbedc44cf03e580acbc94202197c8548cc8c9ac10e2f61fd742ca18f65cfd19e",
+        "candidate": "sha256:5ff1c59a907c38e22e48e33b9df91b809a006344e8251b7d0bc7e0d9a3759e69"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ba:p5",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.212:p32",
+      "explanation": "partial lexical match for UNKNOWN; score=27.480614; overlap=for, market, requirements.",
+      "hash": "sha256:06f80118fb564a7220276c3aba4f4d5410f6d753e93a0152516910ffe07fdfed",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 27.480614,
+      "source_hashes": {
+        "anchor": "sha256:c1a01a874435783e034f90ce8bb8d60b6bc4a28341f6f15151b0a397d9f4e9ec",
+        "candidate": "sha256:baea88cfffcb590435873b9d11fc29bedd5a01d515e5f6debdcb35a992c8bd35"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ba:p1",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.212:p29",
+      "explanation": "partial lexical match for UNKNOWN; score=27.330973; overlap=for, measure, requirements.",
+      "hash": "sha256:7c134d58f9a85bed2a63321a1ed4676ce2eeab3740464cbc17105e6f43f82ea9",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 27.330973,
+      "source_hashes": {
+        "anchor": "sha256:cbd380555ec69a9e5abddff8ccd932dc40489bc77743687c5c2d5f63aeb29164",
+        "candidate": "sha256:cf453d915991b11fe1714c0fb447b058b25827a438301b05b6e3465c40cc6e78"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ba:p1",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.212:p32",
+      "explanation": "partial lexical match for UNKNOWN; score=27.000548; overlap=for, measure, requirements.",
+      "hash": "sha256:edb63f20f291c3d57716ecfd9821d72a61067847a79fa5f9f4b7fe3211e666cb",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 27.000548,
+      "source_hashes": {
+        "anchor": "sha256:cbd380555ec69a9e5abddff8ccd932dc40489bc77743687c5c2d5f63aeb29164",
+        "candidate": "sha256:baea88cfffcb590435873b9d11fc29bedd5a01d515e5f6debdcb35a992c8bd35"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ba:p1",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.212:p31",
+      "explanation": "partial lexical match for UNKNOWN; score=26.440148; overlap=for, measure, requirements.",
+      "hash": "sha256:0f7c748b9d70784b5c47860c4a07985297039f985355945d528e060706fb76ea",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 26.440148,
+      "source_hashes": {
+        "anchor": "sha256:cbd380555ec69a9e5abddff8ccd932dc40489bc77743687c5c2d5f63aeb29164",
+        "candidate": "sha256:7de331141ad8bd21234f4c3accc78345afb422b400df43763082304d1e7a2f49"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325ba:p5",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.212:p29",
+      "explanation": "partial lexical match for UNKNOWN; score=24.812546; overlap=for, market, requirements.",
+      "hash": "sha256:d34a6d7630924065ea7e498392b34152ca69e998ae0396007c46606edfc15a05",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 24.812546,
+      "source_hashes": {
+        "anchor": "sha256:c1a01a874435783e034f90ce8bb8d60b6bc4a28341f6f15151b0a397d9f4e9ec",
+        "candidate": "sha256:cf453d915991b11fe1714c0fb447b058b25827a438301b05b6e3465c40cc6e78"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325bh:p1",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.212:p21",
+      "explanation": "partial lexical match for UNKNOWN; score=19.823138; overlap=for, internal, model.",
+      "hash": "sha256:7faf456c6dac8e1645f5ea0292413480427a85ec6064d44417d66e8fae8a5b66",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 19.823138,
+      "source_hashes": {
+        "anchor": "sha256:1be9c88655e107bdb05e1c8cf0540c86bd3dac994110a705a2501d9787d0cec2",
+        "candidate": "sha256:45095b0c1ff095088c6a736e18f835e94fba5a92987d8a3fc5006e78814bf5f2"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325bh:p1",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.212:p24",
+      "explanation": "partial lexical match for UNKNOWN; score=19.505297; overlap=for, internal, model.",
+      "hash": "sha256:abe204d4e67dda95e0c6f89412af22fb09cc4350e03551a9a0c597468adb72b6",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 19.505297,
+      "source_hashes": {
+        "anchor": "sha256:1be9c88655e107bdb05e1c8cf0540c86bd3dac994110a705a2501d9787d0cec2",
+        "candidate": "sha256:6105a99748fee963d2d90d2d5bde4fc485b9efbe4880ef83df283fedee8873af"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325bh:p1",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.212:p22",
+      "explanation": "partial lexical match for UNKNOWN; score=18.666901; overlap=for, internal, model.",
+      "hash": "sha256:3437f957e8902d5cee47ebb864520760873f548d8501abec30d977c0a3b863a6",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 18.666901,
+      "source_hashes": {
+        "anchor": "sha256:1be9c88655e107bdb05e1c8cf0540c86bd3dac994110a705a2501d9787d0cec2",
+        "candidate": "sha256:dafa68e9821bc56666a0cfa2e35cdd0a6c8897ea563885e7eac47903b196a003"
+      }
+    }
+  ],
+  "alignments_us_to_eu": [
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.212:p21",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325ba:p2",
+      "explanation": "partial lexical match for UNKNOWN; score=50.994198; overlap=for, internal, requirements.",
+      "hash": "sha256:8957b39a8b3864ef0076d1e14a67edaf1f26c0b867cade95deece271a02c740d",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 50.994198,
+      "source_hashes": {
+        "anchor": "sha256:45095b0c1ff095088c6a736e18f835e94fba5a92987d8a3fc5006e78814bf5f2",
+        "candidate": "sha256:3f42dd9394ac82973b8b6f79e745e9db1719ce4b12d42d9883401686e20337aa"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.212:p29",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325ba:p2",
+      "explanation": "equivalent lexical match for UNKNOWN; score=50.363393; overlap=for, internal, models, requirements.",
+      "hash": "sha256:3826f39b252afd106f77b6da5d40f5bd584f9c5f0a65df6e2eda8826b22b4877",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "equivalent",
+      "score": 50.363393,
+      "source_hashes": {
+        "anchor": "sha256:cf453d915991b11fe1714c0fb447b058b25827a438301b05b6e3465c40cc6e78",
+        "candidate": "sha256:3f42dd9394ac82973b8b6f79e745e9db1719ce4b12d42d9883401686e20337aa"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.212:p24",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325az:p1",
+      "explanation": "partial lexical match for UNKNOWN; score=47.941733; overlap=internal, model, requirements.",
+      "hash": "sha256:24aeec2652a51696556561c2197c28e508247edf3eb959e1d4be509debfde788",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "partial",
+      "score": 47.941733,
+      "source_hashes": {
+        "anchor": "sha256:6105a99748fee963d2d90d2d5bde4fc485b9efbe4880ef83df283fedee8873af",
+        "candidate": "sha256:70ec0ae11e55a02d7e585890effcd99c5098f65e0a21141592b450d4275303a8"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.212:p30",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325ba:p2",
+      "explanation": "equivalent lexical match for UNKNOWN; score=45.791629; overlap=for, internal, models, when.",
+      "hash": "sha256:0dbb8460beaaef10ef0c1c8eda0eec4419f939280adf961269030f9fddae2af2",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "equivalent",
+      "score": 45.791629,
+      "source_hashes": {
+        "anchor": "sha256:10ab52ff78c7b873735d250d3e50decfdf5ea6c94839daee6f337b5981859ffa",
+        "candidate": "sha256:3f42dd9394ac82973b8b6f79e745e9db1719ce4b12d42d9883401686e20337aa"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.212:p32",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325ba:p2",
+      "explanation": "partial lexical match for UNKNOWN; score=45.291992; overlap=for, internal, models, requirements.",
+      "hash": "sha256:367c7badaa3adfb789a0d2760a216308fb4738c30a03a3836b4411918f7fa38f",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 45.291992,
+      "source_hashes": {
+        "anchor": "sha256:baea88cfffcb590435873b9d11fc29bedd5a01d515e5f6debdcb35a992c8bd35",
+        "candidate": "sha256:3f42dd9394ac82973b8b6f79e745e9db1719ce4b12d42d9883401686e20337aa"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.212:p32",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325az:p1",
+      "explanation": "partial lexical match for UNKNOWN; score=44.842459; overlap=internal, models, requirements.",
+      "hash": "sha256:e1d00feab5f1d31b2475c82c166585e7d31773b0097477cb0b071590bccde0ce",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 44.842459,
+      "source_hashes": {
+        "anchor": "sha256:baea88cfffcb590435873b9d11fc29bedd5a01d515e5f6debdcb35a992c8bd35",
+        "candidate": "sha256:70ec0ae11e55a02d7e585890effcd99c5098f65e0a21141592b450d4275303a8"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.212:p30",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325ba:p5",
+      "explanation": "partial lexical match for UNKNOWN; score=39.506173; overlap=for, market.",
+      "hash": "sha256:877798ef2d079e7773ff9a7e7a540cf705ce069031a88ce00e6ba39393f06e39",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 39.506173,
+      "source_hashes": {
+        "anchor": "sha256:10ab52ff78c7b873735d250d3e50decfdf5ea6c94839daee6f337b5981859ffa",
+        "candidate": "sha256:c1a01a874435783e034f90ce8bb8d60b6bc4a28341f6f15151b0a397d9f4e9ec"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.212:p30",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325ba:p1",
+      "explanation": "related lexical match for UNKNOWN; score=39.437967; overlap=for.",
+      "hash": "sha256:9fe4991c6592a41eec69da61cdcc024a63facc4dd7446ffae1ffaff86021ed75",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "related",
+      "score": 39.437967,
+      "source_hashes": {
+        "anchor": "sha256:10ab52ff78c7b873735d250d3e50decfdf5ea6c94839daee6f337b5981859ffa",
+        "candidate": "sha256:cbd380555ec69a9e5abddff8ccd932dc40489bc77743687c5c2d5f63aeb29164"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.212:p30",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325az:p1",
+      "explanation": "partial lexical match for UNKNOWN; score=37.320632; overlap=internal, models.",
+      "hash": "sha256:d970b55e3fbdf9c1ecce1088a9b0405f6e4035da66791eb1084bf1a8521334d1",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 37.320632,
+      "source_hashes": {
+        "anchor": "sha256:10ab52ff78c7b873735d250d3e50decfdf5ea6c94839daee6f337b5981859ffa",
+        "candidate": "sha256:70ec0ae11e55a02d7e585890effcd99c5098f65e0a21141592b450d4275303a8"
+      }
+    }
+  ],
+  "bundle_hash": "sha256:16a4908593e58511e710df60857b069efa4d1d5b9096d5c3560ae5615a0de430",
+  "cluster": {
+    "bcbs_anchor": "MAR30/MAR31",
+    "cluster_id": "ima-approval-desk-structure",
+    "eu_seed_articles": [
+      "Article 325az",
+      "Article 325ba",
+      "Article 325bh",
+      "Article 325bi",
+      "Article 325bj"
+    ],
+    "keywords": [
+      "permission",
+      "trading desk",
+      "internal model",
+      "approval",
+      "alternative internal model"
+    ],
+    "name": "IMA approval and trading-desk structure",
+    "notes": "Conditions and supervisory permission to use internal models for FRTB.",
+    "us2026_seed_sections": [
+      "§__.212",
+      "§__.214"
+    ]
+  },
+  "eu_nodes": [
+    {
+      "anchor": "art_325az",
+      "heading": "Alternative internal model approach and permission to use alternative internal models",
+      "heading_label": "Article 325az",
+      "node_id": "EU:Article.325az",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:0e34237a66b9e1c5dbad28e06c42eb7d528fc78fa5fcc5b4d5b4cccf82ce6683",
+      "text": "Article 325az Alternative internal model approach and permission to use alternative internal models",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325az"
+    },
+    {
+      "anchor": "art_325ba",
+      "heading": "Own funds requirements when using alternative internal models",
+      "heading_label": "Article 325ba",
+      "node_id": "EU:Article.325ba",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:5660d4cddb5853ace4246c22392b5d004ce3594e588a11f7e5e5ccb456ff141c",
+      "text": "Article 325ba Own funds requirements when using alternative internal models",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325ba"
+    },
+    {
+      "anchor": "art_325bh",
+      "heading": "Requirements on risk measurement",
+      "heading_label": "Article 325bh",
+      "node_id": "EU:Article.325bh",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:e680946cd606c05953321e07b75cd10a75d2f6d60ca7bbd1b7c3612f07b68888",
+      "text": "Article 325bh Requirements on risk measurement",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325bh"
+    },
+    {
+      "anchor": "art_325bi",
+      "heading": "Qualitative requirements",
+      "heading_label": "Article 325bi",
+      "node_id": "EU:Article.325bi",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:1e0990e89a8525993ecfaec21da4bfdf9410cf4895bbd12cb9452e67f269f03e",
+      "text": "Article 325bi Qualitative requirements",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325bi"
+    },
+    {
+      "anchor": "art_325bj",
+      "heading": "Internal validation",
+      "heading_label": "Article 325bj",
+      "node_id": "EU:Article.325bj",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:cbedc44cf03e580acbc94202197c8548cc8c9ac10e2f61fd742ca18f65cfd19e",
+      "text": "Article 325bj Internal validation",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325bj"
+    },
+    {
+      "anchor": "art_325az.1",
+      "heading": "Alternative internal model approach and permission to use alternative internal models",
+      "heading_label": null,
+      "node_id": "EU:Article.325az:p1",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325az",
+      "source_hash": "sha256:70ec0ae11e55a02d7e585890effcd99c5098f65e0a21141592b450d4275303a8",
+      "text": "1. The alternative internal model approach may be used by an institution to calculate its own funds requirements for market risk, provided that the institution meets all of the requirements laid down in this Chapter.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325az.1"
+    },
+    {
+      "anchor": "art_325az.10",
+      "heading": "Alternative internal model approach and permission to use alternative internal models",
+      "heading_label": null,
+      "node_id": "EU:Article.325az:p10",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325az",
+      "source_hash": "sha256:40e215b7363ac539b8e3af4cdda43e6ac518631910201a44652bc1e2adfed639",
+      "text": "8. EBA shall develop draft regulatory technical standards to specify: (a) the conditions for assessing the materiality of extensions and changes to the use of alternative internal models and changes to the subset of the modellable risk factors referred to in Article 325bc; ▼M17 (b) the assessment methodology under which competent authorities verify an institution’s compliance with the requirements set out in this Chapter. ▼M8",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325az.10"
+    },
+    {
+      "anchor": "art_325az.11",
+      "heading": "Alternative internal model approach and permission to use alternative internal models",
+      "heading_label": null,
+      "node_id": "EU:Article.325az:p11",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325az",
+      "source_hash": "sha256:3c699a2318f48cab1554b62e1aa951cc9acd9b6322d04bd45fa18f44adfe4037",
+      "text": "EBA shall submit those draft regulatory technical standards to the Commission by 28 June 2024.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325az.11"
+    },
+    {
+      "anchor": "art_325az.12",
+      "heading": "Alternative internal model approach and permission to use alternative internal models",
+      "heading_label": null,
+      "node_id": "EU:Article.325az:p12",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325az",
+      "source_hash": "sha256:0c8522dbe067e684a6bded707c9df09aa5119d5946ab790d56ee4773998a4cb4",
+      "text": "Power is delegated to the Commission to supplement this Regulation by adopting the regulatory technical standards referred to in the first subparagraph in accordance with Articles 10 to 14 of Regulation (EU) No 1093/2010.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325az.12"
+    },
+    {
+      "anchor": "art_325az.13",
+      "heading": "Alternative internal model approach and permission to use alternative internal models",
+      "heading_label": null,
+      "node_id": "EU:Article.325az:p13",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325az",
+      "source_hash": "sha256:79d471a5920321fadcb2da2fda66ea704f4cd30749dd31f1e330c0383f518411",
+      "text": "9. EBA shall issue an opinion as to whether extraordinary circumstances as referred to in paragraph 5 of this Article and in Article 325bf(6), second subparagraph, have occurred.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325az.13"
+    },
+    {
+      "anchor": "art_325az.14",
+      "heading": "Alternative internal model approach and permission to use alternative internal models",
+      "heading_label": null,
+      "node_id": "EU:Article.325az:p14",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325az",
+      "source_hash": "sha256:112b74c7be1215342aff181d6e665639c820a543b89c208688394896c90d85e4",
+      "text": "For the purpose of providing that opinion, EBA shall monitor the market conditions to assess whether extraordinary circumstances have occurred and, where that is the case, shall notify the Commission immediately.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325az.14"
+    },
+    {
+      "anchor": "art_325az.15",
+      "heading": "Alternative internal model approach and permission to use alternative internal models",
+      "heading_label": null,
+      "node_id": "EU:Article.325az:p15",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325az",
+      "source_hash": "sha256:d1da337cc98c100507cf4efa803903d9a642d4cd0bc66ed46d88184ddecd6325",
+      "text": "10. EBA shall develop draft regulatory technical standards to specify the conditions and indicators that EBA is to use to determine whether extraordinary circumstances have occurred.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325az.15"
+    },
+    {
+      "anchor": "art_325az.16",
+      "heading": "Alternative internal model approach and permission to use alternative internal models",
+      "heading_label": null,
+      "node_id": "EU:Article.325az:p16",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325az",
+      "source_hash": "sha256:8c4c55fdca387c9351941e5246a28f810a70a69474e2d2c49db1cb36e3354bf2",
+      "text": "EBA shall submit those draft regulatory technical standards to the Commission by 30 June 2024.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325az.16"
+    },
+    {
+      "anchor": "art_325az.17",
+      "heading": "Alternative internal model approach and permission to use alternative internal models",
+      "heading_label": null,
+      "node_id": "EU:Article.325az:p17",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325az",
+      "source_hash": "sha256:481beb09e6398969be35fd50037e7af83c9c3b6f3bcacd99a44d070e89150d13",
+      "text": "Power is delegated to the Commission to supplement this Regulation by adopting the regulatory technical standards referred to in the first subparagraph of this paragraph in accordance with Articles 10 to 14 of Regulation (EU) No 1093/2010.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325az.17"
+    },
+    {
+      "anchor": "art_325az.2",
+      "heading": "Alternative internal model approach and permission to use alternative internal models",
+      "heading_label": null,
+      "node_id": "EU:Article.325az:p2",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325az",
+      "source_hash": "sha256:32d5210ff5ce46d035e66fbc8c168150d21f6685997b6411547f29001ecfa15f",
+      "text": "2. After having verified institutions' compliance with the requirements set out in Articles 325bh, 325bi and 325bj, competent authorities shall grant permission to those institutions to calculate their own funds requirements for the portfolio of all positions assigned to trading desks by using their alternative internal models in accordance with Article 325ba, provided that all the following requirements are met: (a) the trading desks were established in accordance with Article 104b; (b) the institution has provided to the competent authority a rationale for the inclusion of the trading desks in the scope of the alternative internal model approach; ▼M17 (c) the trading desks have met the back-testing requirements referred to in Article 325bf(3); (d) the trading desks have met the profit and loss attribution (‘P&L attribution’) requirements referred to in Article 325bg; ▼M8 (e) for trading desks that have been assigned at least one of those trading book positions referred to in Article 325bl, the trading desks fulfil the requirements set out in Article 325bm for the internal default risk model; (f) no securitisation or re-securitisation positions have been assigned to the trading desks; ▼M17 (g) no positions in CIUs that meet the condition set out in Article 104(8), point (b), have been assigned to the trading desks. ▼M8",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325az.2"
+    },
+    {
+      "anchor": "art_325az.3",
+      "heading": "Alternative internal model approach and permission to use alternative internal models",
+      "heading_label": null,
+      "node_id": "EU:Article.325az:p3",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325az",
+      "source_hash": "sha256:ad3655d728aa64ef3c69841f6a1e01e2e730e4ea828761d661c133b7a63b1fa3",
+      "text": "For the purposes of point (b) of the first subparagraph of this paragraph, not including a trading desk in the scope of the alternative internal model approach shall not be motivated by the fact that the own funds requirement calculated under the alternative standardised approach set out in point (a) of Article 325(3) would be lower than the own funds requirement calculated under the alternative internal model approach.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325az.3"
+    },
+    {
+      "anchor": "art_325az.4",
+      "heading": "Alternative internal model approach and permission to use alternative internal models",
+      "heading_label": null,
+      "node_id": "EU:Article.325az:p4",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325az",
+      "source_hash": "sha256:5bd4e5b1fe11e172c546e080f96af640f84e8e514450f302bbb07d95617f891d",
+      "text": "3. Institutions that have been granted permission to use the alternative internal model approach shall also meet the reporting requirement set out in Article 325(3).",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325az.4"
+    },
+    {
+      "anchor": "art_325az.5",
+      "heading": "Alternative internal model approach and permission to use alternative internal models",
+      "heading_label": null,
+      "node_id": "EU:Article.325az:p5",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325az",
+      "source_hash": "sha256:8b41e44ca3c9cd46aaac8be30750f23740137db73784a2180053e0d20a3a5978",
+      "text": "4. An institution that has been granted the permission referred to in paragraph 2 shall immediately notify its competent authorities that one of its trading desks no longer meets at least one of the requirements set out in that paragraph. That institution shall no longer be permitted to apply this Chapter to any of the positions assigned to that trading desk and shall calculate the own funds requirements for market risk in accordance with the approach set out in Chapter 1a for all the positions assigned to that trading desk from the earliest reporting date and until the institution demonstrates to the competent authorities that the trading desk again fulfils all the requirements set out in paragraph 2.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325az.5"
+    },
+    {
+      "anchor": "art_325az.6",
+      "heading": "Alternative internal model approach and permission to use alternative internal models",
+      "heading_label": null,
+      "node_id": "EU:Article.325az:p6",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325az",
+      "source_hash": "sha256:41f04c6cff81ff87c77feb6703404a0974e7fd3c6a517228ea4c3c990fc0514e",
+      "text": "5. By way of derogation from paragraph 4, in extraordinary circumstances, competent authorities may permit an institution to continue using its alternative internal models for the purpose of calculating the own funds requirements for the market risk of a trading desk that no longer meets the conditions referred to in point (c) of paragraph 2 of this Article and in Article 325bg(1). When competent authorities exercise that discretion, they shall notify EBA and substantiate their decision.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325az.6"
+    },
+    {
+      "anchor": "art_325az.7",
+      "heading": "Alternative internal model approach and permission to use alternative internal models",
+      "heading_label": null,
+      "node_id": "EU:Article.325az:p7",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325az",
+      "source_hash": "sha256:1669b1ce164e49c3180721d930a4303acb1ec20d00f5cb603b26724e260d322b",
+      "text": "6. For positions assigned to the trading desks for which an institution has not been granted permission as referred to in paragraph 2, the own funds requirements for market risk shall be calculated by that institution in accordance with Chapter 1a of this Title. For the purposes of that calculation, all those positions shall be considered on a stand-alone basis as a separate portfolio.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325az.7"
+    },
+    {
+      "anchor": "art_325az.8",
+      "heading": "Alternative internal model approach and permission to use alternative internal models",
+      "heading_label": null,
+      "node_id": "EU:Article.325az:p8",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325az",
+      "source_hash": "sha256:fd625ac79cf48f93710b770f86e469e59ff4cd59c40bc7a7ffa355be7357d87e",
+      "text": "7. Material changes to the use of alternative internal models that an institution has received permission to use, the extension of the use of alternative internal models that the institution has received permission to use, and material changes to the institution's choice of the subset of the modellable risk factors referred to in Article 325bc(2), shall require separate permission from its competent authorities.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325az.8"
+    },
+    {
+      "anchor": "art_325az.9",
+      "heading": "Alternative internal model approach and permission to use alternative internal models",
+      "heading_label": null,
+      "node_id": "EU:Article.325az:p9",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325az",
+      "source_hash": "sha256:daead464cc802ff943283b6dd6675aa9bce257ac9e59143574952cfcd7440a3e",
+      "text": "Institutions shall notify the competent authorities of all other extensions and changes to the use of the alternative internal models for which the institution has received permission.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325az.9"
+    },
+    {
+      "anchor": "art_325ba.1",
+      "heading": "Own funds requirements when using alternative internal models",
+      "heading_label": null,
+      "node_id": "EU:Article.325ba:p1",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325ba",
+      "source_hash": "sha256:cbd380555ec69a9e5abddff8ccd932dc40489bc77743687c5c2d5f63aeb29164",
+      "text": "1. An institution using an alternative internal model shall calculate the own funds requirements for the portfolio of all positions assigned to the trading desks for which the institution has been granted permission as referred to in Article 325az(2) as the higher of the following: (a) the sum of the following values: (i) the institution's previous day's expected shortfall risk measure, calculated in accordance with Article 325bb (ES t-1 ), and (ii) the institution's previous day's stress scenario risk measure, calculated in accordance with Section 5 (SS t-1 ); or (b) the sum of the following values: (i) the average of the institution's daily expected shortfall risk measure, calculated in accordance with Article 325bb for each of the preceding sixty business days (ES avg ), multiplied by the multiplication factor (m c ); and (ii) the average of the institution's daily stress scenario risk measure, calculated in accordance with Section 5 for each of the preceding sixty business days (SS avg ).",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325ba.1"
+    },
+    {
+      "anchor": "art_325ba.2",
+      "heading": "Own funds requirements when using alternative internal models",
+      "heading_label": null,
+      "node_id": "EU:Article.325ba:p2",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325ba",
+      "source_hash": "sha256:3f42dd9394ac82973b8b6f79e745e9db1719ce4b12d42d9883401686e20337aa",
+      "text": "Where calculating the own funds requirements for market risk using an internal model in accordance with the first subparagraph, an institution shall not include its own credit spreads in the calculation of the measures referred to in points (a) and (b) for positions in the institution’s own debt instruments.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325ba.2"
+    },
+    {
+      "anchor": "art_325ba.3",
+      "heading": "Own funds requirements when using alternative internal models",
+      "heading_label": null,
+      "node_id": "EU:Article.325ba:p3",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325ba",
+      "source_hash": "sha256:13ed989a99e61b9051d13d68f43967356d283a4ca1af097fb69e9ddee62c39d9",
+      "text": "2. Institutions holding positions in traded debt and equity instruments that are included in the scope of the internal default risk model and assigned to the trading desks referred to in paragraph 1 shall fulfil an additional own funds requirement, expressed as the higher of the following values: (a) the most recent own funds requirement for default risk, calculated in accordance with Section 3; (b) the average of the amount referred to in point (a) over the preceding 12 weeks.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325ba.3"
+    },
+    {
+      "anchor": "art_325ba.4",
+      "heading": "Own funds requirements when using alternative internal models",
+      "heading_label": null,
+      "node_id": "EU:Article.325ba:p4",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325ba",
+      "source_hash": "sha256:f28f21f80c153ae38e74f742ccee7f7e4d6cd0ccb171bac5a120a94aafc8de4e",
+      "text": "By way of derogation from the first subparagraph, an institution shall not be subject to the additional own funds requirement for the holdings of its own debt instruments.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325ba.4"
+    },
+    {
+      "anchor": "art_325ba.5",
+      "heading": "Own funds requirements when using alternative internal models",
+      "heading_label": null,
+      "node_id": "EU:Article.325ba:p5",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325ba",
+      "source_hash": "sha256:c1a01a874435783e034f90ce8bb8d60b6bc4a28341f6f15151b0a397d9f4e9ec",
+      "text": "3. An institution using an alternative internal model shall calculate the total own funds requirements for market risk for all trading book positions and all non-trading book positions generating foreign exchange risk or commodity risk in accordance with the following formula: where: AIMA = the sum of the own funds requirements referred to in paragraphs 1 and 2; PLA addon = the additional own funds requirement referred to in Article 325bg(2); ASA non–aima = the own funds requirements for market risk as calculated under the alternative standardised approach referred to in Article 325(1), point (a), for the portfolio of trading book positions and non-trading book positions generating foreign exchange risk or commodity risk for which the institution uses the alternative standardised approach to calculate the own funds requirements for market risk; ASA all portofolio = the own funds requirements for market risk as calculated under the alternative standardised approach referred to in Article 325(1), point (a), for the portfolio of all trading book positions and all non-trading book positions generating foreign exchange risk or commodity risk; ASA aima = the own funds requirements for market risk as calculated under the alternative standardised approach referred to in Article 325(1), point (a), for the portfolio of trading book positions and non-trading book positions generating foreign exchange risk or commodity risk for which the institution uses the approach referred to in Article 325(1), point (b), to calculate the own funds requirements for market risk.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325ba.5"
+    },
+    {
+      "anchor": "art_325bh.1",
+      "heading": "Requirements on risk measurement",
+      "heading_label": null,
+      "node_id": "EU:Article.325bh:p1",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325bh",
+      "source_hash": "sha256:1be9c88655e107bdb05e1c8cf0540c86bd3dac994110a705a2501d9787d0cec2",
+      "text": "1. Institutions using an internal risk-measurement model that is used to calculate the own funds requirements for market risk as referred to in Article 325ba shall ensure that that model meets all the following requirements: (a) the internal risk-measurement model shall capture a sufficient number of risk factors, which shall include at least the risk factors referred to in Subsection 1 of Section 3 of Chapter 1a unless the institution demonstrates to the competent authorities that the omission of those risk factors does not have a material impact on the results of the P&L attribution requirement referred to in Article 325bg; an institution shall be able to explain to the competent authorities why it has incorporated a risk factor in its pricing model but not in its internal risk-measurement model; (b) the internal risk-measurement model shall capture nonlinearities for options and other products as well as correlation risk and basis risk; (c) the internal risk-measurement model shall incorporate a set of risk factors that correspond to the interest rates in each currency in which the institution has interest rate sensitive on- or off-balance-sheet positions; the institution shall model the yield curves using one of the generally accepted approaches; the yield curve shall be divided into various maturity segments to capture the variations of volatility of rates along the yield curve; for material exposures to interest-rate risk in the major currencies and markets, the yield curve shall be modelled using a minimum of six maturity segments, and the number of risk factors used to model the yield curve shall be proportionate to the nature and complexity of the institution's trading strategies, the model shall also capture the risk spread of less than perfectly correlated movements between different yield curves or different financial instruments on the same underlying issuer; ▼M17 (d) the internal risk-measurement model shall incorporate risk factors corresponding to gold and to the individual foreign currencies in which the institution’s positions are denominated; for CIUs, the actual foreign exchange positions of the CIU shall be taken into account; institutions may rely on third-party reporting of the foreign exchange position of the CIU, provided that the correctness of that report is adequately ensured; ▼M8 (e) the sophistication of the modelling technique shall be proportionate to the materiality of the institutions' activities in the equity markets; the internal risk-measurement model shall use a separate risk factor at least for each of the equity markets in which the institution holds significant positions and at least one risk factor that captures systemic movements in equity prices and the dependency of that risk factor on the individual risk factors for each equity market; (f) the internal risk-measurement model shall use a separate risk factor at least for each commodity in which the institution holds significant positions, unless the institution has a small aggregate commodity position compared to all its trading activities, in which case it may use a separate risk factor for each broad commodity type; for material exposures to commodity markets, the model shall capture the risk of less than perfectly correlated movements between commodities that are similar, but not identical, the exposure to changes in forward prices arising from maturity mismatches, and the convenience yield between derivative and cash positions; (g) the proxies used shall show a good track record for the actual position held, shall be appropriately conservative, and shall be used only where the available data are insufficient, such as during the period of stress referred to in point (c) of Article 325bc(2); (h) for material exposures to volatility risks in instruments with optionality, the internal risk-measurement model shall capture the dependency of implied volatilities across strike prices and options' maturities; ▼M17 (i) for positions in CIUs, institutions shall look through the underlying positions of the CIUs at least on a weekly basis to calculate their own funds requirements in accordance with this Chapter; where the look-through approach is carried out weekly, institutions shall be able to monitor the risks resulting from significant changes in the composition of the CIU; institutions that do not have adequate data inputs or information to calculate the own funds requirements for market risk of a CIU position in accordance with the look-through approach may rely on a third party to obtain those data inputs or information, provided that all of the following conditions are met: (i) the third party is one of the following: (1) the depository institution or the depository financial institution of the CIU, provided that the CIU exclusively invests in securities and deposits all securities at that depository institution or depository financial institution; (2) the CIU management company, provided that it meets the criteria set out in Article 132(3), point (a); (3) a third-party vendor on the condition that the data, information or risk metrics are provided or calculated by the third parties referred to in point (1) or (2) of this point or another such third-party vendor; (ii) the third party provides the institution with the data, information or risk metrics to calculate the own funds requirements for market risk of the CIU position in accordance with the look-through approach referred to in the first subparagraph; (iii) an external auditor of the institution has confirmed the adequacy of the third party data, information or risk metrics referred to in point (ii) and the competent authority has unrestricted access to those data, information or risk metrics upon request.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325bh.1"
+    },
+    {
+      "anchor": "art_325bh.2",
+      "heading": "Requirements on risk measurement",
+      "heading_label": null,
+      "node_id": "EU:Article.325bh:p2",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325bh",
+      "source_hash": "sha256:bd3a4e0cefdc8ee8749bacbcc86f65b6c62792321b4fe0e59820156750ad69fa",
+      "text": "2. An institution may use empirical correlations within broad categories of risk factors and, for the purpose of calculating the unconstrained expected shortfall measure UES t as referred to in Article 325bb(1) across broad categories of risk factors only where the institution’s approach for measuring those correlations is sound, consistent with either the applicable liquidity horizons or, to the satisfaction of the competent authority, with the base time horizon of 10 days set out in Article 325bc(1), and implemented with integrity.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325bh.2"
+    },
+    {
+      "anchor": "art_325bi.1",
+      "heading": "Qualitative requirements",
+      "heading_label": null,
+      "node_id": "EU:Article.325bi:p1",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325bi",
+      "source_hash": "sha256:4ae464bdee2a10fe24c52e90595f3303cd062d91192177e9be2f562ea04804b8",
+      "text": "1. Any internal risk-measurement model used for the purposes of this Chapter shall be conceptually sound, shall be calculated and implemented with integrity, and shall comply with all the following qualitative requirements: (a) any internal risk-measurement model used to calculate capital requirements for market risk shall be closely integrated into the daily risk management process of the institution and shall serve as the basis for reporting risk exposures to senior management; ▼M17 (b) an institution shall have a risk control unit that is independent from business trading units and that reports directly to senior management; that unit shall: (i) be responsible for designing and implementing any internal risk-measurement model used in the alternative internal model approach for the purposes of this Chapter; (ii) be responsible for the overall risk management system; (iii) produce and analyse daily reports on the output of any internal model used to calculate own funds requirements for market risk, and on the appropriateness of measures to be taken in terms of trading limits; ▼M8 (c) the management body and senior management shall be actively involved in the risk-control process, and the daily reports produced by the risk control unit shall be reviewed at a level of management with sufficient authority to require the reduction of positions taken by individual traders and to require the reduction of the institution's overall risk exposure; (d) the institution shall have a sufficient number of staff with a level of skills that is appropriate to the sophistication of the internal risk-measurement models, and a sufficient number of staff with skills in the trading, risk control, audit and back-office areas; (e) the institution shall have in place a documented set of internal policies, procedures and controls for monitoring and ensuring compliance with the overall operation of its internal risk-measurement models; (f) any internal risk-measurement model, including any pricing model, shall have a proven track record of being reasonably accurate in measuring risks, and shall not differ significantly from the models that the institution uses for its internal risk management; (g) the institution shall frequently conduct rigorous programmes of stress testing, including reverse stress tests, which shall encompass any internal risk-measurement model; the results of those stress tests shall be reviewed by senior management at least on a monthly basis and shall comply with the policies and limits approved by the management body; the institution shall take appropriate actions where the results of those stress tests show excessive losses arising from the trading's business of the institution under certain circumstances; (h) the institution shall conduct an independent review of its internal risk-measurement models, either as part of its regular internal auditing process, or by mandating a third-party undertaking to conduct that review, which shall be conducted to the satisfaction of the competent authorities.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325bi.1"
+    }
+  ],
+  "limits": {
+    "expansion_rank_limit": 3,
+    "max_alignment_rows": 60,
+    "max_nodes_per_side": 30
+  },
+  "us2026_nodes": [
+    {
+      "anchor": "§__.212",
+      "heading": "Operational Requirements for the Models-Based Measure for Market Risk",
+      "heading_label": "§__.212",
+      "node_id": "US_NPR_2026:§__.212",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:c9c49652df76700115a754b05faba65776f7dfb60a1993e997af039d552e37c1",
+      "text": "§__.212 Operational Requirements for the Models-Based Measure for Market Risk",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#__-212"
+    },
+    {
+      "anchor": "§__.214",
+      "heading": "Risk Factor Identification",
+      "heading_label": "§__.214",
+      "node_id": "US_NPR_2026:§__.214",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:bcae0b1ecce072bf5d087d31a01b8ad386864a094099907061206da6a842f46f",
+      "text": "§__.214 Risk Factor Identification",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#__-214"
+    },
+    {
+      "anchor": "p-4052",
+      "heading": "Operational Requirements for the Models-Based Measure for Market Risk",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.212:p1",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.212",
+      "source_hash": "sha256:934e10cb44bcaa508fb9b2645f52d9656e612ca803e93b2fc4d07ef06088d5e9",
+      "text": "(a) General requirements . In order to calculate the models-based measure for market risk, a [BANKING ORGANIZATION] must:",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4052"
+    },
+    {
+      "anchor": "p-4061",
+      "heading": "Operational Requirements for the Models-Based Measure for Market Risk",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.212:p10",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.212",
+      "source_hash": "sha256:abb0c822377ea751aef926a782f5451b6e5e62d789145352ad0a179a5a2109e5",
+      "text": "(2) Approval process for trading desks . A [BANKING ORGANIZATION] must receive prior approval of the [AGENCY] for a trading desk to be a model-eligible trading desk. To receive such approval, a [BANKING ORGANIZATION] must:",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4061"
+    },
+    {
+      "anchor": "p-4062",
+      "heading": "Operational Requirements for the Models-Based Measure for Market Risk",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.212:p11",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.212",
+      "source_hash": "sha256:8a7f595674dadf5b31fe1bc1dc00f2c4cc1baff0194ffada2800172034c45a65",
+      "text": "(i) Receive approval by [AGENCY] of the internal models to be used by the trading desk pursuant to § __.212(c); and",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4062"
+    },
+    {
+      "anchor": "p-4063",
+      "heading": "Operational Requirements for the Models-Based Measure for Market Risk",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.212:p12",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.212",
+      "source_hash": "sha256:2b6db008db047d10d3197c00e8e1562375c786af38ea14948f5083a39741f427",
+      "text": "(ii) Comply with one of the following:",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4063"
+    },
+    {
+      "anchor": "p-4064",
+      "heading": "Operational Requirements for the Models-Based Measure for Market Risk",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.212:p13",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.212",
+      "source_hash": "sha256:6358ed56bb4f816880573c1f8f1f15d3eec456095c8efdd9f647d2fd56d2dd68",
+      "text": "(A) Provide at least 250 business days of trading desk level backtesting and, beginning [THREE YEARS AFTER EFFECTIVE DATE], PLA test results for the trading desk to the [AGENCY];",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4064"
+    },
+    {
+      "anchor": "p-4065",
+      "heading": "Operational Requirements for the Models-Based Measure for Market Risk",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.212:p14",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.212",
+      "source_hash": "sha256:4e1456a103700b9154a10de2b03afdbea0dd9115af9317a91dd8aede7c9b1a87",
+      "text": "(B) Provide at least 125 business days of trading desk level backtesting and, beginning [THREE YEARS AFTER EFFECTIVE DATE], PLA test results for the trading desk to the [AGENCY] and demonstrate to the satisfaction of the [AGENCY] that the internal models will be able to meet the backtesting and, beginning [THREE YEARS AFTER EFFECTIVE DATE], PLA testing on an ongoing basis;",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4065"
+    },
+    {
+      "anchor": "p-4066",
+      "heading": "Operational Requirements for the Models-Based Measure for Market Risk",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.212:p15",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.212",
+      "source_hash": "sha256:6c3e7584c01b996e969014fe5c74659bb99563085ab554b1e505d9551155b88b",
+      "text": "(C) Demonstrate that the trading desk consists of similar market risk covered positions to another trading desk of the [BANKING ORGANIZATION], which has been approved by the [AGENCY] and has provided at least 250 business days of trading desk level backtesting and, beginning [THREE YEARS AFTER EFFECTIVE DATE], PLA test results to the [AGENCY]; or",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4066"
+    },
+    {
+      "anchor": "p-4067",
+      "heading": "Operational Requirements for the Models-Based Measure for Market Risk",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.212:p16",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.212",
+      "source_hash": "sha256:19aebb2cb23e57109cea6f0adcc7ba8ca7065313ccf8e83ea7744db836745e24",
+      "text": "(D) Beginning [THREE YEARS AFTER EFFECTIVE DATE], subject the trading desk to the PLA add-on until the trading desk provides at least 250 business days of trading desk-level backtesting and PLA test results, produces results in the PLA test green zone, and passes trading desk-level backtesting.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4067"
+    },
+    {
+      "anchor": "p-4068",
+      "heading": "Operational Requirements for the Models-Based Measure for Market Risk",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.212:p17",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.212",
+      "source_hash": "sha256:f82dd1580eec5e6d23518f28f5a1ac5d3e63be62097ee580128c204585d671e9",
+      "text": "(3) Changes to trading desk structure. (i) A [BANKING ORGANIZATION] must receive prior approval from the [AGENCY] before the [BANKING ORGANIZATION] implements any change to its trading desk structure that would result in a material change in the [BANKING ORGANIZATION]'s market risk capital requirements for a portfolio of market risk covered positions.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4068"
+    },
+    {
+      "anchor": "p-4069",
+      "heading": "Operational Requirements for the Models-Based Measure for Market Risk",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.212:p18",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.212",
+      "source_hash": "sha256:241fe1fa0adff68d5c1ef010a12d0ff404ba7be72bd9235cf8ab2aaf96097eda",
+      "text": "(ii) A [BANKING ORGANIZATION] must promptly notify the [AGENCY] when the [BANKING ORGANIZATION] makes any change to its trading desk structure that would result in a non-material change in the [BANKING ORGANIZATION]'s market risk capital requirements for a portfolio of market risk covered positions.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4069"
+    },
+    {
+      "anchor": "p-4070",
+      "heading": "Operational Requirements for the Models-Based Measure for Market Risk",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.212:p19",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.212",
+      "source_hash": "sha256:d215f0a20760d2ce3afd8f60aaf5cd75c0842e830f715b384f55f01747ed9812",
+      "text": "(4) The [AGENCY] may rescind its approval of a model-eligible trading desk or subject such trading desk to the PLA add-on if the [AGENCY] determines that the trading desk no longer complies with any of the applicable requirements of this subpart F, provided that the trading desk may not be subjected to the PLA add-on if the approval for a stressed expected shortfall methodology used by the trading desk was rescinded. A model-eligible trading desk that becomes subject to the PLA add-on under this paragraph (b)(4) shall remain subject to the PLA add-on until the [AGENCY] determines that the trading desk is no longer subject to the PLA add-on under this paragraph (b)(4).",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4070"
+    },
+    {
+      "anchor": "p-4053",
+      "heading": "Operational Requirements for the Models-Based Measure for Market Risk",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.212:p2",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.212",
+      "source_hash": "sha256:78de8a61cc06292a2b7c92036a4bb7a45b2e6d112fa269ba46f508289ffe710d",
+      "text": "(1) Have at least one model-eligible trading desk; and",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4053"
+    },
+    {
+      "anchor": "p-4071",
+      "heading": "Operational Requirements for the Models-Based Measure for Market Risk",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.212:p20",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.212",
+      "source_hash": "sha256:9938fbdcfe7e98f09b9c3d6fb17bc1cd4544fb41667e40e681e956298c31d827",
+      "text": "(c) Approval of internal models and stressed expected shortfall methodologies —(1) Initial approval . A [BANKING ORGANIZATION] must receive prior approval of the [AGENCY] to use an internal model for the ES-based measure in § __.215(b), and the stressed expected shortfall methodologies in § __.215(d). To receive [AGENCY] approval of an internal model or methodology, a [BANKING ORGANIZATION] must demonstrate:",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4071"
+    },
+    {
+      "anchor": "p-4072",
+      "heading": "Operational Requirements for the Models-Based Measure for Market Risk",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.212:p21",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.212",
+      "source_hash": "sha256:45095b0c1ff095088c6a736e18f835e94fba5a92987d8a3fc5006e78814bf5f2",
+      "text": "(i) The internal model properly measures all the material risks of the market risk covered positions to which it is applied;",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4072"
+    },
+    {
+      "anchor": "p-4073",
+      "heading": "Operational Requirements for the Models-Based Measure for Market Risk",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.212:p22",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.212",
+      "source_hash": "sha256:dafa68e9821bc56666a0cfa2e35cdd0a6c8897ea563885e7eac47903b196a003",
+      "text": "(ii) The internal model has been properly validated, consistent with paragraph (d)(3) of this section;",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4073"
+    },
+    {
+      "anchor": "p-4074",
+      "heading": "Operational Requirements for the Models-Based Measure for Market Risk",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.212:p23",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.212",
+      "source_hash": "sha256:386b93f9c579a7f00e71e3bec142a49a8862345cf8a8696dd5388749a046fc25",
+      "text": "(iii) The level of sophistication of the internal model or methodology is commensurate with the complexity and amount of its market risk covered positions; and",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4074"
+    },
+    {
+      "anchor": "p-4075",
+      "heading": "Operational Requirements for the Models-Based Measure for Market Risk",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.212:p24",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.212",
+      "source_hash": "sha256:6105a99748fee963d2d90d2d5bde4fc485b9efbe4880ef83df283fedee8873af",
+      "text": "(iv) The internal model or methodology meets the applicable requirements of this subpart F.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4075"
+    },
+    {
+      "anchor": "p-4076",
+      "heading": "Operational Requirements for the Models-Based Measure for Market Risk",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.212:p25",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.212",
+      "source_hash": "sha256:db292e4b55479645161552a7da38ea92a86a721ecf48b07a04b1f1695d3a269f",
+      "text": "(2) Changes to internal models and stressed expected shortfall methodologies . (i) A [BANKING ORGANIZATION] must receive prior approval from the [AGENCY] before the [BANKING ORGANIZATION] implements any change to an approved model, including any change to its modelling assumptions, that would result in a material change in the [BANKING ORGANIZATION]'s ES-based measure for a trading desk, the [BANKING ORGANIZATION]'s IMCC , or the [BANKING ORGANIZATION]'s stressed expected shortfall.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4076"
+    },
+    {
+      "anchor": "p-4077",
+      "heading": "Operational Requirements for the Models-Based Measure for Market Risk",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.212:p26",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.212",
+      "source_hash": "sha256:54edccd78980102627a9858c8a1b1b5acd0c42e0f24ca175e4639c464b09adf8",
+      "text": "(ii) A [BANKING ORGANIZATION] must promptly notify the [AGENCY] when the [BANKING ORGANIZATION] makes any change to an approved model, including any change to its modelling assumptions, that would result in a non-material change in the [BANKING ORGANIZATION]'s ES-based measure for a trading desk, the [BANKING ORGANIZATION]'s IMCC , or the [BANKING ORGANIZATION]'s stressed expected shortfall.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4077"
+    },
+    {
+      "anchor": "p-4078",
+      "heading": "Operational Requirements for the Models-Based Measure for Market Risk",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.212:p27",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.212",
+      "source_hash": "sha256:02cd005e5c4e30ae47e0a955894e9c2acbaa4d35148cf7169d80e3d5f35e309b",
+      "text": "(3) If the [AGENCY] determines that the [BANKING ORGANIZATION] no longer complies with this subpart F or that the [BANKING ORGANIZATION]'s internal models or methodologies fail to accurately reflect the risks of any of the [BANKING ORGANIZATION]'s market risk covered positions, the [AGENCY] may rescind its approval of an internal model or methodology previously approved under paragraph (c)(1) of this section, or impose the PLA add-on on the trading desk using the internal model for the ES-based measure pursuant to paragraph (b)(4) of this section. When approval for an internal model or methodology is rescinded, any trading desk that had used that internal model or methodology must be a model-ineligible trading desk.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4078"
+    },
+    {
+      "anchor": "p-4079",
+      "heading": "Operational Requirements for the Models-Based Measure for Market Risk",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.212:p28",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.212",
+      "source_hash": "sha256:5ff1c59a907c38e22e48e33b9df91b809a006344e8251b7d0bc7e0d9a3759e69",
+      "text": "(d) Review, risk management, and validation . (1) A [BANKING ORGANIZATION] must, no less frequently than annually, review its internal models in light of developments in financial markets and modeling technologies, and enhance those internal models as appropriate to ensure that they continue to meet the [AGENCY]'s standards for model approval and employ risk measurement methodologies that are the most appropriate for the [BANKING ORGANIZATION]'s market risk covered positions.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4079"
+    },
+    {
+      "anchor": "p-4080",
+      "heading": "Operational Requirements for the Models-Based Measure for Market Risk",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.212:p29",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.212",
+      "source_hash": "sha256:cf453d915991b11fe1714c0fb447b058b25827a438301b05b6e3465c40cc6e78",
+      "text": "(2) A [BANKING ORGANIZATION] must integrate the internal models used for calculating the ES-based measure in § __.215(b) into its daily risk management process.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4080"
+    },
+    {
+      "anchor": "p-4054",
+      "heading": "Operational Requirements for the Models-Based Measure for Market Risk",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.212:p3",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.212",
+      "source_hash": "sha256:f0fcf8a108144051d7d43705c126e1a40d4d6adc232cbefa2bbdc912dc577e71",
+      "text": "(2) Receive prior approval from the [AGENCY] of the [BANKING ORGANIZATION]'s trading desk structure.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4054"
+    },
+    {
+      "anchor": "p-4081",
+      "heading": "Operational Requirements for the Models-Based Measure for Market Risk",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.212:p30",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.212",
+      "source_hash": "sha256:10ab52ff78c7b873735d250d3e50decfdf5ea6c94839daee6f337b5981859ffa",
+      "text": "(3) A [BANKING ORGANIZATION] must validate its internal models initially and on an ongoing basis. A [BANKING ORGANIZATION] must revalidate its internal models when it makes any material changes to the models or when there have been significant structural changes in the market or changes in the composition of the [BANKING ORGANIZATION]'s market risk covered positions that might lead to the [BANKING ORGANIZATION]'s internal models to be no longer adequate. The [BANKING ORGANIZATION]'s validation process must be independent of the internal models' development, implementation, and operation, or the validation process must be subjected to an independent review of its adequacy and effectiveness. Validation must include:",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4081"
+    },
+    {
+      "anchor": "p-4082",
+      "heading": "Operational Requirements for the Models-Based Measure for Market Risk",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.212:p31",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.212",
+      "source_hash": "sha256:7de331141ad8bd21234f4c3accc78345afb422b400df43763082304d1e7a2f49",
+      "text": "(i) An evaluation of the conceptual soundness of the internal models;",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4082"
+    },
+    {
+      "anchor": "p-4083",
+      "heading": "Operational Requirements for the Models-Based Measure for Market Risk",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.212:p32",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.212",
+      "source_hash": "sha256:baea88cfffcb590435873b9d11fc29bedd5a01d515e5f6debdcb35a992c8bd35",
+      "text": "(ii) An evaluation that the internal models adequately reflect all material risks and that assumptions are appropriate and do not underestimate risk;",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4083"
+    },
+    {
+      "anchor": "p-4084",
+      "heading": "Operational Requirements for the Models-Based Measure for Market Risk",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.212:p33",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.212",
+      "source_hash": "sha256:f447e02062426a9c51ac512f35e3181ba92d3bd298e1addc1a1f3c1927b9c32d",
+      "text": "(iii) An ongoing monitoring process that includes verification of processes and the comparison of the [BANKING ORGANIZATION]'s model outputs with relevant internal and external data sources or estimation techniques;",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4084"
+    },
+    {
+      "anchor": "p-4085",
+      "heading": "Operational Requirements for the Models-Based Measure for Market Risk",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.212:p34",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.212",
+      "source_hash": "sha256:fe243e3779024fc8f588b1fafdef6e8b418750111db84104a8161e16053b2771",
+      "text": "(iv) An outcomes analysis process that includes backtesting and PLA testing at the trading desk level; and",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-4085"
+    }
+  ]
+}

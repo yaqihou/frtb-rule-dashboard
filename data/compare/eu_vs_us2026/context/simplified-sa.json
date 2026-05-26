@@ -1,0 +1,1463 @@
+{
+  "alignments_eu_to_us": [
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.351:p1",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.202:p70",
+      "explanation": "equivalent lexical match for UNKNOWN; score=73.192867; overlap=exchange, for, foreign, position.",
+      "hash": "sha256:2e766db22bb30c0981519fe09b589123a30f28b27f7c29038675a7397a1baf6d",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "equivalent",
+      "score": 73.192867,
+      "source_hashes": {
+        "anchor": "sha256:bf492341db840fca2c71d92c0678fba02b1a95225a56ac79d0b96438b05460be",
+        "candidate": "sha256:016aa4db9bfd89bffc054b16b6de57d85015e257fba1d366208dbccd8136413b"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.351:p1",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.202:p98",
+      "explanation": "partial lexical match for UNKNOWN; score=69.320899; overlap=exchange, foreign, position.",
+      "hash": "sha256:9893704c9836915e42d62612d8da08a7807e4ebc2b79c53cde0b8299e332138d",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 69.320899,
+      "source_hashes": {
+        "anchor": "sha256:bf492341db840fca2c71d92c0678fba02b1a95225a56ac79d0b96438b05460be",
+        "candidate": "sha256:c25468f945e549d7f984c782dcbafaa098809482ad90b7de15714fea96352149"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.351:p1",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.206:p32",
+      "explanation": "partial lexical match for UNKNOWN; score=68.711944; overlap=exchange, foreign.",
+      "hash": "sha256:7d889d506ae169d89e82fc2f2424f71c87d2765bc352813745b6ccbc558d949d",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 68.711944,
+      "source_hashes": {
+        "anchor": "sha256:bf492341db840fca2c71d92c0678fba02b1a95225a56ac79d0b96438b05460be",
+        "candidate": "sha256:20a0f426ca01c5ec00f66d4ec0c703ecb758a6f10db8973d348d70ac79952218"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.351:p1",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.202:p69",
+      "explanation": "partial lexical match for UNKNOWN; score=67.00029; overlap=exchange, foreign.",
+      "hash": "sha256:33b678d54047d08ceadf27a1709eda73a6298db9e6a802425110242797867deb",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 67.00029,
+      "source_hashes": {
+        "anchor": "sha256:bf492341db840fca2c71d92c0678fba02b1a95225a56ac79d0b96438b05460be",
+        "candidate": "sha256:0d9c41467a52a0592ea3103f28b829ce0bb20105462c1103cfdbf4bd44cc9636"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325a:p4",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.202:p137",
+      "explanation": "partial lexical match for UNKNOWN; score=66.669474; overlap=long, short.",
+      "hash": "sha256:13955fd7176c7ec7f057d362701ad154264f55cadf2c620c6a379a2e8d03b9dd",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "partial",
+      "score": 66.669474,
+      "source_hashes": {
+        "anchor": "sha256:2a3b1d7ca880be01800f2c40805f9de72e7a74dff9963bfeb9ba125f00923c25",
+        "candidate": "sha256:ad9883fcd93c6f1dc850eac574718114b2f0087375a937ac886d9f3166aa9a6e"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.351",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.206:p32",
+      "explanation": "partial lexical match for UNKNOWN; score=62.868246; overlap=exchange, foreign.",
+      "hash": "sha256:3aa648330a769638b2c08fcd4528734f9437f1715e4a7d7be0d78042d88e8e26",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "partial",
+      "score": 62.868246,
+      "source_hashes": {
+        "anchor": "sha256:12f9e086484011863eb84b8748c0661c2cba2dbaf341dd8dcbd254cefd41807b",
+        "candidate": "sha256:20a0f426ca01c5ec00f66d4ec0c703ecb758a6f10db8973d348d70ac79952218"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.351",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.202:p69",
+      "explanation": "partial lexical match for UNKNOWN; score=58.456619; overlap=exchange, foreign.",
+      "hash": "sha256:db5b54be18a60bed71e1375b04b13b5975bb69f9e020200879e80a6b534aad70",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 58.456619,
+      "source_hashes": {
+        "anchor": "sha256:12f9e086484011863eb84b8748c0661c2cba2dbaf341dd8dcbd254cefd41807b",
+        "candidate": "sha256:0d9c41467a52a0592ea3103f28b829ce0bb20105462c1103cfdbf4bd44cc9636"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.335:p1",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.204:p43",
+      "explanation": "partial lexical match for UNKNOWN; score=58.243742; overlap=for, position.",
+      "hash": "sha256:ea8156a029db7bb1996af1369ad59050c2ab237cc10d6468864b6bb0c0307d46",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "partial",
+      "score": 58.243742,
+      "source_hashes": {
+        "anchor": "sha256:7cfb6247f8b0ad2b4eae97a1356b3d86aa20cef23f5490e7f7bde67597b75575",
+        "candidate": "sha256:a710856a7910e0c22b12a13f5cf0b64d22582eee8bf50a89c51886a87d360c15"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.351",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.202:p70",
+      "explanation": "partial lexical match for UNKNOWN; score=57.742356; overlap=exchange, for, foreign.",
+      "hash": "sha256:0fc37fb2d96a181255b65260c7ab941d6e6731fbaf1e4d54129686625b3c6247",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 57.742356,
+      "source_hashes": {
+        "anchor": "sha256:12f9e086484011863eb84b8748c0661c2cba2dbaf341dd8dcbd254cefd41807b",
+        "candidate": "sha256:016aa4db9bfd89bffc054b16b6de57d85015e257fba1d366208dbccd8136413b"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325a:p4",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.204:p15",
+      "explanation": "related lexical match for UNKNOWN; score=55.294557; overlap=for.",
+      "hash": "sha256:89ef1949cb9e8179ef626bfeac9be1170cd72f700fbe625b3e994a7ccbdd0355",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "related",
+      "score": 55.294557,
+      "source_hashes": {
+        "anchor": "sha256:2a3b1d7ca880be01800f2c40805f9de72e7a74dff9963bfeb9ba125f00923c25",
+        "candidate": "sha256:a86ea26aea38c84bede8e8c0d8903077dfe08e109bd01fe06792bba8a048710b"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325p",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.202:p9",
+      "explanation": "partial lexical match for UNKNOWN; score=49.690933; overlap=commodity, factors.",
+      "hash": "sha256:74f2283e17abb567b06e2edf47e706a7aff1d5d292c096a26adccbe2c8f8b705",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 49.690933,
+      "source_hashes": {
+        "anchor": "sha256:dfe9b7afd7b5cee85b37fe7e4835ed664022de9789c3a5cf0992395fed3feb50",
+        "candidate": "sha256:508b35c9828e5bac5b02c942ea9aa342520269da529ea91e236d68c9cb7d0b8b"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.335:p1",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.202:p137",
+      "explanation": "partial lexical match for UNKNOWN; score=42.511494; overlap=net, position.",
+      "hash": "sha256:ecaa942a05edd059666cfda03d2f00450af6003e02a9d2fb62faae01412f20cc",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 42.511494,
+      "source_hashes": {
+        "anchor": "sha256:7cfb6247f8b0ad2b4eae97a1356b3d86aa20cef23f5490e7f7bde67597b75575",
+        "candidate": "sha256:ad9883fcd93c6f1dc850eac574718114b2f0087375a937ac886d9f3166aa9a6e"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.335",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.204:p43",
+      "explanation": "partial lexical match for UNKNOWN; score=36.2933; overlap=for, position.",
+      "hash": "sha256:40e660cc6029d41e499b0856368a488c4f75a6fbe69ece61a4369b64d82531b3",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 36.2933,
+      "source_hashes": {
+        "anchor": "sha256:f84edbd2b432a9471844ad52a288765f6b9593395f58990846244909906e45c8",
+        "candidate": "sha256:a710856a7910e0c22b12a13f5cf0b64d22582eee8bf50a89c51886a87d360c15"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.335",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.202:p137",
+      "explanation": "partial lexical match for UNKNOWN; score=36.047032; overlap=net, position.",
+      "hash": "sha256:00d296d4664847f31a34cb3859209f5d832a06fbd50653370a8311948ce20dbc",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 36.047032,
+      "source_hashes": {
+        "anchor": "sha256:f84edbd2b432a9471844ad52a288765f6b9593395f58990846244909906e45c8",
+        "candidate": "sha256:ad9883fcd93c6f1dc850eac574718114b2f0087375a937ac886d9f3166aa9a6e"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325at",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.202:p9",
+      "explanation": "related lexical match for UNKNOWN; score=34.950487; overlap=commodity.",
+      "hash": "sha256:9dfb71b01b7169ec747bf9f45d148052258be6e5ba779fe34eda4983c30936a0",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "related",
+      "score": 34.950487,
+      "source_hashes": {
+        "anchor": "sha256:68595045cb2dd345dd54aa43de3b9011132e21570b7efecf5b2aada32ab8ecbd",
+        "candidate": "sha256:508b35c9828e5bac5b02c942ea9aa342520269da529ea91e236d68c9cb7d0b8b"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325a",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.202:p142",
+      "explanation": "partial lexical match for UNKNOWN; score=34.517878; overlap=for, using.",
+      "hash": "sha256:7cc70b46597e2de22b2a92e8f394c1f8b6f537b5293e157178fd8d8dbd7e9ded",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 34.517878,
+      "source_hashes": {
+        "anchor": "sha256:ef8350595e3379bc916e7203e46b45d5a9149db576475b2de79e311b26801689",
+        "candidate": "sha256:58bb04a27bafd5efcbc7fdffdfd3482dbaabe39ba5bdc1ffa4e9d5799ab86d1d"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325a",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.202:p179",
+      "explanation": "related lexical match for UNKNOWN; score=34.485275; overlap=approach.",
+      "hash": "sha256:f6c65c60806955862b282792204dc53c8b49aab556393c388d5177392c7a7440",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "related",
+      "score": 34.485275,
+      "source_hashes": {
+        "anchor": "sha256:ef8350595e3379bc916e7203e46b45d5a9149db576475b2de79e311b26801689",
+        "candidate": "sha256:c6e614980fc28a92e7f3b91093cab7f04390acef2fe382b699afb6a6d87d0d3c"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.326",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.203:p7",
+      "explanation": "partial lexical match for UNKNOWN; score=33.85408; overlap=for, position, requirements.",
+      "hash": "sha256:f14b99b91b8694f1ff09b3918795a89c3e81561080be39ec38decb4cd0f2be6f",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 33.85408,
+      "source_hashes": {
+        "anchor": "sha256:4c9b4d84ca17dd6ee13d385d31bd6512a52071a895ffcd65dd80ad80f13e8172",
+        "candidate": "sha256:9bc0cd702dc1ed66c6827f51614d38ee03ba92f16c7929e44e8e30fa4b318844"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325a:p5",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.202:p120",
+      "explanation": "related lexical match for UNKNOWN; score=33.661597; overlap=no high-frequency keyword overlap.",
+      "hash": "sha256:9fc0eb5486d5eb5682de8997c3b9908c690c129c6a97ed14b7342060036ac9c1",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "related",
+      "score": 33.661597,
+      "source_hashes": {
+        "anchor": "sha256:04a5b1cd930f9f57233dc76416a265c89dbbe34ab23eab9eafa635aa9a5a218b",
+        "candidate": "sha256:b4112d577ffe07f7c5caf1f06899de132082ac5cf87522f8715c3fa7cd7a3104"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325at",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.206:p8",
+      "explanation": "related lexical match for UNKNOWN; score=33.486428; overlap=commodity.",
+      "hash": "sha256:bceedcbbaa38384f1ca8a688a9fc1cfaf0842153979b95921980517505e050c1",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "related",
+      "score": 33.486428,
+      "source_hashes": {
+        "anchor": "sha256:68595045cb2dd345dd54aa43de3b9011132e21570b7efecf5b2aada32ab8ecbd",
+        "candidate": "sha256:6adf8773728232caeff16cf7a767fda37d0c59fbd3f7c2b07780515704249218"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325:p3",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.202:p120",
+      "explanation": "related lexical match for UNKNOWN; score=32.825075; overlap=no high-frequency keyword overlap.",
+      "hash": "sha256:c96f1f9210f7c949fcd63bddc2e320e8ff513054ebef0392e875308f2399089f",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "related",
+      "score": 32.825075,
+      "source_hashes": {
+        "anchor": "sha256:c12d758da38473af2853bfa6b6d2ab248389d431c103dabb78b77174e2ce7035",
+        "candidate": "sha256:b4112d577ffe07f7c5caf1f06899de132082ac5cf87522f8715c3fa7cd7a3104"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325:p4",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.202:p120",
+      "explanation": "related lexical match for UNKNOWN; score=32.825075; overlap=no high-frequency keyword overlap.",
+      "hash": "sha256:376058d48d460bb1c921dae7193a77ae1fa6c12c3482c2f331866bfe2250afb8",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "related",
+      "score": 32.825075,
+      "source_hashes": {
+        "anchor": "sha256:e19e1e163598120ebc3d160f9a8ce54340459aa217258269f8b1cb90d2929f0c",
+        "candidate": "sha256:b4112d577ffe07f7c5caf1f06899de132082ac5cf87522f8715c3fa7cd7a3104"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325:p1",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.202:p120",
+      "explanation": "related lexical match for UNKNOWN; score=32.340949; overlap=no high-frequency keyword overlap.",
+      "hash": "sha256:ffcd152c7b44f6000cd88d2827d38b2fb5dfbd2f6267f867e26cc6161f18b9eb",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "related",
+      "score": 32.340949,
+      "source_hashes": {
+        "anchor": "sha256:2d9c344ed383c7c22ec1a177070682803703f194fc6214a1f63a74f67d74c7fb",
+        "candidate": "sha256:b4112d577ffe07f7c5caf1f06899de132082ac5cf87522f8715c3fa7cd7a3104"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325:p2",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.202:p120",
+      "explanation": "related lexical match for UNKNOWN; score=29.215613; overlap=no high-frequency keyword overlap.",
+      "hash": "sha256:040d3fb76567edb23f6530694183f633d299588933b5857c2cbed156b5933e61",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "related",
+      "score": 29.215613,
+      "source_hashes": {
+        "anchor": "sha256:151821300fc94a56c6f29832a4b0020ecc03ce1d286e77c0f76d163f23223c33",
+        "candidate": "sha256:b4112d577ffe07f7c5caf1f06899de132082ac5cf87522f8715c3fa7cd7a3104"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325a:p1",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.202:p179",
+      "explanation": "related lexical match for UNKNOWN; score=25.386243; overlap=approach.",
+      "hash": "sha256:6329d4301ffe150ae23267632773a6c1083877c67207a72d6e497c78989604fc",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "related",
+      "score": 25.386243,
+      "source_hashes": {
+        "anchor": "sha256:2865285f8a140dd340e080868617cb485ab36f1346cd7b311a574466f91d97e4",
+        "candidate": "sha256:c6e614980fc28a92e7f3b91093cab7f04390acef2fe382b699afb6a6d87d0d3c"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325a:p7",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.202:p179",
+      "explanation": "related lexical match for UNKNOWN; score=25.386243; overlap=approach.",
+      "hash": "sha256:8655bdd1470f3c285077747d0cb29cc8e39bae4d61745a8b8f7a23b5444d79d1",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "related",
+      "score": 25.386243,
+      "source_hashes": {
+        "anchor": "sha256:f7b5c18c82cb896c93733ec5e262fc2b01ac8222cdcf5ee08fd48b503c3c1a4c",
+        "candidate": "sha256:c6e614980fc28a92e7f3b91093cab7f04390acef2fe382b699afb6a6d87d0d3c"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325a:p8",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.202:p179",
+      "explanation": "related lexical match for UNKNOWN; score=25.386243; overlap=approach.",
+      "hash": "sha256:a7091ccb0f9e1210ac1f719a26406788b99d1cf386932845aff9f918791b50c5",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "related",
+      "score": 25.386243,
+      "source_hashes": {
+        "anchor": "sha256:b6c7a8a060923a8850a92ab7adf492a01403b2e6110e032750055529d2dd7ef0",
+        "candidate": "sha256:c6e614980fc28a92e7f3b91093cab7f04390acef2fe382b699afb6a6d87d0d3c"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325a:p1",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.202:p142",
+      "explanation": "partial lexical match for UNKNOWN; score=25.236117; overlap=for, using.",
+      "hash": "sha256:71cb7704b2967b36494790f24cf6e9e729135901c3f26f618bc424b9e316ecbb",
+      "method": "align.lexical.v1",
+      "rank": 4,
+      "relation": "partial",
+      "score": 25.236117,
+      "source_hashes": {
+        "anchor": "sha256:2865285f8a140dd340e080868617cb485ab36f1346cd7b311a574466f91d97e4",
+        "candidate": "sha256:58bb04a27bafd5efcbc7fdffdfd3482dbaabe39ba5bdc1ffa4e9d5799ab86d1d"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325a:p8",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.202:p142",
+      "explanation": "partial lexical match for UNKNOWN; score=25.236117; overlap=for, using.",
+      "hash": "sha256:8f2bc4ee3dba99cdb63869ddb775293064854ee7cee35687b8b19cf75fb2b57a",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 25.236117,
+      "source_hashes": {
+        "anchor": "sha256:b6c7a8a060923a8850a92ab7adf492a01403b2e6110e032750055529d2dd7ef0",
+        "candidate": "sha256:58bb04a27bafd5efcbc7fdffdfd3482dbaabe39ba5bdc1ffa4e9d5799ab86d1d"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325a:p2",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.204:p15",
+      "explanation": "partial lexical match for UNKNOWN; score=20.505607; overlap=all, for, market, value.",
+      "hash": "sha256:5da9fa326e0f15fdcf81c6082777f49907e209375f23474052648ae1e2c2efe5",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "partial",
+      "score": 20.505607,
+      "source_hashes": {
+        "anchor": "sha256:f9099c34885b458705b069c2b625e467e8bea70da57fec5a3549df89cc0a394b",
+        "candidate": "sha256:a86ea26aea38c84bede8e8c0d8903077dfe08e109bd01fe06792bba8a048710b"
+      }
+    },
+    {
+      "anchor_doc_id": "EU",
+      "anchor_node_id": "EU:Article.325a:p2",
+      "candidate_doc_id": "US_NPR_2026",
+      "candidate_node_id": "US_NPR_2026:§__.202:p142",
+      "explanation": "related lexical match for UNKNOWN; score=20.120248; overlap=for.",
+      "hash": "sha256:afbe8aff2599218c4341c3004b1fd86d76145a6f63e1ee17d53f8cc0977f6327",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "related",
+      "score": 20.120248,
+      "source_hashes": {
+        "anchor": "sha256:f9099c34885b458705b069c2b625e467e8bea70da57fec5a3549df89cc0a394b",
+        "candidate": "sha256:58bb04a27bafd5efcbc7fdffdfd3482dbaabe39ba5bdc1ffa4e9d5799ab86d1d"
+      }
+    }
+  ],
+  "alignments_us_to_eu": [
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.204:p43",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.335:p1",
+      "explanation": "partial lexical match for UNKNOWN; score=61.554626; overlap=for, position.",
+      "hash": "sha256:bafc76f7f01cc3a3438839e15453e0f42eb3f4a75b6c7f5065e382adee033a04",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "partial",
+      "score": 61.554626,
+      "source_hashes": {
+        "anchor": "sha256:a710856a7910e0c22b12a13f5cf0b64d22582eee8bf50a89c51886a87d360c15",
+        "candidate": "sha256:7cfb6247f8b0ad2b4eae97a1356b3d86aa20cef23f5490e7f7bde67597b75575"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.203:p39",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325:p2",
+      "explanation": "equivalent lexical match for UNKNOWN; score=52.709813; overlap=for, general, market, requirements.",
+      "hash": "sha256:a7c1dc57089b518ee0e7740366285d25ca97ab651064d203fe28557cca541d0a",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "equivalent",
+      "score": 52.709813,
+      "source_hashes": {
+        "anchor": "sha256:078cb8ffc1b47c98c29a965ce8319f86e4e67165997bec5dc481cfa314e68ad3",
+        "candidate": "sha256:151821300fc94a56c6f29832a4b0020ecc03ce1d286e77c0f76d163f23223c33"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.203:p39",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325:p3",
+      "explanation": "partial lexical match for UNKNOWN; score=48.81009; overlap=for, market, requirements.",
+      "hash": "sha256:c7caf154edd001d0fd2eab90c525de74489f9dd231a09b008f379ba599cc69a9",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 48.81009,
+      "source_hashes": {
+        "anchor": "sha256:078cb8ffc1b47c98c29a965ce8319f86e4e67165997bec5dc481cfa314e68ad3",
+        "candidate": "sha256:c12d758da38473af2853bfa6b6d2ab248389d431c103dabb78b77174e2ce7035"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.203:p39",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325:p4",
+      "explanation": "partial lexical match for UNKNOWN; score=46.056403; overlap=for, market, requirements.",
+      "hash": "sha256:d1ddd5d8990dad255b22967c4c7217087833399fea8dad13709c64a7a480e5d5",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 46.056403,
+      "source_hashes": {
+        "anchor": "sha256:078cb8ffc1b47c98c29a965ce8319f86e4e67165997bec5dc481cfa314e68ad3",
+        "candidate": "sha256:e19e1e163598120ebc3d160f9a8ce54340459aa217258269f8b1cb90d2929f0c"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.203:p60",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325:p2",
+      "explanation": "equivalent lexical match for UNKNOWN; score=44.189106; overlap=for, general, market, requirements.",
+      "hash": "sha256:915eafc0f89d892686b04b20c2dd66f042749134280d4f78740b39a7d5d88fdf",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "equivalent",
+      "score": 44.189106,
+      "source_hashes": {
+        "anchor": "sha256:628da3cc2092c467674fbb87995559ca200daf73a37eae03f442e5808dc9bbb8",
+        "candidate": "sha256:151821300fc94a56c6f29832a4b0020ecc03ce1d286e77c0f76d163f23223c33"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.202:p70",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.351:p1",
+      "explanation": "equivalent lexical match for UNKNOWN; score=41.028757; overlap=exchange, for, foreign, position.",
+      "hash": "sha256:e07db453db9b5105ca5d79d5ab1259ab20011ad1dba4637a6a6493959855976f",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "equivalent",
+      "score": 41.028757,
+      "source_hashes": {
+        "anchor": "sha256:016aa4db9bfd89bffc054b16b6de57d85015e257fba1d366208dbccd8136413b",
+        "candidate": "sha256:bf492341db840fca2c71d92c0678fba02b1a95225a56ac79d0b96438b05460be"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.203:p62",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325:p2",
+      "explanation": "equivalent lexical match for UNKNOWN; score=40.431301; overlap=for, general, market, requirements.",
+      "hash": "sha256:07a59960df23786d6f100dc9a38d12e8bdecff434e714cfc0f948144cdd74443",
+      "method": "align.lexical.v1",
+      "rank": 3,
+      "relation": "equivalent",
+      "score": 40.431301,
+      "source_hashes": {
+        "anchor": "sha256:8a208d0c5c4f1620ba6f2b2c6f77eddee290d924a18faa19300bf73ec34df6fc",
+        "candidate": "sha256:151821300fc94a56c6f29832a4b0020ecc03ce1d286e77c0f76d163f23223c33"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.203:p60",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325ag:p2",
+      "explanation": "partial lexical match for UNKNOWN; score=38.795238; overlap=factor, for, general.",
+      "hash": "sha256:cd327afc9a6dc1c2c730c3dc251e6ed96a259d95e191a71a8fb34215cb80fd99",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 38.795238,
+      "source_hashes": {
+        "anchor": "sha256:628da3cc2092c467674fbb87995559ca200daf73a37eae03f442e5808dc9bbb8",
+        "candidate": "sha256:e5ce2b4e6978a267329c6335775c6655a24929edaa9724de548f6421adaa5a80"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.203:p7",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325:p2",
+      "explanation": "equivalent lexical match for UNKNOWN; score=36.673497; overlap=for, general, market, requirements.",
+      "hash": "sha256:d1f23fa09c88d3f2abaf7e37e19220b242ad2746864bb57d5862f29bf5964317",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "equivalent",
+      "score": 36.673497,
+      "source_hashes": {
+        "anchor": "sha256:9bc0cd702dc1ed66c6827f51614d38ee03ba92f16c7929e44e8e30fa4b318844",
+        "candidate": "sha256:151821300fc94a56c6f29832a4b0020ecc03ce1d286e77c0f76d163f23223c33"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.206:p45",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325e",
+      "explanation": "related lexical match for UNKNOWN; score=32.765417; overlap=sensitivities-based.",
+      "hash": "sha256:b026a582062c1b6fe563a0e765c9e5a7bfc7d26102659ba9162e284265f1b260",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "related",
+      "score": 32.765417,
+      "source_hashes": {
+        "anchor": "sha256:8a334b41730a32830e9762ec2f6a69b7ae25e7014352ef711263c30a24a10642",
+        "candidate": "sha256:60c75447b95015ca7369606ea797e12206e09a94caff9099a42eeb602df9162a"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.202:p9",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325p",
+      "explanation": "partial lexical match for UNKNOWN; score=32.321602; overlap=commodity, factors.",
+      "hash": "sha256:11f7ddc8df036913173c53581fabe24ccc50b65d4cecb1b64f3d1f03b45d1b7a",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 32.321602,
+      "source_hashes": {
+        "anchor": "sha256:508b35c9828e5bac5b02c942ea9aa342520269da529ea91e236d68c9cb7d0b8b",
+        "candidate": "sha256:dfe9b7afd7b5cee85b37fe7e4835ed664022de9789c3a5cf0992395fed3feb50"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.203:p7",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.326:p1",
+      "explanation": "partial lexical match for UNKNOWN; score=30.274499; overlap=for, position, requirements.",
+      "hash": "sha256:b39d35977c25ab5261c4ac3f04777740afa03586d2d125d992653a4ed440d2ae",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 30.274499,
+      "source_hashes": {
+        "anchor": "sha256:9bc0cd702dc1ed66c6827f51614d38ee03ba92f16c7929e44e8e30fa4b318844",
+        "candidate": "sha256:25882ab270148e3154b0de6be9ff51333e94f1f2d663117591a3d647a1e404dd"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.206:p32",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325e",
+      "explanation": "related lexical match for UNKNOWN; score=25.508588; overlap=sensitivities-based.",
+      "hash": "sha256:81163731935cc7d4efe5408af5cd68b840c0809cb1104622b98d24980a26b35b",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "related",
+      "score": 25.508588,
+      "source_hashes": {
+        "anchor": "sha256:20a0f426ca01c5ec00f66d4ec0c703ecb758a6f10db8973d348d70ac79952218",
+        "candidate": "sha256:60c75447b95015ca7369606ea797e12206e09a94caff9099a42eeb602df9162a"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.206:p39",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325e",
+      "explanation": "related lexical match for UNKNOWN; score=25.508588; overlap=sensitivities-based.",
+      "hash": "sha256:a41fdae84ac7adf32e7d7e21730d1feabdc83ddab654fa7eb3c9ae3c92d30d6c",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "related",
+      "score": 25.508588,
+      "source_hashes": {
+        "anchor": "sha256:28dc6998a31b8d0c0205361facbaa33f051efaa5b8943e9caedd828cc72c73a0",
+        "candidate": "sha256:60c75447b95015ca7369606ea797e12206e09a94caff9099a42eeb602df9162a"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.206:p8",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.325e",
+      "explanation": "related lexical match for UNKNOWN; score=25.508588; overlap=sensitivities-based.",
+      "hash": "sha256:74b9cebe4f4841377c5ca9f3ebbddfaf6b4a728f4431c2265a3556d1ca5f8329",
+      "method": "align.lexical.v1",
+      "rank": 1,
+      "relation": "related",
+      "score": 25.508588,
+      "source_hashes": {
+        "anchor": "sha256:6adf8773728232caeff16cf7a767fda37d0c59fbd3f7c2b07780515704249218",
+        "candidate": "sha256:60c75447b95015ca7369606ea797e12206e09a94caff9099a42eeb602df9162a"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.206:p32",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.351:p1",
+      "explanation": "partial lexical match for UNKNOWN; score=24.871633; overlap=exchange, foreign.",
+      "hash": "sha256:5bf847fa7469711f903a8689bf735a0e70ffad54a6c4b14ebf764ac7fc69fb70",
+      "method": "align.lexical.v1",
+      "rank": 2,
+      "relation": "partial",
+      "score": 24.871633,
+      "source_hashes": {
+        "anchor": "sha256:20a0f426ca01c5ec00f66d4ec0c703ecb758a6f10db8973d348d70ac79952218",
+        "candidate": "sha256:bf492341db840fca2c71d92c0678fba02b1a95225a56ac79d0b96438b05460be"
+      }
+    },
+    {
+      "anchor_doc_id": "US_NPR_2026",
+      "anchor_node_id": "US_NPR_2026:§__.206:p32",
+      "candidate_doc_id": "EU",
+      "candidate_node_id": "EU:Article.351",
+      "explanation": "partial lexical match for UNKNOWN; score=23.975228; overlap=exchange, foreign.",
+      "hash": "sha256:ddf392567a30461cc684f088d933c2ad018014a6d903e8c97b4ffd66109e22d2",
+      "method": "align.lexical.v1",
+      "rank": 5,
+      "relation": "partial",
+      "score": 23.975228,
+      "source_hashes": {
+        "anchor": "sha256:20a0f426ca01c5ec00f66d4ec0c703ecb758a6f10db8973d348d70ac79952218",
+        "candidate": "sha256:12f9e086484011863eb84b8748c0661c2cba2dbaf341dd8dcbd254cefd41807b"
+      }
+    }
+  ],
+  "bundle_hash": "sha256:22a2f1b3f09c6833631ba8994c6a4324c1e62d1b86160f8e7d5d67026fa32a8a",
+  "cluster": {
+    "bcbs_anchor": "MAR40",
+    "cluster_id": "simplified-sa",
+    "eu_seed_articles": [
+      "Article 325a",
+      "Article 326",
+      "Article 335",
+      "Article 351"
+    ],
+    "keywords": [
+      "simplified standardised",
+      "position risk",
+      "FX risk",
+      "commodity risk"
+    ],
+    "name": "Simplified standardised approach",
+    "notes": "EU retains a simplified standardised approach (CRR Chapter 2-4); US 2026 does not.",
+    "us2026_seed_sections": []
+  },
+  "eu_nodes": [
+    {
+      "anchor": "art_325a",
+      "heading": "Conditions for using the simplified standardised approach",
+      "heading_label": "Article 325a",
+      "node_id": "EU:Article.325a",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:ef8350595e3379bc916e7203e46b45d5a9149db576475b2de79e311b26801689",
+      "text": "Article 325a Conditions for using the simplified standardised approach",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325a"
+    },
+    {
+      "anchor": "art_326",
+      "heading": "Own funds requirements for position risk",
+      "heading_label": "Article 326",
+      "node_id": "EU:Article.326",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:4c9b4d84ca17dd6ee13d385d31bd6512a52071a895ffcd65dd80ad80f13e8172",
+      "text": "Article 326 Own funds requirements for position risk",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_326"
+    },
+    {
+      "anchor": "art_335",
+      "heading": "Cap on the own funds requirement for a net position",
+      "heading_label": "Article 335",
+      "node_id": "EU:Article.335",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:f84edbd2b432a9471844ad52a288765f6b9593395f58990846244909906e45c8",
+      "text": "Article 335 Cap on the own funds requirement for a net position",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_335"
+    },
+    {
+      "anchor": "art_351",
+      "heading": "De minimis and weighting for foreign exchange risk",
+      "heading_label": "Article 351",
+      "node_id": "EU:Article.351",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:12f9e086484011863eb84b8748c0661c2cba2dbaf341dd8dcbd254cefd41807b",
+      "text": "Article 351 De minimis and weighting for foreign exchange risk",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_351"
+    },
+    {
+      "anchor": "art_325a.1",
+      "heading": "Conditions for using the simplified standardised approach",
+      "heading_label": null,
+      "node_id": "EU:Article.325a:p1",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325a",
+      "source_hash": "sha256:2865285f8a140dd340e080868617cb485ab36f1346cd7b311a574466f91d97e4",
+      "text": "1. ►M17 An institution may calculate the own funds requirements for market risk by using the simplified standardised approach referred to in Article 325(1), point (c), provided that the size of the institution’s on- and off-balance-sheet business that is subject to market risk is equal to or less than each of the following thresholds, on the basis of an assessment carried out on a monthly basis using data as of the last day of the month: ◄ (a) 10 % of the institution's total assets; (b) EUR 500 million.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325a.1"
+    },
+    {
+      "anchor": "art_325a.2",
+      "heading": "Conditions for using the simplified standardised approach",
+      "heading_label": null,
+      "node_id": "EU:Article.325a:p2",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325a",
+      "source_hash": "sha256:f9099c34885b458705b069c2b625e467e8bea70da57fec5a3549df89cc0a394b",
+      "text": "2. Institutions shall calculate the size of their on- and off-balance-sheet business that is subject to market risk using data as of the last day of each month in accordance with the following requirements: (a) all the positions assigned to the trading book shall be included, except credit derivatives that are recognised as internal hedges against non-trading book credit risk exposures and the credit derivative transactions that perfectly offset the market risk of the internal hedges as referred to in Article 106(3); ▼M17 (b) all non-trading book positions that are subject to foreign exchange risk or commodity risk shall be included, except those positions that are excluded from the calculation of the own funds requirements for foreign exchange risk in accordance with Article 104c or that are deducted from the institutions’ own funds; ▼C7 (c) all positions shall be valued at their market values on that date, except for positions referred to in point (b); where the market value of a trading book position is not available on a given date, institutions shall take a fair value for the trading book position on that date; where the fair value and market value of a trading book position are not available on a given date, institutions shall take the most recent market value or fair value for that position; ▼M8 (d) all non-trading book positions that are subject to foreign exchange risk shall be considered as an overall net foreign exchange position and valued in accordance with Article 352; (e) all the non-trading book positions that are subject to commodity risk shall be valued in accordance with Articles 357 and 358; ▼M17 (f) the absolute value of the aggregated long position shall be summed with the absolute value of the aggregated short position.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325a.2"
+    },
+    {
+      "anchor": "art_325a.3",
+      "heading": "Conditions for using the simplified standardised approach",
+      "heading_label": null,
+      "node_id": "EU:Article.325a:p3",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325a",
+      "source_hash": "sha256:fede11d205845e7bcc041d3b5da21bbc4f441c583e0c2d6bb0b2d784d57d76ce",
+      "text": "For the purposes of the first subparagraph, the meaning of long and short positions is the same as the meaning set out in Article 94(3).",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325a.3"
+    },
+    {
+      "anchor": "art_325a.4",
+      "heading": "Conditions for using the simplified standardised approach",
+      "heading_label": null,
+      "node_id": "EU:Article.325a:p4",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325a",
+      "source_hash": "sha256:2a3b1d7ca880be01800f2c40805f9de72e7a74dff9963bfeb9ba125f00923c25",
+      "text": "For the purposes of the first subparagraph, the value of the aggregated long (short) position shall be equal to the sum of the values of the individual long (short) positions included in the calculation in accordance with points (a) and (b) of that subparagraph.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325a.4"
+    },
+    {
+      "anchor": "art_325a.5",
+      "heading": "Conditions for using the simplified standardised approach",
+      "heading_label": null,
+      "node_id": "EU:Article.325a:p5",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325a",
+      "source_hash": "sha256:04a5b1cd930f9f57233dc76416a265c89dbbe34ab23eab9eafa635aa9a5a218b",
+      "text": "3. Institutions shall notify the competent authorities when they calculate, or cease to calculate, their own funds requirements for market risk in accordance with this Article.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325a.5"
+    },
+    {
+      "anchor": "art_325a.6",
+      "heading": "Conditions for using the simplified standardised approach",
+      "heading_label": null,
+      "node_id": "EU:Article.325a:p6",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325a",
+      "source_hash": "sha256:4655cd5df13e1723cbd7069f1257d5aa2dc3c642c6cc96539399110b336062b2",
+      "text": "4. An institution that no longer meets one or more of the conditions set out in paragraph 1 shall immediately notify the competent authority thereof.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325a.6"
+    },
+    {
+      "anchor": "art_325a.7",
+      "heading": "Conditions for using the simplified standardised approach",
+      "heading_label": null,
+      "node_id": "EU:Article.325a:p7",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325a",
+      "source_hash": "sha256:f7b5c18c82cb896c93733ec5e262fc2b01ac8222cdcf5ee08fd48b503c3c1a4c",
+      "text": "5. ►M17 Institutions shall cease to calculate the own funds requirements for market risk in accordance with the approach referred to in Article 325(1), point (c), within three months of either of the following cases: ◄ (a) the institution does not meet the condition set out in point (a) or (b) of paragraph 1 for three consecutive months; or (b) the institution does not meet the condition set out in point (a) or (b) of paragraph 1 during more than 6 out of the last 12 months.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325a.7"
+    },
+    {
+      "anchor": "art_325a.8",
+      "heading": "Conditions for using the simplified standardised approach",
+      "heading_label": null,
+      "node_id": "EU:Article.325a:p8",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325a",
+      "source_hash": "sha256:b6c7a8a060923a8850a92ab7adf492a01403b2e6110e032750055529d2dd7ef0",
+      "text": "6. An institution that has ceased to calculate the own funds requirements for market risk using the approach referred to in Article 325(1), point (c), shall only be permitted to start calculating the own funds requirements for market risk using that approach where it demonstrates to the competent authority that all of the conditions set out in paragraph 1 of this Article have been met for an uninterrupted period of one year.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325a.8"
+    },
+    {
+      "anchor": "art_325a.9",
+      "heading": "Conditions for using the simplified standardised approach",
+      "heading_label": null,
+      "node_id": "EU:Article.325a:p9",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325a",
+      "source_hash": "sha256:02e9fe0f7e8fbdce2a653b3e213de6ae868edec5f46e237049ad5c6be5bd80b9",
+      "text": "7. Institutions shall not enter into, buy or sell a position only for the purpose of complying with any of the conditions set out in paragraph 1 during the monthly assessment.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325a.9"
+    },
+    {
+      "anchor": "art_326.1",
+      "heading": "Own funds requirements for position risk",
+      "heading_label": null,
+      "node_id": "EU:Article.326:p1",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.326",
+      "source_hash": "sha256:25882ab270148e3154b0de6be9ff51333e94f1f2d663117591a3d647a1e404dd",
+      "text": "The institution's own funds requirement for position risk shall be the sum of the own funds requirements for the general and specific risk of its positions in debt and equity instruments. Securitisation positions in the trading book shall be treated as debt instruments.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_326.1"
+    },
+    {
+      "anchor": "art_335.1",
+      "heading": "Cap on the own funds requirement for a net position",
+      "heading_label": null,
+      "node_id": "EU:Article.335:p1",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.335",
+      "source_hash": "sha256:7cfb6247f8b0ad2b4eae97a1356b3d86aa20cef23f5490e7f7bde67597b75575",
+      "text": "The institution may cap the own funds requirement for specific risk of a net position in a debt instrument at the maximum possible default-risk related loss. For a short position, that limit may be calculated as a change in value due to the instrument or, where relevant, the underlying names immediately becoming default risk-free.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_335.1"
+    },
+    {
+      "anchor": "art_351.1",
+      "heading": "De minimis and weighting for foreign exchange risk",
+      "heading_label": null,
+      "node_id": "EU:Article.351:p1",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.351",
+      "source_hash": "sha256:bf492341db840fca2c71d92c0678fba02b1a95225a56ac79d0b96438b05460be",
+      "text": "If the sum of an institution’s overall net foreign exchange position and its net gold position, calculated in accordance with the procedure set out in Article 352, exceeds 2 % of its total own funds, the institution shall calculate an own funds requirement for foreign exchange risk. The own funds requirement for foreign exchange risk shall be the sum of its overall net foreign exchange position and its net gold position in the reporting currency, multiplied by 8 %.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_351.1"
+    },
+    {
+      "anchor": "art_325as",
+      "heading": "Risk weights for commodity risk",
+      "heading_label": "Article 325as",
+      "node_id": "EU:Article.325as",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:2d0ccb71f6eaf1125816273aaf77142732d70618c6afac80df7e0d5c0d9c04e2",
+      "text": "Article 325as Risk weights for commodity risk",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325as"
+    },
+    {
+      "anchor": "art_325at",
+      "heading": "Intra-bucket correlations for commodity risk",
+      "heading_label": "Article 325at",
+      "node_id": "EU:Article.325at",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:68595045cb2dd345dd54aa43de3b9011132e21570b7efecf5b2aada32ab8ecbd",
+      "text": "Article 325at Intra-bucket correlations for commodity risk",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325at"
+    },
+    {
+      "anchor": "art_325au",
+      "heading": "Correlations across buckets for commodity risk",
+      "heading_label": "Article 325au",
+      "node_id": "EU:Article.325au",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:65913388682cec62de9e469dff91831e2d53d842321a831c9669dc8f447a3373",
+      "text": "Article 325au Correlations across buckets for commodity risk",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325au"
+    },
+    {
+      "anchor": "art_325e",
+      "heading": "Components of the sensitivities-based method",
+      "heading_label": "Article 325e",
+      "node_id": "EU:Article.325e",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:60c75447b95015ca7369606ea797e12206e09a94caff9099a42eeb602df9162a",
+      "text": "Article 325e Components of the sensitivities-based method",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325e"
+    },
+    {
+      "anchor": "art_325p",
+      "heading": "Commodity risk factors",
+      "heading_label": "Article 325p",
+      "node_id": "EU:Article.325p",
+      "node_kind": "section",
+      "parent_node_id": null,
+      "source_hash": "sha256:dfe9b7afd7b5cee85b37fe7e4835ed664022de9789c3a5cf0992395fed3feb50",
+      "text": "Article 325p Commodity risk factors",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325p"
+    },
+    {
+      "anchor": "art_325.1",
+      "heading": "Approaches for calculating the own funds requirements for market risk",
+      "heading_label": null,
+      "node_id": "EU:Article.325:p1",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325",
+      "source_hash": "sha256:2d9c344ed383c7c22ec1a177070682803703f194fc6214a1f63a74f67d74c7fb",
+      "text": "1. An institution shall calculate the own funds requirements for market risk for all its trading book positions and all its non-trading book positions that are subject to foreign exchange risk or commodity risk in accordance with the following approaches: (a) the alternative standardised approach set out in Chapter 1a; (b) the alternative internal model approach set out in Chapter 1b for those positions assigned to trading desks for which the institution has been granted permission by its competent authority to use that alternative approach as set out in Article 325az(1); (c) the simplified standardised approach referred to in paragraph 2 of this Article, provided that the institution meets the conditions set out in Article 325a(1). By way of derogation from the first subparagraph, an institution shall not calculate own funds requirements for foreign exchange risk for trading book positions and non-trading book positions that are subject to foreign exchange risk where those positions are deducted from the institution’s own funds. The institution shall document its use of the derogation set out in this subparagraph, including its impact and materiality, and make the information available, upon request, to its competent authority.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325.1"
+    },
+    {
+      "anchor": "art_325.10",
+      "heading": "Approaches for calculating the own funds requirements for market risk",
+      "heading_label": null,
+      "node_id": "EU:Article.325:p10",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325",
+      "source_hash": "sha256:a55eb9410109ff44f1b958ed00e7a5a4950c8f6bbfd5d16434df61c634c16f82",
+      "text": "9. EBA shall develop draft regulatory technical standards to specify how institutions are to calculate the own funds requirements for market risk for non-trading book positions that are subject to foreign exchange risk or commodity risk in accordance with the approaches set out in paragraph 1, points (a) and (b), of this Article, taking into account the requirements set out in Article 104b(5) and (6), where applicable.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325.10"
+    },
+    {
+      "anchor": "art_325.2",
+      "heading": "Approaches for calculating the own funds requirements for market risk",
+      "heading_label": null,
+      "node_id": "EU:Article.325:p2",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325",
+      "source_hash": "sha256:151821300fc94a56c6f29832a4b0020ecc03ce1d286e77c0f76d163f23223c33",
+      "text": "2. The own funds requirements for market risk calculated in accordance with the simplified standardised approach shall be the sum of the following own funds requirements, as applicable: (a) the own funds requirements for position risk referred to in Chapter 2, multiplied by: (i) 1,3 , for the general and specific risks of positions in debt instruments, excluding securitisation instruments as referred to in Article 337; (ii) 3,5 , for the general and specific risks of positions in equity instruments; (b) the own funds requirements for foreign exchange risk referred to in Chapter 3, multiplied by 1,2 ; (c) the own funds requirements for commodity risk referred to in Chapter 4, multiplied by 1,9 ; (d) the own funds requirements for securitisation instruments as referred to in Article 337.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325.2"
+    },
+    {
+      "anchor": "art_325.3",
+      "heading": "Approaches for calculating the own funds requirements for market risk",
+      "heading_label": null,
+      "node_id": "EU:Article.325:p3",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325",
+      "source_hash": "sha256:c12d758da38473af2853bfa6b6d2ab248389d431c103dabb78b77174e2ce7035",
+      "text": "3. An institution using the alternative internal model approach referred to in paragraph 1, point (b), of this Article to calculate the own funds requirements for market risk of trading book positions and non-trading book positions that are subject to foreign exchange risk or commodity risk shall report to its competent authority the monthly calculation of the own funds requirements for market risk using the alternative standardised approach referred to in paragraph 1, point (a), of this Article for each trading desk to which those positions have been assigned in accordance with Article 104b.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325.3"
+    },
+    {
+      "anchor": "art_325.4",
+      "heading": "Approaches for calculating the own funds requirements for market risk",
+      "heading_label": null,
+      "node_id": "EU:Article.325:p4",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325",
+      "source_hash": "sha256:e19e1e163598120ebc3d160f9a8ce54340459aa217258269f8b1cb90d2929f0c",
+      "text": "4. An institution may use a combination of the alternative standardised approach referred to in paragraph 1, point (a), of this Article and the alternative internal model approach referred to in paragraph 1, point (b), of this Article on a permanent basis, provided that the total own funds requirements for market risk calculated using the alternative internal model approach represent at least 10 % of the total own funds requirements for market risk. On an individual basis, an institution shall not use either of those approaches in combination with the simplified standardised approach referred to in paragraph 1, point (c), of this Article. At consolidated level, an institution may use a combination of those three approaches to calculate the own funds requirements for market risk in accordance with Article 325b(4), point (b), as long as the simplified standardised approach is not used in combination with the other two approaches within a single legal entity.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325.4"
+    },
+    {
+      "anchor": "art_325ag.2",
+      "heading": "Correlations across buckets for general interest rate risk",
+      "heading_label": null,
+      "node_id": "EU:Article.325ag:p2",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325ag",
+      "source_hash": "sha256:e5ce2b4e6978a267329c6335775c6655a24929edaa9724de548f6421adaa5a80",
+      "text": "2. The parameter γ bc = 80 % shall be used to aggregate an interest rate risk factor based on a currency as referred to in Article 325av(3) and an interest rate risk factor based on the euro.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325ag.2"
+    },
+    {
+      "anchor": "art_325ah.2",
+      "heading": "Risk weights for credit spread risk for non-securitisations",
+      "heading_label": null,
+      "node_id": "EU:Article.325ah:p2",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325ah",
+      "source_hash": "sha256:cfceeffdd0fdb535fd6b5008533bc904c2391c441ba62967c492814f9996e0d9",
+      "text": "For the purposes of this Article, an exposure shall be assigned the credit quality category corresponding to the credit quality category that it would be assigned under the standardised approach for credit risk set out in Title II, Chapter 2.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325ah.2"
+    },
+    {
+      "anchor": "art_325ai.2",
+      "heading": "Intra-bucket correlations for credit spread risk for non-securitisations",
+      "heading_label": null,
+      "node_id": "EU:Article.325ai:p2",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325ai",
+      "source_hash": "sha256:43478183719440496cbeb7a6db97b9428243203d070e20322228c63f7e3f2ef7",
+      "text": "2. The correlation parameters referred to in paragraph 1 of this Article shall not apply to bucket 18 in Table 4 of Article 325ah(1). The capital requirement for the delta risk aggregation formula within bucket 18 shall be equal to the sum of the absolute values of the net weighted sensitivities allocated to that bucket:",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325ai.2"
+    },
+    {
+      "anchor": "art_325ak.2",
+      "heading": "Risk weights for credit spread risk for securitisations included in the ACTP",
+      "heading_label": null,
+      "node_id": "EU:Article.325ak:p2",
+      "node_kind": "paragraph",
+      "parent_node_id": "EU:Article.325ak",
+      "source_hash": "sha256:f6504865fa436d25cad4588f416c0efeecbba00ba9ba5583df270b44687ce306",
+      "text": "For the purposes of this Article, an exposure shall be assigned the credit quality category corresponding to the credit quality category that it would be assigned under the standardised approach for credit risk set out in Title II, Chapter 2.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20260101#art_325ak.2"
+    }
+  ],
+  "limits": {
+    "expansion_rank_limit": 3,
+    "max_alignment_rows": 60,
+    "max_nodes_per_side": 30
+  },
+  "us2026_nodes": [
+    {
+      "anchor": "p-3238",
+      "heading": "Purpose, Applicability, and Reservations of Authority",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.201:p11",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.201",
+      "source_hash": "sha256:de818f3f2a287435ca081b6e7591c6d3c1ad2fb4b850cb72deab5204bfa5b9fa",
+      "text": "(ii) A depository institution subsidiary of an institution described in paragraph (b)(2)(i) of this section where such subsidiary is subject to the market risk framework pursuant to § __.201(b)(1); or",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3238"
+    },
+    {
+      "anchor": "p-3229",
+      "heading": "Purpose, Applicability, and Reservations of Authority",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.201:p2",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.201",
+      "source_hash": "sha256:c9432ee5918eb4610dbb55c2b4eaadf95fad776a7d1b54a8a61739ef13574411",
+      "text": "(1) For [BANKING ORGANIZATIONS] with significant exposure to market risk, provides methods for these [BANKING ORGANIZATIONS] to calculate their standardized measure for market risk and, if applicable, their models-based measure for market risk, and establishes public disclosure requirements; and",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3229"
+    },
+    {
+      "anchor": "p-3230",
+      "heading": "Purpose, Applicability, and Reservations of Authority",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.201:p3",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.201",
+      "source_hash": "sha256:22330c45aeb3c36fce80cc71084f81cc6990aeb0b79d041ca1cfb07d22dee66f",
+      "text": "(2) For [BANKING ORGANIZATIONS] with significant exposure to CVA risk, provides methods for these [BANKING ORGANIZATIONS] to calculate their basic measure for CVA risk and, if applicable, their standardized measure for CVA risk, and establishes public disclosure requirements.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3230"
+    },
+    {
+      "anchor": "p-3373",
+      "heading": "Definitions",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.202:p120",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.202",
+      "source_hash": "sha256:b4112d577ffe07f7c5caf1f06899de132082ac5cf87522f8715c3fa7cd7a3104",
+      "text": "(A) The [BANKING ORGANIZATION] has access to the investment fund's prospectus, partnership agreement, or similar contract that defines the fund's permissible investments and investment limits and is able to use the look-through approach to calculate market risk capital requirements for its proportional ownership share of each exposure held by the investment fund; or",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3373"
+    },
+    {
+      "anchor": "p-3390",
+      "heading": "Definitions",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.202:p137",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.202",
+      "source_hash": "sha256:ad9883fcd93c6f1dc850eac574718114b2f0087375a937ac886d9f3166aa9a6e",
+      "text": "Net short risk position means a position that is calculated by comparing the notional amounts of a [BANKING ORGANIZATION]'s long and short positions for a given exposure, provided that the notional amounts of the short position exceed the notional amounts of the long position and that the position is: 802",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3390"
+    },
+    {
+      "anchor": "p-3396",
+      "heading": "Definitions",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.202:p142",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.202",
+      "source_hash": "sha256:58bb04a27bafd5efcbc7fdffdfd3482dbaabe39ba5bdc1ffa4e9d5799ab86d1d",
+      "text": "(ii) For a [BANKING ORGANIZATION] that hedges at the portfolio level using indices, the notional amounts of the positions are compared at the portfolio level.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3396"
+    },
+    {
+      "anchor": "p-3423",
+      "heading": "Definitions",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.202:p169",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.202",
+      "source_hash": "sha256:8e087cae60d64c02dbd14fd2f26f91118fb14ecb218c6f848324094823965ce0",
+      "text": "(2) For the purpose of calculating the models-based non-default capital requirement, one of the following: interest rate risk, equity risk, foreign exchange risk, commodity risk, credit risk, and any other risk class established by the agency; and",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3423"
+    },
+    {
+      "anchor": "p-3433",
+      "heading": "Definitions",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.202:p179",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.202",
+      "source_hash": "sha256:c6e614980fc28a92e7f3b91093cab7f04390acef2fe382b699afb6a6d87d0d3c",
+      "text": "(2) Is included in the standardized CVA approach capital requirement.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3433"
+    },
+    {
+      "anchor": "p-3272",
+      "heading": "Definitions",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.202:p21",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.202",
+      "source_hash": "sha256:43d263d0327d50b972cb6e196b55c5985dea541c6cca0de40fadde20014cfc01",
+      "text": "(1) The bond is subject to a specific regulatory regime under the law of the jurisdiction governing the bond that is designed to protect bond holders;",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3272"
+    },
+    {
+      "anchor": "p-3318",
+      "heading": "Definitions",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.202:p67",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.202",
+      "source_hash": "sha256:91321e16416eca9697da85c68aef2aa7cf1758d2f03033a8e337e37c0dac3fcd",
+      "text": "Expected shortfall (ES) means a measure of the average of all potential losses exceeding the VaR at a given confidence level and over a specified horizon, as specified in § __.215.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3318"
+    },
+    {
+      "anchor": "p-3320",
+      "heading": "Definitions",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.202:p69",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.202",
+      "source_hash": "sha256:0d9c41467a52a0592ea3103f28b829ce0bb20105462c1103cfdbf4bd44cc9636",
+      "text": "Foreign exchange risk means the risk of loss that could arise from changes in underlying foreign exchange risk factors.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3320"
+    },
+    {
+      "anchor": "p-3321",
+      "heading": "Definitions",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.202:p70",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.202",
+      "source_hash": "sha256:016aa4db9bfd89bffc054b16b6de57d85015e257fba1d366208dbccd8136413b",
+      "text": "Foreign exchange position means a position for which price risk arises from changes in foreign exchange rates.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3321"
+    },
+    {
+      "anchor": "p-3259",
+      "heading": "Definitions",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.202:p8",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.202",
+      "source_hash": "sha256:6dac13ed10eeb81f0dd1ae2576e3a1641645a68336388971e66496d550764c81",
+      "text": "Commodity position means a market risk covered position for which price risk arises from changes in the price of one or more commodities.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3259"
+    },
+    {
+      "anchor": "p-3260",
+      "heading": "Definitions",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.202:p9",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.202",
+      "source_hash": "sha256:508b35c9828e5bac5b02c942ea9aa342520269da529ea91e236d68c9cb7d0b8b",
+      "text": "Commodity risk means the risk of loss that could arise from changes in underlying commodity risk factors.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3260"
+    },
+    {
+      "anchor": "p-3351",
+      "heading": "Definitions",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.202:p98",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.202",
+      "source_hash": "sha256:c25468f945e549d7f984c782dcbafaa098809482ad90b7de15714fea96352149",
+      "text": "(A) A foreign exchange position or commodity position, excluding:",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3351"
+    },
+    {
+      "anchor": "p-3497",
+      "heading": "General Requirements for Market Risk",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.203:p39",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.203",
+      "source_hash": "sha256:078cb8ffc1b47c98c29a965ce8319f86e4e67165997bec5dc481cfa314e68ad3",
+      "text": "(9) Assessments of the quality of market inputs to the valuation process, the soundness of key assumptions, the reliability of parameter estimation in pricing models, and the stability and accuracy of model calibration under alternative market scenarios, performed by qualified personnel annually or more frequently.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3497"
+    },
+    {
+      "anchor": "p-3511",
+      "heading": "General Requirements for Market Risk",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.203:p53",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.203",
+      "source_hash": "sha256:f33cd4f023c29d9c417faf7c6cde8f66adf5309aa49e0eda02201976d5939bb3",
+      "text": "(2) For resecuritization positions, performance information on the underlying securitization exposures by exposure amount, which may include the issuer name and credit quality, and the characteristics and performance of the exposures underlying the securitization exposures, in addition to the information described in paragraph (h)(2)(i)(B)(1) of this section; and",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3511"
+    },
+    {
+      "anchor": "p-3518",
+      "heading": "General Requirements for Market Risk",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.203:p60",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.203",
+      "source_hash": "sha256:628da3cc2092c467674fbb87995559ca200daf73a37eae03f442e5808dc9bbb8",
+      "text": "(i) The risk factor qualitative and quantitative tests, including the description of the mapping of real price observations to risk factors, as described in §§ __.214(b)(2) and (3);",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3518"
+    },
+    {
+      "anchor": "p-3520",
+      "heading": "General Requirements for Market Risk",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.203:p62",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.203",
+      "source_hash": "sha256:8a208d0c5c4f1620ba6f2b2c6f77eddee290d924a18faa19300bf73ec34df6fc",
+      "text": "(iii) The assignment of risk factors to liquidity horizons as described in § __.215(b)(1) and any empirical correlations recognized with respect to risk classes.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3520"
+    },
+    {
+      "anchor": "p-3465",
+      "heading": "General Requirements for Market Risk",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.203:p7",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.203",
+      "source_hash": "sha256:9bc0cd702dc1ed66c6827f51614d38ee03ba92f16c7929e44e8e30fa4b318844",
+      "text": "(vi) Consideration of possible impairments to the liquidity of a position or its hedge;",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3465"
+    },
+    {
+      "anchor": "p-3549",
+      "heading": "Measure for Market Risk",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.204:p15",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.204",
+      "source_hash": "sha256:a86ea26aea38c84bede8e8c0d8903077dfe08e109bd01fe06792bba8a048710b",
+      "text": "(ii) The sum of the absolute value of the fair values of all other market risk covered positions that must be included in the fallback capital requirement in accordance with paragraphs (e)(2)(ii) and (e)(3)(ii) of this section, respectively.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3549"
+    },
+    {
+      "anchor": "p-3577",
+      "heading": "Measure for Market Risk",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.204:p43",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.204",
+      "source_hash": "sha256:a710856a7910e0c22b12a13f5cf0b64d22582eee8bf50a89c51886a87d360c15",
+      "text": "(h) Maximum loss. Notwithstanding any other paragraph of this section, a [BANKING ORGANIZATION] may cap the market risk capital requirements of a market risk covered position at the maximum loss of that market risk covered position.",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3577"
+    },
+    {
+      "anchor": "p-3675",
+      "heading": "Sensitivities-Based Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.206:p26",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.206",
+      "source_hash": "sha256:02784dc78a29f005ddb1078c9d143b76f52277019a7db5f413a28b4aec9801ee",
+      "text": "(1) Weighted sensitivity calculation. For each risk factor k , a [BANKING ORGANIZATION] must calculate the vega sensitivity as described in § __.207(c). A [BANKING ORGANIZATION] must net the vega sensitivities of a risk factor k , irrespective of the market risk covered positions from which they derive, to produce a net vega sensitivity, s k , across all market risk covered positions. The risk-weighted vega sensitivity, WS k , equals the product of the net sensitivity s k and the corresponding risk weight specified in § __.209(c).",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3675"
+    },
+    {
+      "anchor": "p-3693",
+      "heading": "Sensitivities-Based Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.206:p32",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.206",
+      "source_hash": "sha256:20a0f426ca01c5ec00f66d4ec0c703ecb758a6f10db8973d348d70ac79952218",
+      "text": "( 1 ) Foreign exchange risk; and",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3693"
+    },
+    {
+      "anchor": "p-3695",
+      "heading": "Sensitivities-Based Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.206:p34",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.206",
+      "source_hash": "sha256:a0a8e60424af8eee12f7e38e57ace62750f432369d8de32c03f307af18d8bee3",
+      "text": "(B) For the following risk classes, s ik is the sum of the delta sensitivities to all tenors of the relevant curve of market risk covered position i with respect to curvature risk factor k :",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3695"
+    },
+    {
+      "anchor": "p-3700",
+      "heading": "Sensitivities-Based Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.206:p39",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.206",
+      "source_hash": "sha256:28dc6998a31b8d0c0205361facbaa33f051efaa5b8943e9caedd828cc72c73a0",
+      "text": "( 5 ) Commodity risk; and",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3700"
+    },
+    {
+      "anchor": "p-3706",
+      "heading": "Sensitivities-Based Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.206:p45",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.206",
+      "source_hash": "sha256:8a334b41730a32830e9762ec2f6a69b7ae25e7014352ef711263c30a24a10642",
+      "text": "(ii) In the specific case where K + b = K − b , if Σ k CVR + k > Σ k CVR − k , the upward scenario is selected, otherwise the downward scenario is selected; and",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3706"
+    },
+    {
+      "anchor": "p-3653",
+      "heading": "Sensitivities-Based Capital Requirement",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.206:p8",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.206",
+      "source_hash": "sha256:6adf8773728232caeff16cf7a767fda37d0c59fbd3f7c2b07780515704249218",
+      "text": "(vi) Commodity risk; and",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3653"
+    },
+    {
+      "anchor": "p-3755",
+      "heading": "Sensitivities-Based Capital Requirement: Calculation of Delta Sensitivities, Vega Sensitivities and Curvature Scenarios",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.207:p19",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.207",
+      "source_hash": "sha256:fc2bc880008eb7411104a24c93972725586e06a4dfb82dba27a2bbb882b85661",
+      "text": "(4) Commodity risk. A [BANKING ORGANIZATION] must calculate the delta sensitivity for commodity risk by changing the relevant commodity spot price by one percentage point (0.01 in relative terms) and dividing the resulting change in the value of the market risk covered position (Vi) by 0.01 as follows:",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3755"
+    },
+    {
+      "anchor": "p-3765",
+      "heading": "Sensitivities-Based Capital Requirement: Calculation of Delta Sensitivities, Vega Sensitivities and Curvature Scenarios",
+      "heading_label": null,
+      "node_id": "US_NPR_2026:§__.207:p21",
+      "node_kind": "paragraph",
+      "parent_node_id": "US_NPR_2026:§__.207",
+      "source_hash": "sha256:a08cc02810ee478bdfa04426d2a51dd5a90267a63fef0308859d53e0dfba8ce9",
+      "text": "(c) Sensitivity definitions for vega risk. (1) A [BANKING ORGANIZATION] must calculate the vega sensitivity to a given risk factor (provided in § __.208) by multiplying vega by the volatility of the option as follows:",
+      "url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with#p-3765"
+    }
+  ]
+}
